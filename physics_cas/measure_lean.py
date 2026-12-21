@@ -51,6 +51,10 @@ def witness(run, name, offsets, future):
 
 def generate(run):
     r = run.report
+    if "two_step" in r:
+        from . import precision_lean
+
+        return precision_lean.generate(run)
     if "families" in r:
         from . import families_lean
 

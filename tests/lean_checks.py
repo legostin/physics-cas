@@ -25,6 +25,19 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_adaptive_limits(self):
+        for name in ("sky", "spectrum"):
+            with self.subTest(model=name):
+                source = (EXAMPLES / "adaptive" / f"{name}.lean").read_text()
+                verify(source, theorem=measure_lean.THEOREM)
+
+    def test_adaptive_wrong_switch(self):
+        source = (EXAMPLES / "adaptive/sky.lean").read_text()
+        wrong = source.replace("then p3 else p6", "then p6 else p3")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "linarith|unsolved goals|failed"):
+            verify(wrong, theorem=measure_lean.THEOREM)
+
     def test_families_certificates(self):
         for name in ("lines", "islands", "couplings", "bao", "wide"):
             with self.subTest(model=name):

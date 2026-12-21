@@ -1,0 +1,26 @@
+# A controlled example. All three signs are inferred, no lookup table.
+kind = "response"
+families = {adaptive=true}
+bias = {reader="1/10"}
+
+[models.code]
+vary = {r=[0,1], s=[0,1], b=[0,1]}
+[models.code.response]
+root = "{r}"
+left = "(1-{r})*{s}"
+right = "{r}*{s}"
+ll = "(1-{r})*(1-{s})*{b}"
+lr = "(1-{r})*{s}*{b}"
+rl = "{r}*(1-{s})*{b}"
+rr = "{r}*{s}*{b}"
+
+[scenes.lab]
+
+[probes]
+root = {scene="lab", at="0", channel="root", error="1/10", instrument="reader"}
+left = {scene="lab", at="0", channel="left", error="1/10", instrument="reader"}
+right = {scene="lab", at="0", channel="right", error="1/10", instrument="reader"}
+ll = {scene="lab", at="0", channel="ll", error="1/10", instrument="reader"}
+lr = {scene="lab", at="0", channel="lr", error="1/10", instrument="reader"}
+rl = {scene="lab", at="0", channel="rl", error="1/10", instrument="reader"}
+rr = {scene="lab", at="0", channel="rr", error="1/10", instrument="reader"}

@@ -1,0 +1,44 @@
+# DESI DR2 II Table IV, radial means and twice the marginal deviations.
+# See research/014-adaptive.md for transformation and caveats.
+kind = "response"
+families = {adaptive=true, two_step=true}
+
+[observed]
+lrg1 = "((100000/22713)^2+(100000/21013)^2)/2"
+lrg2 = "((100000/20115)^2+(100000/18795)^2)/2"
+lrg_elg = "((100000/18027)^2+(100000/17255)^2)/2"
+elg2 = "((100000/14618)^2+(100000/13734)^2)/2"
+qso = "((100000/13849)^2+(100000/11785)^2)/2"
+lya = "((100000/8834)^2+(100000/8430)^2)/2"
+
+[models.constant]
+bounds = {a=["0","40"], b=["0","40"]}
+response = {power="a*(1+t)^3+b"}
+
+[models.inverse]
+bounds = {a=["0","40"], b=["0","40"]}
+response = {power="a*(1+t)^3+b/(1+t)"}
+
+[models.linear]
+bounds = {a=["0","40"], b=["0","40"]}
+response = {power="a*(1+t)^3+b*(1+t)"}
+
+[scenes.sky]
+
+[probes]
+lrg1 = {scene="sky", channel="power", at="510/1000", error="((100000/21013)^2-(100000/22713)^2)/2"}
+lrg2 = {scene="sky", channel="power", at="706/1000", error="((100000/18795)^2-(100000/20115)^2)/2"}
+lrg_elg = {scene="sky", channel="power", at="934/1000", error="((100000/17255)^2-(100000/18027)^2)/2"}
+elg2 = {scene="sky", channel="power", at="1321/1000", error="((100000/13734)^2-(100000/14618)^2)/2"}
+qso = {scene="sky", channel="power", at="1484/1000", error="((100000/11785)^2-(100000/13849)^2)/2"}
+lya = {scene="sky", channel="power", at="2330/1000", error="((100000/8430)^2-(100000/8834)^2)/2"}
+
+# Hypothetical measurements. Errors are specified in power, not distance.
+z35 = {scene="sky", channel="power", at="35/100", error="18/100"}
+z50 = {scene="sky", channel="power", at="50/100", error="21/100"}
+z65 = {scene="sky", channel="power", at="65/100", error="25/100"}
+z90 = {scene="sky", channel="power", at="90/100", error="33/100"}
+z130 = {scene="sky", channel="power", at="130/100", error="51/100"}
+z150 = {scene="sky", channel="power", at="150/100", error="63/100"}
+z200 = {scene="sky", channel="power", at="200/100", error="102/100"}
+z230 = {scene="sky", channel="power", at="230/100", error="132/100"}

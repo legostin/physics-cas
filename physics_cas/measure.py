@@ -363,6 +363,11 @@ def main(argv):
     src.add_argument("model", nargs="?", type=Path)
     src.add_argument("--replay", type=Path)
     src.add_argument("--resume", type=Path, help="Перепроверить отчёт и добавить показания")
+    src.add_argument(
+        "--follow",
+        type=Path,
+        help="Следовать сохранённой стратегии по показаниям в порядке измерений",
+    )
     parser.add_argument("--read", action="append", default=[], metavar="NAME=VALUE")
     parser.add_argument("--bounds", action="store_true")
     parser.add_argument("--json", type=Path)
@@ -373,11 +378,26 @@ def main(argv):
         parser.error("Для добавления данных используйте --resume")
     if args.resume and not args.read:
         parser.error("Добавьте показание через --read")
-    origin = args.model or args.resume or args.replay
+    if args.follow and (args.verify or args.emit or args.bounds):
+        parser.error("Для проверки или вывода границ используйте --replay")
+    origin = args.model or args.resume or args.replay or args.follow
     for dest, suffix in ((args.json, ".json"), (args.emit, ".lean")):
         if dest and (dest.suffix != suffix or dest.resolve() == origin.resolve()):
             parser.error("Нужен отдельный выходной файл " + suffix)
     try:
+        if args.follow:
+            from .adaptive import follow
+
+            progress = follow(replay(args.follow), args.read)
+            print(progress["status"], "· затраты", progress["spent"])
+            print("Не исключены ·", ", ".join(progress["survivors"]) or "нет")
+            if progress["next"]:
+                print("Измерить ·", progress["next"])
+            if args.json:
+                write_file(args.json, encode(progress))
+            if progress["status"] == "UNRESOLVED":
+                return 3
+            return 2 if progress["status"] == "REJECTED" else 0
         if args.replay:
             run = replay(args.replay)
             print("REPRODUCED")
@@ -387,6 +407,10 @@ def main(argv):
         summary(run, args.bounds)
         if args.verify or args.emit:
             source = run.certificate()
+            if "two_step" in run.report:
+                print("Область доказательства · критические ошибки для двух проб")
+            elif "adaptive" in run.report:
+                print("Область доказательства · фиксированный план")
             if args.verify:
                 from .lean import verify
                 from .measure_lean import THEOREM

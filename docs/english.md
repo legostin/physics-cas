@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Sequential experiments and model generation
+
+~~~sh
+uv run --locked python -m physics_cas measure examples/adaptive/spectrum.toml --bounds
+uv run --locked python -m physics_cas measure --follow reports/adaptive/spectrum_half.json --read z35=18
+scripts/adaptive --replay
+~~~
+
+Use `vary` inside a model to generate discrete variants and `bounds` to refit continuous parameters. Set `families = {adaptive=true, two_step=true}` to compute worst-case cost and the critical tolerance for two distinct readings. [Study 014](../research/014-adaptive.md) uses six published radial DESI DR2 observations with deterministic bands and eight hypothetical future probes. Five of twelve generated profiles fit the chosen constraints. At half the assumed future errors, a sequential plan uses two probes and a fixed plan needs three. [Lean](../examples/adaptive/spectrum.lean) verifies the two-probe thresholds for the supplied inequalities, including the upper limit for arbitrary functions of the first readout. The full multi-stage optimizer is checked separately in Python.
+
 ## Experiments that distinguish independently fitted families
 
 ~~~sh

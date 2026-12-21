@@ -15,6 +15,7 @@ from .expressions import Expressions, symbols
 from .joint_models import prepare
 from .measure_models import number
 from .polytope import Signal
+from .variants import expand
 
 
 def responses(config, model, scenes, probes):
@@ -91,6 +92,11 @@ def fit(data, settings, model, scenes, probes, biases, observed, step, order, fu
         "projections": {k: joint.projection(cells, unit(dim, i)) for i, k in enumerate(cfg.names)},
         "predictions": joint.predict([(c, c.outer) for c in cells], probes, observed),
     }
+    if data["kind"] == "response" and not cells:
+        report["excluded"] = {
+            "signals": {k: v.report() for k, v in signals.items()},
+            "box": [s.report() for s in (*cfg.initial, *(biases[k] for k in cfg.groups))],
+        }
     return Family(
         report,
         corners(cells, future, False),
@@ -240,9 +246,11 @@ def robust_choice(report, pairs, families, future, budget, first):
 
 
 def solve(spec, data, models, scenes, probes, biases, observed, step, order):
+    models, variants = expand(models)
     if (
         not isinstance(spec, dict)
-        or set(spec) - {"depth", "budget", "max_games", "robust"}
+        or set(spec)
+        - {"depth", "budget", "max_games", "robust", "adaptive", "max_steps", "two_step"}
         or len(models) < 2
     ):
         raise ValueError("Для families нужны минимум две модели и настройки поиска")
@@ -250,8 +258,22 @@ def solve(spec, data, models, scenes, probes, biases, observed, step, order):
     if type(limit) is not int or not 1 <= limit <= 50000:
         raise ValueError("max_games должен быть целым числом от 1 до 50000")
     budget = Budget(limit)
+    sequential = spec.get("adaptive", False)
+    two_step = spec.get("two_step", False)
+    steps = spec.get("max_steps", 2000000)
+    if (
+        type(sequential) is not bool
+        or type(steps) is not int
+        or not 1 <= steps <= 20000000
+        or ("max_steps" in spec and not (sequential or two_step))
+    ):
+        raise ValueError(
+            "Проверьте adaptive и two_step, для них допустим max_steps от 1 до 20000000"
+        )
     settings = {k: v for k, v in spec.items() if k in {"depth", "budget"}}
     future = tuple(p for k, p in probes.items() if k not in observed)
+    if type(two_step) is not bool or (two_step and any(p.error <= 0 for p in future)):
+        raise ValueError("Для two_step=true нужны положительные погрешности будущих измерений")
     robust = spec.get("robust", False)
     if type(robust) is not bool or (robust and any(p.error <= 0 for p in future)):
         raise ValueError(
@@ -274,6 +296,8 @@ def solve(spec, data, models, scenes, probes, biases, observed, step, order):
         "counterexamples": [],
         "pairs": [],
     }
+    if variants:
+        report["variants"] = variants
     if len(survivors) < 2:
         if not survivors:
             report["status"] = "REJECTED"
@@ -281,6 +305,10 @@ def solve(spec, data, models, scenes, probes, biases, observed, step, order):
             report["status"] = "RETAINED"
         return report
     pairs = list(combinations(survivors, 2))
+    if two_step:
+        from . import precision
+
+        report["two_step"] = precision.solve(report, probes, observed, steps, families)
     cuts = report["counterexamples"]
     try:
         necessary, _ = optimize(pairs, families, future, budget, True, cuts)
@@ -318,6 +346,10 @@ def solve(spec, data, models, scenes, probes, biases, observed, step, order):
         report["reason"] = str(exc)
     finally:
         report["solver"] = {"games": budget.games, "columns": budget.columns}
+    if sequential and report["plan"]:
+        from . import adaptive
+
+        report["adaptive"] = adaptive.solve(report, probes, observed, steps, families)
     return report
 
 
@@ -333,13 +365,61 @@ def summary(r, show):
         print(reason)
     if p := r["plan"]:
         print(
-            "Измерить ·",
+            "Фиксированный план ·",
             ", ".join(p["probes"]),
             "· стоимость",
             p["cost"],
             "· нижняя граница",
             r["cost_floor"],
         )
+    if adaptive := r.get("adaptive"):
+        path = adaptive["policy"]
+        first = path[0]["options"][0]["probe"] if path else r["plan"]["probes"][0]
+        print(
+            "Последовательный план · начать с",
+            first,
+            "· стоимость от",
+            adaptive["cost_floor"],
+            "до",
+            adaptive["cost"],
+        )
+        if why := adaptive.get("reason"):
+            print(why)
+    if two := r.get("two_step"):
+        if why := two.get("reason"):
+            print(why)
+        for k, label in (
+            ("lower", "гарантия разделения ниже"),
+            ("upper", "общий исход при множителе от"),
+        ):
+            if k not in two:
+                continue
+            points = two[k]["adaptive"]
+            first = max(points, key=lambda j: Q(points[j]["scale"]))
+            plain = max(map(Q, two[k]["fixed"].values()))
+            print(
+                "Две пробы ·",
+                label,
+                "· заранее",
+                approx(plain, k == "upper"),
+                "· последовательно",
+                approx(points[first]["scale"], k == "upper"),
+            )
+            if k == "lower" and show:
+                print("  Начать с", first, "· правило для указанного диапазона ошибок")
+                for entry in points[first]["switch"]:
+                    if "below" in entry:
+                        print(
+                            "  Если меньше",
+                            approx(entry["below"]),
+                            "…",
+                            approx(entry["below"], True),
+                            "→",
+                            entry["probe"],
+                        )
+                    else:
+                        print("  Иначе →", entry["probe"])
+                print("  Точные границы в JSON")
     if robust := r.get("robustness"):
         if scale := robust.get("unique_at"):
             print("Единственный план при этой стоимости после умножения погрешностей на", scale)

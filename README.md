@@ -26,6 +26,8 @@
 ищет ограниченные данными комбинации и проверяет упрощённые уравнения.
 [Сравнение семейств](docs/families.md) подбирает измерения, которые различают
 конкурирующие законы даже после независимой подгонки параметров.
+[Последовательный поиск](docs/adaptive.md) создаёт варианты уравнений из
+шаблона и выбирает следующую пробу по предыдущим показаниям.
 
 Для механики на прямой и плоскости с контролем размерностей задайте
 силу и максимальную степень полинома. Программа ищет базис
@@ -61,6 +63,22 @@ uv run --locked python -m physics_cas examples/central.toml --momenta
 uv run --locked python -m physics_cas examples/duffing.toml
 uv run --locked python -m physics_cas examples/drag.toml
 ~~~
+
+## Как выбрать второе измерение по первому
+
+~~~sh
+uv run --locked python -m physics_cas measure examples/adaptive/spectrum.toml --bounds
+uv run --locked python -m physics_cas measure --follow reports/adaptive/spectrum_half.json --read z35=18
+uv run --locked python -m physics_cas measure --follow reports/adaptive/spectrum_half.json --read z35=18 --read z65=23.703
+~~~
+
+В [исследовании 014](research/014-adaptive.md) из одного шаблона получены
+12 профилей расширения. Пять прошли заданные ограничения по радиальным данным
+DESI DR2. При половине исходных допусков на **будущие** измерения для их
+различения нужны три заранее выбранные точки. Если вторую точку выбирать по
+первому результату, достаточно двух. [Lean](examples/adaptive/spectrum.lean)
+проверяет точные пороги для обоих способов выбора. Показания в командах выше
+смоделированы. [Руководство](docs/adaptive.md) объясняет границы результата.
 
 ## Как отличить одну модель от другой
 
