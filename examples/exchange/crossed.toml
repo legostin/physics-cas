@@ -1,0 +1,8 @@
+# Synthetic readings. Two sources, each requiring a different direction.
+channels = ["x", "y"]
+
+[observations]
+ax = {source="A", response={x="1"}, band=["3/5","7/5"]}
+ay = {source="A", response={y="1"}, band=["-2/5","2/5"]}
+bx = {source="B", response={x="1"}, band=["-2/5","2/5"]}
+by = {source="B", response={y="1"}, band=["3/5","7/5"]}

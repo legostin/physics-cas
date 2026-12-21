@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Testing one response direction across sources
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/exchange/solar.toml
+uv run --locked python -m physics_cas exchange examples/exchange/crossed.toml
+scripts/exchange --replay
+~~~
+
+[Study 015](../research/015-exchange.md) connects atomic clocks to composition-dependent free fall in a long-range scalar model. The [exchange solver](exchange.md) finds linear relations within each source and bilinear relations across sources, tests for a common direction with arbitrary signed strengths and predicts withheld observables under specified positive strength ratios. The selected experimental bands admit zero response. [Lean](../examples/exchange/Bridge.lean) checks a sharp rejection threshold on a synthetic example.
+
 ## Sequential experiments and model generation
 
 ~~~sh

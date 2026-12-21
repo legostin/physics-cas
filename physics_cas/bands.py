@@ -160,19 +160,21 @@ class Unbounded:
 
 
 class Region:
-    """Intersection of closed bands. Zero-dimensional regions are allowed."""
+    """Closed bands with optional one-sided cuts (row, rhs) for row·x ≤ rhs."""
 
-    def __init__(self, size, bands):
+    def __init__(self, size, bands, *, cuts=()):
         self.size = size
         self.bands = tuple(bands)
-        if size < 0 or any(len(b.row) != size for b in self.bands):
-            raise ValueError("Неверная размерность ограничений")
-        rows = []
+        faces = []
         for b in self.bands:
-            for row, rhs in ((scale(b.row, -ONE), -b.lo), (b.row, b.hi)):
-                rows.append(Halfspace(row, rhs, unit(2 * len(self.bands), len(rows))))
-        self.rows = tuple(rows)
-        residual, history = _project(rows, size)
+            faces.extend(((scale(b.row, -ONE), -b.lo), (b.row, b.hi)))
+        faces.extend((tuple(map(rational, row)), rational(rhs)) for row, rhs in cuts)
+        if size < 0 or any(len(row) != size for row, _ in faces):
+            raise ValueError("Неверная размерность ограничений")
+        self.rows = tuple(
+            Halfspace(row, rhs, unit(len(faces), i)) for i, (row, rhs) in enumerate(faces)
+        )
+        residual, history = _project(self.rows, size)
         self.contradiction = None
         self.point = None
         if residual:
@@ -184,13 +186,12 @@ class Region:
 
     @cached_property
     def kernel(self):
-        matrix = sp.Matrix(len(self.bands), self.size, lambda i, j: self.bands[i].row[j])
+        normals = [b.row for b in self.bands] + [h.row for h in self.rows[2 * len(self.bands) :]]
+        matrix = sp.Matrix(len(normals), self.size, lambda i, j: normals[i][j])
         return tuple(tuple(v) for v in matrix.nullspace())
 
     def check_point(self, point):
-        if len(point) != self.size or any(
-            not b.lo <= dot(b.row, point) <= b.hi for b in self.bands
-        ):
+        if len(point) != self.size or any(dot(h.row, point) > h.rhs for h in self.rows):
             raise ArithmeticError("Неверный свидетель совместимости")
 
     def check_dual(self, weights, target, rhs):
@@ -201,7 +202,7 @@ class Region:
             raise ArithmeticError("Сумма неравенств не даёт заявленную границу")
 
     def project(self, direction):
-        """Exact range of one linear functional on a nonempty region."""
+        """Exact finite range or a free line. Other infinite cases raise Unresolved."""
         direction = tuple(map(rational, direction))
         if self.point is None or len(direction) != self.size:
             raise ValueError("Нужны непустая область и направление подходящей размерности")
@@ -209,7 +210,7 @@ class Region:
             d = dot(direction, v)
             if d:
                 ray = scale(v, ONE / d)
-                if dot(direction, ray) != 1 or any(dot(b.row, ray) for b in self.bands):
+                if dot(direction, ray) != 1 or any(dot(h.row, ray) for h in self.rows):
                     raise ArithmeticError("Неверное свободное направление")
                 return Unbounded(ray)
 
@@ -228,6 +229,8 @@ class Region:
                 raise ArithmeticError("Точка не достигает границы")
             edges[sign] = Endpoint(value, point, h.weights)
         if set(edges) != {-1, 1}:
+            if len(self.rows) > 2 * len(self.bands):
+                raise Unresolved("Неограниченная проекция без свободной прямой")
             raise ArithmeticError("Не удалось получить конечные границы")
         return Interval(edges[-1], edges[1])
 
@@ -238,6 +241,8 @@ def variable_error_bounds(region, objective):
     For each nonnegative error the zero difference must be feasible, as it
     is for two copies of one admissible region. Return all upper faces.
     """
+    if len(region.rows) != 2 * len(region.bands):
+        raise ValueError("Переменная ошибка поддержана только для двусторонних полос")
     rows = []
     for i, h in enumerate(region.rows):
         varies = i >= len(region.rows) - 2

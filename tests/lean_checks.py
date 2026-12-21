@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_exchange_certificates(self):
+        for name in ("solar", "crossed", "extended"):
+            with self.subTest(model=name):
+                verify(
+                    (EXAMPLES / f"exchange/{name}.lean").read_text(), theorem=synthesis_lean.THEOREM
+                )
+        verify(
+            (EXAMPLES / "exchange/Bridge.lean").read_text(),
+            theorem="Exchange.threshold",
+            also=("Exchange.chart", "Exchange.normalization", "Exchange.invariant"),
+        )
+
+    def test_exchange_reject_wrong_minors(self):
+        source = (EXAMPLES / "exchange/solar.lean").read_text()
+        wrong = source.replace("(165000 : ℝ)", "(-165000 : ℝ)", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|ring failed"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
+    def test_exchange_reject_tightened_forecast(self):
+        source = (EXAMPLES / "exchange/solar.lean").read_text()
+        wrong = source.replace("(715575/6184 : ℝ)", "(715574/6184 : ℝ)", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|failed"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
     def test_adaptive_limits(self):
         for name in ("sky", "spectrum"):
             with self.subTest(model=name):
