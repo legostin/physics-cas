@@ -1,0 +1,150 @@
+{
+  "action": {
+    "basis_size": 14,
+    "brackets": [
+      {
+        "coefficients": [
+          "0",
+          "0",
+          "0"
+        ],
+        "constant": "B",
+        "expression": "B",
+        "pair": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficients": [
+          "0",
+          "-2",
+          "0"
+        ],
+        "constant": "0",
+        "expression": "2*(B*y - vx)",
+        "pair": [
+          1,
+          3
+        ]
+      },
+      {
+        "coefficients": [
+          "2",
+          "0",
+          "0"
+        ],
+        "constant": "0",
+        "expression": "2*(B*x + vy)",
+        "pair": [
+          2,
+          3
+        ]
+      }
+    ],
+    "closure": "ESSENTIAL_CONSTANTS",
+    "determinant": "1",
+    "energy": "(vx**2 + vy**2)/2",
+    "gradient": [
+      "B*vy",
+      "0"
+    ],
+    "lagrangian": "B*vy*x + vx**2/2 + vy**2/2",
+    "mode": "INVERSE",
+    "momentum": [
+      "vx",
+      "B*x + vy"
+    ],
+    "null": [
+      "vx",
+      "vy",
+      "vx*x",
+      "vx*y + vy*x",
+      "vy*y"
+    ],
+    "representatives": [
+      "2*B*vy*x + vx**2 + vy**2"
+    ],
+    "status": "REGULAR",
+    "symmetries": [
+      {
+        "boundary": "0",
+        "charge": "B*x + vy",
+        "field": [
+          "0",
+          "1"
+        ],
+        "raw_charge": "B*x + vy",
+        "shift": "0"
+      },
+      {
+        "boundary": "B*y",
+        "charge": "-B*y + vx",
+        "field": [
+          "1",
+          "0"
+        ],
+        "raw_charge": "-B*y + vx",
+        "shift": "0"
+      },
+      {
+        "boundary": "B*(-x**2 + y**2)",
+        "charge": "-B*x**2 - B*y**2 + 2*vx*y - 2*vy*x",
+        "field": [
+          "2*y",
+          "-2*x"
+        ],
+        "raw_charge": "-B*x**2 - B*y**2 + 2*vx*y - 2*vy*x",
+        "shift": "0"
+      }
+    ],
+    "velocity_hessian": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "weights": [
+      "1/2"
+    ]
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {},
+  "input": {
+    "action": {
+      "degree": 2
+    },
+    "kind": "flow",
+    "parameters": [
+      "B"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "B*vy",
+      "-B*vx"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "vx": "B*vy",
+    "vy": "-B*vx",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

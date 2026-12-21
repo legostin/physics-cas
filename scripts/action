@@ -1,0 +1,41 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/action [--verify|--replay]' >&2; exit 1; fi
+mode=${1:-}
+out=build/action
+positive='magnetic symmetric recovered monopole monopole_chart'
+
+run_lab() {
+    uv run --locked python -m physics_cas lab "$@"
+}
+
+case "$mode" in
+    ""|--verify) ;;
+    --replay)
+        for name in $positive drag; do
+            run_lab --replay "reports/action/$name.json"
+        done
+        uv run --locked python -m research.micz --check
+        exit 0 ;;
+    *) echo 'Usage: scripts/action [--verify|--replay]' >&2; exit 1 ;;
+esac
+
+uv run --locked python -m physics_cas synth --replay reports/synth/recovered.json \
+    --export "$out/recovered.toml" --action-degree 2 --action-extra 1/r --action-extra '1/r^2'
+for name in $positive; do
+    input="examples/action/$name.toml"
+    if [ "$name" = recovered ]; then input="$out/recovered.toml"; fi
+    run_lab "$input" --json "$out/$name.json" --emit "$out/$name.lean" ${mode:+"$mode"}
+done
+run_lab --replay "$out/monopole.json" --branch 1 --emit "$out/monopole_special.lean" ${mode:+"$mode"}
+code=0
+run_lab examples/action/drag.toml --json "$out/drag.json" || code=$?
+if [ "$code" -ne 2 ]; then echo 'Expected no regular action' >&2; exit 1; fi
+uv run --locked python -m research.micz --json "$out/identification.json"
+if [ "$mode" = --verify ]; then
+    mkdir -p reports/action
+    for name in $positive drag identification; do cp "$out/$name.json" reports/action/; done
+    for name in $positive monopole_special; do cp "$out/$name.lean" examples/action/; done
+    cp "$out/recovered.toml" examples/action/
+fi

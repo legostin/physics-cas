@@ -1,0 +1,113 @@
+{
+  "action": {
+    "basis_size": 16,
+    "brackets": [],
+    "closure": "LINEAR",
+    "determinant": "1",
+    "energy": "vx**2/2 + vy**2/2 + s/r - 5/r + r**(-2)",
+    "gradient": [
+      "x*((s - 5)/r**3 + 2/r**4)",
+      "y*((s - 5)/r**3 + 2/r**4)"
+    ],
+    "lagrangian": "vx**2/2 + vy**2/2 - (s - 5)/r - 1/r**2",
+    "mode": "INVERSE",
+    "momentum": [
+      "vx",
+      "vy"
+    ],
+    "null": [
+      "vx",
+      "vy",
+      "vx*x",
+      "vx*y + vy*x",
+      "vy*y"
+    ],
+    "representatives": [
+      "-vx**2 - vy**2 + 2*(s - 5)/r + 2/r**2"
+    ],
+    "status": "REGULAR",
+    "symmetries": [
+      {
+        "boundary": "0",
+        "charge": "-vx*y + vy*x",
+        "field": [
+          "-y",
+          "x"
+        ],
+        "raw_charge": "-vx*y + vy*x",
+        "shift": "0"
+      }
+    ],
+    "velocity_hessian": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "weights": [
+      "-1/2"
+    ]
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [
+    "x**2 + y**2"
+  ],
+  "initial_residuals": {
+    "d/dt -vx*y + vy*x": "0"
+  },
+  "input": {
+    "action": {
+      "degree": 2,
+      "extra": [
+        "1/r",
+        "1/r^2"
+      ]
+    },
+    "conserve": [
+      "x*vy-y*vx"
+    ],
+    "degree": 0,
+    "extra": [],
+    "kind": "flow",
+    "nonzero": [
+      "r",
+      "r**2"
+    ],
+    "parameters": [
+      "s"
+    ],
+    "radius": [
+      "x",
+      "y"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+      "s*y/r**3 - 5*y/r**3 + 2*y/r**4"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "nonzero": [
+    "x**2 + y**2"
+  ],
+  "rates": {
+    "vx": "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+    "vy": "s*y/r**3 - 5*y/r**3 + 2*y/r**4",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

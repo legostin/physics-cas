@@ -1,0 +1,7 @@
+# An autonomous quadratic regular action is impossible in this library.
+kind = "flow"
+variables = ["x","vx"]
+parameters = ["gamma"]
+rates = ["vx","-gamma*vx"]
+[action]
+degree = 2

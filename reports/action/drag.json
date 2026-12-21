@@ -1,0 +1,42 @@
+{
+  "action": {
+    "basis_size": 5,
+    "mode": "INVERSE",
+    "null": [
+      "vx",
+      "vx*x"
+    ],
+    "representatives": [],
+    "status": "ONLY_NULL",
+    "weights": []
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {},
+  "input": {
+    "action": {
+      "degree": 2
+    },
+    "kind": "flow",
+    "parameters": [
+      "gamma"
+    ],
+    "rates": [
+      "vx",
+      "-gamma*vx"
+    ],
+    "variables": [
+      "x",
+      "vx"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "vx": "-gamma*vx",
+    "x": "vx"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "NO_REGULAR_ACTION",
+  "sympy": "1.14.0"
+}

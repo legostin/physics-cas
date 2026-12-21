@@ -1,0 +1,126 @@
+{
+  "action": {
+    "brackets": [
+      {
+        "coefficients": [
+          "0",
+          "0",
+          "1"
+        ],
+        "constant": "0",
+        "expression": "2*(-B*y + vx)",
+        "pair": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficients": [
+          "0",
+          "-1",
+          "0"
+        ],
+        "constant": "0",
+        "expression": "2*(B*x + vy)",
+        "pair": [
+          1,
+          3
+        ]
+      },
+      {
+        "coefficients": [
+          "0",
+          "0",
+          "0"
+        ],
+        "constant": "-4*B",
+        "expression": "-4*B",
+        "pair": [
+          2,
+          3
+        ]
+      }
+    ],
+    "closure": "ESSENTIAL_CONSTANTS",
+    "determinant": "1",
+    "energy": "(vx**2 + vy**2)/2",
+    "gradient": [
+      "B*vy/2",
+      "-B*vx/2"
+    ],
+    "lagrangian": "(B*(-vx*y + vy*x) + vx**2 + vy**2)/2",
+    "mode": "DIRECT",
+    "momentum": [
+      "-B*y/2 + vx",
+      "B*x/2 + vy"
+    ],
+    "status": "REGULAR",
+    "symmetries": [
+      {
+        "boundary": "0",
+        "charge": "B*x**2/2 + B*y**2/2 - vx*y + vy*x",
+        "field": [
+          "-y",
+          "x"
+        ],
+        "raw_charge": "B*x**2/2 + B*y**2/2 - vx*y + vy*x",
+        "shift": "0"
+      },
+      {
+        "boundary": "B*x",
+        "charge": "-2*(B*x + vy)",
+        "field": [
+          "0",
+          "-2"
+        ],
+        "raw_charge": "-2*(B*x + vy)",
+        "shift": "0"
+      },
+      {
+        "boundary": "B*y",
+        "charge": "2*(-B*y + vx)",
+        "field": [
+          "2",
+          "0"
+        ],
+        "raw_charge": "2*(-B*y + vx)",
+        "shift": "0"
+      }
+    ],
+    "velocity_hessian": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ]
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {},
+  "input": {
+    "kind": "lagrangian",
+    "lagrangian": "(vx^2+vy^2+B*(x*vy-y*vx))/2",
+    "parameters": [
+      "B"
+    ],
+    "variables": [
+      "x",
+      "y"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "vx": "B*vy",
+    "vy": "-B*vx",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

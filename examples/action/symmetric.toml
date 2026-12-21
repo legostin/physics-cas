@@ -1,0 +1,4 @@
+kind = "lagrangian"
+variables = ["x","y"]
+parameters = ["B"]
+lagrangian = "(vx^2+vy^2+B*(x*vy-y*vx))/2"

@@ -1,0 +1,19 @@
+# Unit mass. Force and search space supplied, hidden integral not supplied.
+kind = "flow"
+variables = ["x","y","z","vx","vy","vz"]
+parameters = ["mu","g","h"]
+radius = ["x","y","z"]
+rates = [
+  "vx","vy","vz",
+  "-mu*x/r^3 + h*x/r^4 + g*(vy*z-vz*y)/r^3",
+  "-mu*y/r^3 + h*y/r^4 + g*(vz*x-vx*z)/r^3",
+  "-mu*z/r^3 + h*z/r^4 + g*(vx*y-vy*x)/r^3",
+]
+degree = 3
+extra = [
+  "1/r","1/r^2","x/r","y/r","z/r",
+  "x*vx/r","x*vy/r","x*vz/r",
+  "y*vx/r","y*vy/r","y*vz/r",
+  "z*vx/r","z*vy/r","z*vz/r"
+]
+vary = "h"

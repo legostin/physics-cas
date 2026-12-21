@@ -1,0 +1,197 @@
+{
+  "action": {
+    "basis_size": 31,
+    "brackets": [
+      {
+        "coefficients": [
+          "0",
+          "0",
+          "1"
+        ],
+        "constant": "0",
+        "expression": "-(g*y - r*vx*z + r*vz*x)/r",
+        "pair": [
+          1,
+          2
+        ]
+      },
+      {
+        "coefficients": [
+          "0",
+          "-1",
+          "0"
+        ],
+        "constant": "0",
+        "expression": "(g*x + r*vy*z - r*vz*y)/r",
+        "pair": [
+          1,
+          3
+        ]
+      },
+      {
+        "coefficients": [
+          "1",
+          "0",
+          "0"
+        ],
+        "constant": "0",
+        "expression": "(-g*z - r*vx*y + r*vy*x)/r",
+        "pair": [
+          2,
+          3
+        ]
+      }
+    ],
+    "closure": "SHIFTED_LINEAR",
+    "determinant": "1",
+    "energy": "h/(2*r**2) - mu/r + vx**2/2 + vy**2/2 + vz**2/2",
+    "gradient": [
+      "g*vy/(r*(r + z)) + g*vx*x*y/(r**2*(r + z)**2) - g*vy*x**2/(r**2*(r + z)**2) + g*vx*x*y/(r**3*(r + z)) - g*vy*x**2/(r**3*(r + z)) + h*x/r**4 - mu*x/r**3",
+      "-g*vx/(r*(r + z)) + g*vx*y**2/(r**2*(r + z)**2) - g*vy*x*y/(r**2*(r + z)**2) + g*vx*y**2/(r**3*(r + z)) - g*vy*x*y/(r**3*(r + z)) + h*y/r**4 - mu*y/r**3",
+      "g*vx*y*(1 + z/r)/(r*(r + z)**2) - g*vy*x*(1 + z/r)/(r*(r + z)**2) + g*vx*y*z/(r**3*(r + z)) - g*vy*x*z/(r**3*(r + z)) + h*z/r**4 - mu*z/r**3"
+    ],
+    "lagrangian": "-g*vx*y/(r*(r + z)) + g*vy*x/(r*(r + z)) - h/(2*r**2) + mu/r + vx**2/2 + vy**2/2 + vz**2/2",
+    "mode": "INVERSE",
+    "momentum": [
+      "-g*y/(r*(r + z)) + vx",
+      "g*x/(r*(r + z)) + vy",
+      "vz"
+    ],
+    "null": [
+      "vx",
+      "vy",
+      "vz",
+      "vx*x",
+      "vx*y + vy*x",
+      "vy*y",
+      "vx*z + vz*x",
+      "vy*z + vz*y",
+      "vz*z"
+    ],
+    "representatives": [
+      "2*g*vx*y/(r*(r + z)) - 2*g*vy*x/(r*(r + z)) + h/r**2 - 2*mu/r - vx**2 - vy**2 - vz**2"
+    ],
+    "status": "REGULAR",
+    "symmetries": [
+      {
+        "boundary": "0",
+        "charge": "(-g*z - r*vx*y + r*vy*x)/r",
+        "field": [
+          "-y",
+          "x",
+          "0"
+        ],
+        "raw_charge": "(g*r - g*z - r*vx*y + r*vy*x)/r",
+        "shift": "-g"
+      },
+      {
+        "boundary": "g*x/(r + z)",
+        "charge": "-(g*x + r*vy*z - r*vz*y)/r",
+        "field": [
+          "0",
+          "-z",
+          "y"
+        ],
+        "raw_charge": "-(g*x + r*vy*z - r*vz*y)/r",
+        "shift": "0"
+      },
+      {
+        "boundary": "g*y/(r + z)",
+        "charge": "-(g*y - r*vx*z + r*vz*x)/r",
+        "field": [
+          "z",
+          "0",
+          "-x"
+        ],
+        "raw_charge": "-(g*y - r*vx*z + r*vz*x)/r",
+        "shift": "0"
+      }
+    ],
+    "velocity_hessian": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "weights": [
+      "-1/2"
+    ]
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [
+    "x**2 + y**2 + z**2"
+  ],
+  "initial_residuals": {},
+  "input": {
+    "action": {
+      "boundaries": [
+        "x/(r+z)",
+        "y/(r+z)"
+      ],
+      "boundary_degree": 1,
+      "degree": 2,
+      "extra": [
+        "1/r",
+        "1/r^2",
+        "x*vy/(r*(r+z))",
+        "y*vx/(r*(r+z))"
+      ],
+      "point_degree": 1
+    },
+    "kind": "flow",
+    "parameters": [
+      "mu",
+      "g",
+      "h"
+    ],
+    "radius": [
+      "x",
+      "y",
+      "z"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "vz",
+      "-mu*x/r^3 + h*x/r^4 + g*(vy*z-vz*y)/r^3",
+      "-mu*y/r^3 + h*y/r^4 + g*(vz*x-vx*z)/r^3",
+      "-mu*z/r^3 + h*z/r^4 + g*(vx*y-vy*x)/r^3"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "z",
+      "vx",
+      "vy",
+      "vz"
+    ]
+  },
+  "nonzero": [
+    "(z + sqrt(x**2 + y**2 + z**2))*sqrt(x**2 + y**2 + z**2)",
+    "x**2 + y**2 + z**2",
+    "z + sqrt(x**2 + y**2 + z**2)"
+  ],
+  "rates": {
+    "vx": "g*(vy*z - vz*y)/r**3 + h*x/r**4 - mu*x/r**3",
+    "vy": "g*(-vx*z + vz*x)/r**3 + h*y/r**4 - mu*y/r**3",
+    "vz": "g*(vx*y - vy*x)/r**3 + h*z/r**4 - mu*z/r**3",
+    "x": "vx",
+    "y": "vy",
+    "z": "vz"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

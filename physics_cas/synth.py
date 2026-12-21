@@ -40,7 +40,7 @@ def observe(data, readings):
     return data
 
 
-def export_model(report, index=None, degree=0, extra=()):
+def export_model(report, index=None, degree=0, extra=(), *, action_degree=None, action_extra=()):
     """Only point-identified flows are eligible for downstream experiments."""
     data = report["input"]
     if data.get("kind") != "flow" or report["status"] != "COMPATIBLE":
@@ -60,7 +60,22 @@ def export_model(report, index=None, degree=0, extra=()):
     lib = compile_library(data)
     spec["nonzero"] = [str(lib.state.compact(g)) for g in lib.guards]
     source = "\n".join(f"{key} = {json.dumps(value)}" for key, value in spec.items()) + "\n"
+    if action_extra and action_degree is None:
+        raise ValueError("Укажите --action-degree для вариационного поиска")
+    if action_degree is not None:
+        if type(action_degree) is not int or not 0 <= action_degree <= 8:
+            raise ValueError("Степень действия от 0 до 8")
+        source += (
+            f"\n[action]\ndegree = {action_degree}\nextra = {json.dumps(list(action_extra))}\n"
+        )
     flow, _, _, conserved, _, _ = lab.model(tomllib.loads(source), {})
+    if action_degree is not None:
+        from .expressions import Expressions, symbols
+
+        Expressions(
+            flow.state.variables + symbols(spec.get("parameters", [])),
+            symbols(spec.get("radius", [])),
+        ).vector(list(action_extra))
     fitted = dict(zip(model["support"], map(_number, model["point"]), strict=True))
     point = tuple(fitted.get(name, 0) for name in lib.names)
     if any(not flow.state.zero(a - b) for a, b in zip(flow.rates, lib.rates(point), strict=True)):
@@ -153,10 +168,28 @@ def main(argv):
     parser.add_argument(
         "--extra", action="append", default=[], help="Дополнительная функция базиса для lab"
     )
+    parser.add_argument(
+        "--action-degree",
+        type=int,
+        choices=range(9),
+        help="Включить поиск лагранжиана заданной степени при экспорте",
+    )
+    parser.add_argument(
+        "--action-extra",
+        action="append",
+        default=[],
+        help="Дополнить вариационный базис при экспорте",
+    )
     args = parser.parse_args(argv)
     if args.replay and (args.observe or args.json):
         parser.error("При повторе нельзя менять данные или переписывать отчёт")
-    if not args.export and (args.candidate is not None or args.degree is not None or args.extra):
+    if not args.export and (
+        args.candidate is not None
+        or args.degree is not None
+        or args.extra
+        or args.action_degree is not None
+        or args.action_extra
+    ):
         parser.error("Укажите --export")
     for path, suffix in [(args.json, ".json"), (args.emit, ".lean"), (args.export, ".toml")]:
         if path and (
@@ -182,7 +215,15 @@ def main(argv):
                 lab.write_file(args.emit, proof)
         if args.export:
             lab.write_file(
-                args.export, export_model(run.report, args.candidate, args.degree or 0, args.extra)
+                args.export,
+                export_model(
+                    run.report,
+                    args.candidate,
+                    args.degree or 0,
+                    args.extra,
+                    action_degree=args.action_degree,
+                    action_extra=args.action_extra,
+                ),
             )
         if args.replay:
             return 0

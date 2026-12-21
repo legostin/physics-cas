@@ -45,6 +45,33 @@ class LeanChecks(unittest.TestCase):
         spec["observation"].append({"name": "B", "output": "y", "at": {"x": "1"}, "value": "4"})
         verify(synthesis_lean.generate(synthesize(spec)), theorem=synthesis_lean.THEOREM)
 
+    def test_variational_reports(self):
+        for name in (
+            "magnetic",
+            "symmetric",
+            "recovered",
+            "monopole",
+            "monopole_special",
+            "monopole_chart",
+        ):
+            with self.subTest(model=name):
+                source = (EXAMPLES / "action" / f"{name}.lean").read_text()
+                if name not in ("monopole", "monopole_special"):
+                    self.assertIn("#print axioms Generated.variation", source)
+                verify(source)
+
+    def test_variational_wrong_force(self):
+        source = (EXAMPLES / "action" / "magnetic.lean").read_text()
+        wrong = source.replace(
+            "q_vx.rate u) - (p_B * (q_vy.value u))", "q_vx.rate u) + (p_B * (q_vy.value u))"
+        )
+        self.assertNotEqual(wrong, source)
+        self.assertEqual(
+            source.split("theorem conservation")[1], wrong.split("theorem conservation")[1]
+        )
+        with self.assertRaisesRegex(RuntimeError, "ring.*failed|unsolved goals|not a valid ring"):
+            verify(wrong)
+
     def test_lab_radial_multiplier(self):
         model = {
             "kind": "flow",

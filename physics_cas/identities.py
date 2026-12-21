@@ -29,21 +29,43 @@ class State:
             ):
                 raise ValueError("Радиус должен быть евклидовым по координатам состояния")
 
+    def _radical(self, expr, key):
+        return expr.xreplace(
+            {
+                p: key ** (2 * p.exp)
+                for p in expr.atoms(sp.Pow)
+                if p.base == self.radius2 and p.exp.is_Rational and p.exp.q <= 2
+            }
+            | {self.radius2: key**2}
+        )
+
+    def _fraction(self, expr, key):
+        # The radius is temporarily independent. Reduce one Cartesian square
+        # before cancellation to avoid expanding powers of the entire norm.
+        numerator, denominator = sp.together(self._radical(expr, key)).as_numer_denom()
+        axis = next(q for q in self.variables if q in self.radius2.free_symbols)
+        relation = self.radius2 - key**2
+        return numerator, denominator, axis, relation
+
+    def reduce(self, expr):
+        if self.radius2 is None:
+            return sp.cancel(expr)
+        key = sp.Dummy("radius")
+        n, d, x, relation = self._fraction(sp.sympify(expr), key)
+        numerator = sp.rem(n, relation, x)
+        denominator = sp.rem(d, relation, x)
+        if denominator == 0:
+            raise ValueError("Знаменатель тождественно нулевой на заданном радиусе")
+        result = sp.factor(sp.cancel(numerator / denominator))
+        return result.xreplace({key: sp.sqrt(self.radius2)})
+
     def compact(self, expr):
         """Name the positive radius in output and certificates only."""
 
         def rename(value):
             if self.radius2 is None:
                 return value
-            radius = sp.Symbol("r")
-            return value.xreplace(
-                {
-                    p: radius ** (2 * p.exp)
-                    for p in value.atoms(sp.Pow)
-                    if p.base == self.radius2 and p.exp.is_Rational
-                }
-                | {self.radius2: radius**2}
-            )
+            return self._radical(value, sp.Symbol("r"))
 
         return min((rename(expr), rename(sp.factor(expr))), key=sp.count_ops)
 
@@ -73,13 +95,36 @@ class State:
         return poly
 
     def zero(self, expr):
-        value = sp.cancel(expr)
-        return value == 0 or self.polynomial(value).is_zero
+        if self.radius2 is not None and expr != 0:
+            key = sp.Dummy("radius")
+            n, _, x, relation = self._fraction(sp.sympify(expr), key)
+            return sp.rem(n, relation, x) == 0
+        return sp.cancel(expr) == 0
 
-    def matrix(self, residuals, unknowns):
+    def nonsingular(self, matrix):
+        if self.radius2 is None:
+            return not self.zero(matrix.det(method="domain-ge"))
+        # Eliminate the radical only after taking the determinant over a
+        # rational function field. This avoids intermediate radical inverses.
+        key = sp.Dummy("radius")
+        formal = matrix.applyfunc(lambda x: self._radical(x, key))
+        numerator = formal.det(method="domain-ge").as_numer_denom()[0]
+        axis = next(q for q in self.variables if q in self.radius2.free_symbols)
+        return sp.rem(numerator, self.radius2 - key**2, axis) != 0
+
+    def matrix(self, residuals, unknowns, *, radial_first=False):
         """Extract every state coefficient separately, leaving parameters symbolic."""
         equations = []
         for expr in residuals:
+            if radial_first and self.radius2 is not None:
+                key = sp.Dummy("radius")
+                n, d, x, relation = self._fraction(expr, key)
+                if d.has(*unknowns):
+                    raise Unresolved("Искомый параметр в знаменателе")
+                residual = sp.rem(n, relation, x)
+                if residual != 0:
+                    equations.extend(sp.Poly(residual, key, *self.variables, domain="EX").coeffs())
+                continue
             reduced = sp.cancel(expr)
             if reduced != 0:
                 equations.extend(self.polynomial(reduced, unknowns).coeffs())
@@ -132,6 +177,32 @@ class Basis:
     independent: tuple
 
 
+def monomials(variables, degree, extra=(), *, constant=False):
+    if (
+        type(degree) is not int
+        or degree < 0
+        or degree > 8
+        or comb(len(variables) + degree, degree) + len(extra) > 1001
+    ):
+        raise ValueError("Используйте степень 0–8 и до 1000 функций в базисе")
+    basis = [
+        sp.prod(term)
+        for d in range(0 if constant else 1, degree + 1)
+        for term in combinations_with_replacement(variables, d)
+    ]
+    basis.extend(extra)
+    return basis
+
+
+def primitive_kernel(M):
+    for vector in M.to_DM().to_field().nullspace().to_Matrix().tolist():
+        denominator = sp.lcm([sp.cancel(v).as_numer_denom()[1] for v in vector])
+        scaled = [sp.cancel(v * denominator) for v in vector]
+        content = sp.gcd_list(scaled)
+        primitive = [sp.cancel(v / content) for v in scaled]
+        yield tuple(primitive)
+
+
 @dataclass(frozen=True)
 class Flow:
     state: State
@@ -144,37 +215,26 @@ class Flow:
     def derivative(self, expr):
         return sum(rate * sp.diff(expr, q) for q, rate in zip(self.state.variables, self.rates))
 
-    def discover(self, degree, extra=()):
+    def operator(self, degree, extra=()):
         variables = self.state.variables
-        if (
-            type(degree) is not int
-            or degree < 0
-            or degree > 8
-            or comb(len(variables) + degree, degree) + len(extra) > 1001
-        ):
-            raise ValueError("Используйте степень 0–8 и до 1000 функций в базисе")
-        basis = [
-            sp.prod(term)
-            for d in range(1, degree + 1)
-            for term in combinations_with_replacement(variables, d)
-        ]
-        basis.extend(extra)
+        basis = monomials(variables, degree, extra)
         if not basis:
             raise ValueError("Пустой базис")
         cs = tuple(sp.Dummy(f"coef{i}") for i in range(len(basis)))
         ansatz = sum(c * expr for c, expr in zip(cs, basis))
         if extra:
             offset = sp.Dummy("offset")
-            check, _ = self.state.matrix([ansatz + offset], (*cs, offset))
+            check, _ = self.state.matrix([ansatz + offset], (*cs, offset), radial_first=True)
             if check.to_DM().rank() != len(basis) + 1:
                 raise ValueError("Линейная зависимость в базисе с учётом констант")
-        M, _ = self.state.matrix([self.derivative(ansatz)], cs)
+        M, _ = self.state.matrix([self.derivative(ansatz)], cs, radial_first=True)
+        return cs, ansatz, M
+
+    def discover(self, degree, extra=()):
+        variables = self.state.variables
+        cs, ansatz, M = self.operator(degree, extra)
         integrals = []
-        for vector in M.to_DM().to_field().nullspace().to_Matrix().tolist():
-            denominator = sp.lcm([sp.cancel(v).as_numer_denom()[1] for v in vector])
-            scaled = [sp.cancel(v * denominator) for v in vector]
-            content = sp.gcd_list(scaled)
-            primitive = [sp.cancel(v / content) for v in scaled]
+        for primitive in primitive_kernel(M):
             expr = ansatz.xreplace(dict(zip(cs, primitive)))
             if not self.state.zero(self.derivative(expr)):
                 raise ArithmeticError("Не прошла проверка производной")
@@ -184,8 +244,8 @@ class Flow:
             row = [expr.diff(q) for q in variables]
             for j in range(len(variables)):
                 if j not in columns:
-                    minor = sp.Matrix(rows + [row])[:, columns + [j]].det(method="domain-ge")
-                    if not self.state.zero(minor):
+                    minor = sp.Matrix(rows + [row])[:, columns + [j]]
+                    if self.state.nonsingular(minor):
                         rows.append(row)
                         columns.append(j)
                         selected.append(i)
@@ -194,4 +254,4 @@ class Flow:
                 not self.state.zero(r) for r in self.rates
             ):
                 break
-        return Basis(len(basis), tuple(integrals), tuple(selected))
+        return Basis(len(cs), tuple(integrals), tuple(selected))

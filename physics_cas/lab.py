@@ -10,16 +10,30 @@ from pathlib import Path
 
 import sympy as sp
 
+from . import variational
 from .expressions import Expressions, symbols
+from .family import rank_candidates
 from .geometry import Metric, StaticLift
 from .identities import Flow, State, Unresolved, fit
 from .lab_lean import generate
 from .lean import verify
 
 FORMAT = "physics-cas/lab/1"
-COMMON = {"kind", "variables", "parameters", "radius", "degree", "extra", "conserve", "solve"}
+COMMON = {
+    "kind",
+    "variables",
+    "parameters",
+    "radius",
+    "degree",
+    "extra",
+    "conserve",
+    "solve",
+    "action",
+    "vary",
+}
 TYPES = {
     "flow": {"rates", "nonzero"},
+    "lagrangian": {"lagrangian", "nonzero"},
     "metric": {"matrix", "vacuum"},
     "lift": {"gravity", "electric", "vector", "scale", "charge_mass", "vacuum"},
 }
@@ -44,9 +58,13 @@ def tensor(matrix, coords):
 
 
 def model(data, substitutions):
+    return _model(data, substitutions)[:6]
+
+
+def _model(data, substitutions):
     kind = data.get("kind")
     if not isinstance(kind, str) or kind not in TYPES:
-        raise ValueError("kind должен быть flow, metric или lift")
+        raise ValueError("kind должен быть flow, metric, lift или lagrangian")
     unknown = set(data) - COMMON - TYPES[kind]
     if unknown:
         raise ValueError("Неизвестные ключи модели " + ", ".join(sorted(unknown)))
@@ -58,7 +76,7 @@ def model(data, substitutions):
     env = Expressions(coords + params, radius)
     n = len(coords)
     variables = coords
-    metric = projection = None
+    metric = projection = direct = None
     if kind == "flow":
         for guard in env.vector(data.get("nonzero", [])):
             env.require_nonzero(guard)
@@ -68,7 +86,15 @@ def model(data, substitutions):
         if set(velocity) & set(coords + params):
             raise ValueError("Имена скоростей совпали с координатами или параметрами")
         variables = coords + velocity
-        if kind == "metric":
+        if kind == "lagrangian":
+            env = Expressions(variables + params, radius)
+            for guard in env.vector(data.get("nonzero", [])):
+                env.require_nonzero(guard)
+            L = env.parse(data.get("lagrangian")).xreplace(substitutions)
+            direct = variational.Action(State(variables, env.radius2), L)
+            env.require_nonzero(direct.determinant)
+            acceleration = direct.flow.rates[n:]
+        elif kind == "metric":
             rows = data.get("matrix")
             if not isinstance(rows, list) or len(rows) != n:
                 raise ValueError("Ожидалась квадратная матрица")
@@ -94,7 +120,8 @@ def model(data, substitutions):
             projection = lifted.reduce(velocity, charge)
             metric = lifted.metric
             acceleration = projection.acceleration
-        env.require_nonzero(sp.factor(metric.matrix.det(method="domain-ge")))
+        if metric is not None:
+            env.require_nonzero(sp.factor(metric.matrix.det(method="domain-ge")))
         rates = velocity + acceleration
     state = State(variables, env.radius2)
     flow = Flow(state, rates)
@@ -110,7 +137,7 @@ def model(data, substitutions):
     if any(g.has(sp.nan, sp.oo, -sp.oo, sp.zoo) or state.zero(g) for g in guards):
         raise ValueError("Особая подстановка вне области определения")
     guards = sorted({g.base if g.is_Pow else g for g in guards if g.free_symbols}, key=str)
-    return flow, metric, projection, required, extra, guards
+    return flow, metric, projection, required, extra, guards, direct
 
 
 def constraints(flow, metric, conserved, vacuum):
@@ -128,11 +155,13 @@ class Experiment:
     flow: Flow | None = None
     integrals: tuple = ()
     guards: tuple = ()
+    action: variational.Action | None = None
+    branches: tuple = ()
 
     def certificate(self):
         if self.report["status"] != "SYMBOLIC" or not self.flow:
             raise ValueError("Модель не прошла проверку условий")
-        return generate(self.flow, self.integrals, self.guards)
+        return generate(self.flow, self.integrals, self.guards, self.action)
 
 
 def experiment(data):
@@ -150,7 +179,7 @@ def compute(data):
     return experiment(data).report
 
 
-def _run(data, metadata):
+def _run(data, metadata, specialization=None):
     degree = data.get("degree", 0)
     if type(degree) is not int or not 0 <= degree <= 8:
         raise ValueError("Ожидалась целая степень от 0 до 8")
@@ -165,7 +194,10 @@ def _run(data, metadata):
         **metadata,
         "scope": "Exact identities on the regular domain at generic remaining parameters",
     }
-    flow, metric, projection, conserved, extra, guards = model(data, {})
+    if "vary" in data and unknowns:
+        raise ValueError("Сначала подберите коэффициенты, затем исследуйте семейство")
+    substitutions = specialization or {}
+    flow, metric, projection, conserved, extra, guards, direct = _model(data, substitutions)
     if unknowns and not (vacuum or conserved):
         raise ValueError("Для solve нужны conserve или vacuum")
     if set(unknowns) & set().union(*(o.free_symbols for o in conserved)):
@@ -185,7 +217,8 @@ def _run(data, metadata):
         if solution.status == "INCONSISTENT_GENERIC":
             result["status"] = solution.status
             return Experiment(result)
-        flow, metric, projection, conserved, extra, guards = model(data, solution.substitutions)
+        substitutions = solution.substitutions
+        flow, metric, projection, conserved, extra, guards, direct = _model(data, substitutions)
     final = constraints(flow, metric, conserved, vacuum)
     remaining = {label: str(sp.factor(e)) for label, e in final if not flow.state.zero(e)}
     if remaining and unknowns:
@@ -220,7 +253,52 @@ def _run(data, metadata):
             "functional_rank": len(basis.independent),
         }
     result["status"] = "FAILED_IDENTITIES" if remaining else "SYMBOLIC"
-    return Experiment(result, flow, integrals, tuple(guards))
+    model_guards = tuple(guards)
+    action = None
+    if "action" in data or direct is not None:
+        obs = Expressions(flow.state.variables + params, symbols(data.get("radius", [])))
+        detail, action, charges, conditions = variational.analyze(
+            flow, data.get("action", {}), obs, substitutions, direct
+        )
+        result["action"] = detail
+        if action is None:
+            result["status"] = "NO_REGULAR_ACTION"
+        new_guards = {sp.factor(g.xreplace(substitutions)) for g in (*obs.nonzero, *conditions)}
+        if any(g.has(sp.oo, -sp.oo, sp.zoo, sp.nan) or flow.state.zero(g) for g in new_guards):
+            raise ValueError("Сингулярная вариационная модель")
+        guards = sorted(
+            set(guards) | {g.base if g.is_Pow else g for g in new_guards if g.free_symbols}, key=str
+        )
+        result["nonzero"] = strings(guards)
+        integrals = tuple(dict.fromkeys((*charges, *integrals)))
+    branches = []
+    if "vary" in data and specialization is None:
+        if not (degree or extra):
+            raise ValueError("Для vary нужен базис поиска интегралов")
+        parameter = symbols([data["vary"]])[0]
+        if parameter not in params:
+            raise ValueError("Неизвестный параметр vary")
+        roots, family = rank_candidates(flow, degree, extra, parameter, params)
+        for root in roots:
+            # A specialization may invalidate the original model even when
+            # the simplified rates are polynomial in the parameter. Guards
+            # of a subsequently recovered action do not restrict this test.
+            if any(flow.state.zero(g.xreplace({parameter: root})) for g in model_guards):
+                family.setdefault("excluded", []).append(str(root))
+                continue
+            branch = _run(data, {}, {parameter: root})
+            search = branch.report["search"]
+            if len(search["invariants"]) > len(basis.invariants):
+                branches.append(branch)
+                family["branches"].append({"value": str(root), "result": branch.report})
+            else:
+                family["rejected"].append(
+                    {"value": str(root), "nullity": len(search["invariants"])}
+                )
+        result["family"] = family
+        if family["unresolved"]:
+            result["status"] = "UNRESOLVED"
+    return Experiment(result, flow, integrals, tuple(guards), action, tuple(branches))
 
 
 def encode(report):
@@ -263,6 +341,9 @@ def main(argv):
         metavar="FILE.lean",
         help="Записать доказательство для итоговых уравнений",
     )
+    parser.add_argument(
+        "--branch", type=int, help="Показать и проверить одну из особых ветвей vary, начиная с 1"
+    )
     parser.add_argument("--json", type=Path, metavar="FILE.json", help="Полный отчёт")
     args = parser.parse_args(argv)
     if args.json and (args.json.suffix != ".json" or args.replay):
@@ -278,6 +359,16 @@ def main(argv):
             print("REPRODUCED")
         else:
             run = experiment(tomllib.loads(args.model.read_text(encoding="utf-8")))
+        if args.branch is not None:
+            if args.json or not 1 <= args.branch <= len(run.branches):
+                raise ValueError("Укажите номер существующей ветви без --json")
+            print(
+                "Ветвь",
+                run.report["family"]["parameter"],
+                "=",
+                run.report["family"]["branches"][args.branch - 1]["value"],
+            )
+            run = run.branches[args.branch - 1]
         report = run.report
         print(report["status"], report.get("reason", ""))
         if "fit" in report:
@@ -302,12 +393,62 @@ def main(argv):
             print("Функциональный ранг", report["search"]["functional_rank"])
             for i, expr in enumerate(report["search"]["invariants"], 1):
                 print(f"I{i} = {expr}")
+        if "action" in report:
+            detail = report["action"]
+            print("Действие", detail["status"])
+            if "null" in detail:
+                print(
+                    "Нулевых направлений",
+                    len(detail["null"]),
+                    "· После исключения",
+                    len(detail["representatives"]),
+                )
+            if "lagrangian" in detail:
+                print("L =", detail["lagrangian"])
+                print("E =", detail["energy"])
+                for i, gen in enumerate(detail["symmetries"], 1):
+                    print(
+                        f"J{i} =",
+                        gen["charge"],
+                        "· Поле",
+                        gen["field"],
+                        "· Граница",
+                        gen["boundary"],
+                    )
+                print("Скобки", detail["closure"])
+                for pair in detail["brackets"]:
+                    i, j = pair["pair"]
+                    print(f"{{J{i}, J{j}}} =", pair["expression"])
+        if "family" in report:
+            f = report["family"]
+            print("Минор", f["minor"])
+            for i, branch in enumerate(f["branches"], 1):
+                search = branch["result"]["search"]
+                print(
+                    "Ветвь",
+                    i,
+                    f["parameter"],
+                    "=",
+                    branch["value"],
+                    "· Интегралов",
+                    len(search["invariants"]),
+                    "· Ранг",
+                    search["functional_rank"],
+                )
+            for item in f["rejected"]:
+                print("Нет роста ядра при", f["parameter"], "=", item["value"])
+            for value in f.get("excluded", []):
+                print("Вне области определения при", f["parameter"], "=", value)
+            if f["unresolved"]:
+                print("Неразобранные множители", f["unresolved"])
         if args.json:
             write_file(args.json, encode(report))
         if args.emit or args.verify:
             proof = run.certificate()
             if args.verify:
                 axioms = verify(proof)
+                if run.action is not None:
+                    print("LEAN_VERIFIED · Дифференциал лагранжиана и уравнения Эйлера — Лагранжа")
                 print(
                     "LEAN_VERIFIED · Сохранение базиса для итоговых уравнений ·", ", ".join(axioms)
                 )

@@ -32,6 +32,20 @@ Use [flow](../examples/lab/quadratic_flow.toml) for arbitrary first-order equati
 
 Reports store symbolic results, input and the SymPy version. Replay compares a fresh calculation with the entire report. It also succeeds for a reproducible [failed vacuum condition](../reports/lab/magnetic_obstruction.json). Lean checks conservation along solutions of the final ODE. Geometry, fitting and functional rank remain symbolic.
 
+## Inverse actions and parameter families
+
+~~~sh
+uv run --locked python -m physics_cas lab examples/action/magnetic.toml
+uv run --locked python -m physics_cas lab examples/action/monopole.toml
+scripts/action --replay
+# After scripts/setup
+uv run --locked python -m physics_cas lab examples/action/monopole.toml --branch 1 --verify
+~~~
+
+Use `kind = "lagrangian"` with a scalar `lagrangian` and coordinates only, or append an `[action]` table to an existing second-order system. For a flow, list coordinates first and velocities second. The [inverse search](action.md) removes terms with identically zero Euler operator, selects a locally regular representative and computes time-independent point symmetries up to a total derivative. It checks the charges and fits their affine Poisson brackets. Other regular representatives may have different symmetries.
+
+The separate `vary` option looks for increases in the dimension of the space of first integrals. In the [MICZ–Kepler benchmark](../research/005-monopole.md) the force family and 97 trial functions are given. The search recovers the known tuning $h=g^2$, with seven linearly independent integrals and differential rank five. Lean checks conservation for the selected equations and, when an action is available, differential identities for the Lagrangian and momenta. Rank, parameter classification, gauge comparison and physical identification are symbolic checks.
+
 ## Try the Kepler problem
 
 Install [uv](https://docs.astral.sh/uv/) and run

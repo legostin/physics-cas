@@ -1,0 +1,7 @@
+kind = "flow"
+variables = ["x","y","vx","vy"]
+parameters = ["B"]
+rates = ["vx","vy","B*vy","-B*vx"]
+
+[action]
+degree = 2

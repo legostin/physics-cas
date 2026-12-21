@@ -143,3 +143,36 @@ def analyze(model: Model, name: str, *, momenta: bool = False) -> Family:
     return Family(
         p, generic, rows, columns, minor, tuple(branches), tuple(rejected), tuple(unresolved)
     )
+
+
+def rank_candidates(flow, degree, extra, parameter, parameters):
+    """Necessary rank-drop factors of a lab operator over generic parameters."""
+    if not any(e.has(parameter) for e in flow.rates):
+        raise ValueError("В динамике нет выбранного параметра")
+    if any(e.has(parameter) for e in extra):
+        raise ValueError("Для vary требуется базис, не зависящий от параметра")
+    if any(e.as_numer_denom()[1].has(parameter) for e in flow.rates):
+        raise ValueError("Для vary требуется полиномиальная зависимость от параметра")
+    _, _, matrix = flow.operator(degree, extra)
+    rank = matrix.to_DM().rank()
+    rows, columns, minor = _witness(matrix, rank, parameters)
+    roots = set()
+    unresolved = []
+    for factor, _ in sp.factor_list(minor, *parameters)[1]:
+        if not factor.has(parameter):
+            continue
+        poly = sp.Poly(factor, parameter)
+        if poly.degree() != 1 or not poly.LC().is_Rational:
+            unresolved.append(str(factor))
+        else:
+            roots.add(sp.expand(-poly.TC() / poly.LC()))
+    return sorted(roots, key=sp.default_sort_key), {
+        "parameter": str(parameter),
+        "generic_rank": rank,
+        "minor": str(minor),
+        "rows": list(rows),
+        "columns": list(columns),
+        "unresolved": unresolved,
+        "rejected": [],
+        "branches": [],
+    }

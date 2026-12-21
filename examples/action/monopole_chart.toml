@@ -1,0 +1,17 @@
+# Same force, independent local inverse-action search on the northern chart.
+kind = "flow"
+variables = ["x","y","z","vx","vy","vz"]
+parameters = ["mu","g","h"]
+radius = ["x","y","z"]
+rates = [
+  "vx","vy","vz",
+  "-mu*x/r^3 + h*x/r^4 + g*(vy*z-vz*y)/r^3",
+  "-mu*y/r^3 + h*y/r^4 + g*(vz*x-vx*z)/r^3",
+  "-mu*z/r^3 + h*z/r^4 + g*(vx*y-vy*x)/r^3",
+]
+[action]
+degree = 2
+extra = ["1/r","1/r^2","x*vy/(r*(r+z))","y*vx/(r*(r+z))"]
+point_degree = 1
+boundary_degree = 1
+boundaries = ["x/(r+z)", "y/(r+z)"]

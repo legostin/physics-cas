@@ -1,0 +1,92 @@
+{
+  "canonical_basis": [
+    "E",
+    "Jx",
+    "Jy",
+    "Jz",
+    "Ax",
+    "Ay",
+    "Az"
+  ],
+  "determinant": "2*g**3",
+  "discovered_rows": [
+    [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "mu",
+      "0",
+      "0",
+      "-g"
+    ],
+    [
+      "0",
+      "0",
+      "-mu",
+      "0",
+      "0",
+      "g",
+      "0"
+    ],
+    [
+      "0",
+      "mu",
+      "0",
+      "0",
+      "-g",
+      "0",
+      "0"
+    ]
+  ],
+  "identities_checked": {
+    "angular_momentum": 3,
+    "basis_identity": 7,
+    "chart_flow": 6,
+    "energy": 1,
+    "hidden_conservation": 3,
+    "hidden_derivative": 3,
+    "noether_rotations": 3,
+    "poisson": 27,
+    "relations": 2,
+    "south_flow": 6,
+    "specialization": 6
+  },
+  "overlap": "Euler operator of the difference vanishes on r > 0, x² + y² > 0",
+  "scope": "Symbolic checks. The change of basis requires a nonzero determinant."
+}
