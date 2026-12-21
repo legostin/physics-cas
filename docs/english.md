@@ -56,7 +56,7 @@ diff -u reports/magnetic.json build/magnetic.json
 uv run --locked python -m unittest tests.test_magnetic -v
 ~~~
 
-Two implementations compare all coefficients of the relevant determinants. Lean [derives the determining equations](../PhysicsCAS/Magnetic/Transport.lean) and [proves a sufficient condition for constant fields](../PhysicsCAS/Magnetic/Rigidity.lean). The full classification remains a draft.
+Two implementations compare all coefficients of the relevant determinants. Lean [derives the determining equations](../PhysicsCAS/Magnetic/Transport.lean) and [proves a sufficient condition for constant fields](../PhysicsCAS/Magnetic/Rigidity.lean). The [short proof](../research/002b-local-rigidity.md) and [four-page PDF](../output/pdf/planar-magnetic-rigidity.pdf) include the remaining manual steps.
 
 ## Reproduce an experiment
 

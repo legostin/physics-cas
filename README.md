@@ -75,6 +75,7 @@ diff -u reports/magnetic.json build/magnetic.json
 Эти условия необходимы. Уравнения низших степеней дополнительно ограничивают
 поле. В [исследовании 002](research/002-magnetic-ru.md) предложено доказательство
 [гипотезы о постоянном поле](https://arxiv.org/pdf/2604.20465#page=20).
+Есть [короткая версия](research/002b-local-rigidity-ru.md) и [PDF](output/pdf/planar-magnetic-rigidity.pdf).
 Полный вывод ещё требует независимой проверки.
 
 ## Исследование семейства сил

@@ -1,5 +1,7 @@
 # 002 · Quadratic superintegrability in a planar magnetic field
 
+See the [short local proof](002b-local-rigidity.md) for a second argument avoiding the jet determinant.
+
 **Research draft for independent review.** The argument below proposes a proof of a classical rigidity conjecture. Its computational parts can be reproduced locally. Lean derives the determining equations and a conditional rigidity theorem from the flow. The full argument has neither been formalized nor independently refereed. Priority is unknown.
 
 [Data](../reports/magnetic.json) · [Inverse solver](../physics_cas/magnetic.py) · [Calculations](magnetic.py) · [Integer cross-check](integer_jets.py) · [Lean](../examples/MagneticRigidity.lean) · [Tests](../tests/test_magnetic.py)

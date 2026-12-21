@@ -70,3 +70,8 @@ end MagneticRigidity
 #print axioms PhysicsCAS.Magnetic.IntegralOn.tangent
 #print axioms PhysicsCAS.Magnetic.necessary_dependence
 #print axioms PhysicsCAS.Magnetic.rigidity_of_dense
+#print axioms PhysicsCAS.Magnetic.Local.Column.relation
+#print axioms PhysicsCAS.Magnetic.Local.rank_two_impossible
+#print axioms PhysicsCAS.Magnetic.Local.rank_one_derivative
+#print axioms PhysicsCAS.Magnetic.Local.rank_one_impossible
+#print axioms PhysicsCAS.Magnetic.rigidity_of_patch_obstruction

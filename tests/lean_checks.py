@@ -94,6 +94,11 @@ class LeanChecks(unittest.TestCase):
             "IntegralOn.tangent",
             "necessary_dependence",
             "rigidity_of_dense",
+            "rigidity_of_patch_obstruction",
+            "Local.Column.relation",
+            "Local.rank_two_impossible",
+            "Local.rank_one_derivative",
+            "Local.rank_one_impossible",
         ):
             audit(result.stdout, "PhysicsCAS.Magnetic." + name)
 
@@ -102,11 +107,27 @@ class LeanChecks(unittest.TestCase):
         source = (root / "PhysicsCAS/Magnetic/Transport.lean").read_text()
         wrong = source.replace("D X I.u z + I.T z * B z", "D X I.u z - I.T z * B z", 1)
         self.assertNotEqual(source, wrong)
+        self.assert_lean_rejects(wrong)
+
+    def test_reject_wrong_local_obstructions(self):
+        source = (EXAMPLES.parent / "PhysicsCAS/Magnetic/Local.lean").read_text()
+        for old, new in [
+            ("6*a + 8*conj a", "6*a - 8*conj a"),
+            ("f z * (3*c + conj c) * (2*c + conj c)", "f z * (3*c + conj c) * (2*c - conj c)"),
+        ]:
+            with self.subTest(formula=old):
+                wrong = source.replace(old, new, 1)
+                self.assertNotEqual(wrong, source)
+                self.assert_lean_rejects(wrong)
+
+    def assert_lean_rejects(self, wrong):
+        root = EXAMPLES.parent
         with tempfile.TemporaryDirectory(dir=root / ".lake") as tmp:
-            path = Path(tmp) / "WrongTransport.lean"
+            path = Path(tmp) / "WrongMagnetic.lean"
             path.write_text(wrong)
             result = subprocess.run(
                 [root / "scripts/lake", "env", "lean", path.relative_to(root)],
+                check=False,
                 cwd=root,
                 text=True,
                 capture_output=True,
