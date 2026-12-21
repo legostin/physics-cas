@@ -120,7 +120,7 @@ def experiment(data):
         raise ValueError("Нужен kind radial или lab")
     spherical = data["kind"] == "radial"
     allowed = "dimension" if spherical else "outputs"
-    if set(data) - (keys | {allowed}) or allowed not in data:
+    if set(data) - (keys | {allowed, "joint"}) or allowed not in data:
         raise ValueError("Проверьте ключи опыта и поле " + allowed)
     step = number(data.get("step", "1/40"))
     order = data.get("order", 10)
@@ -138,6 +138,20 @@ def experiment(data):
         "step": str(step),
         "fractional_bits": validated.BITS,
     }
+    if "joint" in data:
+        from .joint import solve
+
+        if "scan" in data:
+            raise ValueError("Выберите один режим scan или joint")
+        report["scope"] = (
+            "Joint affine enclosures with bounded errors. Projected intervals cannot "
+            "be combined independently. Optional coefficients outside a support are "
+            "zero. A compatible model need not be unique. No statistical coverage."
+        )
+        report.update(
+            solve(data["joint"], data, models, scenes, probes, biases, observed, step, order)
+        )
+        return Run(report, {}, probes, biases, observed)
     if "scan" in data:
         from .scan import parse, scan
 
@@ -217,6 +231,76 @@ def summary(run, show):
     if "failure" in r:
         f = r["failure"]
         print(f["model"], f["reason"])
+        return
+    if "coordinates" in r:
+
+        def approx(v, up=False):
+            return decimal(sp.Rational(v), upper=up)
+
+        for name, info in r["projections"].items():
+            for label, kind in (("не исключены", "outer"), ("подтверждены", "inner")):
+                print(
+                    name,
+                    "·",
+                    label,
+                    ", ".join(f"[{approx(a)}, {approx(b, True)}]" for a, b in info[kind]) or "нет",
+                )
+        if link := r["relation"]:
+            print(
+                "Ограниченная комбинация ·",
+                link["coefficients"],
+                "· доля исходной ширины ≤",
+                approx(link["relative_width"], True),
+            )
+            print(
+                "  Внешние границы ·",
+                approx(link["outer"][0][0]),
+                "…",
+                approx(link["outer"][-1][1], True),
+            )
+        for model in r["models"]:
+            print(
+                "Разрешённые коэффициенты ·",
+                ", ".join(model["allowed"]) or "∅",
+                "·",
+                model["status"],
+            )
+            if model["status"] == "COMPATIBLE" and model["allowed"] in r["minimum"]["supports"]:
+                for k, v in model["equations"].items():
+                    print(" ", k, "=", v)
+        if minimum := r["minimum"]:
+            print(
+                "Минимум разрешённых коэффициентов среди подтверждённых моделей ·",
+                minimum["count"],
+                "· меньшие варианты исключены",
+                minimum["certified"],
+            )
+        if plan := r["recommendation"]:
+            print(
+                "Цель ·",
+                r["target"],
+                "· следующий канал ·",
+                plan["next"],
+                "· минимакс подтверждён",
+                plan["minimax_certified"],
+            )
+            for name, b in plan["bounds"].items():
+                print(
+                    " ",
+                    name,
+                    "· худший диаметр от",
+                    approx(b["lower"]),
+                    "до",
+                    approx(b["upper"], True),
+                )
+        if show:
+            print("Поиск ·", r["search"])
+            for k, ranges in r["predictions"].items():
+                print(
+                    k,
+                    "· возможные показания с учётом ошибок ·",
+                    ", ".join(f"[{approx(a)}, {approx(b, True)}]" for a, b in ranges),
+                )
         return
     if "parameter" in r:
         print(r["parameter"], "· не исключены", r["outer"])

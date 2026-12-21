@@ -61,12 +61,16 @@ class Interval:
         return b.lo < self.lo and self.hi < b.hi
 
     def __add__(self, b):
+        if not isinstance(b, Interval):
+            return NotImplemented
         return Interval(self.lo + b.lo, self.hi + b.hi)
 
     def __neg__(self):
         return Interval(-self.hi, -self.lo)
 
     def __mul__(self, b):
+        if not isinstance(b, Interval):
+            return NotImplemented
         candidates = (self.lo * b.lo, self.lo * b.hi, self.hi * b.lo, self.hi * b.hi)
         return Interval(min(candidates) >> BITS, -((-max(candidates)) >> BITS))
 

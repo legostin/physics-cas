@@ -1,0 +1,24 @@
+kind = "radial"
+dimension = 4
+order = 7
+step = "1/16"
+joint = {target="a", bounds={a=["0","2"], u=["3/10","2/5"]}, depth=6}
+observed = {near="84837/1000000"}
+
+[models.dilaton.flow]
+initial = {g="4"}
+derivative = {g="-a*g"}
+gauge = "g"
+energy = "0"
+
+[scenes.exterior]
+radius = "4"
+norm = "11/144"
+slope = "u"
+electric = "42/5"
+
+[probes]
+near = {scene="exterior", at="510000/123907", channel="norm", error="1/25000"}
+geometry = {scene="exterior", at="56875/13428", channel="norm", error="1/12500"}
+clock = {scene="exterior", at="56875/13428", channel="clock", error="1/4000"}
+electric = {scene="exterior", at="56875/13428", channel="electric", error="1/10000"}

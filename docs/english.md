@@ -4,6 +4,18 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Joint parameter inference and model selection
+
+~~~sh
+uv run --locked python -m physics_cas measure examples/joint/discovery.toml --bounds
+uv run --locked python -m physics_cas measure examples/joint/fall.toml
+scripts/joint --replay
+~~~
+
+[Joint inference](joint.md) keeps shared unknowns across equations, experiments and calibration offsets. It searches short linear combinations, tests subsets of optional coefficients and ranks future readings by worst-case uncertainty in the chosen target. Coordinate projections cannot be combined independently.
+
+[Study 012](../research/012-joint.md) recovers different minimal coupling laws on two synthetic data sets. It also examines terrestrial and solar free-fall results. [Lean](../examples/joint/Solar.lean) proves when the assumed solar band first restricts the terrestrial region. The chosen error bands carry no joint statistical confidence level.
+
 ## Choosing the next measurement
 
 ~~~sh

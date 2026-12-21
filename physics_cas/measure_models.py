@@ -105,7 +105,9 @@ def radial(d, model, scene, parameter=None):
         raise ValueError("Нужны положительные радиус и норма")
     if d != 4 and initial[-1] != Interval.point(0):
         raise ValueError("Магнитный заряд поддержан только при D=4")
-    params = () if parameter is None else (parameter,)
+    params = (
+        parameter if isinstance(parameter, tuple) else (() if parameter is None else (parameter,))
+    )
     law = couplings(d, model, params)
     r, N, u, Q, P, h, Y = sp.symbols("_r _N _u _Q _P _h _Y")
     n = d - 2
@@ -149,10 +151,12 @@ def laboratory(model, scene, outputs, parameter=None):
         raise ValueError("Укажите at и initial")
     spec = model["lab"]
     params = symbols(spec.get("parameters", []))
-    if parameter is not None:
-        if parameter not in params:
-            raise ValueError("Параметр не задан в модели lab")
-        params = tuple(p for p in params if p != parameter)
+    free = (
+        parameter if isinstance(parameter, tuple) else (() if parameter is None else (parameter,))
+    )
+    if not set(free) <= set(params):
+        raise ValueError("Параметр не задан в модели lab")
+    params = tuple(p for p in params if p not in free)
     values = model.get("parameters", {})
     if not isinstance(values, dict) or set(values) != set(map(str, params)):
         raise ValueError("Задайте значения всех параметров lab")
@@ -164,8 +168,7 @@ def laboratory(model, scene, outputs, parameter=None):
         raise ValueError("Нужны начальные данные для всех переменных lab")
     states = variables + params
     state = tuple(interval((initial | values)[str(k)]) for k in states)
-    if parameter is not None:
-        states = (*states, parameter)
+    states = (*states, *free)
     rates = program.rates + (0,) * (len(states) - len(variables))
     if not isinstance(outputs, dict) or not outputs:
         raise ValueError("Нужна таблица каналов outputs")

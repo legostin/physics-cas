@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_joint_certificates(self):
+        for name in ("dilaton", "gradient", "discovery", "linear", "fall"):
+            with self.subTest(model=name):
+                source = (EXAMPLES / "joint" / f"{name}.lean").read_text()
+                verify(source, theorem=measure_lean.THEOREM)
+
+    def test_joint_solar_threshold(self):
+        source = (EXAMPLES / "joint/Solar.lean").read_text()
+        verify(
+            source,
+            theorem="Solar.threshold",
+            also=("Solar.eliminate", "Solar.range", "Solar.endpoints"),
+        )
+        wrong = source.replace("126393000/181473929", "126393001/181473929")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|contradiction"):
+            verify(wrong, theorem="Solar.threshold")
+
+    def test_joint_reject_narrowed_strip(self):
+        source = (EXAMPLES / "joint/dilaton.lean").read_text()
+        wrong = source.replace("check envelope1 79845215880 =", "check envelope1 79845215879 =")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|false"):
+            verify(wrong, theorem=measure_lean.THEOREM)
+
     def test_measurements(self):
         for name in ("exchange", "drift", "retained", "modes", "coupling"):
             with self.subTest(model=name):

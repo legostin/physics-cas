@@ -1,0 +1,24 @@
+# Scaled scenarios. The solar ±210 is a chosen symmetric envelope.
+kind = "lab"
+joint = {target="e", bounds={m=["-200","200"],e=["-200","200"],r=["3/4","5/4"]}, optional=["m","e"], depth=7}
+observed = {satellite="-3/2", torsion="30", sun="0"}
+
+[models.scalar.lab]
+kind = "flow"
+variables = ["source_ratio"]
+parameters = ["m","e"]
+rates = ["0"]
+
+[outputs]
+satellite = "-33*m/10-19*e/10"
+torsion = "-178*m/25-773*e/500"
+sun = "source_ratio*(-513*m/100-493*e/500)"
+
+[scenes.source]
+at = "0"
+initial = {source_ratio="r"}
+
+[probes]
+satellite = {scene="source", at="0", channel="satellite", error="38/5"}
+torsion = {scene="source", at="0", channel="torsion", error="360"}
+sun = {scene="source", at="0", channel="sun", error="210"}
