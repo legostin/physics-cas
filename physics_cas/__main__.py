@@ -210,13 +210,17 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "synth":
+        from .synth import main as synth_main
+
+        return synth_main(argv[1:])
     if argv and argv[0] == "lab":
         from .lab import main as lab_main
 
         return lab_main(argv[1:])
     parser = argparse.ArgumentParser(
         description="Поиск первых интегралов на прямой и на плоскости",
-        epilog="Общие системы, метрики и подбор моделей — python -m physics_cas lab --help",
+        epilog="Общие системы, метрики и подбор моделей — python -m physics_cas lab --help. Синтез законов — python -m physics_cas synth --help",
     )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(

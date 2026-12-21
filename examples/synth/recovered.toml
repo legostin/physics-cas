@@ -1,0 +1,9 @@
+kind = "flow"
+variables = ["x", "y", "vx", "vy"]
+parameters = ["s"]
+radius = ["x", "y"]
+conserve = ["x*vy-y*vx"]
+rates = ["vx", "vy", "s*x/r**3 - 5*x/r**3 + 2*x/r**4", "s*y/r**3 - 5*y/r**3 + 2*y/r**4"]
+degree = 2
+extra = ["1/r", "1/r^2"]
+nonzero = ["r", "r**2"]

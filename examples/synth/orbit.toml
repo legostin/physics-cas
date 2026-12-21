@@ -1,0 +1,47 @@
+# Synthetic observations in normalized units. s is the probe charge/mass ratio.
+kind = "flow"
+variables = ["x", "y", "vx", "vy"]
+parameters = ["s"]
+radius = ["x", "y"]
+baseline = {x="vx", y="vy"}
+conserve = ["x*vy-y*vx"]
+
+[[term]]
+name = "central"
+vector = {vx="-x", vy="-y"}
+powers = {r=[-3,-4], s=[0,1]}
+
+[[term]]
+name = "drag"
+vector = {vx="-vx", vy="-vy"}
+
+[[term]]
+name = "turn"
+vector = {vx="vy", vy="-vx"}
+
+[[observation]]
+name = "inner"
+at = {x="1", y="0", vx="0", vy="1", s="1"}
+output = "vx"
+value = "-2"
+
+[[observation]]
+name = "outer"
+at = {x="2", y="0", vx="0", vy="1", s="1"}
+output = "vx"
+value = "-3/4"
+
+[[probe]]
+name = "same_charge"
+at = {x="3", y="0", vx="0", vy="1", s="1"}
+output = "vx"
+
+[[probe]]
+name = "neutral_inner"
+at = {x="1", y="0", vx="0", vy="1", s="0"}
+output = "vx"
+
+[[probe]]
+name = "neutral_outer"
+at = {x="2", y="0", vx="0", vy="1", s="0"}
+output = "vx"

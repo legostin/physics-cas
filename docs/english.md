@@ -4,6 +4,18 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Synthesis and experimental design
+
+~~~sh
+uv run --locked python -m physics_cas synth examples/synth/orbit.toml
+uv run --locked python -m physics_cas synth examples/synth/free_fall.toml
+scripts/synthesis --replay
+~~~
+
+The [synthesis engine](synthesis.md) generates finite libraries of vector laws, fits exact or interval observations, and enumerates inclusion-minimal compatible sets of terms. It also computes bounds in the full family and designs follow-up measurements. A unique fitted flow can be exported to lab. After scripts/setup, run `scripts/synthesis --verify` to check the generated Lean proofs.
+
+The [free-fall study](../research/004-free-fall.md) compares 45 hypothetical material pairs in a two-coefficient model using published MICROSCOPE and Eöt-Wash results. The two adopted error bands permit zero signal. Their widths are analysis choices with no assigned joint confidence level. Lean checks sharp bounds from the compiled inequalities. The physical model, measurements and ranking are external to those proofs.
+
 ## Model laboratory
 
 The [lab guide in Russian](lab.md) covers autonomous flows, geodesic equations for a supplied metric, and [static force models](../research/003-geometry.md). From the repository root, run

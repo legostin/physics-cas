@@ -1,0 +1,44 @@
+# Approximate reduced charges. See research/004-free-fall.md for sources and units.
+kind = "response"
+target = "electromagnetic"
+variables = ["Qm","Qe"]
+outputs = ["eta"]
+
+[[term]]
+name = "mass"
+vector = {eta="Qm"}
+
+[[term]]
+name = "electromagnetic"
+vector = {eta="Qe"}
+
+[[observation]]
+name = "MICROSCOPE Ti-Pt"
+# Published alloy charge differences, Table I of arXiv:1712.00483.
+at = {Qm="-33/10",Qe="-19/10"}
+output = "eta"
+interval = ["-91/10", "61/10"]
+
+[[observation]]
+name = "Eot-Wash Be-Ti"
+pair = ["Be","Ti"]
+output = "eta"
+interval = ["-330", "390"]
+
+# Approximate 10^3 Q' values, Table I of arXiv:1007.2790.
+# The published mass column is -Q'm, hence the minus signs here.
+[levels]
+Li = {Qm="-1888/100",Qe="345/1000"}
+Be = {Qm="-1740/100",Qe="494/1000"}
+Al = {Qm="-1227/100",Qe="148/100"}
+Si = {Qm="-121/10",Qe="164/100"}
+SiO2 = {Qm="-1339/100",Qe="134/100"}
+Ti = {Qm="-1028/100",Qe="204/100"}
+Fe = {Qm="-983/100",Qe="234/100"}
+Cu = {Qm="-947/100",Qe="246/100"}
+Cs = {Qm="-767/100",Qe="337/100"}
+Pt = {Qm="-695/100",Qe="409/100"}
+
+[pair_scan]
+output = "eta"
+tolerance = "8"

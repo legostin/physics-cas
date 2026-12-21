@@ -6,16 +6,45 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 
+from physics_cas import synthesis_lean
 from physics_cas.discover import discover
 from physics_cas.family import analyze
 from physics_cas.lab import experiment
 from physics_cas.lean import audit, generate, verify
 from physics_cas.model import Model, parse_force, read_model
+from physics_cas.synthesis import synthesize
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_synthesis_reports(self):
+        for name in ("orbit", "first_probe", "recovered", "free_fall"):
+            with self.subTest(model=name):
+                proof = (EXAMPLES / "synth" / f"{name}.lean").read_text(encoding="utf-8")
+                verify(proof, theorem=synthesis_lean.THEOREM)
+        verify((EXAMPLES / "synth" / "integrals.lean").read_text(encoding="utf-8"))
+
+    def test_synthesis_extremal_witness_and_contradiction(self):
+        spec = {
+            "kind": "response",
+            "variables": ["x"],
+            "outputs": ["y"],
+            "term": [{"name": "a", "vector": {"y": "x"}}],
+        }
+        verify(synthesis_lean.generate(synthesize(spec)), theorem=synthesis_lean.THEOREM)
+        spec["observation"] = [
+            {"name": "A", "output": "y", "at": {"x": "1"}, "interval": ["1", "3"]}
+        ]
+        proof = synthesis_lean.generate(synthesize(spec))
+        verify(proof, theorem=synthesis_lean.THEOREM)
+        wrong = proof.replace("≤ (3 : ℝ)) ∧", "≤ (2 : ℝ)) ∧", 1)
+        self.assertNotEqual(proof, wrong)
+        with self.assertRaisesRegex(RuntimeError, "(?i)failed|unsolved goals|not equal"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+        spec["observation"].append({"name": "B", "output": "y", "at": {"x": "1"}, "value": "4"})
+        verify(synthesis_lean.generate(synthesize(spec)), theorem=synthesis_lean.THEOREM)
+
     def test_lab_radial_multiplier(self):
         model = {
             "kind": "flow",

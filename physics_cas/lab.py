@@ -19,7 +19,7 @@ from .lean import verify
 FORMAT = "physics-cas/lab/1"
 COMMON = {"kind", "variables", "parameters", "radius", "degree", "extra", "conserve", "solve"}
 TYPES = {
-    "flow": {"rates"},
+    "flow": {"rates", "nonzero"},
     "metric": {"matrix", "vacuum"},
     "lift": {"gravity", "electric", "vector", "scale", "charge_mass", "vacuum"},
 }
@@ -60,6 +60,8 @@ def model(data, substitutions):
     variables = coords
     metric = projection = None
     if kind == "flow":
+        for guard in env.vector(data.get("nonzero", [])):
+            env.require_nonzero(guard)
         rates = tuple(e.xreplace(substitutions) for e in env.vector(data.get("rates"), n))
     else:
         velocity = tuple(sp.Symbol("v" + str(q)) for q in coords)

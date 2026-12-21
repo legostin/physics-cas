@@ -1,0 +1,68 @@
+{
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [
+    "x**2 + y**2"
+  ],
+  "initial_residuals": {
+    "d/dt -vx*y + vy*x": "0"
+  },
+  "input": {
+    "conserve": [
+      "x*vy-y*vx"
+    ],
+    "degree": 2,
+    "extra": [
+      "1/r",
+      "1/r^2"
+    ],
+    "kind": "flow",
+    "nonzero": [
+      "r",
+      "r**2"
+    ],
+    "parameters": [
+      "s"
+    ],
+    "radius": [
+      "x",
+      "y"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+      "s*y/r**3 - 5*y/r**3 + 2*y/r**4"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "nonzero": [
+    "x**2 + y**2"
+  ],
+  "rates": {
+    "vx": "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+    "vy": "s*y/r**3 - 5*y/r**3 + 2*y/r**4",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 16,
+    "functional_rank": 2,
+    "independent": [
+      1,
+      2
+    ],
+    "invariants": [
+      "vx*y - vy*x",
+      "vx**2 + vy**2 + (2*s - 10)/r + 2/r**2"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

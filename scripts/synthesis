@@ -1,0 +1,41 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/synthesis [--verify|--replay]' >&2; exit 1; fi
+mode=${1:-}
+out=build/synth
+case "$mode" in
+    ""|--verify) ;;
+    --replay)
+        for name in orbit first_probe recovered free_fall; do
+            uv run --locked python -m physics_cas synth --replay "reports/synth/$name.json"
+        done
+        uv run --locked python -m physics_cas lab --replay reports/synth/integrals.json
+        uv run --locked python -m research.free_fall --check
+        exit 0 ;;
+    *) echo 'Usage: scripts/synthesis [--verify|--replay]' >&2; exit 1 ;;
+esac
+run_synthesis() {
+    name=$1
+    spec=$2
+    shift 2
+    uv run --locked python -m physics_cas synth "examples/synth/$spec.toml" "$@" \
+        --json "$out/$name.json" --emit "$out/$name.lean" ${mode:+"$mode"}
+}
+run_synthesis orbit orbit
+run_synthesis first_probe orbit --observe neutral_inner=-3
+run_synthesis recovered orbit --observe neutral_inner=-3 --observe neutral_outer=-1 \
+    --export "$out/recovered.toml" --degree 2 --extra 1/r --extra '1/r^2'
+uv run --locked python -m physics_cas lab "$out/recovered.toml" \
+    --json "$out/integrals.json" --emit "$out/integrals.lean" ${mode:+"$mode"}
+run_synthesis free_fall free_fall
+uv run --locked python -m research.free_fall --json "$out/sensitivity.json"
+if [ "$mode" = --verify ]; then
+    mkdir -p reports/synth
+    for name in orbit first_probe recovered integrals free_fall; do
+        cp "$out/$name.json" reports/synth/
+        cp "$out/$name.lean" examples/synth/
+    done
+    cp "$out/sensitivity.json" reports/synth/
+    cp "$out/recovered.toml" examples/synth/
+fi

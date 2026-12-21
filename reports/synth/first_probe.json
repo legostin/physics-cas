@@ -1,0 +1,942 @@
+{
+  "bands": [
+    {
+      "interval": [
+        "0",
+        "0"
+      ],
+      "label": "identity1_1",
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "interval": [
+        "0",
+        "0"
+      ],
+      "label": "identity1_2",
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1",
+        "0"
+      ]
+    },
+    {
+      "interval": [
+        "0",
+        "0"
+      ],
+      "label": "identity1_3",
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "interval": [
+        "0",
+        "0"
+      ],
+      "label": "identity1_4",
+      "row": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "interval": [
+        "-2",
+        "-2"
+      ],
+      "label": "inner",
+      "row": [
+        "-1",
+        "-1",
+        "-1",
+        "-1",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "interval": [
+        "-3/4",
+        "-3/4"
+      ],
+      "label": "outer",
+      "row": [
+        "-1/4",
+        "-1/4",
+        "-1/8",
+        "-1/8",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "interval": [
+        "-3",
+        "-3"
+      ],
+      "label": "neutral_inner",
+      "row": [
+        "-1",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "coefficients": [
+    "central_rm3_sp0",
+    "central_rm3_sp1",
+    "central_rm4_sp0",
+    "central_rm4_sp1",
+    "drag",
+    "turn"
+  ],
+  "design": {
+    "independent_probes": [
+      "neutral_outer"
+    ],
+    "minimum_pair_cover": [
+      "neutral_outer"
+    ],
+    "probes": [
+      {
+        "adds_rank": false,
+        "name": "same_charge",
+        "offset": "0",
+        "pairs_separated": 0,
+        "row": [
+          "-1/9",
+          "-1/9",
+          "-1/27",
+          "-1/27",
+          "0",
+          "1"
+        ],
+        "tolerance": "0"
+      },
+      {
+        "adds_rank": true,
+        "name": "neutral_outer",
+        "offset": "0",
+        "pairs_separated": 6,
+        "row": [
+          "-1/4",
+          "0",
+          "-1/8",
+          "0",
+          "0",
+          "1"
+        ],
+        "tolerance": "0"
+      }
+    ],
+    "remaining_unbounded_dimensions": 0,
+    "unseparated_pairs": []
+  },
+  "format": "physics-cas/synthesis/1",
+  "full": {
+    "bounds": [
+      {
+        "direction": [
+          "1",
+          "-1",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "direction": [
+          "-1",
+          "1",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "direction": [
+          "-1",
+          "1",
+          "1",
+          "-1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "direction": [
+          "1",
+          "-1",
+          "-1",
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "lower": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "3": "1"
+          }
+        },
+        "upper": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "2": "1"
+          }
+        }
+      },
+      {
+        "lower": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "1": "1"
+          }
+        },
+        "upper": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "0": "1"
+          }
+        }
+      }
+    ],
+    "coefficient_ranges": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "identified": false,
+    "kernel": [
+      [
+        "1",
+        "-1",
+        "-1",
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "law_at_point": {
+      "vx": "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+      "vy": "s*y/r**3 - 5*y/r**3 + 2*y/r**4",
+      "x": "vx",
+      "y": "vy"
+    },
+    "point": [
+      "5",
+      "-1",
+      "-2",
+      "0",
+      "0",
+      "0"
+    ],
+    "predictions": {
+      "neutral_outer": [
+        null,
+        null
+      ],
+      "same_charge": [
+        "-10/27",
+        "-10/27"
+      ]
+    },
+    "probe_bounds": {
+      "neutral_outer": {
+        "direction": [
+          "-8",
+          "8",
+          "8",
+          "-8",
+          "0",
+          "0"
+        ]
+      },
+      "same_charge": {
+        "lower": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "1": "4/9",
+            "10": "16/27",
+            "8": "1/9",
+            "9": "4/27"
+          }
+        },
+        "upper": {
+          "point": [
+            "5",
+            "-1",
+            "-2",
+            "0",
+            "0",
+            "0"
+          ],
+          "weights": {
+            "0": "4/9",
+            "11": "16/27",
+            "8": "4/27",
+            "9": "1/9"
+          }
+        }
+      }
+    },
+    "support": [
+      "central_rm3_sp0",
+      "central_rm3_sp1",
+      "central_rm4_sp0",
+      "central_rm4_sp1",
+      "drag",
+      "turn"
+    ]
+  },
+  "input": {
+    "baseline": {
+      "x": "vx",
+      "y": "vy"
+    },
+    "conserve": [
+      "x*vy-y*vx"
+    ],
+    "kind": "flow",
+    "observation": [
+      {
+        "at": {
+          "s": "1",
+          "vx": "0",
+          "vy": "1",
+          "x": "1",
+          "y": "0"
+        },
+        "name": "inner",
+        "output": "vx",
+        "value": "-2"
+      },
+      {
+        "at": {
+          "s": "1",
+          "vx": "0",
+          "vy": "1",
+          "x": "2",
+          "y": "0"
+        },
+        "name": "outer",
+        "output": "vx",
+        "value": "-3/4"
+      },
+      {
+        "at": {
+          "s": "0",
+          "vx": "0",
+          "vy": "1",
+          "x": "1",
+          "y": "0"
+        },
+        "interval": [
+          "-3",
+          "-3"
+        ],
+        "name": "neutral_inner",
+        "output": "vx"
+      }
+    ],
+    "parameters": [
+      "s"
+    ],
+    "probe": [
+      {
+        "at": {
+          "s": "1",
+          "vx": "0",
+          "vy": "1",
+          "x": "3",
+          "y": "0"
+        },
+        "name": "same_charge",
+        "output": "vx"
+      },
+      {
+        "at": {
+          "s": "0",
+          "vx": "0",
+          "vy": "1",
+          "x": "2",
+          "y": "0"
+        },
+        "name": "neutral_outer",
+        "output": "vx"
+      }
+    ],
+    "radius": [
+      "x",
+      "y"
+    ],
+    "term": [
+      {
+        "name": "central",
+        "powers": {
+          "r": [
+            -3,
+            -4
+          ],
+          "s": [
+            0,
+            1
+          ]
+        },
+        "vector": {
+          "vx": "-x",
+          "vy": "-y"
+        }
+      },
+      {
+        "name": "drag",
+        "vector": {
+          "vx": "-vx",
+          "vy": "-vy"
+        }
+      },
+      {
+        "name": "turn",
+        "vector": {
+          "vx": "vy",
+          "vy": "-vx"
+        }
+      }
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "minimal": [
+    {
+      "coefficient_ranges": [
+        [
+          "5",
+          "5"
+        ],
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "-2",
+          "-2"
+        ]
+      ],
+      "identified": true,
+      "law_at_point": {
+        "vx": "s*x/r**3 - 5*x/r**3 + 2*x/r**4",
+        "vy": "s*y/r**3 - 5*y/r**3 + 2*y/r**4",
+        "x": "vx",
+        "y": "vy"
+      },
+      "point": [
+        "5",
+        "-1",
+        "-2"
+      ],
+      "predictions": {
+        "neutral_outer": [
+          "-1",
+          "-1"
+        ],
+        "same_charge": [
+          "-10/27",
+          "-10/27"
+        ]
+      },
+      "support": [
+        "central_rm3_sp0",
+        "central_rm3_sp1",
+        "central_rm4_sp0"
+      ]
+    },
+    {
+      "coefficient_ranges": [
+        [
+          "3",
+          "3"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "-2",
+          "-2"
+        ]
+      ],
+      "identified": true,
+      "law_at_point": {
+        "vx": "-s*x/r**3 - 3*x/r**3 + 2*s*x/r**4",
+        "vy": "-s*y/r**3 - 3*y/r**3 + 2*s*y/r**4",
+        "x": "vx",
+        "y": "vy"
+      },
+      "point": [
+        "3",
+        "1",
+        "-2"
+      ],
+      "predictions": {
+        "neutral_outer": [
+          "-3/4",
+          "-3/4"
+        ],
+        "same_charge": [
+          "-10/27",
+          "-10/27"
+        ]
+      },
+      "support": [
+        "central_rm3_sp0",
+        "central_rm3_sp1",
+        "central_rm4_sp1"
+      ]
+    },
+    {
+      "coefficient_ranges": [
+        [
+          "4",
+          "4"
+        ],
+        [
+          "-1",
+          "-1"
+        ],
+        [
+          "-1",
+          "-1"
+        ]
+      ],
+      "identified": true,
+      "law_at_point": {
+        "vx": "-4*x/r**3 + s*x/r**4 + x/r**4",
+        "vy": "-4*y/r**3 + s*y/r**4 + y/r**4",
+        "x": "vx",
+        "y": "vy"
+      },
+      "point": [
+        "4",
+        "-1",
+        "-1"
+      ],
+      "predictions": {
+        "neutral_outer": [
+          "-7/8",
+          "-7/8"
+        ],
+        "same_charge": [
+          "-10/27",
+          "-10/27"
+        ]
+      },
+      "support": [
+        "central_rm3_sp0",
+        "central_rm4_sp0",
+        "central_rm4_sp1"
+      ]
+    },
+    {
+      "coefficient_ranges": [
+        [
+          "4",
+          "4"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "-5",
+          "-5"
+        ]
+      ],
+      "identified": true,
+      "law_at_point": {
+        "vx": "-4*s*x/r**3 + 5*s*x/r**4 - 3*x/r**4",
+        "vy": "-4*s*y/r**3 + 5*s*y/r**4 - 3*y/r**4",
+        "x": "vx",
+        "y": "vy"
+      },
+      "point": [
+        "4",
+        "3",
+        "-5"
+      ],
+      "predictions": {
+        "neutral_outer": [
+          "-3/8",
+          "-3/8"
+        ],
+        "same_charge": [
+          "-10/27",
+          "-10/27"
+        ]
+      },
+      "support": [
+        "central_rm3_sp1",
+        "central_rm4_sp0",
+        "central_rm4_sp1"
+      ]
+    }
+  ],
+  "nonzero": [
+    "sqrt(x**2 + y**2)",
+    "x**2 + y**2"
+  ],
+  "outputs": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "status": "COMPATIBLE",
+  "structural_kernel": [],
+  "supports": {
+    "compatible": 20,
+    "conflicts": [
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm3_sp1",
+          "central_rm4_sp0",
+          "central_rm4_sp1",
+          "turn"
+        ],
+        "normal": [
+          "-1/2",
+          "-1/2",
+          "-1/2",
+          "-1/2",
+          "0",
+          "1/2"
+        ],
+        "weights": {
+          "9": "1/2"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm4_sp0",
+          "central_rm4_sp1",
+          "turn"
+        ],
+        "normal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "0",
+          "3"
+        ],
+        "weights": {
+          "11": "4",
+          "8": "1"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm3_sp1",
+          "turn"
+        ],
+        "normal": [
+          "-1/4",
+          "-1/4",
+          "0",
+          "0",
+          "0",
+          "7/4"
+        ],
+        "weights": {
+          "11": "2",
+          "8": "1/4"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm4_sp0"
+        ],
+        "normal": [
+          "-1/3",
+          "0",
+          "-1/3",
+          "0",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "1": "1/3",
+          "13": "1/3"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp1",
+          "central_rm4_sp1"
+        ],
+        "normal": [
+          "0",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "10": "4",
+          "11": "4",
+          "13": "1",
+          "8": "1"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp1",
+          "central_rm4_sp0",
+          "turn"
+        ],
+        "normal": [
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0",
+          "6"
+        ],
+        "weights": {
+          "11": "8",
+          "12": "1",
+          "8": "1"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm4_sp1",
+          "turn"
+        ],
+        "normal": [
+          "-1/5",
+          "0",
+          "0",
+          "1/5",
+          "0",
+          "7/5"
+        ],
+        "weights": {
+          "11": "8/5",
+          "13": "1/5",
+          "8": "2/5"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm4_sp0",
+          "central_rm4_sp1"
+        ],
+        "normal": [
+          "0",
+          "0",
+          "1/2",
+          "1/2",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "1": "3",
+          "11": "4",
+          "8": "1"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp1",
+          "central_rm4_sp0"
+        ],
+        "normal": [
+          "0",
+          "-1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "1": "6",
+          "11": "8",
+          "12": "1",
+          "8": "1"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm4_sp1"
+        ],
+        "normal": [
+          "-1/5",
+          "0",
+          "0",
+          "1/5",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "1": "7/5",
+          "11": "8/5",
+          "13": "1/5",
+          "8": "2/5"
+        }
+      },
+      {
+        "at_least_one": [
+          "central_rm3_sp0",
+          "central_rm3_sp1"
+        ],
+        "normal": [
+          "-1/4",
+          "-1/4",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "weights": {
+          "1": "7/4",
+          "11": "2",
+          "8": "1/4"
+        }
+      }
+    ],
+    "tested": 15,
+    "total": 64
+  },
+  "sympy": "1.14.0",
+  "terms": [
+    [
+      "0",
+      "0",
+      "-x/r**3",
+      "-y/r**3"
+    ],
+    [
+      "0",
+      "0",
+      "-s*x/r**3",
+      "-s*y/r**3"
+    ],
+    [
+      "0",
+      "0",
+      "-x/r**4",
+      "-y/r**4"
+    ],
+    [
+      "0",
+      "0",
+      "-s*x/r**4",
+      "-s*y/r**4"
+    ],
+    [
+      "0",
+      "0",
+      "-vx",
+      "-vy"
+    ],
+    [
+      "0",
+      "0",
+      "vy",
+      "-vx"
+    ]
+  ]
+}
