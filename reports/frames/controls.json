@@ -1,0 +1,191 @@
+{
+  "charged_solution": {
+    "minimal_R": "1152*(r - 1)**4/(r**2*(8*r**2 - 16*r + 5)**3)",
+    "outer_zero": "sqrt(6)/4 + 1"
+  },
+  "checks": {
+    "boundary": 1,
+    "charged": 21,
+    "conformal_invariance": 3,
+    "distance": 1,
+    "double_pole": 27,
+    "dual": 27,
+    "inverse": 24,
+    "maxwell": 5,
+    "metric": 25,
+    "minimal": 21,
+    "scalar": 1,
+    "taylor": 9,
+    "trace": 2
+  },
+  "scan": [
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 3,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 1,
+      "dimension": 3,
+      "test": "finite_limit",
+      "xi": "1/8"
+    },
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 3,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 5,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 1,
+      "dimension": 5,
+      "test": "finite_limit",
+      "xi": "3/16"
+    },
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 5,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 6,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 1,
+      "dimension": 6,
+      "test": "finite_limit",
+      "xi": "1/5"
+    },
+    {
+      "coprime_test": true,
+      "degree": 1,
+      "dimension": 6,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 7,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 7,
+      "test": "finite_limit",
+      "xi": "5/24"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 7,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": false,
+      "degree": 2,
+      "dimension": 8,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 2,
+      "dimension": 8,
+      "test": "finite_limit",
+      "xi": "3/14"
+    },
+    {
+      "coprime_test": false,
+      "degree": 2,
+      "dimension": 8,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": false,
+      "degree": 5,
+      "dimension": 9,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 5,
+      "dimension": 9,
+      "test": "finite_limit",
+      "xi": "7/32"
+    },
+    {
+      "coprime_test": false,
+      "degree": 5,
+      "dimension": 9,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 10,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 10,
+      "test": "finite_limit",
+      "xi": "2/9"
+    },
+    {
+      "coprime_test": false,
+      "degree": 3,
+      "dimension": 10,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    },
+    {
+      "coprime_test": false,
+      "degree": 7,
+      "dimension": 11,
+      "test": "finite_limit",
+      "xi": "3"
+    },
+    {
+      "coprime_test": false,
+      "degree": 7,
+      "dimension": 11,
+      "test": "finite_limit",
+      "xi": "9/40"
+    },
+    {
+      "coprime_test": false,
+      "degree": 7,
+      "dimension": 11,
+      "test": "finite_limit",
+      "xi": "-1/2"
+    }
+  ]
+}

@@ -9,6 +9,8 @@ fi
 export MATHLIB_NO_CACHE_ON_UPDATE=1
 if [ ! -f lake-manifest.json ]; then scripts/lake update; fi
 scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.Deriv.Add \
+  Mathlib.Algebra.Polynomial.Derivative Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity \
+  Mathlib.RingTheory.Polynomial.UniqueFactorization \
   Mathlib.Analysis.Calculus.FDeriv.Symmetric Mathlib.Analysis.Calculus.Deriv.Comp \
   Mathlib.Analysis.Complex.Basic Mathlib.Topology.Separation.Connected \
   Mathlib.Analysis.Calculus.Deriv.Inv Mathlib.Analysis.Calculus.Deriv.Pow \
@@ -16,4 +18,4 @@ scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.
   Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination Mathlib.Algebra.BigOperators.Group.Finset.Basic \
   Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
   Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
-scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab
+scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames

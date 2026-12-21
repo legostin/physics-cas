@@ -267,7 +267,11 @@ def verify(source: str, *, theorem: str = THEOREM) -> list[str]:
             raise RuntimeError("Проверка Lean не прошла.\n" + result.stdout[-4000:])
         return result.stdout
 
-    lake("build", "PhysicsCAS.Lab" if "import PhysicsCAS.Lab" in source else "PhysicsCAS")
+    target = next(
+        (name for name in ("PhysicsCAS.Frames", "PhysicsCAS.Lab") if f"import {name}" in source),
+        "PhysicsCAS",
+    )
+    lake("build", target)
     with tempfile.TemporaryDirectory(dir=ROOT / ".lake") as tmp:
         path = Path(tmp) / "Proof.lean"
         path.write_text(source, encoding="utf-8")

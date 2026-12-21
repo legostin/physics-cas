@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "frames":
+        from .frames import main as frames_main
+
+        return frames_main(argv[1:])
     if argv and argv[0] == "compare":
         from .compare import main as compare_main
 
@@ -232,7 +236,7 @@ def main(argv=None):
         return lab_main(argv[1:])
     parser = argparse.ArgumentParser(
         description="Поиск первых интегралов на прямой и на плоскости",
-        epilog="Для моделей, синтеза, полей и сравнения теорий вызовите python -m physics_cas с командой lab, synth, field, curved или compare и флагом --help",
+        epilog="Для моделей, синтеза, полей и сравнения теорий вызовите python -m physics_cas с командой lab, synth, field, curved, compare или frames и флагом --help",
     )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(

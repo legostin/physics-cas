@@ -1,0 +1,950 @@
+{
+  "cases": [
+    {
+      "branches": [
+        {
+          "channel": "kinetic",
+          "evidence": {
+            "branch": "25*t**4*x**4 + 6*t**4*x**2 - 50*t**2*x**2 - 25*t**2 + 25",
+            "energy": "25*t**4*x**4 + 6*t**4*x**2 - 50*t**2*x**2 - 25*t**2 + 25",
+            "energy_quotient": "1",
+            "kinetic": "10000*t**10*x**12 + 4800*t**10*x**10 + 576*t**10*x**8 - 720*t**10*x**6 - 40000*t**8*x**10 - 24400*t**8*x**8 - 3552*t**8*x**6 + 5856*t**8*x**4 + 60000*t**6*x**8 + 44400*t**6*x**6 + 7876*t**6*x**4 - 11300*t**6*x**2 - 40000*t**4*x**6 - 34800*t**4*x**4 - 7400*t**4*x**2 - 2500*t**4 + 10000*t**2*x**4 + 10000*t**2*x**2 + 2500*t**2",
+            "kinetic_quotient": "0",
+            "partial": "100*t**3*x**4 + 24*t**3*x**2 - 100*t*x**2 - 50*t",
+            "remainder": "10000*t**10*x**12 + 4800*t**10*x**10 + 576*t**10*x**8 - 720*t**10*x**6 - 40000*t**8*x**10 - 24400*t**8*x**8 - 3552*t**8*x**6 + 5856*t**8*x**4 + 60000*t**6*x**8 + 44400*t**6*x**6 + 7876*t**6*x**4 - 11300*t**6*x**2 - 40000*t**4*x**6 - 34800*t**4*x**4 - 7400*t**4*x**2 - 2500*t**4 + 10000*t**2*x**4 + 10000*t**2*x**2 + 2500*t**2"
+          },
+          "first_difference": {
+            "channel": "energy",
+            "difference": "43/600",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "-43/600"
+          },
+          "orientation": 1,
+          "slope": "1",
+          "status": "DISTINCT",
+          "test": "incompatible"
+        },
+        {
+          "channel": "kinetic",
+          "evidence": {
+            "branch": "25*t**4*x**4 + 6*t**4*x**2 - 50*t**2*x**2 - 25*t**2 + 25",
+            "energy": "25*t**4*x**4 + 6*t**4*x**2 - 50*t**2*x**2 - 25*t**2 + 25",
+            "energy_quotient": "1",
+            "kinetic": "10000*t**10*x**12 + 4800*t**10*x**10 + 576*t**10*x**8 - 720*t**10*x**6 - 40000*t**8*x**10 - 24400*t**8*x**8 - 3552*t**8*x**6 + 5856*t**8*x**4 + 60000*t**6*x**8 + 44400*t**6*x**6 + 7876*t**6*x**4 - 11300*t**6*x**2 - 40000*t**4*x**6 - 34800*t**4*x**4 - 7400*t**4*x**2 - 2500*t**4 + 10000*t**2*x**4 + 10000*t**2*x**2 + 2500*t**2",
+            "kinetic_quotient": "0",
+            "partial": "100*t**3*x**4 + 24*t**3*x**2 - 100*t*x**2 - 50*t",
+            "remainder": "10000*t**10*x**12 + 4800*t**10*x**10 + 576*t**10*x**8 - 720*t**10*x**6 - 40000*t**8*x**10 - 24400*t**8*x**8 - 3552*t**8*x**6 + 5856*t**8*x**4 + 60000*t**6*x**8 + 44400*t**6*x**6 + 7876*t**6*x**4 - 11300*t**6*x**2 - 40000*t**4*x**6 - 34800*t**4*x**4 - 7400*t**4*x**2 - 2500*t**4 + 10000*t**2*x**4 + 10000*t**2*x**2 + 2500*t**2"
+          },
+          "first_difference": {
+            "channel": "energy",
+            "difference": "43/600",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "-43/600"
+          },
+          "orientation": -1,
+          "slope": "-1",
+          "status": "DISTINCT",
+          "test": "incompatible"
+        }
+      ],
+      "dimension": 4,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "x**2/8 + 3/100",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(25*x**2 + 6)/200",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "base",
+            "shift"
+          ],
+          "setting": "balanced"
+        },
+        {
+          "labels": [
+            "base",
+            "shift"
+          ],
+          "setting": "magnetic"
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "-43/600",
+            "0",
+            "829/1800",
+            "0",
+            "-19856/7875"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "transcendental",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1 - x**2",
+          "energy": "13*x**2/200 + 3/100",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "(5*x**2 + 1)/((x - 1)**2*(x + 1)**2)",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "7/6",
+            "0",
+            "3/40",
+            "0",
+            "131/112",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "-7/6",
+            "0",
+            "481/120",
+            "0",
+            "-98407/5040",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(13*x**2 + 6)/(200*(x - 1)**2*(x + 1)**2)",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": false,
+          "denominator": "1",
+          "dual_certificate": [
+            "5/7",
+            "0",
+            "-1/14",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "factor": null,
+          "matrix": [
+            [
+              "0",
+              "2"
+            ],
+            [
+              "14",
+              "0"
+            ],
+            [
+              "0",
+              "20"
+            ],
+            [
+              "-4",
+              "0"
+            ],
+            [
+              "0",
+              "-22"
+            ],
+            [
+              "-10",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2",
+            "0",
+            "6",
+            "0",
+            "-18",
+            "0",
+            "10"
+          ]
+        }
+      },
+      "status": "DISTINCT"
+    },
+    {
+      "branches": [
+        {
+          "channel": "gauge",
+          "evidence": {
+            "left": "0",
+            "left_order": "None",
+            "right": "1",
+            "right_order": "4"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-1",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "1"
+          },
+          "orientation": 1,
+          "slope": "1",
+          "status": "DISTINCT",
+          "test": "order"
+        },
+        {
+          "channel": "gauge",
+          "evidence": {
+            "left": "0",
+            "left_order": "None",
+            "right": "1",
+            "right_order": "4"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-1",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "1"
+          },
+          "orientation": -1,
+          "slope": "-1",
+          "status": "DISTINCT",
+          "test": "order"
+        }
+      ],
+      "dimension": 4,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "x**2/8 + 3/100",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(25*x**2 + 6)/200",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "base",
+            "quartic"
+          ],
+          "setting": "balanced"
+        },
+        {
+          "labels": [
+            "base",
+            "quartic"
+          ],
+          "setting": "magnetic"
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "algebraic"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "x**2/8 + 3/100",
+          "gauge": "x**4 + 1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(25*x**2 + 6)/200",
+          "gauge": "x**4 + 1"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "status": "DISTINCT"
+    },
+    {
+      "branches": [
+        {
+          "channel": "gauge",
+          "evidence": {
+            "left": "0",
+            "left_order": "None",
+            "right": "1",
+            "right_order": "4"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-1",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "1"
+          },
+          "orientation": 1,
+          "slope": "1",
+          "status": "DISTINCT",
+          "test": "order"
+        },
+        {
+          "channel": "gauge",
+          "evidence": {
+            "left": "0",
+            "left_order": "None",
+            "right": "1",
+            "right_order": "4"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-1",
+            "left": "0",
+            "order": 4,
+            "oriented_right": "1"
+          },
+          "orientation": -1,
+          "slope": "-1",
+          "status": "DISTINCT",
+          "test": "order"
+        }
+      ],
+      "dimension": 4,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "-43/600",
+            "0",
+            "829/1800",
+            "0",
+            "-19856/7875"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "transcendental",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1 - x**2",
+          "energy": "13*x**2/200 + 3/100",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "(5*x**2 + 1)/((x - 1)**2*(x + 1)**2)",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "7/6",
+            "0",
+            "3/40",
+            "0",
+            "131/112",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "-7/6",
+            "0",
+            "481/120",
+            "0",
+            "-98407/5040",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(13*x**2 + 6)/(200*(x - 1)**2*(x + 1)**2)",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": false,
+          "denominator": "1",
+          "dual_certificate": [
+            "5/7",
+            "0",
+            "-1/14",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "factor": null,
+          "matrix": [
+            [
+              "0",
+              "2"
+            ],
+            [
+              "14",
+              "0"
+            ],
+            [
+              "0",
+              "20"
+            ],
+            [
+              "-4",
+              "0"
+            ],
+            [
+              "0",
+              "-22"
+            ],
+            [
+              "-10",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2",
+            "0",
+            "6",
+            "0",
+            "-18",
+            "0",
+            "10"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "shift",
+            "quartic"
+          ],
+          "setting": "balanced"
+        },
+        {
+          "labels": [
+            "shift",
+            "quartic"
+          ],
+          "setting": "magnetic"
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "3/100",
+            "0",
+            "1/8",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "algebraic"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "x**2/8 + 3/100",
+          "gauge": "x**4 + 1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "(25*x**2 + 6)/200",
+          "gauge": "x**4 + 1"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "status": "DISTINCT"
+    }
+  ],
+  "format": "physics-cas/frames/1",
+  "input": {
+    "comparison": {
+      "at": {
+        "p": "0",
+        "v": "0",
+        "z": "0"
+      },
+      "axis": "r",
+      "candidate": [
+        {
+          "model": "rn",
+          "name": "base",
+          "parameters": {
+            "alpha": "0",
+            "beta": "0",
+            "mu": "1/4",
+            "xi": "0"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "shift",
+          "parameters": {
+            "alpha": "0",
+            "beta": "0",
+            "mu": "13/100",
+            "xi": "1"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "quartic",
+          "parameters": {
+            "alpha": "0",
+            "beta": "1",
+            "mu": "1/4",
+            "xi": "0"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "gravity",
+          "parameters": {
+            "alpha": "0",
+            "beta": "0",
+            "mu": "1/4",
+            "xi": "1"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "maxwell",
+          "parameters": {
+            "alpha": "1/8",
+            "beta": "0",
+            "mu": "1/4",
+            "xi": "0"
+          }
+        }
+      ],
+      "infer": [
+        "mu",
+        "xi",
+        "alpha",
+        "beta"
+      ],
+      "interval": [
+        "1",
+        "9"
+      ],
+      "models": {
+        "rn": {
+          "coordinates": [
+            "v",
+            "r",
+            "z",
+            "p"
+          ],
+          "metric": [
+            [
+              "-(1-2*M/r+b/r^2-c*r^2)",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "r^2/(1-z^2)",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "r^2*(1-z^2)"
+            ]
+          ],
+          "parameters": [
+            "M",
+            "Q",
+            "P",
+            "L",
+            "b",
+            "c",
+            "mu",
+            "xi",
+            "alpha",
+            "beta"
+          ],
+          "solve": [
+            "b",
+            "c"
+          ],
+          "theory": {
+            "curvature": "1-xi*phi^2",
+            "energy": "L+mu*phi^2/2",
+            "gauge": "1+alpha*phi^2+beta*phi^4"
+          },
+          "vector": [
+            "-Q/r",
+            "0",
+            "0",
+            "P*z"
+          ]
+        }
+      },
+      "observer": "v",
+      "positive": [
+        "curvature",
+        "kinetic",
+        "gauge"
+      ],
+      "probes": {
+        "electric2": "0",
+        "field2": "0",
+        "mass2": "1/20",
+        "ricci": "0",
+        "scalar": "0"
+      },
+      "setting": [
+        {
+          "name": "balanced",
+          "parameters": {
+            "L": "3/100",
+            "M": "1",
+            "P": "1",
+            "Q": "1"
+          }
+        },
+        {
+          "name": "magnetic",
+          "parameters": {
+            "L": "3/100",
+            "M": "1",
+            "P": "7/5",
+            "Q": "1/5"
+          }
+        }
+      ]
+    }
+  },
+  "order": 8,
+  "scope": "Local analytic actions at the given anchors with B,J positive. Positive conformal metric factor, invertible scalar redefinition, Maxwell potential fixed, up to boundary terms.",
+  "skipped": [],
+  "status": "DISTINCT",
+  "sympy": "1.14.0"
+}

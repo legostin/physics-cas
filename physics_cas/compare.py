@@ -4,7 +4,7 @@ import argparse
 import json
 import sys
 import tomllib
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from itertools import combinations
 from pathlib import Path
 
@@ -55,6 +55,7 @@ class Comparison:
     report: dict
     axis: object
     plan: tuple
+    profiles: dict = field(default_factory=dict, repr=False, compare=False)
 
     def certificate(self):
         from . import compare_lean
@@ -195,7 +196,7 @@ def experiment(data):
     }
     if infer:
         report["identification"] = obs.directions(symbolic, infer, axis)
-    return Comparison(report, axis, plan)
+    return Comparison(report, axis, plan, profiles_by_setting)
 
 
 def replay(path):

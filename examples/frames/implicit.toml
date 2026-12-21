@@ -1,0 +1,12 @@
+# Two actions in different variables. No transformation is supplied to the solver.
+dimension = 5
+
+[left]
+gauge = "1+phi^2"
+energy = "1+phi^3"
+
+[right]
+curvature = "(1+phi)^3"
+kinetic = "(1+phi)^3*(1+2*phi)^2-12*(1+phi)"
+gauge = "(1+phi)*(1+(phi+phi^2)^2)"
+energy = "(1+phi)^5*(1+(phi+phi^2)^3)"

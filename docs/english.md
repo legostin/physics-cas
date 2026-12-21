@@ -4,6 +4,18 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Testing local equivalence of actions
+
+~~~sh
+uv run --locked python -m physics_cas frames --compare examples/compare/dimension.toml --series
+uv run --locked python -m physics_cas frames examples/frames/implicit.toml
+scripts/frames --replay
+~~~
+
+[Frames](frames.md) compares two scalar–tensor–Maxwell actions with rational coefficients near specified scalar values. It allows invertible scalar redefinitions and positive conformal rescalings of the metric while keeping the Maxwell potential fixed. It tests both orientations exactly, independently of the displayed series order.
+
+In [study 009](../research/009-frames.md) two five-dimensional models agree in linear response, yet their canonical Maxwell coefficients first differ by $-15s^4$. A second example recovers the implicit map $x=y+y^2$. The report also classifies canonical profiles as constant, algebraic or transcendental. Lean checks the algebraic steps described in the study.
+
 ## Discriminating theories with identical backgrounds
 
 ~~~sh

@@ -1,0 +1,8 @@
+# Match the fourth-order coefficient obtained from the dimension experiment.
+dimension = 5
+
+[left]
+curvature = "1-3*phi^2"
+
+[right]
+gauge = "1+phi^2-15*phi^4"

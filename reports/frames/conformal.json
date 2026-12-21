@@ -1,0 +1,258 @@
+{
+  "cases": [
+    {
+      "branches": [
+        {
+          "channel": null,
+          "evidence": {
+            "energy": "0",
+            "gauge": "1",
+            "metric_scale_power": "-(x**2 - 6)/6"
+          },
+          "first_difference": null,
+          "orientation": 1,
+          "slope": "1",
+          "status": "EQUIVALENT",
+          "test": "quadrature"
+        },
+        {
+          "channel": null,
+          "evidence": {
+            "energy": "0",
+            "gauge": "1",
+            "metric_scale_power": "-(x**2 - 6)/6"
+          },
+          "first_difference": null,
+          "orientation": -1,
+          "slope": "-1",
+          "status": "EQUIVALENT",
+          "test": "quadrature"
+        }
+      ],
+      "dimension": 4,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "constant",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1 - x**2/6",
+          "energy": "0",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "36/(x**2 - 6)**2",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "1/18",
+            "0",
+            "1/180",
+            "0",
+            "1/1512",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "-1/18",
+            "0",
+            "1/270",
+            "0",
+            "-17/68040",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "0",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": false,
+          "denominator": "1",
+          "dual_certificate": [
+            "0",
+            "0",
+            "-1/864",
+            "0",
+            "0"
+          ],
+          "factor": null,
+          "matrix": [
+            [
+              "0",
+              "2592",
+              "0"
+            ],
+            [
+              "864",
+              "0",
+              "5184"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "-144",
+              "0",
+              "-864"
+            ],
+            [
+              "0",
+              "-72",
+              "0"
+            ]
+          ],
+          "max_numerator_degree": 2,
+          "target": [
+            "2592",
+            "0",
+            "-864",
+            "0",
+            "72"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "constant",
+          "gauge": "constant"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "0",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 1,
+        "powered_profiles": {
+          "energy": "0",
+          "gauge": "1"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "status": "EQUIVALENT"
+    }
+  ],
+  "format": "physics-cas/frames/1",
+  "input": {
+    "dimension": 4,
+    "left": {
+      "curvature": "1-phi^2/6"
+    },
+    "right": {
+      "curvature": "1"
+    }
+  },
+  "order": 8,
+  "scope": "Local analytic actions at the given anchors with B,J positive. Positive conformal metric factor, invertible scalar redefinition, Maxwell potential fixed, up to boundary terms.",
+  "skipped": [],
+  "status": "EQUIVALENT",
+  "sympy": "1.14.0"
+}

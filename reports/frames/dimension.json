@@ -1,0 +1,435 @@
+{
+  "cases": [
+    {
+      "branches": [
+        {
+          "channel": "kinetic",
+          "evidence": {
+            "branch": "3*t**6*x**6 - t**6*x**4 + 9*t**4*x**4 - 3*t**4*x**2 + 9*t**2*x**2 - 3*t**2 + 3",
+            "gauge": "-3*t**6*x**6 + t**6*x**4 - 9*t**4*x**4 + 3*t**4*x**2 - 9*t**2*x**2 + 3*t**2 - 3",
+            "gauge_quotient": "-1",
+            "kinetic": "-4*t**12*x**8 + 1620*t**10*x**10 + 36*t**10*x**8 - 24*t**10*x**6 + 6480*t**8*x**8 + 144*t**8*x**6 - 60*t**8*x**4 + 9720*t**6*x**6 + 216*t**6*x**4 - 72*t**6*x**2 + 6480*t**4*x**4 + 144*t**4*x**2 - 36*t**4 + 1620*t**2*x**2 + 36*t**2",
+            "kinetic_quotient": "0",
+            "partial": "18*t**5*x**6 - 6*t**5*x**4 + 36*t**3*x**4 - 12*t**3*x**2 + 18*t*x**2 - 6*t",
+            "remainder": "-4*t**12*x**8 + 1620*t**10*x**10 + 36*t**10*x**8 - 24*t**10*x**6 + 6480*t**8*x**8 + 144*t**8*x**6 - 60*t**8*x**4 + 9720*t**6*x**6 + 216*t**6*x**4 - 72*t**6*x**2 + 6480*t**4*x**4 + 144*t**4*x**2 - 36*t**4 + 1620*t**2*x**2 + 36*t**2"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-15",
+            "left": "-15",
+            "order": 4,
+            "oriented_right": "0"
+          },
+          "orientation": 1,
+          "slope": "1",
+          "status": "DISTINCT",
+          "test": "incompatible"
+        },
+        {
+          "channel": "kinetic",
+          "evidence": {
+            "branch": "3*t**6*x**6 - t**6*x**4 + 9*t**4*x**4 - 3*t**4*x**2 + 9*t**2*x**2 - 3*t**2 + 3",
+            "gauge": "-3*t**6*x**6 + t**6*x**4 - 9*t**4*x**4 + 3*t**4*x**2 - 9*t**2*x**2 + 3*t**2 - 3",
+            "gauge_quotient": "-1",
+            "kinetic": "-4*t**12*x**8 + 1620*t**10*x**10 + 36*t**10*x**8 - 24*t**10*x**6 + 6480*t**8*x**8 + 144*t**8*x**6 - 60*t**8*x**4 + 9720*t**6*x**6 + 216*t**6*x**4 - 72*t**6*x**2 + 6480*t**4*x**4 + 144*t**4*x**2 - 36*t**4 + 1620*t**2*x**2 + 36*t**2",
+            "kinetic_quotient": "0",
+            "partial": "18*t**5*x**6 - 6*t**5*x**4 + 36*t**3*x**4 - 12*t**3*x**2 + 18*t*x**2 - 6*t",
+            "remainder": "-4*t**12*x**8 + 1620*t**10*x**10 + 36*t**10*x**8 - 24*t**10*x**6 + 6480*t**8*x**8 + 144*t**8*x**6 - 60*t**8*x**4 + 9720*t**6*x**6 + 216*t**6*x**4 - 72*t**6*x**2 + 6480*t**4*x**4 + 144*t**4*x**2 - 36*t**4 + 1620*t**2*x**2 + 36*t**2"
+          },
+          "first_difference": {
+            "channel": "gauge",
+            "difference": "-15",
+            "left": "-15",
+            "order": 4,
+            "oriented_right": "0"
+          },
+          "orientation": -1,
+          "slope": "-1",
+          "status": "DISTINCT",
+          "test": "incompatible"
+        }
+      ],
+      "dimension": 5,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "1",
+            "0",
+            "-15",
+            "0",
+            "7696/15",
+            "0",
+            "-475588/21"
+          ]
+        },
+        "canonical_class": {
+          "energy": "constant",
+          "gauge": "transcendental"
+        },
+        "centered": {
+          "curvature": "1 - 3*x**2",
+          "energy": "0",
+          "gauge": "1",
+          "kinetic": "1"
+        },
+        "differential": {
+          "gauge": {
+            "coprime_test": true,
+            "denominator": [
+              "4",
+              "-48"
+            ],
+            "log_slope_squared": "4*x**2/(45*x**2 + 1)",
+            "numerator": [
+              "4",
+              "-45"
+            ],
+            "rational_obstruction": "finite_limit"
+          }
+        },
+        "distance_squared": "(45*x**2 + 1)/(3*x**2 - 1)**2",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "17/2",
+            "0",
+            "-1413/40",
+            "0",
+            "82647/112",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "-17/2",
+            "0",
+            "10083/40",
+            "0",
+            "-5885331/560",
+            "0"
+          ]
+        },
+        "power": 3,
+        "powered_profiles": {
+          "energy": "0",
+          "gauge": "-1/(3*x**2 - 1)"
+        },
+        "primitive": {
+          "algebraic": false,
+          "denominator": "1",
+          "dual_certificate": [
+            "15/17",
+            "0",
+            "-1/102",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "factor": null,
+          "matrix": [
+            [
+              "0",
+              "2"
+            ],
+            [
+              "102",
+              "0"
+            ],
+            [
+              "0",
+              "180"
+            ],
+            [
+              "-36",
+              "0"
+            ],
+            [
+              "0",
+              "-558"
+            ],
+            [
+              "-810",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2",
+            "0",
+            "78",
+            "0",
+            "-522",
+            "0",
+            "810"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "gravity",
+            "maxwell"
+          ],
+          "setting": "electric"
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "constant",
+          "gauge": "algebraic"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "0",
+          "gauge": "x**2 + 1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 3,
+        "powered_profiles": {
+          "energy": "0",
+          "gauge": "(x**2 + 1)**3"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "status": "DISTINCT"
+    }
+  ],
+  "format": "physics-cas/frames/1",
+  "input": {
+    "comparison": {
+      "at": {
+        "p": "0",
+        "q": "0",
+        "v": "0",
+        "w": "1/2"
+      },
+      "axis": "r",
+      "candidate": [
+        {
+          "model": "rn",
+          "name": "base",
+          "parameters": {
+            "alpha": "0",
+            "beta": "0",
+            "mu": "0",
+            "xi": "0"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "gravity",
+          "parameters": {
+            "alpha": "0",
+            "beta": "0",
+            "mu": "0",
+            "xi": "3"
+          }
+        },
+        {
+          "model": "rn",
+          "name": "maxwell",
+          "parameters": {
+            "alpha": "1",
+            "beta": "0",
+            "mu": "0",
+            "xi": "0"
+          }
+        }
+      ],
+      "infer": [
+        "mu",
+        "xi",
+        "alpha",
+        "beta"
+      ],
+      "interval": [
+        "3/4",
+        "3"
+      ],
+      "models": {
+        "rn": {
+          "coordinates": [
+            "v",
+            "r",
+            "w",
+            "p",
+            "q"
+          ],
+          "metric": [
+            [
+              "-(1-M/r^2+b/r^4-c*r^2)",
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "r^2/(4*w*(1-w))",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "r^2*w",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "r^2*(1-w)"
+            ]
+          ],
+          "parameters": [
+            "M",
+            "Q",
+            "L",
+            "b",
+            "c",
+            "mu",
+            "xi",
+            "alpha",
+            "beta"
+          ],
+          "solve": [
+            "b",
+            "c"
+          ],
+          "theory": {
+            "curvature": "1-xi*phi^2",
+            "energy": "L+mu*phi^2/2",
+            "gauge": "1+alpha*phi^2+beta*phi^4"
+          },
+          "vector": [
+            "-Q/(2*r^2)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "observer": "v",
+      "probes": {
+        "field2": "0",
+        "mass2": "1/16",
+        "ricci": "0"
+      },
+      "setting": [
+        {
+          "name": "electric",
+          "parameters": {
+            "L": "0",
+            "M": "7/6",
+            "Q": "1"
+          }
+        }
+      ]
+    }
+  },
+  "order": 8,
+  "scope": "Local analytic actions at the given anchors with B,J positive. Positive conformal metric factor, invertible scalar redefinition, Maxwell potential fixed, up to boundary terms.",
+  "skipped": [],
+  "status": "DISTINCT",
+  "sympy": "1.14.0"
+}

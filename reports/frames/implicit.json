@@ -1,0 +1,270 @@
+{
+  "cases": [
+    {
+      "branches": [
+        {
+          "channel": "gauge",
+          "evidence": {
+            "branch": "t**2*x + t - 1",
+            "energy": "-t**18*x**15 - 9*t**17*x**14 - 36*t**16*x**13 - 84*t**15*x**12 - 126*t**14*x**11 - 126*t**13*x**10 - 87*t**12*x**9 - 54*t**11*x**8 - 54*t**10*x**7 - 61*t**9*x**6 - 45*t**8*x**5 - 18*t**7*x**4 - 6*t**6*x**3 - 9*t**5*x**2 - 9*t**4*x - 3*t**3 + x**6 + 3*x**3 + 3",
+            "energy_quotient": "-t**16*x**14 - 8*t**15*x**13 - t**14*x**13 - 28*t**14*x**12 - 7*t**13*x**12 - 56*t**13*x**11 - t**12*x**12 - 21*t**12*x**11 - 70*t**12*x**10 - 6*t**11*x**11 - 35*t**11*x**10 - 56*t**11*x**9 - t**10*x**11 - 15*t**10*x**10 - 35*t**10*x**9 - 31*t**10*x**8 - 5*t**9*x**10 - 20*t**9*x**9 - 21*t**9*x**8 - 23*t**9*x**7 - t**8*x**10 - 10*t**8*x**9 - 15*t**8*x**8 - 10*t**8*x**7 - 31*t**8*x**6 - 4*t**7*x**9 - 10*t**7*x**8 - 6*t**7*x**7 - 13*t**7*x**6 - 30*t**7*x**5 - t**6*x**9 - 6*t**6*x**8 - 5*t**6*x**7 - 4*t**6*x**6 - 18*t**6*x**5 - 15*t**6*x**4 - 3*t**5*x**8 - 4*t**5*x**7 - t**5*x**6 - 9*t**5*x**5 - 12*t**5*x**4 - 3*t**5*x**3 - t**4*x**8 - 3*t**4*x**7 - t**4*x**6 - 3*t**4*x**5 - 9*t**4*x**4 - 3*t**4*x**3 - 3*t**4*x**2 - 2*t**3*x**7 - t**3*x**6 - 6*t**3*x**4 - 3*t**3*x**3 - 6*t**3*x - t**2*x**7 - t**2*x**6 - 3*t**2*x**4 - 3*t**2*x**3 - 3*t**2*x - 3*t**2 - t*x**6 - 3*t*x**3 - 3*t - x**6 - 3*x**3 - 3",
+            "gauge": "-t**12*x**10 - 6*t**11*x**9 - 15*t**10*x**8 - 20*t**9*x**7 - 18*t**8*x**6 - 18*t**7*x**5 - 19*t**6*x**4 - 12*t**5*x**3 - 6*t**4*x**2 - 6*t**3*x - 3*t**2 + x**4 + 3*x**2 + 3",
+            "gauge_quotient": "-t**10*x**9 - 5*t**9*x**8 - t**8*x**8 - 10*t**8*x**7 - 4*t**7*x**7 - 10*t**7*x**6 - t**6*x**7 - 6*t**6*x**6 - 8*t**6*x**5 - 3*t**5*x**6 - 4*t**5*x**5 - 10*t**5*x**4 - t**4*x**6 - 3*t**4*x**5 - 4*t**4*x**4 - 9*t**4*x**3 - 2*t**3*x**5 - t**3*x**4 - 6*t**3*x**3 - 3*t**3*x**2 - t**2*x**5 - t**2*x**4 - 3*t**2*x**3 - 3*t**2*x**2 - 3*t**2*x - t*x**4 - 3*t*x**2 - 3*t - x**4 - 3*x**2 - 3",
+            "kinetic": "-4*t**6*x**4 - 12*t**5*x**3 - 13*t**4*x**2 - 6*t**3*x + 4*t**2*x**2 - t**2 + 4*t*x + 1",
+            "kinetic_quotient": "-4*t**4*x**3 - 8*t**3*x**2 - 4*t**2*x**2 - 5*t**2*x - 4*t*x - t - 1",
+            "metric_scale_power": "(t*x + 1)**(-3)",
+            "partial": "2*t*x + 1",
+            "right_field": "t*x"
+          },
+          "first_difference": null,
+          "orientation": 1,
+          "slope": "1",
+          "status": "EQUIVALENT",
+          "test": "algebraic"
+        },
+        {
+          "channel": "energy",
+          "evidence": {
+            "left": "3",
+            "order": "3",
+            "right": "3",
+            "squared_slope": "1"
+          },
+          "first_difference": {
+            "channel": "energy",
+            "difference": "2",
+            "left": "1",
+            "order": 3,
+            "oriented_right": "-1"
+          },
+          "orientation": -1,
+          "slope": "-1",
+          "status": "DISTINCT",
+          "test": "slope"
+        }
+      ],
+      "dimension": 5,
+      "left": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "1",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "algebraic"
+        },
+        "centered": {
+          "curvature": "1",
+          "energy": "x**3 + 1",
+          "gauge": "x**2 + 1",
+          "kinetic": "1"
+        },
+        "differential": {},
+        "distance_squared": "1",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "power": 3,
+        "powered_profiles": {
+          "energy": "(x + 1)**3*(x**2 - x + 1)**3",
+          "gauge": "(x**2 + 1)**3"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "1",
+          "dual_certificate": [],
+          "factor": "x",
+          "matrix": [
+            [
+              "0",
+              "2"
+            ]
+          ],
+          "max_numerator_degree": 1,
+          "target": [
+            "2"
+          ]
+        }
+      },
+      "origins": [
+        {
+          "labels": [
+            "left",
+            "right"
+          ]
+        }
+      ],
+      "right": {
+        "anchor": "0",
+        "canonical": {
+          "energy": [
+            "1",
+            "0",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "gauge": [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "canonical_class": {
+          "energy": "algebraic",
+          "gauge": "algebraic"
+        },
+        "centered": {
+          "curvature": "x**3 + 3*x**2 + 3*x + 1",
+          "energy": "x**11 + 8*x**10 + 28*x**9 + 56*x**8 + 70*x**7 + 56*x**6 + 29*x**5 + 13*x**4 + 11*x**3 + 10*x**2 + 5*x + 1",
+          "gauge": "x**5 + 3*x**4 + 3*x**3 + x**2 + x + 1",
+          "kinetic": "4*x**5 + 16*x**4 + 25*x**3 + 19*x**2 - 5*x - 11"
+        },
+        "differential": {},
+        "distance_squared": "(2*x + 1)**2",
+        "maps": {
+          "distance": [
+            "0",
+            "1",
+            "1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "inverse_distance": [
+            "0",
+            "1",
+            "-1",
+            "2",
+            "-5",
+            "14",
+            "-42",
+            "132",
+            "-429"
+          ]
+        },
+        "power": 3,
+        "powered_profiles": {
+          "energy": "(x**2 + x + 1)**3*(x**4 + 2*x**3 - x + 1)**3",
+          "gauge": "(x**4 + 2*x**3 + x**2 + 1)**3"
+        },
+        "primitive": {
+          "algebraic": true,
+          "denominator": "2*x + 1",
+          "dual_certificate": [],
+          "factor": "(x**2 + x)/(2*x + 1)",
+          "matrix": [
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "12",
+              "4"
+            ],
+            [
+              "0",
+              "24",
+              "24"
+            ],
+            [
+              "0",
+              "16",
+              "48"
+            ],
+            [
+              "0",
+              "0",
+              "32"
+            ]
+          ],
+          "max_numerator_degree": 2,
+          "target": [
+            "2",
+            "16",
+            "48",
+            "64",
+            "32"
+          ]
+        }
+      },
+      "status": "EQUIVALENT"
+    }
+  ],
+  "format": "physics-cas/frames/1",
+  "input": {
+    "dimension": 5,
+    "left": {
+      "energy": "1+phi^3",
+      "gauge": "1+phi^2"
+    },
+    "right": {
+      "curvature": "(1+phi)^3",
+      "energy": "(1+phi)^5*(1+(phi+phi^2)^3)",
+      "gauge": "(1+phi)*(1+(phi+phi^2)^2)",
+      "kinetic": "(1+phi)^3*(1+2*phi)^2-12*(1+phi)"
+    }
+  },
+  "order": 8,
+  "scope": "Local analytic actions at the given anchors with B,J positive. Positive conformal metric factor, invertible scalar redefinition, Maxwell potential fixed, up to boundary terms.",
+  "skipped": [],
+  "status": "EQUIVALENT",
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,8 @@
+# Bekenstein map with fixed Maxwell field in four dimensions.
+dimension = 4
+
+[left]
+curvature = "1-phi^2/6"
+
+[right]
+curvature = "1"

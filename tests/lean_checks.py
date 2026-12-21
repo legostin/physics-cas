@@ -6,7 +6,13 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 
-from physics_cas import compare_lean, curved_lean, field_lean, synthesis_lean
+from physics_cas import (
+    compare_lean,
+    curved_lean,
+    field_lean,
+    frame_lean,
+    synthesis_lean,
+)
 from physics_cas.discover import discover
 from physics_cas.family import analyze
 from physics_cas.lab import experiment
@@ -18,6 +24,25 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_frame_double_pole(self):
+        verify((EXAMPLES / "frames/DoublePole.lean").read_text(), theorem="Frames.doublePole")
+
+    def test_frame_certificates(self):
+        for name in ("dimension", "response", "tuned", "implicit", "conformal"):
+            with self.subTest(model=name):
+                verify(
+                    (EXAMPLES / "frames" / f"{name}.lean").read_text(), theorem=frame_lean.THEOREM
+                )
+
+    def test_frame_reject_changed_kinetic_term(self):
+        source = (EXAMPLES / "frames/dimension.lean").read_text()
+        wrong = source.replace("(45 : ℝ)", "(44 : ℝ)", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(
+            RuntimeError, "failed|unsolved goals|not a valid ring|mismatch"
+        ):
+            verify(wrong, theorem=frame_lean.THEOREM)
+
     def test_comparison_certificates(self):
         for name in ("response", "dimension", "hair", "Trace"):
             with self.subTest(model=name):

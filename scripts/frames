@@ -1,0 +1,34 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+mode=${1:-}
+out=build/frames
+models="dimension response implicit conformal tuned"
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/frames [--verify|--replay]' >&2; exit 1; fi
+
+run_frames() {
+    uv run --locked python -m physics_cas frames "$@"
+}
+
+case "$mode" in
+    --replay)
+        for name in $models; do run_frames --replay "reports/frames/$name.json"; done
+        uv run --locked python -m research.frame_checks --check
+        exit 0 ;;
+    ""|--verify) ;;
+    *) echo 'Usage: scripts/frames [--verify|--replay]' >&2; exit 1 ;;
+esac
+
+for name in $models; do
+    case "$name" in
+        dimension|response) set -- --compare "examples/compare/$name.toml" ;;
+        *) set -- "examples/frames/$name.toml" ;;
+    esac
+    run_frames "$@" --json "$out/$name.json" --emit "$out/$name.lean" ${mode:+"$mode"}
+done
+uv run --locked python -m research.frame_checks --json "$out/controls.json" ${mode:+"$mode"}
+if [ "$mode" = --verify ]; then
+    mkdir -p reports/frames
+    for name in $models controls; do cp "$out/$name.json" reports/frames/; done
+    for name in $models; do cp "$out/$name.lean" examples/frames/; done
+fi
