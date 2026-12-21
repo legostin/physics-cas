@@ -46,6 +46,18 @@ scripts/symmetries --verify
 
 The solver reconstructs the Hamiltonian from the discovered integrals and searches for linear and quadratic Poisson relations. Mechanical momenta include a magnetic contribution to their bracket. For Kepler motion, the [output](../reports/kepler-poisson.json) contains the three brackets, the Casimir identity and real forms by energy. Lean [checks the identities](../examples/KeplerPoisson.lean). Classification is symbolic. Compare the [resonant oscillator](../reports/resonance-poisson.json) with quadratic closure. See the [research log](../research/) and [catalogue of results](../solved/).
 
+## Inverse problem for magnetic fields
+
+The [research draft](../research/002-magnetic.md) proposes an argument for the planar magnetic rigidity conjecture. It needs independent review. The [inverse module](../physics_cas/magnetic.py) computes necessary differential conditions for two quadratic integrals. Run the calculation and compare its output with the published report.
+
+~~~sh
+uv run --locked python -m research.magnetic
+diff -u reports/magnetic.json build/magnetic.json
+uv run --locked python -m unittest tests.test_magnetic -v
+~~~
+
+Two implementations compare all coefficients of the relevant determinants. Only the [two conditional lemmas](../examples/MagneticRigidity.lean) have Lean proofs in this study.
+
 ## Reproduce an experiment
 
 ~~~sh

@@ -1,0 +1,173 @@
+{
+  "format": "physics-cas/magnetic/1",
+  "sympy": "1.14.0",
+  "status": "SYMBOLIC",
+  "scope": "Necessary PDE conditions and coefficient identities only. See research/002-magnetic.md.",
+  "trial_basis": [
+    "1",
+    "x",
+    "y",
+    "x**2",
+    "x*y",
+    "y**2",
+    "x**(-3)",
+    "y**(-3)",
+    "1/(x**2 + y**2)",
+    "x/(x**2 + y**2)",
+    "y/(x**2 + y**2)"
+  ],
+  "inverse_search": [
+    {
+      "name": "mixed",
+      "symbols": [
+        "Q*(-P*y + Q*x)",
+        "P**2 + P*Q + P*(-P*y + Q*x) + (-P*y + Q*x)**2"
+      ],
+      "compatible_span": [
+        "1"
+      ]
+    },
+    {
+      "name": "angular_shift",
+      "symbols": [
+        "Q*(-P*y + Q*x)",
+        "P*(-P*y + Q*x) + (-P*y + Q*x)**2"
+      ],
+      "compatible_span": [
+        "1",
+        "1/(x**2 + y**2)"
+      ]
+    },
+    {
+      "name": "elliptic",
+      "symbols": [
+        "Q*(-P*y + Q*x)",
+        "P**2 + (-P*y + Q*x)**2"
+      ],
+      "compatible_span": [
+        "1",
+        "y**(-3)"
+      ]
+    },
+    {
+      "name": "two_parabolic",
+      "symbols": [
+        "Q*(-P*y + Q*x)",
+        "P*(-P*y + Q*x)"
+      ],
+      "compatible_span": [
+        "1",
+        "1/(x**2 + y**2)",
+        "x/(x**2 + y**2)",
+        "y/(x**2 + y**2)"
+      ]
+    },
+    {
+      "name": "aligned",
+      "symbols": [
+        "Q*(-P*y + Q*x)",
+        "P**2"
+      ],
+      "compatible_span": [
+        "1",
+        "x",
+        "5*x**2 + y**2",
+        "y**(-3)"
+      ]
+    },
+    {
+      "name": "cartesian_polar",
+      "symbols": [
+        "P**2",
+        "(-P*y + Q*x)**2"
+      ],
+      "compatible_span": [
+        "1",
+        "x**2 + y**2",
+        "x**(-3)",
+        "y**(-3)"
+      ]
+    },
+    {
+      "name": "two_cartesian",
+      "symbols": [
+        "P**2",
+        "P*Q"
+      ],
+      "compatible_span": [
+        "1",
+        "x",
+        "y",
+        "x**2 + y**2"
+      ]
+    }
+  ],
+  "matched_integer_coefficients": [
+    786,
+    246,
+    267,
+    0
+  ],
+  "jet5_selected_coefficients": {
+    "c=1, x^13 y^2": "14155776*d*(2*a*d**2 + b**2)",
+    "c=1, x^12 y^3": "42467328*b*d**3",
+    "c=1 d=0, x^12 y^2": "42467328*b**3",
+    "c=0 d=1, x^7": "113246208*a*(4*a**2 + b**2)",
+    "c=0 d=1, x^6 y": "169869312*b*(4*a**2 + b**2)"
+  },
+  "jet4_gradient_and_Bxx_minors": {
+    "c=1 a=b=0": [
+      "768*d*y*(-d + y)**3*(x**2 + y**2)**5",
+      "-768*d*x*(-d + y)**3*(x**2 + y**2)**5",
+      "0"
+    ],
+    "c=d=0": [
+      "0",
+      "-768*b*(4*a**2 + b**2)*(-2*a*y + b*x)**3",
+      "0"
+    ]
+  },
+  "strain_determinant_witnesses": {
+    "parabolic_uniform": [
+      "c*t**2/2",
+      "-3*d*t**2/4"
+    ],
+    "parabolic_cartesian_uniform": [
+      "-3*b*t**2/2",
+      "n*t/2",
+      "t*(8*a*t + n)/2"
+    ],
+    "parabolic_angular_inverse": [
+      "h**2*(2*a + x**2)"
+    ],
+    "parabolic_angular_radial": [
+      "h**2*(-d + 2*y)"
+    ],
+    "two_parabolic": [
+      "-h*(h + u*x)",
+      "-u**2"
+    ],
+    "parabolic_cartesian_linear": [
+      "-5*b*u**2/12",
+      "a*u**2"
+    ],
+    "parabolic_cartesian_aligned": [
+      "h**2",
+      "50*w**2/9"
+    ],
+    "cartesian_angular": [
+      "-w**2/3",
+      "-2*t**2"
+    ],
+    "cartesian_angular_inverse": [
+      "-2*h**2*y",
+      "-2*x*z**2"
+    ],
+    "two_cartesian": [
+      "2*w**2/9",
+      "u**2/2",
+      "t*(-f + 2*t)",
+      "f*t"
+    ]
+  }
+}

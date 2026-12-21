@@ -1,12 +1,13 @@
 """Integration suite. Run after scripts/setup with python -m unittest tests.lean_checks."""
 
+import subprocess
 import unittest
 from dataclasses import replace
 from pathlib import Path
 
 from physics_cas.discover import discover
 from physics_cas.family import analyze
-from physics_cas.lean import generate, verify
+from physics_cas.lean import audit, generate, verify
 from physics_cas.model import Model, parse_force, read_model
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
@@ -65,6 +66,24 @@ class LeanChecks(unittest.TestCase):
                 source = (EXAMPLES / f"{name}Poisson.lean").read_text()
                 self.assertIn("#print axioms Generated.poissonRelations", source)
                 verify(source)
+
+    def test_magnetic_lemmas(self):
+        root = EXAMPLES.parent
+        subprocess.run(
+            [root / "scripts/lake", "build", "PhysicsCAS"],
+            cwd=root,
+            check=True,
+            capture_output=True,
+        )
+        result = subprocess.run(
+            [root / "scripts/lake", "env", "lean", "examples/MagneticRigidity.lean"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        for name in ("gradients_vanish", "angular_branches"):
+            audit(result.stdout, "MagneticRigidity." + name)
 
     def test_reject_wrong_bracket_sign(self):
         source = (EXAMPLES / "KeplerPoisson.lean").read_text()
