@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "curved":
+        from .curved import main as curved_main
+
+        return curved_main(argv[1:])
     if argv and argv[0] == "field":
         from .field import main as field_main
 
@@ -224,7 +228,7 @@ def main(argv=None):
         return lab_main(argv[1:])
     parser = argparse.ArgumentParser(
         description="Поиск первых интегралов на прямой и на плоскости",
-        epilog="Для общих моделей, синтеза и динамических полей вызовите python -m physics_cas с командой lab, synth или field и флагом --help",
+        epilog="Для моделей, синтеза и полей в плоской или искривлённой геометрии вызовите python -m physics_cas с командой lab, synth, field или curved и флагом --help",
     )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(

@@ -1,0 +1,32 @@
+# Ingoing chart with z=cos(theta). Unknown metric, pole, amplitude and interactions.
+coordinates = ["v","r","z","p"]
+parameters = ["n","M","Q","P","L","b","c","d","s","H","f1","f2","f3","f4","z1","z2","a2","a3","a4","a5","a6"]
+fixed = { n = "1" }
+solve = ["z1","z2","f1","f2","f3","f4","a6","a5","a3","a2","a4","c","d","b","s","H"]
+nonzero = ["H","Q","M"]
+metric = [
+  ["-(1-2*M/r+b/r^2+d/r^3-c*r^2)", "1", "0", "0"],
+  ["1","0","0","0"],
+  ["0","0","r^2/(1-z^2)","0"],
+  ["0","0","0","r^2*(1-z^2)"]
+]
+vector = ["-Q/r","0","0","P*z"]
+scalar = "H/(r-s)^n"
+
+[theory]
+curvature = "1+f1*phi+f2*phi^2+f3*phi^3+f4*phi^4"
+gauge = "1+z1*phi+z2*phi^2"
+energy = "L+a2*phi^2+a3*phi^3+a4*phi^4+a5*phi^5+a6*phi^6"
+
+# Same geometry, two choices of matter parameters and quartic interaction.
+[[slice]]
+axis = "r"
+direction = "v"
+interval = ["11/10","9"]
+at = {v="0", p="0", z="0", M="1", L="3/100", Q="1", P="-1/2", H="3/2", a4="-1/450"}
+
+[[slice]]
+axis = "r"
+direction = "v"
+interval = ["11/10","9"]
+at = {v="0", p="0", z="0", M="1", L="3/100", Q="1", P="311/314", H="75/314", a4="-(314/75)^2/200"}

@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "all_orders": 3,
+    "electrovac": 4,
+    "explicit_orders": 5,
+    "general_covariance": 5,
+    "identification": 7,
+    "independent_static_chart": 42,
+    "radial_reduction": 3,
+    "radial_solution": 4,
+    "real_amplitudes": 2,
+    "slice_sign": 14
+  },
+  "orders_tested": [
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "samples": [
+    {
+      "H": "3/2",
+      "P": "-1/2",
+      "a4": "-1/450",
+      "between_horizons": true,
+      "zero_curvature_coefficient": "sqrt(6)/4 + 1"
+    },
+    {
+      "H": "75/314",
+      "P": "311/314",
+      "a4": "-24649/281250",
+      "between_horizons": false,
+      "zero_curvature_coefficient": "25*sqrt(6)/628 + 1"
+    }
+  ],
+  "scope": "Local chart identities and pole-order reduction. Stability is not assessed."
+}

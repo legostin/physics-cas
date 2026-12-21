@@ -1,0 +1,198 @@
+{
+  "fit": {
+    "elimination_input": 37,
+    "equations": 98,
+    "parameters": {},
+    "relations": [
+      "1"
+    ],
+    "remaining_symbols": [
+      "z1",
+      "z2",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "a6",
+      "a5",
+      "a3",
+      "a2",
+      "a4",
+      "c",
+      "d",
+      "b",
+      "s",
+      "H",
+      "M",
+      "Q",
+      "P",
+      "L"
+    ]
+  },
+  "format": "physics-cas/curved/1",
+  "initial": {
+    "coefficient_counts": {
+      "maxwell(v)": 3,
+      "metric(p,p)": 18,
+      "metric(r,r)": 18,
+      "metric(v,r)": 7,
+      "metric(v,v)": 18,
+      "metric(z,z)": 18,
+      "scalar": 16
+    },
+    "differential_identities": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "nonzero": [
+      "H",
+      "M",
+      "Q",
+      "r",
+      "r - s",
+      "z + 1",
+      "z - 1"
+    ]
+  },
+  "input": {
+    "coordinates": [
+      "v",
+      "r",
+      "z",
+      "p"
+    ],
+    "fixed": {
+      "n": "2"
+    },
+    "metric": [
+      [
+        "-(1-2*M/r+b/r^2+d/r^3-c*r^2)",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "r^2/(1-z^2)",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "r^2*(1-z^2)"
+      ]
+    ],
+    "nonzero": [
+      "H",
+      "Q",
+      "M"
+    ],
+    "parameters": [
+      "n",
+      "M",
+      "Q",
+      "P",
+      "L",
+      "b",
+      "c",
+      "d",
+      "s",
+      "H",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "z1",
+      "z2",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6"
+    ],
+    "scalar": "H/(r-s)^n",
+    "slice": [
+      {
+        "at": {
+          "H": "3/2",
+          "L": "3/100",
+          "M": "1",
+          "P": "-1/2",
+          "Q": "1",
+          "a4": "-1/450",
+          "p": "0",
+          "v": "0",
+          "z": "0"
+        },
+        "axis": "r",
+        "direction": "v",
+        "interval": [
+          "11/10",
+          "9"
+        ]
+      },
+      {
+        "at": {
+          "H": "75/314",
+          "L": "3/100",
+          "M": "1",
+          "P": "311/314",
+          "Q": "1",
+          "a4": "-(314/75)^2/200",
+          "p": "0",
+          "v": "0",
+          "z": "0"
+        },
+        "axis": "r",
+        "direction": "v",
+        "interval": [
+          "11/10",
+          "9"
+        ]
+      }
+    ],
+    "solve": [
+      "z1",
+      "z2",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "a6",
+      "a5",
+      "a3",
+      "a2",
+      "a4",
+      "c",
+      "d",
+      "b",
+      "s",
+      "H"
+    ],
+    "theory": {
+      "curvature": "1+f1*phi+f2*phi^2+f3*phi^3+f4*phi^4",
+      "energy": "L+a2*phi^2+a3*phi^3+a4*phi^4+a5*phi^5+a6*phi^6",
+      "gauge": "1+z1*phi+z2*phi^2"
+    },
+    "vector": [
+      "-Q/r",
+      "0",
+      "0",
+      "P*z"
+    ]
+  },
+  "scope": "Rational local field equations on the stated nonzero domain. No claim of real existence or global regularity.",
+  "status": "INCONSISTENT",
+  "sympy": "1.14.0"
+}

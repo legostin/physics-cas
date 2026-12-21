@@ -1,0 +1,12 @@
+# Cylindrical chart. The vector potential is coupled to an unknown radial profile.
+coordinates = ["t","r","z","p"]
+parameters = ["B","a","b","c"]
+solve = ["a","b","c"]
+nonzero = ["B"]
+metric = [
+  ["-(1+a*r^2+c*r^4)^2","0","0","0"],
+  ["0","(1+a*r^2+c*r^4)^2","0","0"],
+  ["0","0","(1+a*r^2+c*r^4)^2","0"],
+  ["0","0","0","r^2/(1+a*r^2+c*r^4)^2"]
+]
+vector = ["0","0","0","(B*r^2+b*r^4)/(2*(1+a*r^2+c*r^4))"]

@@ -6,7 +6,7 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 
-from physics_cas import field_lean, synthesis_lean
+from physics_cas import curved_lean, field_lean, synthesis_lean
 from physics_cas.discover import discover
 from physics_cas.family import analyze
 from physics_cas.lab import experiment
@@ -18,6 +18,21 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_curved_reports(self):
+        for name in ("dyon", "melvin", "hair", "HigherPole"):
+            with self.subTest(model=name):
+                theorem = "Curved.higherPole" if name == "HigherPole" else curved_lean.THEOREM
+                verify((EXAMPLES / "curved" / f"{name}.lean").read_text(), theorem=theorem)
+
+    def test_curved_reject_wrong_charge(self):
+        src = (EXAMPLES / "curved" / "dyon.lean").read_text()
+        wrong = src.replace("(-1 : ℝ) * (p_Q ^ 2)", "(-2 : ℝ) * (p_Q ^ 2)", 1)
+        self.assertNotEqual(wrong, src)
+        with self.assertRaisesRegex(
+            RuntimeError, "failed|unsolved goals|not a valid ring|is not true"
+        ):
+            verify(wrong, theorem=curved_lean.THEOREM)
+
     def test_field_reports(self):
         for name in ("wave", "spin2", "matter", "matter_1", "matter_2", "matter_3"):
             with self.subTest(example=name):

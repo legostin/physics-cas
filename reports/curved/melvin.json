@@ -1,0 +1,191 @@
+{
+  "certificates": {
+    "maxwell(p)": {
+      "denominator": "r**2*(B**2*r**2 + 8)**3",
+      "multipliers": [],
+      "numerators": [
+        "-64*B*(5*B**2*r**2 + 8)",
+        "64*B*(5*B**2*r**2 + 8)"
+      ]
+    },
+    "metric(p,p)": {
+      "denominator": "(B**2*r**2 + 8)**4",
+      "multipliers": [],
+      "numerators": [
+        "2048*B**2",
+        "-2048*B**2"
+      ]
+    },
+    "metric(r,r)": {
+      "denominator": "(B**2*r**2 + 8)**4",
+      "multipliers": [],
+      "numerators": [
+        "2048*B**2",
+        "-2048*B**2"
+      ]
+    },
+    "metric(t,t)": {
+      "denominator": "(B**2*r**2 + 8)**4",
+      "multipliers": [],
+      "numerators": [
+        "-2048*B**2",
+        "2048*B**2"
+      ]
+    },
+    "metric(z,z)": {
+      "denominator": "(B**2*r**2 + 8)**4",
+      "multipliers": [],
+      "numerators": [
+        "-2048*B**2",
+        "2048*B**2"
+      ]
+    }
+  },
+  "checked_components": 21,
+  "determinant": "-r**2*(B**2*r**2 + 8)**4/4096",
+  "differential_identities": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "fit": {
+    "elimination_input": 1,
+    "equations": 22,
+    "parameters": {
+      "a": "B**2/8",
+      "b": "0",
+      "c": "0"
+    },
+    "relations": [],
+    "remaining_symbols": [
+      "B"
+    ]
+  },
+  "format": "physics-cas/curved/1",
+  "initial": {
+    "coefficient_counts": {
+      "maxwell(p)": 2,
+      "metric(p,p)": 5,
+      "metric(r,r)": 5,
+      "metric(t,t)": 5,
+      "metric(z,z)": 5
+    },
+    "differential_identities": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "nonzero": [
+      "B",
+      "a*r**2 + c*r**4 + 1",
+      "r"
+    ]
+  },
+  "input": {
+    "coordinates": [
+      "t",
+      "r",
+      "z",
+      "p"
+    ],
+    "metric": [
+      [
+        "-(1+a*r^2+c*r^4)^2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "(1+a*r^2+c*r^4)^2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "(1+a*r^2+c*r^4)^2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "r^2/(1+a*r^2+c*r^4)^2"
+      ]
+    ],
+    "nonzero": [
+      "B"
+    ],
+    "parameters": [
+      "B",
+      "a",
+      "b",
+      "c"
+    ],
+    "solve": [
+      "a",
+      "b",
+      "c"
+    ],
+    "vector": [
+      "0",
+      "0",
+      "0",
+      "(B*r^2+b*r^4)/(2*(1+a*r^2+c*r^4))"
+    ]
+  },
+  "maxwell_square": "8192*B**2/(B**2*r**2 + 8)**4",
+  "metric": [
+    [
+      "-(B**2*r**2 + 8)**2/64",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "(B**2*r**2 + 8)**2/64",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "(B**2*r**2 + 8)**2/64",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "64*r**2/(B**2*r**2 + 8)**2"
+    ]
+  ],
+  "nonzero": [
+    "B",
+    "B**2*r**2 + 8",
+    "r"
+  ],
+  "ricci_scalar": "0",
+  "scalar": "0",
+  "scope": "Rational local field equations on the stated nonzero domain. No claim of real existence or global regularity.",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0",
+  "theory": {
+    "curvature": "1",
+    "energy": "0",
+    "gauge": "1",
+    "kinetic": "1"
+  },
+  "vector": [
+    "0",
+    "0",
+    "0",
+    "B*r**2/(B**2*r**2/4 + 2)"
+  ]
+}

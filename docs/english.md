@@ -4,6 +4,19 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Geometry and matter with backreaction
+
+~~~sh
+uv run --locked python -m physics_cas curved examples/curved/hair.toml --json build/hair.json
+scripts/curved --replay
+# After scripts/setup
+uv run --locked python -m physics_cas curved --replay build/hair.json --verify
+~~~
+
+The [curved mode](curved.md) solves for coefficients in a rational metric, a Maxwell potential, a neutral scalar and their couplings. Supply a family of functions in one coordinate chart. The solver matches coefficients, retains algebraic conditions on the parameters and checks the field equations again after substitution. Optional one-dimensional slices locate real zeros and poles and test signs on the intervening intervals.
+
+[Study 007](../research/007-curved.md) recovers a known charged scalar solution for a simple pole. A separate argument excludes all higher integer pole orders within the chosen static family. Lean checks polynomial identities for the solutions and the final algebraic obstruction. The tensor reduction, real-domain analysis and completeness of the search are outside those proofs.
+
 ## Classical fields and weak gravitational sources
 
 ~~~sh

@@ -1,0 +1,207 @@
+{
+  "certificates": {
+    "maxwell(v)": {
+      "denominator": "r**3",
+      "multipliers": [],
+      "numerators": [
+        "2*Q",
+        "-2*Q"
+      ]
+    },
+    "metric(p,p)": {
+      "denominator": "2*r**4",
+      "multipliers": [],
+      "numerators": [
+        "-2*L*r**4 + P**2 + Q**2",
+        "2*L*r**4",
+        "-P**2 - Q**2"
+      ]
+    },
+    "metric(r,r)": {
+      "denominator": "2*r**4",
+      "multipliers": [],
+      "numerators": [
+        "-2*L*r**4 - P**2 - Q**2",
+        "2*L*r**4",
+        "P**2 + Q**2"
+      ]
+    },
+    "metric(v,v)": {
+      "denominator": "2*r**4",
+      "multipliers": [],
+      "numerators": [
+        "-2*L*r**4 - P**2 - Q**2",
+        "2*L*r**4",
+        "P**2 + Q**2"
+      ]
+    },
+    "metric(z,z)": {
+      "denominator": "2*r**4",
+      "multipliers": [],
+      "numerators": [
+        "-2*L*r**4 + P**2 + Q**2",
+        "2*L*r**4",
+        "-P**2 - Q**2"
+      ]
+    }
+  },
+  "checked_components": 21,
+  "determinant": "-r**4",
+  "differential_identities": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "fit": {
+    "elimination_input": 0,
+    "equations": 21,
+    "parameters": {
+      "a": "0",
+      "b": "(P**2 + Q**2)/2",
+      "c": "0",
+      "d": "-L/3",
+      "j": "0"
+    },
+    "relations": [],
+    "remaining_symbols": [
+      "M",
+      "Q",
+      "P",
+      "L"
+    ]
+  },
+  "format": "physics-cas/curved/1",
+  "initial": {
+    "coefficient_counts": {
+      "maxwell(v)": 1,
+      "metric(p,p)": 5,
+      "metric(r,r)": 5,
+      "metric(v,v)": 5,
+      "metric(z,z)": 5
+    },
+    "differential_identities": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "nonzero": [
+      "r",
+      "z + 1",
+      "z - 1"
+    ]
+  },
+  "input": {
+    "coordinates": [
+      "v",
+      "r",
+      "z",
+      "p"
+    ],
+    "metric": [
+      [
+        "-(1-2*M/r+a*r+b/r^2+c/r^3+d*r^2)",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "r^2/(1-z^2)",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "r^2*(1-z^2)"
+      ]
+    ],
+    "parameters": [
+      "M",
+      "Q",
+      "P",
+      "L",
+      "a",
+      "b",
+      "c",
+      "d",
+      "j"
+    ],
+    "solve": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "j"
+    ],
+    "theory": {
+      "energy": "L"
+    },
+    "vector": [
+      "-Q/r+j/r^2",
+      "0",
+      "0",
+      "P*z"
+    ]
+  },
+  "maxwell_square": "2*(P - Q)*(P + Q)/r**4",
+  "metric": [
+    [
+      "(2*L*r**4 + 12*M*r - 3*P**2 - 3*Q**2 - 6*r**2)/(6*r**2)",
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "-r**2/((z - 1)*(z + 1))",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-r**2*(z - 1)*(z + 1)"
+    ]
+  ],
+  "nonzero": [
+    "r",
+    "z + 1",
+    "z - 1"
+  ],
+  "ricci_scalar": "4*L",
+  "scalar": "0",
+  "scope": "Rational local field equations on the stated nonzero domain. No claim of real existence or global regularity.",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0",
+  "theory": {
+    "curvature": "1",
+    "energy": "L",
+    "gauge": "1",
+    "kinetic": "1"
+  },
+  "vector": [
+    "-Q/r",
+    "0",
+    "0",
+    "P*z"
+  ]
+}

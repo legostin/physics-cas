@@ -1,0 +1,14 @@
+# Ingoing chart. z=cos(theta). Two charges and a cosmological constant.
+coordinates = ["v","r","z","p"]
+parameters = ["M","Q","P","L","a","b","c","d","j"]
+solve = ["a","b","c","d","j"]
+metric = [
+  ["-(1-2*M/r+a*r+b/r^2+c/r^3+d*r^2)", "1", "0", "0"],
+  ["1","0","0","0"],
+  ["0","0","r^2/(1-z^2)","0"],
+  ["0","0","0","r^2*(1-z^2)"]
+]
+vector = ["-Q/r+j/r^2","0","0","P*z"]
+
+[theory]
+energy = "L"

@@ -1,0 +1,39 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/curved [--verify|--replay]' >&2; exit 1; fi
+mode=${1:-}
+out=build/curved
+positive='dyon melvin hair'
+
+run_curved() {
+    uv run --locked python -m physics_cas curved "$@"
+}
+
+case "$mode" in
+    ""|--verify) ;;
+    --replay)
+        for name in $positive hair_2 hair_3; do
+            run_curved --replay "reports/curved/$name.json"
+        done
+        uv run --locked python -m research.curved_checks --check
+        exit 0 ;;
+    *) echo 'Usage: scripts/curved [--verify|--replay]' >&2; exit 1 ;;
+esac
+for name in $positive; do
+    run_curved "examples/curved/$name.toml" --json "$out/$name.json" --emit "$out/$name.lean" ${mode:+"$mode"}
+done
+for n in 2 3; do
+    code=0
+    run_curved examples/curved/hair.toml --set "n=$n" --json "$out/hair_$n.json" || code=$?
+    if [ "$code" -ne 2 ]; then echo "Unexpected pole result $n" >&2; exit 1; fi
+    grep -q '"status": "INCONSISTENT"' "$out/hair_$n.json"
+done
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.curved_checks --json "$out/controls.json" --verify-poles
+    mkdir -p reports/curved
+    for name in $positive hair_2 hair_3 controls; do cp "$out/$name.json" reports/curved/; done
+    for name in $positive; do cp "$out/$name.lean" examples/curved/; done
+else
+    uv run --locked python -m research.curved_checks --json "$out/controls.json"
+fi
