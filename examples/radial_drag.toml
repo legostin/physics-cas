@@ -1,0 +1,6 @@
+# Velocity-dependent force F = -b (r · v) r
+force = [
+    "-b*x^2*vx - b*x*y*vy",
+    "-b*x*y*vx - b*y^2*vy",
+]
+degree = 2

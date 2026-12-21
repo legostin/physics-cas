@@ -1,0 +1,6 @@
+# Same radial terms, plus a spring acting only along y.
+force = [
+    "-k*x - lam*x^3 - lam*x*y^2",
+    "-k*y - lam*x^2*y - lam*y^3 - delta*y",
+]
+degree = 2

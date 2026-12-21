@@ -1,0 +1,79 @@
+# Physics CAS
+
+[Русская документация](../README.md) · [Models and proofs](../examples/) · [Research reports](../reports/)
+
+Physics CAS is a research prototype for finding conserved quantities in one-dimensional and planar mechanics. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
+
+## Try the Kepler problem
+
+Install [uv](https://docs.astral.sh/uv/) and run
+
+~~~sh
+git clone https://github.com/legostin/physics-cas.git
+cd physics-cas
+uv run --locked python -m physics_cas examples/kepler.toml
+~~~
+
+The [input file](../examples/kepler.toml) contains the entire search specification.
+
+~~~toml
+inverse_radius = true
+force = ["-g*x*rho^3", "-g*y*rho^3"]
+degree = 3
+~~~
+
+Here $\rho=1/\sqrt{x^2+y^2}$ and $r>0$. The program tests 55 nonconstant monomials in $x,y,v_x,v_y,\rho$. It recovers energy, angular momentum and the two components of the Laplace–Runge–Lenz vector up to constant factors. Three are functionally independent at generic states. The output names them I1 through I4. The physical interpretation comes after the search.
+
+Install [elan](https://lean-lang.org/install/) for formal checking. The first setup needs Git, network access and several gigabytes of disk space.
+
+~~~sh
+scripts/setup
+uv run --locked python -m physics_cas examples/kepler.toml \
+  --verify --emit build/Kepler.lean
+scripts/lake env lean examples/Kepler.lean
+~~~
+
+Compare the generated file with the [published theorem](../examples/Kepler.lean). The inverse-radius derivative follows from differentiating the geometric constraint on an open interval. The proof uses [dimensioned signals](../PhysicsCAS.lean) whose derivatives carry Mathlib proofs.
+
+## Reproduce an experiment
+
+~~~sh
+uv run --locked python -m physics_cas examples/fields.toml \
+  --vary magnetic --json build/fields.json
+~~~
+
+For a particle subject to Newtonian gravity, an electrostatic force and a uniform perpendicular magnetic field, the search recovers a conserved quantity proportional to
+
+$$
+J_z=m(xv_y-yv_x)+\frac{qB_z}{2}(x^2+y^2).
+$$
+
+At zero magnetic coupling the dimension of the kernel rises from two to four. The [general theorem](../examples/Fields.lean) and [zero-field theorem](../examples/Fields_case1.lean) cover both cases. This experiment assumes externally specified classical forces. It illustrates how to distinguish parameter regimes and observationally indistinguishable combinations of coefficients.
+
+| Input | Coefficient to vary | Published result |
+|---|---|---|
+| [Combined forces](../examples/fields.toml) | magnetic | [Zero magnetic coupling](../reports/fields.json) |
+| [Combined forces](../examples/fields.toml) | electric | [Cancellation of radial forces](../reports/balance.json) |
+| [Perturbed Kepler problem](../examples/orbit_family.toml) | b | [Recovery of the inverse-square case](../reports/orbit.json) |
+| [Coupled oscillators](../examples/quartic_family.toml) | b | [Decoupling and the Garnier system](../reports/quartic.json) |
+| [Equal linear stiffness](../examples/isotropic_family.toml) | b | [Three exceptional couplings](../reports/isotropic.json) |
+
+Run the full set and the tests from the repository root.
+
+~~~sh
+scripts/research
+uv run --locked python -m unittest discover -s tests -v
+# After scripts/setup
+scripts/research --verify
+uv run --locked python -m unittest tests.lean_checks -v
+~~~
+
+The fast run writes to build/research. The verified run regenerates the five checked reports in reports. The CLI currently prints Russian messages. The JSON keys, equations and status names are language-independent.
+
+## Method and limitations
+
+The [search](../physics_cas/discover.py) builds a sparse matrix of Lie derivatives and computes its exact nullspace modulo constants. Polynomial first-integral search by undetermined coefficients is an established method, also discussed in [Sogokon et al., Pegasus](https://www.cs.cmu.edu/~smitsch/pdf/pegasus-fmsd.pdf#page=16). For inverse-radius models the program reduces polynomials modulo $\rho^2(x^2+y^2)-1$.
+
+The [family analysis](../physics_cas/family.py) factors a nonzero maximal minor to identify candidate rank drops, then recomputes the full kernel at each supported root. One coefficient varies while others remain generic. Factors outside the supported linear class produce UNRESOLVED. The method can miss changes that preserve the kernel dimension. NOT_FOUND applies only to the selected search space.
+
+VERIFIED means Lean checked conservation of the entire reported basis for the generated equations and the axiom audit passed. The translation from the input, completeness of the search, functional ranks, exceptional parameter classification and physical interpretation remain outside that proof. See the [research notes in Russian](../RESEARCH.md) for derivations and benchmarks.

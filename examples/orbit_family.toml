@@ -1,0 +1,3 @@
+inverse_radius = true
+force = ["-g*x*rho^3 + b*x*rho^4", "-g*y*rho^3 + b*y*rho^4"]
+degree = 3

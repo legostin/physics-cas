@@ -1,0 +1,269 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/quartic_family.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "degree": 4,
+  "momenta": false,
+  "inverse_radius": false,
+  "parameters": {
+    "kx": "M T^-2",
+    "a": "M L^-2 T^-2",
+    "b": "M L^-2 T^-2",
+    "ky": "M T^-2"
+  },
+  "force_preserving_shifts": [],
+  "family": {
+    "parameter": "b",
+    "minor": "3057647616*a**2*b**12*kx**10*ky**4*m**32*(a - b)*(2*a - b)*(3*a - b)*(kx - 3*ky)*(kx - ky)**2*(2*kx - ky)*(3*kx - ky)",
+    "rows_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      30,
+      31,
+      34,
+      35,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      56,
+      57,
+      58,
+      68,
+      72,
+      75,
+      76,
+      78,
+      79,
+      84,
+      87,
+      88,
+      89,
+      90,
+      92,
+      93,
+      95,
+      100,
+      101,
+      102,
+      108,
+      110,
+      112,
+      120,
+      121,
+      122,
+      130,
+      139
+    ],
+    "columns_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "rejected_values": [
+      "2*a",
+      "3*a"
+    ],
+    "unresolved_factors": []
+  },
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "-a*x**3 - b*x*y**2 - kx*x",
+        "-a*y**3 - b*x**2*y - ky*y"
+      ],
+      "monomials": 69,
+      "matrix_rank": 68,
+      "nullity": 1,
+      "functional_rank": 1,
+      "independent": [
+        1
+      ],
+      "invariants": [
+        {
+          "expression": "a*x**4 + a*y**4 + 2*b*x**2*y**2 + 2*kx*x**2 + 2*ky*y**2 + 2*m*vx**2 + 2*m*vy**2",
+          "in_velocities": "a*x**4 + a*y**4 + 2*b*x**2*y**2 + 2*kx*x**2 + 2*ky*y**2 + 2*m*vx**2 + 2*m*vy**2",
+          "dimension": "M L^2 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "condition": {
+        "b": "0"
+      },
+      "force": [
+        "-a*x**3 - kx*x",
+        "-a*y**3 - ky*y"
+      ],
+      "monomials": 69,
+      "matrix_rank": 67,
+      "nullity": 2,
+      "functional_rank": 2,
+      "independent": [
+        1,
+        2
+      ],
+      "invariants": [
+        {
+          "expression": "a*y**4 + 2*ky*y**2 + 2*m*vy**2",
+          "in_velocities": "a*y**4 + 2*ky*y**2 + 2*m*vy**2",
+          "dimension": "M L^2 T^-2"
+        },
+        {
+          "expression": "a*x**4 + 2*kx*x**2 + 2*m*vx**2",
+          "in_velocities": "a*x**4 + 2*kx*x**2 + 2*m*vx**2",
+          "dimension": "M L^2 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "condition": {
+        "b": "a"
+      },
+      "force": [
+        "-a*x**3 - a*x*y**2 - kx*x",
+        "-a*x**2*y - a*y**3 - ky*y"
+      ],
+      "monomials": 69,
+      "matrix_rank": 67,
+      "nullity": 2,
+      "functional_rank": 2,
+      "independent": [
+        1,
+        2
+      ],
+      "invariants": [
+        {
+          "expression": "a*m*vx**2*y**2 - 2*a*m*vx*vy*x*y + a*m*vy**2*x**2 + vy**2*(2*kx*m - 2*ky*m) + x**2*y**2*(a*kx - a*ky) + y**4*(a*kx - a*ky) + y**2*(2*kx*ky - 2*ky**2)",
+          "in_velocities": "a*m*vx**2*y**2 - 2*a*m*vx*vy*x*y + a*m*vy**2*x**2 + vy**2*(2*kx*m - 2*ky*m) + x**2*y**2*(a*kx - a*ky) + y**4*(a*kx - a*ky) + y**2*(2*kx*ky - 2*ky**2)",
+          "dimension": "M^2 L^2 T^-4"
+        },
+        {
+          "expression": "2*a*m*vx**2*y**2 - 4*a*m*vx*vy*x*y + 2*a*m*vy**2*x**2 - vx**2*(2*kx*m - 2*ky*m) - vy**2*(-2*kx*m + 2*ky*m) - x**4*(a*kx - a*ky) - x**2*(2*kx**2 - 2*kx*ky) - y**4*(-a*kx + a*ky) - y**2*(-2*kx*ky + 2*ky**2)",
+          "in_velocities": "2*a*m*vx**2*y**2 - 4*a*m*vx*vy*x*y + 2*a*m*vy**2*x**2 - vx**2*(2*kx*m - 2*ky*m) - vy**2*(-2*kx*m + 2*ky*m) - x**4*(a*kx - a*ky) - x**2*(2*kx**2 - 2*kx*ky) - y**4*(-a*kx + a*ky) - y**2*(-2*kx*ky + 2*ky**2)",
+          "dimension": "M^2 L^2 T^-4"
+        }
+      ],
+      "status": "VERIFIED",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# rho = 1 / sqrt(x^2 + y^2), away from collisions
+inverse_radius = true
+force = ["-g*x*rho^3", "-g*y*rho^3"]
+degree = 3

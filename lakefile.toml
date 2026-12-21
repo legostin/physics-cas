@@ -1,0 +1,10 @@
+name = "PhysicsCAS"
+defaultTargets = ["PhysicsCAS"]
+
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "99654613faec4515bf9e8bbf7f9eed101784b78d"
+
+[[lean_lib]]
+name = "PhysicsCAS"

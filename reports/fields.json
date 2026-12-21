@@ -1,0 +1,223 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/fields.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy",
+    "rho"
+  ],
+  "degree": 3,
+  "momenta": false,
+  "inverse_radius": true,
+  "parameters": {
+    "gravity": "M L^3 T^-2",
+    "electric": "M L^3 T^-2",
+    "magnetic": "M T^-1"
+  },
+  "force_preserving_shifts": [
+    {
+      "gravity": "1",
+      "electric": "1"
+    }
+  ],
+  "family": {
+    "parameter": "magnetic",
+    "minor": "3981312*m**28*magnetic**3*(electric - gravity)**22",
+    "rows_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      27,
+      29,
+      32,
+      34,
+      35,
+      38,
+      39,
+      46,
+      47,
+      49,
+      50,
+      56,
+      59,
+      60,
+      65,
+      67,
+      78,
+      79,
+      82,
+      83,
+      84,
+      85,
+      86,
+      88,
+      90,
+      91,
+      92,
+      95
+    ],
+    "columns_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "rejected_values": [],
+    "unresolved_factors": []
+  },
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "electric*rho**3*x - gravity*rho**3*x + magnetic*vy",
+        "electric*rho**3*y - gravity*rho**3*y - magnetic*vx"
+      ],
+      "monomials": 55,
+      "matrix_rank": 53,
+      "nullity": 2,
+      "functional_rank": 2,
+      "independent": [
+        1,
+        2
+      ],
+      "invariants": [
+        {
+          "expression": "m*vx**2 + m*vy**2 + rho*(2*electric - 2*gravity)",
+          "in_velocities": "m*vx**2 + m*vy**2 + rho*(2*electric - 2*gravity)",
+          "dimension": "M L^2 T^-2"
+        },
+        {
+          "expression": "-2*m*vx*y + 2*m*vy*x + magnetic*x**2 + magnetic*y**2",
+          "in_velocities": "-2*m*vx*y + 2*m*vy*x + magnetic*x**2 + magnetic*y**2",
+          "dimension": "M L^2 T^-1"
+        }
+      ],
+      "status": "VERIFIED",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "condition": {
+        "magnetic": "0"
+      },
+      "force": [
+        "electric*rho**3*x - gravity*rho**3*x",
+        "electric*rho**3*y - gravity*rho**3*y"
+      ],
+      "monomials": 55,
+      "matrix_rank": 51,
+      "nullity": 4,
+      "functional_rank": 3,
+      "independent": [
+        1,
+        2,
+        3
+      ],
+      "invariants": [
+        {
+          "expression": "m*vx**2 + m*vy**2 + rho*(2*electric - 2*gravity)",
+          "in_velocities": "m*vx**2 + m*vy**2 + rho*(2*electric - 2*gravity)",
+          "dimension": "M L^2 T^-2"
+        },
+        {
+          "expression": "-vx*y + vy*x",
+          "in_velocities": "-vx*y + vy*x",
+          "dimension": "L^2 T^-1"
+        },
+        {
+          "expression": "-m*vx*vy*y + m*vy**2*x - rho*x*(-electric + gravity)",
+          "in_velocities": "-m*vx*vy*y + m*vy**2*x - rho*x*(-electric + gravity)",
+          "dimension": "M L^3 T^-2"
+        },
+        {
+          "expression": "m*vx**2*y - m*vx*vy*x + rho*y*(electric - gravity)",
+          "in_velocities": "m*vx**2*y - m*vx*vy*x + rho*y*(electric - gravity)",
+          "dimension": "M L^3 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

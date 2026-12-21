@@ -1,0 +1,3 @@
+# Same linear stiffness on both axes, variable nonlinear coupling
+force = ["-k*x - a*x^3 - b*x*y^2", "-k*y - b*x^2*y - a*y^3"]
+degree = 4

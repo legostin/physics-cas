@@ -1,0 +1,6 @@
+# Components of F = -(k + lam*(x^2 + y^2)) * (x, y)
+force = [
+    "-k*x - lam*x^3 - lam*x*y^2",
+    "-k*y - lam*x^2*y - lam*y^3",
+]
+degree = 2

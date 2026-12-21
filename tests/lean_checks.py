@@ -1,0 +1,97 @@
+"""Integration suite. Run after scripts/setup with python -m unittest tests.lean_checks."""
+
+import unittest
+from dataclasses import replace
+from pathlib import Path
+
+from physics_cas.discover import discover
+from physics_cas.family import analyze
+from physics_cas.lean import generate, verify
+from physics_cas.model import Model, parse_force, read_model
+
+EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
+
+
+class LeanChecks(unittest.TestCase):
+    def test_replay(self):
+        for model_name in ("duffing", "harmonic", "quintic", "free", "drag"):
+            with self.subTest(model=model_name):
+                model = read_model(EXAMPLES / f"{model_name}.toml")
+                source = generate(model, discover(model).invariants)
+                verify(source)
+
+    def test_all_powers_at_degree_limit(self):
+        model = replace(read_model(EXAMPLES / "drag.toml"), degree=8)
+        result = discover(model)
+        self.assertEqual(result.nullity, 8)
+        source = generate(model, result.invariants)
+        self.assertIn("(integral8 m p_gamma x v).value t", source)
+        verify(source)
+
+    def test_planar_discovery(self):
+        model = read_model(EXAMPLES / "central.toml")
+        for momenta, degree in ((False, 2), (True, 2), (False, 4)):
+            with self.subTest(momenta=momenta, degree=degree):
+                case = replace(model, degree=degree)
+                found = discover(case, momenta=momenta)
+                verify(generate(case, found.invariants))
+
+    def test_reject_noncentral_conservation(self):
+        radial = read_model(EXAMPLES / "central.toml")
+        broken = read_model(EXAMPLES / "anisotropic.toml")
+        angular = discover(radial, momenta=True).invariant
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals"):
+            verify(generate(broken, angular))
+
+    def test_inverse_radius_and_field_branch(self):
+        kepler = read_model(EXAMPLES / "kepler.toml")
+        verify(generate(kepler, discover(kepler).invariants))
+        model = read_model(EXAMPLES / "fields.toml")
+        family = analyze(model, "magnetic")
+        verify(generate(model, family.generic.invariants))
+        (branch,) = family.branches
+        verify(generate(branch.model, branch.result.invariants))
+
+    def test_reject_wrong_radius_certificate(self):
+        source = (EXAMPLES / "Kepler.lean").read_text()
+        wrong = source.replace("(-1) * m * p_g * (vx.value u)", "(1) * m * p_g * (vx.value u)", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "ring failed|unsolved goals"):
+            verify(wrong)
+
+    def test_velocity_dependent_forces(self):
+        for model in (
+            read_model(EXAMPLES / "radial_drag.toml"),
+            Model(*parse_force(["-a*vx", "-b*vy - k*y"]), 1, {}),
+            Model(*parse_force(["-b*vx", "0"]), 1, {}),
+        ):
+            with self.subTest(force=model.force):
+                verify(generate(model, discover(model, momenta=True).invariants))
+
+    def test_reject_wrong_coefficient(self):
+        proof = (EXAMPLES / "Duffing.lean").read_text()
+        wrong = proof.replace("scale (2)", "scale (3)", 1)
+        self.assertNotEqual(wrong, proof)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals"):
+            verify(wrong)
+
+    def test_reject_wrong_higher_integral(self):
+        proof = (EXAMPLES / "Drag.lean").read_text()
+        wrong = proof.replace(
+            "times (integral2 m p_gamma x v) (integral1 m p_gamma x v)",
+            "times (integral2 m p_gamma x v) (times (param M𝓭 m) v)",
+        )
+        self.assertNotEqual(wrong, proof)
+        with self.assertRaisesRegex(RuntimeError, "(?i)type mismatch"):
+            verify(wrong)
+
+    def test_reject_wrong_units(self):
+        proof = (EXAMPLES / "Duffing.lean").read_text()
+        wrong = proof.replace("L𝓭⁻¹ * L𝓭⁻¹ * ", "")
+        self.assertNotEqual(wrong, proof)
+        with self.assertRaisesRegex(RuntimeError, "(?i)type mismatch"):
+            verify(wrong)
+
+
+if __name__ == "__main__":
+    unittest.main()

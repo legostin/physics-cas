@@ -1,0 +1,24 @@
+#!/bin/sh
+# Write symbolic runs separately so that they never replace checked reports.
+set -eu
+cd "$(dirname "$0")/.."
+case "${1:-}" in
+    "") out=build/research ;;
+    --verify) out=reports ;;
+    *) echo 'Usage: scripts/research [--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/research [--verify]' >&2; exit 1; fi
+
+run_family() {
+    model=$1 parameter=$2 report=$3
+    shift 3
+    printf '\n%s · %s\n' "$model" "$parameter"
+    uv run --locked python -m physics_cas "examples/$model.toml" --vary "$parameter" \
+        --json "$out/$report.json" "$@"
+}
+
+run_family fields magnetic fields "$@"
+run_family fields electric balance "$@"
+run_family orbit_family b orbit "$@"
+run_family quartic_family b quartic "$@"
+run_family isotropic_family b isotropic "$@"

@@ -1,0 +1,9 @@
+.tools/
+.lake/
+.venv/
+__pycache__/
+*.py[cod]
+/build/
+.DS_Store
+output/playwright/
+.playwright-cli/

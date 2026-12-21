@@ -1,0 +1,3 @@
+# Viscous drag without a spring.
+force = "-gamma*v"
+degree = 3

@@ -1,0 +1,8 @@
+# Planar point particle outside a fixed source, uniform magnetic field along z.
+# gravity = G M m, electric = k_e Q q, magnetic = q B_z
+inverse_radius = true
+force = [
+    "-gravity*x*rho^3 + electric*x*rho^3 + magnetic*vy",
+    "-gravity*y*rho^3 + electric*y*rho^3 - magnetic*vx",
+]
+degree = 3

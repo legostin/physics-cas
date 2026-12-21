@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+uv sync --locked
+if ! command -v lake >/dev/null && [ ! -x .tools/elan/bin/lake ]; then
+    echo "Install elan (https://lean-lang.org/install/) and run scripts/setup again." >&2
+    exit 1
+fi
+export MATHLIB_NO_CACHE_ON_UPDATE=1
+if [ ! -f lake-manifest.json ]; then scripts/lake update; fi
+scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.Deriv.Add \
+  Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination Mathlib.Algebra.BigOperators.Group.Finset.Basic \
+  Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
+  Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
+scripts/lake build PhysicsCAS

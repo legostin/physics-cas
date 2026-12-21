@@ -1,0 +1,13 @@
+# One-dimensional motion: dx/dt = v, m dv/dt = force. Units are SI.
+force = "-k*x - lam*x^3"
+degree = 4
+
+# Optional checks in mass, length, time order. lam is inferred.
+[dimensions]
+k = [1, 0, -2]
+
+# Values for the phase portrait only. The theorem keeps parameters symbolic.
+[values]
+m = 1
+k = -1
+lam = 1

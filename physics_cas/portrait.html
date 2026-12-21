@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Physics CAS · Осциллятор Даффинга</title>
+<style>
+:root{--ink:#152d35;--muted:#50666a;--fine:#d6dfdc;--teal:#00756b;--red:#b14b2f;--paper:#f7f8f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1150px;margin:auto;padding:22px 34px 36px}
+header,.row,label,.legend,.picks{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--fine);padding-bottom:15px;font-weight:650;letter-spacing:.025em}
+.brand{display:flex;gap:10px;align-items:center}
+small,.fine,.legend{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+h1{font:normal clamp(30px,3.6vw,43px)/1.15 Georgia,serif;letter-spacing:-.03em;margin:25px 0 8px}
+h2{font-size:17px;margin:0;font-weight:600}
+.math{font:italic 21px/1.6 Georgia,serif;word-spacing:.08em;display:flex;gap:6px 32px;flex-wrap:wrap}
+.layout{margin:24px 0 18px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px}
+.plot{background:#fff;border:1px solid var(--fine);border-radius:15px;padding:18px 21px 15px;min-width:0}
+.picks{justify-content:flex-start;gap:7px;margin:14px 0 18px}
+button{border:1px solid #bccac6;background:transparent;color:inherit;padding:8px 12px;border-radius:8px;font:inherit;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--teal)}
+button[aria-pressed=true]{border-color:var(--teal);background:#e1f1eb;color:#00594f}
+label{font-size:14px}
+output,.number{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:600}
+input{width:100%;display:block;accent-color:var(--teal);margin:3px 0 13px;cursor:pointer;height:24px}
+.plot svg{width:100%;display:block;overflow:visible}
+svg text{font:12px -apple-system,BlinkMacSystemFont,sans-serif;fill:var(--muted)}
+.legend{justify-content:flex-start;gap:5px 20px;padding-top:6px}
+.legend span,.mark{display:inline-flex;align-items:center;gap:7px}
+i{width:9px;height:9px;background:var(--teal);border-radius:50%;display:inline-block;flex:none}
+i.saddle{background:var(--red);border-radius:1px;transform:rotate(45deg)}
+i.line{width:22px;height:3px;border-radius:0}
+hr{border:0;border-top:1px solid var(--fine);margin:16px 0}
+#points{display:grid;gap:5px;margin-top:9px;font-size:14px}
+#points .row{gap:3px}
+#points .number{color:var(--ink)}
+#note{margin:8px 0 0;min-height:21px}
+details{border-top:1px solid var(--fine);padding:16px 0}
+summary{cursor:pointer;font-weight:550}
+summary span{font-size:14px;color:var(--teal)}
+pre{background:#e9eeeb;font:13px/1.6 ui-monospace,monospace;overflow:auto;padding:16px;border-radius:9px}
+@media(max-width:840px){main{padding:16px}.layout{grid-template-columns:1fr;gap:22px}.plot{padding:15px}.math{font-size:19px}.picks button{min-height:43px}input{height:32px}.layout{margin-top:16px}header{gap:5px}}
+</style>
+<main>
+<header>
+  <span class="brand"><svg width="29" height="20" viewBox="-15 -10 30 20" aria-hidden="true"><path d="M0 0 C-18 -25 -18 25 0 0 C18 -25 18 25 0 0" fill="none" stroke="#00756b" stroke-width="2"/></svg>Physics CAS</span>
+  <small>Классическая механика &nbsp; / &nbsp; 01</small>
+</header>
+<h1>Осциллятор Даффинга</h1>
+<div class="math"><span>mẍ = −kx − λx³</span><span>E = mv²/2 + kx²/2 + λx⁴/4</span></div>
+<div class="layout">
+  <section class="plot">
+    <div class="row"><h2>Фазовый портрет</h2><span class="number" id="level"></span></div>
+    <svg id="phase" role="img" aria-label="Линии постоянной энергии на плоскости координаты и скорости"></svg>
+    <div class="legend"><span><i class="line"></i>Выбранная энергия</span><span><i></i>Устойчивое</span><span><i class="saddle"></i>Неустойчивое</span></div>
+    <hr>
+    <div class="row"><h2>Потенциальная энергия</h2><small>U(x), Дж</small></div>
+    <svg id="well" role="img" aria-label="Потенциал и выбранный уровень энергии"></svg>
+  </section>
+  <aside>
+    <div class="row"><h2>Параметры модели</h2><button id="reset">Сбросить</button></div>
+    <div class="picks"><button data-k="-1" data-lam="1">Две ямы</button><button data-k="1" data-lam="1">Одна яма</button><button data-k="1" data-lam="0">Пружина</button></div>
+    <label for="m">Масса m, кг <output id="mo"></output></label>
+    <input id="m" type="range" min="0.1" max="5" step="0.1">
+    <label for="k">Жёсткость k, Н/м <output id="ko"></output></label>
+    <input id="k" type="range" min="-3" max="3" step="0.1">
+    <label for="lam">Коэффициент λ, Н/м³ <output id="lamo"></output></label>
+    <input id="lam" type="range" min="-3" max="3" step="0.1">
+    <hr>
+    <label for="E">Энергия E, Дж <output id="Eo"></output></label>
+    <input id="E" type="range" min="-3" max="3" step="any">
+    <button id="barrier">Уровень барьера</button>
+    <p class="fine" id="note" aria-live="polite"></p>
+    <hr>
+    <h2>Равновесия при v = 0</h2>
+    <div id="points" aria-live="polite"></div>
+  </aside>
+</div>
+<details>
+  <summary>Вывод и условия &nbsp; <span>@@STATUS@@</span></summary>
+  <p>Поиск находит полиномы по x и v с нулевой производной вдоль движения.
+     Первый элемент базиса I₁ = @@RATIO@@ · E. Для графика его пересчитываем в механическую энергию E в джоулях.</p>
+  <div class="math">dE/dt = v (mẍ + kx + λx³) = 0</div>
+  <p>Утверждение относится к дифференцируемым x и v, удовлетворяющим уравнениям на одном открытом интервале. Масса положительна, все параметры постоянны. Существование решения здесь не доказывается.</p>
+  <p>Графики построены по уровням энергии. Локальные минимумы потенциала устойчивы, максимумы неустойчивы. Эта классификация и численные графики не проверяются в Lean.</p>
+  <p class="fine">Аксиомы Lean — @@AXIOMS@@</p>
+  <pre>@@LEAN@@</pre>
+</details>
+</main>
+<script>
+const initial = @@VALUES@@;
+const el = id => document.getElementById(id);
+const fmt = n => (+n.toFixed(4)).toLocaleString('ru-RU',{maximumFractionDigits:4});
+const teal = '#00756b', red = '#b14b2f', grid = '#e5ebe8', axis = '#adbeb9';
+const buttons = [...document.querySelectorAll('[data-k]')];
+function equilibria(k, l) {
+  if (!k && !l) return [];
+  const points = [{x:0,stable:k>0 || (!k && l>0)}];
+  if(k*l<0) for(const sign of [-1,1]) points.push({x:sign*Math.sqrt(-k/l),stable:k<0});
+  return points.sort((a,b)=>a.x-b.x);
+}
+function setModel(values) {
+  for(const key of ['m','k','lam']) el(key).value=values[key];
+  el('E').min=-24;
+  el('E').value = values.k<0 && values.lam>0 ? -0.12 : 0.65;
+  render();
+}
+function render() {
+  const [m,k,l] = ['m','k','lam'].map(id=>+el(id).value);
+  const points = equilibria(k,l);
+  const U = x=>k*x*x/2 + l*x**4/4;
+  const floor = (l>0 && k<0) ? -k*k/(4*l) : (l>=0 && k>=0 ? 0 : -3);
+  const barrier = k<0 && l>0 ? 0 : (k>0 && l<0 ? -k*k/(4*l) : null);
+  const limit = Math.max(2, Math.abs(floor), barrier || 0);
+  const energy = el('E');
+  energy.min=floor; energy.max=limit;
+  const E = +energy.value;
+  for (const id of ['m','k','lam','E']) el(id+'o').textContent = fmt(+el(id).value);
+  el('level').textContent='E = '+fmt(E)+' Дж';
+  buttons.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k && +b.dataset.lam===l));
+  el('barrier').disabled = barrier===null;
+  el('barrier').hidden = barrier===null;
+  el('barrier').onclick=()=>{energy.value=barrier; render()};
+  el('note').textContent = k<0 && l>0 ? (E<0 ? 'Движение ограничено одной из двух ям.' : E===0 ? 'Сепаратриса проходит через седло.' : 'Возможны переходы между ямами.') :
+    l<0 ? 'Потенциал не ограничен снизу. Возможен уход на бесконечность.' :
+    !k && !l ? 'Свободное движение.' : k<0 ? 'Неустойчивое равновесие в начале координат.' : 'Движение ограничено одной ямой.';
+  el('points').innerHTML=points.map(p=>'<div class="row"><span class="number">x = '+fmt(p.x)+' м</span><span class="mark"><i class="'+(p.stable?'':'saddle')+'"></i>'+(p.stable?'Устойчивое':'Неустойчивое')+'</span></div>').join('') || 'Любая координата. Отдельные точки неустойчивы к возмущению скорости.';
+  // Include the outer turning points of the selected level when they exist.
+  const disc=k*k+4*l*E;
+  const roots=l && disc>=0 ? [(-k+Math.sqrt(disc))/l,(-k-Math.sqrt(disc))/l] :
+    !l && k ? [2*E/k] : [];
+  const span = Math.max(2.05,...points.map(p=>1.85*Math.abs(p.x)),...roots.filter(r=>r>0).map(r=>1.1*Math.sqrt(r)));
+  const scale = Math.max(1,Math.abs(E),...points.map(p=>2*Math.abs(U(p.x))));
+  draw(el('phase'),true,Math.sqrt(3.5*scale/m));
+  draw(el('well'),false,Math.max(.55,1.15*Math.abs(E),...points.map(p=>2*Math.abs(U(p.x)))));
+  function draw(svg,phase,extent) {
+    const w = svg.clientWidth, h=phase?Math.min(320,Math.max(226,w*.46)):150;
+    const left=44, right=w-10, top=26, bottom=h-24;
+    const low=phase?-extent:Math.min(-extent*.64,1.1*E);
+    const X=x=>left+(right-left)*(x/span+1)/2, Y=y=>top+(bottom-top)*(extent-y)/(extent-low);
+    const clip='clip-'+svg.id;
+    svg.setAttribute('height',h);
+    let html='<defs><clipPath id="'+clip+'"><rect x="'+left+'" y="'+top+'" width="'+(right-left)+'" height="'+(bottom-top)+'"/></clipPath></defs>';
+    const line=(x,y,a,b,c,d='')=>'<path d="M'+x+' '+y+' L'+a+' '+b+'" stroke="'+c+'" '+d+'/>';
+    const text=(x,y,t,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+t+'</text>';
+    const tick=n=>{const p=10**Math.floor(Math.log10(n));return [1,2,2.5,5,10].find(v=>v*p>=n)*p};
+    const dx=tick(2*span/(w<420?5:9)), dy=tick((extent-low)/(phase?6:4));
+    for(let j=-Math.floor(span/dx);j<=Math.floor(span/dx);j++) {
+      const px=X(j*dx);
+      html+=line(px,top,px,bottom,j?grid:axis)+text(px,h-6,fmt(j*dx));
+    }
+    for(let j=Math.ceil(low/dy);j<=Math.floor(extent/dy);j++) {
+      const py=Y(j*dy);
+      html+=line(left,py,right,py,j?grid:axis)+text(left-7,py+4,fmt(j*dy),'end');
+    }
+    html+=text(right,16,'x, м','end')+(phase?text(2,16,'v, м/с','start'):'');
+    html+='<g clip-path="url(#'+clip+')">';
+    function curve(level,sign,color,width) {
+      let d='',inside=false,prevX=-span,prevD=0;
+      const N=2*Math.ceil(w);
+      for(let j=0;j<=N;j++){
+        const x=span*(2*j/N-1), gap=level-U(x), good=!phase||gap>=0;
+        if(phase && j>0 && good!==inside){
+          const root=X(prevX+(x-prevX)*prevD/(prevD-gap));
+          d+=(inside?'L':'M')+root.toFixed(2)+' '+Y(0).toFixed(2);
+        }
+        if(good) {
+          const y=phase?sign*Math.sqrt(2*gap/m):U(x);
+          d+=(d.length?'L':'M')+X(x).toFixed(2)+' '+Y(y).toFixed(2);
+        }
+        inside=good;prevX=x;prevD=gap;
+      }
+      return '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-linejoin="round"/>';
+    }
+    if(phase) {
+      const levels=new Set([0,...[-.8,-.5,-.2,.13,.34,.6,.93,1.34].map(r=>r*(r<0?Math.abs(floor):scale))]);
+      for(const lev of levels) for(const sign of [-1,1]) html+=curve(lev,sign,'#aec8c3',1.15);
+      for(const sign of [-1,1]) html+=curve(E,sign,teal,2.7);
+    } else {
+      html+=curve(0,1,'#233e48',2.2)+line(left,Y(E),right,Y(E),teal,'stroke-width="1.7" stroke-dasharray="5 4"');
+    }
+    for(const p of points){
+      const a=X(p.x), b=Y(phase?0:U(p.x));
+      html+=p.stable?'<circle cx="'+a+'" cy="'+b+'" r="4.8" fill="'+teal+'" stroke="white" stroke-width="1.5"/>':
+        '<rect x="'+(a-4.5)+'" y="'+(b-4.5)+'" width="9" height="9" transform="rotate(45 '+a+' '+b+')" fill="'+red+'" stroke="white" stroke-width="1.5"/>';
+    }
+    svg.innerHTML=html+'</g>';
+  }
+}
+for(const id of ['m','k','lam','E']) el(id).oninput=render;
+buttons.forEach(b=>b.onclick=()=>setModel({m:+el('m').value,k:+b.dataset.k,lam:+b.dataset.lam}));
+el('reset').onclick=()=>setModel(initial);
+window.addEventListener('resize',render);
+setModel(initial);
+</script>
+</html>

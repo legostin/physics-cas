@@ -1,0 +1,9 @@
+[project]
+name = "physics-cas"
+version = "0.1.0"
+description = "Discover polynomial first integrals and check them with Lean and Physlib"
+requires-python = ">=3.11"
+dependencies = ["sympy>=1.13,<2"]
+
+[tool.uv]
+package = false
