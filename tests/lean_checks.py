@@ -6,7 +6,7 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 
-from physics_cas import curved_lean, field_lean, synthesis_lean
+from physics_cas import compare_lean, curved_lean, field_lean, synthesis_lean
 from physics_cas.discover import discover
 from physics_cas.family import analyze
 from physics_cas.lab import experiment
@@ -18,6 +18,19 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_comparison_certificates(self):
+        for name in ("response", "dimension", "hair", "Trace"):
+            with self.subTest(model=name):
+                theorem = "Response.identifiable" if name == "Trace" else compare_lean.THEOREM
+                verify((EXAMPLES / "compare" / f"{name}.lean").read_text(), theorem=theorem)
+
+    def test_comparison_reject_excessive_error(self):
+        source = (EXAMPLES / "compare/response.lean").read_text()
+        wrong = source.replace("(1/20 : ℝ)", "(1/10 : ℝ)")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|contradiction"):
+            verify(wrong, theorem=compare_lean.THEOREM)
+
     def test_curved_reports(self):
         for name in ("dyon", "melvin", "hair", "HigherPole"):
             with self.subTest(model=name):

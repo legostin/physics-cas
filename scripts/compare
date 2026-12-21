@@ -1,0 +1,40 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+mode=${1:-}
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/compare [--verify|--replay]' >&2; exit 1; fi
+out=build/compare
+models="response dimension hair"
+
+run_comparison() {
+    uv run --locked python -m physics_cas compare "$@"
+}
+case "$mode" in
+    --replay)
+        for name in $models; do
+            run_comparison --replay "reports/compare/$name.json"
+        done
+        uv run --locked python -m research.compare_checks --check
+        exit 0 ;;
+    ""|--verify) ;;
+    *) echo 'Usage: scripts/compare [--verify|--replay]' >&2; exit 1 ;;
+esac
+
+for name in $models; do
+    expected=2
+    if [ "$name" = hair ]; then expected=0; fi
+    code=0
+    run_comparison "examples/compare/$name.toml" --json "$out/$name.json" \
+        --emit "$out/$name.lean" ${mode:+"$mode"} || code=$?
+    if [ "$code" -ne "$expected" ]; then echo "Unexpected comparison status $name" >&2; exit 1; fi
+    if [ "$code" = 2 ]; then grep -q '"status": "PARTIAL"' "$out/$name.json"; fi
+done
+
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.compare_checks --json "$out/controls.json" --verify-trace
+    mkdir -p reports/compare
+    for name in $models controls; do cp "$out/$name.json" reports/compare/; done
+    for name in $models; do cp "$out/$name.lean" examples/compare/; done
+else
+    uv run --locked python -m research.compare_checks --json "$out/controls.json"
+fi

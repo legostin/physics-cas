@@ -1,0 +1,17 @@
+# Angular coordinates w = sin(theta)^2, p, q on the unit 3-sphere.
+coordinates = ["v","r","w","p","q"]
+parameters = ["M","Q","L","b","c","mu","xi","alpha","beta"]
+solve = ["b","c"]
+metric = [
+  ["-(1-M/r^2+b/r^4-c*r^2)", "1", "0", "0","0"],
+  ["1","0","0","0","0"],
+  ["0","0","r^2/(4*w*(1-w))","0","0"],
+  ["0","0","0","r^2*w","0"],
+  ["0","0","0","0","r^2*(1-w)"]
+]
+vector = ["-Q/(2*r^2)","0","0","0","0"]
+
+[theory]
+curvature = "1-xi*phi^2"
+gauge = "1+alpha*phi^2+beta*phi^4"
+energy = "L+mu*phi^2/2"

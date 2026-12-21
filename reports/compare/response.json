@@ -1,0 +1,1271 @@
+{
+  "backgrounds": {
+    "rn": {
+      "checked_components": 21,
+      "differential_identities": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "fit": {
+        "elimination_input": 0,
+        "equations": 8,
+        "parameters": {
+          "b": "(P**2 + Q**2)/2",
+          "c": "L/3"
+        },
+        "relations": [],
+        "remaining_symbols": [
+          "M",
+          "Q",
+          "P",
+          "L",
+          "mu",
+          "xi",
+          "alpha",
+          "beta"
+        ]
+      },
+      "maxwell_square": "2*(P - Q)*(P + Q)/r**4",
+      "nonzero": [
+        "r",
+        "z + 1",
+        "z - 1"
+      ],
+      "ricci_scalar": "4*L",
+      "status": "SYMBOLIC"
+    }
+  },
+  "format": "physics-cas/compare/1",
+  "identical_profiles": [
+    [
+      "base",
+      "shift"
+    ],
+    [
+      "base",
+      "quartic"
+    ],
+    [
+      "shift",
+      "quartic"
+    ]
+  ],
+  "identification": {
+    "accessible": {
+      "balanced": {
+        "rank": 1,
+        "signals": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "(25*mu + 3*xi)/25",
+          "ricci": "3/25",
+          "scalar": "0"
+        }
+      },
+      "magnetic": {
+        "rank": 2,
+        "signals": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "(48*alpha + 25*mu*r**4 + 3*r**4*xi)/(25*r**4)",
+          "ricci": "3/25",
+          "scalar": "0"
+        }
+      }
+    },
+    "independent_rows": [
+      [
+        "25",
+        "3",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "48",
+        "0"
+      ]
+    ],
+    "nullspace": [
+      [
+        "-3/25",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "parameters": [
+      "mu",
+      "xi",
+      "alpha",
+      "beta"
+    ],
+    "rank": 2
+  },
+  "input": {
+    "at": {
+      "p": "0",
+      "v": "0",
+      "z": "0"
+    },
+    "axis": "r",
+    "candidate": [
+      {
+        "model": "rn",
+        "name": "base",
+        "parameters": {
+          "alpha": "0",
+          "beta": "0",
+          "mu": "1/4",
+          "xi": "0"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "shift",
+        "parameters": {
+          "alpha": "0",
+          "beta": "0",
+          "mu": "13/100",
+          "xi": "1"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "quartic",
+        "parameters": {
+          "alpha": "0",
+          "beta": "1",
+          "mu": "1/4",
+          "xi": "0"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "gravity",
+        "parameters": {
+          "alpha": "0",
+          "beta": "0",
+          "mu": "1/4",
+          "xi": "1"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "maxwell",
+        "parameters": {
+          "alpha": "1/8",
+          "beta": "0",
+          "mu": "1/4",
+          "xi": "0"
+        }
+      }
+    ],
+    "infer": [
+      "mu",
+      "xi",
+      "alpha",
+      "beta"
+    ],
+    "interval": [
+      "1",
+      "9"
+    ],
+    "models": {
+      "rn": {
+        "coordinates": [
+          "v",
+          "r",
+          "z",
+          "p"
+        ],
+        "metric": [
+          [
+            "-(1-2*M/r+b/r^2-c*r^2)",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "r^2/(1-z^2)",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "r^2*(1-z^2)"
+          ]
+        ],
+        "parameters": [
+          "M",
+          "Q",
+          "P",
+          "L",
+          "b",
+          "c",
+          "mu",
+          "xi",
+          "alpha",
+          "beta"
+        ],
+        "solve": [
+          "b",
+          "c"
+        ],
+        "theory": {
+          "curvature": "1-xi*phi^2",
+          "energy": "L+mu*phi^2/2",
+          "gauge": "1+alpha*phi^2+beta*phi^4"
+        },
+        "vector": [
+          "-Q/r",
+          "0",
+          "0",
+          "P*z"
+        ]
+      }
+    },
+    "observer": "v",
+    "positive": [
+      "curvature",
+      "kinetic",
+      "gauge"
+    ],
+    "probes": {
+      "electric2": "0",
+      "field2": "0",
+      "mass2": "1/20",
+      "ricci": "0",
+      "scalar": "0"
+    },
+    "setting": [
+      {
+        "name": "balanced",
+        "parameters": {
+          "L": "3/100",
+          "M": "1",
+          "P": "1",
+          "Q": "1"
+        }
+      },
+      {
+        "name": "magnetic",
+        "parameters": {
+          "L": "3/100",
+          "M": "1",
+          "P": "7/5",
+          "Q": "1/5"
+        }
+      }
+    ]
+  },
+  "minimum_readings": 2,
+  "plan": [
+    {
+      "bernstein": {
+        "-r**4 + 100*r**2 - 200*r + 100": [
+          "319",
+          "611",
+          "3077/3",
+          "1371",
+          "1199"
+        ],
+        "1": [
+          "1"
+        ],
+        "1/25": [
+          "1/25"
+        ],
+        "100": [
+          "100"
+        ],
+        "100*r**2": [
+          "900",
+          "2100",
+          "4900"
+        ],
+        "4": [
+          "4"
+        ],
+        "r": [
+          "3",
+          "7"
+        ],
+        "r**2": [
+          "9",
+          "21",
+          "49"
+        ],
+        "r**4": [
+          "81",
+          "189",
+          "441",
+          "1029",
+          "2401"
+        ]
+      },
+      "bounds": [
+        {
+          "candidate": "base",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "shift",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "quartic",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "maxwell",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        }
+      ],
+      "closed_interval": [
+        "3",
+        "7"
+      ],
+      "covers": [
+        [
+          "base",
+          "gravity"
+        ],
+        [
+          "shift",
+          "gravity"
+        ],
+        [
+          "quartic",
+          "gravity"
+        ],
+        [
+          "gravity",
+          "maxwell"
+        ]
+      ],
+      "positive_guards": [
+        "-r**4 + 100*r**2 - 200*r + 100",
+        "100*r**2",
+        "1",
+        "r**2",
+        "r**4",
+        "r"
+      ],
+      "probe": "mass2",
+      "sample": "5",
+      "setting": "balanced"
+    },
+    {
+      "bernstein": {
+        "-r**4 + 100*r**2 - 200*r + 100": [
+          "100079/65536",
+          "563477/327680",
+          "9445253/4915200",
+          "17475213/8192000",
+          "96430719/40960000"
+        ],
+        "1": [
+          "1"
+        ],
+        "1/25": [
+          "1/25"
+        ],
+        "100": [
+          "100"
+        ],
+        "100*r**2": [
+          "9025/64",
+          "9215/64",
+          "9409/64"
+        ],
+        "100*r**4": [
+          "3258025/16384",
+          "3326615/16384",
+          "3396649/16384",
+          "17340787/81920",
+          "88529281/409600"
+        ],
+        "17/540": [
+          "17/540"
+        ],
+        "24 - 1165*r**4/108": [
+          "18045347/7077888",
+          "14849053/7077888",
+          "57927343/35389440",
+          "206329429/176947200",
+          "606341527/884736000"
+        ],
+        "4": [
+          "4"
+        ],
+        "r": [
+          "19/16",
+          "97/80"
+        ],
+        "r**2": [
+          "361/256",
+          "1843/1280",
+          "9409/6400"
+        ],
+        "r**4": [
+          "130321/65536",
+          "665323/327680",
+          "3396649/1638400",
+          "17340787/8192000",
+          "88529281/40960000"
+        ]
+      },
+      "bounds": [
+        {
+          "candidate": "base",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "base",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "133/432"
+        },
+        {
+          "candidate": "maxwell",
+          "denominator": "100*r**4",
+          "error": "1/20",
+          "numerator": "25*r**4 + 24",
+          "side": "above",
+          "threshold": "133/432"
+        },
+        {
+          "candidate": "shift",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "shift",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "133/432"
+        },
+        {
+          "candidate": "maxwell",
+          "denominator": "100*r**4",
+          "error": "1/20",
+          "numerator": "25*r**4 + 24",
+          "side": "above",
+          "threshold": "133/432"
+        },
+        {
+          "candidate": "quartic",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "gravity",
+          "denominator": "100",
+          "error": "1/20",
+          "numerator": "37",
+          "side": "above",
+          "threshold": "31/100"
+        },
+        {
+          "candidate": "quartic",
+          "denominator": "4",
+          "error": "1/20",
+          "numerator": "1",
+          "side": "below",
+          "threshold": "133/432"
+        },
+        {
+          "candidate": "maxwell",
+          "denominator": "100*r**4",
+          "error": "1/20",
+          "numerator": "25*r**4 + 24",
+          "side": "above",
+          "threshold": "133/432"
+        }
+      ],
+      "closed_interval": [
+        "19/16",
+        "97/80"
+      ],
+      "covers": [
+        [
+          "base",
+          "gravity"
+        ],
+        [
+          "base",
+          "maxwell"
+        ],
+        [
+          "shift",
+          "gravity"
+        ],
+        [
+          "shift",
+          "maxwell"
+        ],
+        [
+          "quartic",
+          "gravity"
+        ],
+        [
+          "quartic",
+          "maxwell"
+        ]
+      ],
+      "positive_guards": [
+        "-r**4 + 100*r**2 - 200*r + 100",
+        "100*r**2",
+        "1",
+        "r**2",
+        "r**4",
+        "r"
+      ],
+      "probe": "mass2",
+      "sample": "6/5",
+      "setting": "magnetic"
+    }
+  ],
+  "scope": "Local profiles on a common chart. Independent bounded errors. Minimum number of single-channel readings separating every separable pair.",
+  "settings": {
+    "balanced": {
+      "accessible_cells": [
+        {
+          "after_events": 1,
+          "sample": "5",
+          "separated": {
+            "mass2": [
+              [
+                "base",
+                "gravity"
+              ],
+              [
+                "shift",
+                "gravity"
+              ],
+              [
+                "quartic",
+                "gravity"
+              ],
+              [
+                "gravity",
+                "maxwell"
+              ]
+            ]
+          }
+        }
+      ],
+      "common_chart_groups": {
+        "action": [
+          [
+            "base"
+          ],
+          [
+            "shift"
+          ],
+          [
+            "quartic"
+          ],
+          [
+            "gravity"
+          ],
+          [
+            "maxwell"
+          ]
+        ],
+        "metric": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "scalar": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "strength": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "positive/base/minor1",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "559/496",
+            "488/433"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "positive/base/minor1",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "3842/433",
+            "4401/496"
+          ]
+        }
+      ],
+      "nonzero": {
+        "nonzero/base/r": "r",
+        "nonzero/base/z + 1": "1",
+        "nonzero/base/z - 1": "-1"
+      },
+      "positive": {
+        "positive/base/minor1": "-(r**4 - 100*r**2 + 200*r - 100)/(100*r**2)",
+        "positive/base/minor2": "1",
+        "positive/base/minor3": "r**2",
+        "positive/base/minor4": "r**4"
+      },
+      "profiles": {
+        "base": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "gravity": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "37/100",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "maxwell": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "quartic": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "shift": {
+          "electric2": "r**(-4)",
+          "field2": "0",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        }
+      },
+      "residual_orders": [
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "base",
+            "shift"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 4,
+            "scalar": null
+          },
+          "pair": [
+            "base",
+            "quartic"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "base",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "base",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "shift",
+            "quartic"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "shift",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "shift",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "quartic",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "quartic",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "gravity",
+            "maxwell"
+          ]
+        }
+      ]
+    },
+    "magnetic": {
+      "accessible_cells": [
+        {
+          "after_events": 2,
+          "sample": "6/5",
+          "separated": {
+            "mass2": [
+              [
+                "base",
+                "gravity"
+              ],
+              [
+                "base",
+                "maxwell"
+              ],
+              [
+                "shift",
+                "gravity"
+              ],
+              [
+                "shift",
+                "maxwell"
+              ],
+              [
+                "quartic",
+                "gravity"
+              ],
+              [
+                "quartic",
+                "maxwell"
+              ]
+            ]
+          }
+        },
+        {
+          "after_events": 3,
+          "sample": "3/2",
+          "separated": {
+            "mass2": [
+              [
+                "base",
+                "gravity"
+              ],
+              [
+                "shift",
+                "gravity"
+              ],
+              [
+                "quartic",
+                "gravity"
+              ]
+            ]
+          }
+        },
+        {
+          "after_events": 4,
+          "sample": "5",
+          "separated": {
+            "mass2": [
+              [
+                "base",
+                "gravity"
+              ],
+              [
+                "shift",
+                "gravity"
+              ],
+              [
+                "quartic",
+                "gravity"
+              ],
+              [
+                "gravity",
+                "maxwell"
+              ]
+            ]
+          }
+        }
+      ],
+      "common_chart_groups": {
+        "action": [
+          [
+            "base"
+          ],
+          [
+            "shift"
+          ],
+          [
+            "quartic"
+          ],
+          [
+            "gravity"
+          ],
+          [
+            "maxwell"
+          ]
+        ],
+        "metric": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "scalar": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "strength": [
+          [
+            "base",
+            "shift",
+            "quartic",
+            "gravity",
+            "maxwell"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "gap/mass2/gravity/maxwell",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "883/864",
+            "790/773"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "positive/base/minor1",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "559/496",
+            "488/433"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "gap/mass2/base/maxwell",
+              "order": 1
+            },
+            {
+              "kind": "zero",
+              "name": "gap/mass2/shift/maxwell",
+              "order": 1
+            },
+            {
+              "kind": "zero",
+              "name": "gap/mass2/quartic/maxwell",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "875/703",
+            "992/797"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "gap/mass2/gravity/maxwell",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "5297/2846",
+            "523/281"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "positive/base/minor1",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "3842/433",
+            "4401/496"
+          ]
+        }
+      ],
+      "nonzero": {
+        "nonzero/base/r": "r",
+        "nonzero/base/z + 1": "1",
+        "nonzero/base/z - 1": "-1"
+      },
+      "positive": {
+        "positive/base/minor1": "-(r**4 - 100*r**2 + 200*r - 100)/(100*r**2)",
+        "positive/base/minor2": "1",
+        "positive/base/minor3": "r**2",
+        "positive/base/minor4": "r**4"
+      },
+      "profiles": {
+        "base": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "gravity": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "37/100",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "maxwell": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "(25*r**4 + 24)/(100*r**4)",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "quartic": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        },
+        "shift": {
+          "electric2": "1/(25*r**4)",
+          "field2": "96/(25*r**4)",
+          "mass2": "1/4",
+          "ricci": "3/25",
+          "scalar": "0"
+        }
+      },
+      "residual_orders": [
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "base",
+            "shift"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 4,
+            "scalar": 3
+          },
+          "pair": [
+            "base",
+            "quartic"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "base",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "base",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 2,
+            "scalar": 3
+          },
+          "pair": [
+            "shift",
+            "quartic"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "shift",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "shift",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 4,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "quartic",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "quartic",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "gravity",
+            "maxwell"
+          ]
+        }
+      ]
+    }
+  },
+  "status": "PARTIAL",
+  "sympy": "1.14.0",
+  "unseparated": [
+    [
+      "base",
+      "shift"
+    ],
+    [
+      "base",
+      "quartic"
+    ],
+    [
+      "shift",
+      "quartic"
+    ]
+  ]
+}

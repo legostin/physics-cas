@@ -1,0 +1,26 @@
+axis = "r"
+observer = "v"
+interval = ["3/4","3"]
+at = {v="0", w="1/2", p="0", q="0"}
+infer = ["mu","xi","alpha","beta"]
+models = {rn="five.toml"}
+probes = {ricci="0", field2="0", mass2="1/16"}
+
+[[setting]]
+name = "electric"
+parameters = {M="7/6", L="0", Q="1"}
+
+[[candidate]]
+name = "base"
+model = "rn"
+parameters = {mu="0", xi="0", alpha="0", beta="0"}
+
+[[candidate]]
+name = "gravity"
+model = "rn"
+parameters = {mu="0", xi="3", alpha="0", beta="0"}
+
+[[candidate]]
+name = "maxwell"
+model = "rn"
+parameters = {mu="0", xi="0", alpha="1", beta="0"}

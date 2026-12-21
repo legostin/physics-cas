@@ -4,6 +4,19 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Discriminating theories with identical backgrounds
+
+~~~sh
+uv run --locked python -m physics_cas compare examples/compare/hair.toml --json build/compare.json
+scripts/compare --replay
+# After scripts/setup
+uv run --locked python -m physics_cas compare --replay build/compare.json --verify
+~~~
+
+The [comparison mode](compare.md) checks field solutions in a common chart, restricts observations to timelike observers and selects the smallest number of single-channel readings that separates every distinguishable pair under bounded errors. Its Lean certificates check inequalities throughout closed intervals. The search and its optimality are separate symbolic calculations.
+
+[Study 008](../research/008-response.md) also tests theories sharing all background fields. The linear scalar response identifies only two combinations of the four couplings. A fixed-background displacement reveals which residuals differ at higher orders. These are local equation comparisons, with no claim of observational access or nonlinear stability.
+
 ## Geometry and matter with backreaction
 
 ~~~sh

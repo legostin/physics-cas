@@ -1,0 +1,26 @@
+axis = "r"
+observer = "v"
+interval = ["11/10","9"]
+at = {v="0", z="0", p="0"}
+positive = ["curvature","gauge","kinetic"]
+models = {hair="../curved/hair.toml", plain="../curved/dyon.toml"}
+probes = {ricci="0", ricci2="0", electric2="0", field2="1/1000"}
+
+[[setting]]
+name = "exterior"
+parameters = {M="1", L="3/100", Q="1"}
+
+[[candidate]]
+name = "plain"
+model = "plain"
+parameters = {P="1"}
+
+[[candidate]]
+name = "strong"
+model = "hair"
+parameters = {P="-1/2", H="3/2", a4="-1/450"}
+
+[[candidate]]
+name = "weak"
+model = "hair"
+parameters = {P="311/314", H="75/314", a4="-(314/75)^2/200"}

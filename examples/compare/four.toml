@@ -1,0 +1,16 @@
+# Scalar-free family in four dimensions. The field equation still tests phi = 0.
+coordinates = ["v","r","z","p"]
+parameters = ["M","Q","P","L","b","c","mu","xi","alpha","beta"]
+solve = ["b","c"]
+metric = [
+  ["-(1-2*M/r+b/r^2-c*r^2)", "1", "0", "0"],
+  ["1","0","0","0"],
+  ["0","0","r^2/(1-z^2)","0"],
+  ["0","0","0","r^2*(1-z^2)"]
+]
+vector = ["-Q/r","0","0","P*z"]
+
+[theory]
+curvature = "1-xi*phi^2"
+gauge = "1+alpha*phi^2+beta*phi^4"
+energy = "L+mu*phi^2/2"

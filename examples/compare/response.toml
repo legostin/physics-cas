@@ -1,0 +1,42 @@
+# Equal geometry in both settings. Only candidate parameters vary between theories.
+axis = "r"
+observer = "v"
+interval = ["1", "9"]
+at = {v="0", z="0", p="0"}
+positive = ["curvature", "kinetic", "gauge"]
+infer = ["mu", "xi", "alpha", "beta"]
+models = {rn="four.toml"}
+probes = {ricci="0", field2="0", electric2="0", scalar="0", mass2="1/20"}
+
+[[setting]]
+name = "balanced"
+parameters = {M="1", L="3/100", Q="1", P="1"}
+
+[[setting]]
+name = "magnetic"
+parameters = {M="1", L="3/100", Q="1/5", P="7/5"}
+
+[[candidate]]
+name = "base"
+model = "rn"
+parameters = {mu="1/4", xi="0", alpha="0", beta="0"}
+
+[[candidate]]
+name = "shift"
+model = "rn"
+parameters = {mu="13/100", xi="1", alpha="0", beta="0"}
+
+[[candidate]]
+name = "quartic"
+model = "rn"
+parameters = {mu="1/4", xi="0", alpha="0", beta="1"}
+
+[[candidate]]
+name = "gravity"
+model = "rn"
+parameters = {mu="1/4", xi="1", alpha="0", beta="0"}
+
+[[candidate]]
+name = "maxwell"
+model = "rn"
+parameters = {mu="1/4", xi="0", alpha="1/8", beta="0"}

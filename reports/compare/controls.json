@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "background": 52,
+    "coverage": 3,
+    "first_variation": 52,
+    "lower_bound": 4,
+    "noise_sweep": 5,
+    "perturbed_residual_orders": 69,
+    "root_counts": 55,
+    "trace": 2
+  },
+  "error_sweep": {
+    "1/10": {
+      "readings": 0,
+      "unseparated": 10
+    },
+    "1/20": {
+      "readings": 2,
+      "unseparated": 3
+    },
+    "1/40": {
+      "readings": 1,
+      "unseparated": 3
+    },
+    "3/100": {
+      "readings": 2,
+      "unseparated": 3
+    },
+    "3/50": {
+      "readings": 1,
+      "unseparated": 7
+    }
+  },
+  "scope": "Fixed-background equation residuals with a test displacement. No nonlinear solution, instability or direct astrophysical measurement is implied."
+}

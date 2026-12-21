@@ -1,0 +1,533 @@
+{
+  "backgrounds": {
+    "rn": {
+      "checked_components": 31,
+      "differential_identities": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "fit": {
+        "elimination_input": 0,
+        "equations": 10,
+        "parameters": {
+          "b": "Q**2/6",
+          "c": "L/6"
+        },
+        "relations": [],
+        "remaining_symbols": [
+          "M",
+          "Q",
+          "L",
+          "mu",
+          "xi",
+          "alpha",
+          "beta"
+        ]
+      },
+      "maxwell_square": "-2*Q**2/r**6",
+      "nonzero": [
+        "r",
+        "w",
+        "w - 1"
+      ],
+      "ricci_scalar": "(10*L*r**6 - Q**2)/(3*r**6)",
+      "status": "SYMBOLIC"
+    }
+  },
+  "format": "physics-cas/compare/1",
+  "identical_profiles": [
+    [
+      "gravity",
+      "maxwell"
+    ]
+  ],
+  "identification": {
+    "accessible": {
+      "electric": {
+        "rank": 2,
+        "signals": {
+          "field2": "-2/r**6",
+          "mass2": "(-3*alpha + 3*mu*r**6 - xi)/(3*r**6)",
+          "ricci": "-1/(3*r**6)"
+        }
+      }
+    },
+    "independent_rows": [
+      [
+        "0",
+        "-1",
+        "-3",
+        "0"
+      ],
+      [
+        "3",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "nullspace": [
+      [
+        "0",
+        "-3",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "parameters": [
+      "mu",
+      "xi",
+      "alpha",
+      "beta"
+    ],
+    "rank": 2
+  },
+  "input": {
+    "at": {
+      "p": "0",
+      "q": "0",
+      "v": "0",
+      "w": "1/2"
+    },
+    "axis": "r",
+    "candidate": [
+      {
+        "model": "rn",
+        "name": "base",
+        "parameters": {
+          "alpha": "0",
+          "beta": "0",
+          "mu": "0",
+          "xi": "0"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "gravity",
+        "parameters": {
+          "alpha": "0",
+          "beta": "0",
+          "mu": "0",
+          "xi": "3"
+        }
+      },
+      {
+        "model": "rn",
+        "name": "maxwell",
+        "parameters": {
+          "alpha": "1",
+          "beta": "0",
+          "mu": "0",
+          "xi": "0"
+        }
+      }
+    ],
+    "infer": [
+      "mu",
+      "xi",
+      "alpha",
+      "beta"
+    ],
+    "interval": [
+      "3/4",
+      "3"
+    ],
+    "models": {
+      "rn": {
+        "coordinates": [
+          "v",
+          "r",
+          "w",
+          "p",
+          "q"
+        ],
+        "metric": [
+          [
+            "-(1-M/r^2+b/r^4-c*r^2)",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "r^2/(4*w*(1-w))",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "r^2*w",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "r^2*(1-w)"
+          ]
+        ],
+        "parameters": [
+          "M",
+          "Q",
+          "L",
+          "b",
+          "c",
+          "mu",
+          "xi",
+          "alpha",
+          "beta"
+        ],
+        "solve": [
+          "b",
+          "c"
+        ],
+        "theory": {
+          "curvature": "1-xi*phi^2",
+          "energy": "L+mu*phi^2/2",
+          "gauge": "1+alpha*phi^2+beta*phi^4"
+        },
+        "vector": [
+          "-Q/(2*r^2)",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    "observer": "v",
+    "probes": {
+      "field2": "0",
+      "mass2": "1/16",
+      "ricci": "0"
+    },
+    "setting": [
+      {
+        "name": "electric",
+        "parameters": {
+          "L": "0",
+          "M": "7/6",
+          "Q": "1"
+        }
+      }
+    ]
+  },
+  "minimum_readings": 1,
+  "plan": [
+    {
+      "bernstein": {
+        "1": [
+          "1"
+        ],
+        "1 - 48393*r**6/250000": [
+          "1917612680767/4194304000000",
+          "1677960962953/4194304000000",
+          "1413082748527/4194304000000",
+          "1120322616793/4194304000000",
+          "796745629087/4194304000000",
+          "439107905833/4194304000000",
+          "43824106447/4194304000000"
+        ],
+        "17143/250000": [
+          "17143/250000"
+        ],
+        "2": [
+          "2"
+        ],
+        "4": [
+          "4"
+        ],
+        "6*r**4": [
+          "390963/32768",
+          "432117/32768",
+          "477603/32768",
+          "527877/32768",
+          "583443/32768"
+        ],
+        "6*r**4 - 7*r**2 + 1": [
+          "100275/32768",
+          "124405/32768",
+          "456809/98304",
+          "184325/32768",
+          "221075/32768"
+        ],
+        "r": [
+          "19/16",
+          "21/16"
+        ],
+        "r**2": [
+          "361/256",
+          "399/256",
+          "441/256"
+        ],
+        "r**4": [
+          "130321/65536",
+          "144039/65536",
+          "159201/65536",
+          "175959/65536",
+          "194481/65536"
+        ],
+        "r**6": [
+          "47045881/16777216",
+          "51998079/16777216",
+          "57471561/16777216",
+          "63521199/16777216",
+          "70207641/16777216",
+          "77597919/16777216",
+          "85766121/16777216"
+        ]
+      },
+      "bounds": [
+        {
+          "candidate": "gravity",
+          "denominator": "r**6",
+          "error": "1/16",
+          "numerator": "-1",
+          "side": "below",
+          "threshold": "-2048/15625"
+        },
+        {
+          "candidate": "base",
+          "denominator": "1",
+          "error": "1/16",
+          "numerator": "0",
+          "side": "above",
+          "threshold": "-2048/15625"
+        },
+        {
+          "candidate": "maxwell",
+          "denominator": "r**6",
+          "error": "1/16",
+          "numerator": "-1",
+          "side": "below",
+          "threshold": "-2048/15625"
+        },
+        {
+          "candidate": "base",
+          "denominator": "1",
+          "error": "1/16",
+          "numerator": "0",
+          "side": "above",
+          "threshold": "-2048/15625"
+        }
+      ],
+      "closed_interval": [
+        "19/16",
+        "21/16"
+      ],
+      "covers": [
+        [
+          "base",
+          "gravity"
+        ],
+        [
+          "base",
+          "maxwell"
+        ]
+      ],
+      "positive_guards": [
+        "6*r**4 - 7*r**2 + 1",
+        "6*r**4",
+        "1",
+        "r**2",
+        "r**4",
+        "2",
+        "r**6",
+        "4",
+        "r"
+      ],
+      "probe": "mass2",
+      "sample": "5/4",
+      "setting": "electric"
+    }
+  ],
+  "scope": "Local profiles on a common chart. Independent bounded errors. Minimum number of single-channel readings separating every separable pair.",
+  "settings": {
+    "electric": {
+      "accessible_cells": [
+        {
+          "after_events": 1,
+          "sample": "5/4",
+          "separated": {
+            "mass2": [
+              [
+                "base",
+                "gravity"
+              ],
+              [
+                "base",
+                "maxwell"
+              ]
+            ]
+          }
+        },
+        {
+          "after_events": 2,
+          "sample": "2",
+          "separated": {}
+        }
+      ],
+      "common_chart_groups": {
+        "action": [
+          [
+            "base"
+          ],
+          [
+            "gravity"
+          ],
+          [
+            "maxwell"
+          ]
+        ],
+        "metric": [
+          [
+            "base",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "scalar": [
+          [
+            "base",
+            "gravity",
+            "maxwell"
+          ]
+        ],
+        "strength": [
+          [
+            "base",
+            "gravity",
+            "maxwell"
+          ]
+        ]
+      },
+      "events": [
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "positive/base/minor1",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "hits": [
+            {
+              "kind": "zero",
+              "name": "gap/mass2/base/gravity",
+              "order": 1
+            },
+            {
+              "kind": "zero",
+              "name": "gap/mass2/base/maxwell",
+              "order": 1
+            }
+          ],
+          "interval": [
+            "816/577",
+            "577/408"
+          ]
+        }
+      ],
+      "nonzero": {
+        "nonzero/base/r": "r",
+        "nonzero/base/w": "1/2",
+        "nonzero/base/w - 1": "-1/2"
+      },
+      "positive": {
+        "positive/base/minor1": "-(-6*r**4 + 7*r**2 - 1)/(6*r**4)",
+        "positive/base/minor2": "1",
+        "positive/base/minor3": "r**2",
+        "positive/base/minor4": "r**4/2",
+        "positive/base/minor5": "r**6/4"
+      },
+      "profiles": {
+        "base": {
+          "field2": "-2/r**6",
+          "mass2": "0",
+          "ricci": "-1/(3*r**6)"
+        },
+        "gravity": {
+          "field2": "-2/r**6",
+          "mass2": "-1/r**6",
+          "ricci": "-1/(3*r**6)"
+        },
+        "maxwell": {
+          "field2": "-2/r**6",
+          "mass2": "-1/r**6",
+          "ricci": "-1/(3*r**6)"
+        }
+      },
+      "residual_orders": [
+        {
+          "orders": {
+            "maxwell": null,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "base",
+            "gravity"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": 1
+          },
+          "pair": [
+            "base",
+            "maxwell"
+          ]
+        },
+        {
+          "orders": {
+            "maxwell": 2,
+            "metric": 2,
+            "scalar": null
+          },
+          "pair": [
+            "gravity",
+            "maxwell"
+          ]
+        }
+      ]
+    }
+  },
+  "status": "PARTIAL",
+  "sympy": "1.14.0",
+  "unseparated": [
+    [
+      "gravity",
+      "maxwell"
+    ]
+  ]
+}
