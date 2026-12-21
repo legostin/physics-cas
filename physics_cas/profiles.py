@@ -28,7 +28,7 @@ def from_theory(theory, order):
     return Profiles(*(Jet(coeffs[k]) for k in ("gauge", "energy")))
 
 
-def flow(spec, order):
+def parse_flow(spec, parameters=()):
     """Auxiliary fields are functions of canonical distance s, not spacetime coordinates."""
     if not isinstance(spec, dict) or set(spec) != {"initial", "derivative", "gauge", "energy"}:
         raise ValueError("Нужны initial, derivative, gauge, energy")
@@ -44,14 +44,20 @@ def flow(spec, order):
     names = sorted(initial)
     axes = symbols(["s", *names])
     start = Expressions(()).vector([initial[k] for k in names])
-    env = Expressions(axes)
+    env = Expressions(axes + parameters)
     derivatives = env.vector([rates[k] for k in names])
     outputs = env.vector([spec["gauge"], spec["energy"]])
-    anchor = dict(zip(axes, (0, *start), strict=True))
+    anchor = dict(zip(axes, (sp.S.Zero, *start), strict=True))
     for guard in env.nonzero:
         v = guard.xreplace(anchor)
-        if v == 0 or not v.is_finite:
+        if v == 0 or (not v.free_symbols and not v.is_finite):
             raise ValueError("Знаменатель обращается в ноль в начальной точке")
+
+    return axes, start, derivatives, outputs, tuple(sorted(env.nonzero, key=str))
+
+
+def flow(spec, order):
+    axes, start, derivatives, outputs, _ = parse_flow(spec)
 
     def rhs(*args):
         return evaluate(derivatives, dict(zip(axes, args, strict=True)))

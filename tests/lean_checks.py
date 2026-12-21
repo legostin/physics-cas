@@ -11,6 +11,7 @@ from physics_cas import (
     curved_lean,
     field_lean,
     frame_lean,
+    measure_lean,
     synthesis_lean,
 )
 from physics_cas.discover import discover
@@ -24,6 +25,19 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_measurements(self):
+        for name in ("exchange", "drift", "retained", "modes", "coupling"):
+            with self.subTest(model=name):
+                source = (EXAMPLES / "measure" / f"{name}.lean").read_text()
+                verify(source, theorem=measure_lean.THEOREM)
+
+    def test_reject_overconfident_diameter(self):
+        source = (EXAMPLES / "measure/coupling.lean").read_text()
+        wrong = source.replace("check envelope1 32 =", "check envelope1 31 =", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|false"):
+            verify(wrong, theorem=measure_lean.THEOREM)
+
     def test_radial_formal_series(self):
         from research.radial_checks import verify_lemmas
 

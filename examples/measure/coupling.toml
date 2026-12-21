@@ -1,0 +1,25 @@
+# Only one rounded reading initially. No high derivatives or coupling supplied.
+kind = "radial"
+dimension = 4
+order = 9
+step = "1/20"
+scan = {parameter="a", interval=["0","2"], depth=11, plan_depth=8}
+observed = {near="84837/1000000"}
+
+[models.dilaton.flow]
+initial = {g="4"}
+derivative = {g="-a*g"}
+gauge = "g"
+energy = "0"
+
+[scenes.exterior]
+radius = "4"
+norm = "11/144"
+slope = "7/20"
+electric = "42/5"
+
+[probes]
+near = {scene="exterior", at="510000/123907", channel="norm", error="1/25000"}
+geometry = {scene="exterior", at="56875/13428", channel="norm", error="1/12500"}
+clock = {scene="exterior", at="56875/13428", channel="clock", error="1/4000"}
+electric = {scene="exterior", at="56875/13428", channel="electric", error="1/10000"}

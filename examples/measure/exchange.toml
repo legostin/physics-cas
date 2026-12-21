@@ -1,0 +1,25 @@
+kind = "radial"
+dimension = 4
+models = "../radial/branches.json"
+step = "1/40"
+order = 12
+bias = {meter="1/1000"}
+
+[scenes.electric]
+radius = "2"
+norm = "21/100"
+slope = "1"
+electric = "7/5"
+magnetic = "1/5"
+
+[scenes.magnetic]
+radius = "2"
+norm = "21/100"
+slope = "1"
+electric = "1/5"
+magnetic = "7/5"
+
+[probes]
+near = {scene="electric", at="11/5", channel="norm", instrument="meter", error="1/5000"}
+first = {scene="electric", at="5/2", channel="norm", instrument="meter", error="1/5000"}
+second = {scene="magnetic", at="5/2", channel="norm", instrument="meter", error="1/5000"}

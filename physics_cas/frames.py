@@ -19,6 +19,11 @@ FORMAT = "physics-cas/frames/1"
 
 
 def read_theory(dim, spec):
+    return action_domain(dim, spec)[0]
+
+
+def action_domain(dim, spec):
+    """Keep the original denominators even after simplifying the action."""
     if not isinstance(spec, dict) or set(spec) - {*KEYS, "anchor"}:
         raise ValueError("Проверьте функции действия и точку привязки")
     anchor = Expressions(()).parse(spec.get("anchor", "0"))
@@ -31,7 +36,7 @@ def read_theory(dim, spec):
         v = guard.subs(phi, anchor)
         if v == 0 or not v.is_finite:
             raise ValueError("Исходное выражение не определено в точке привязки")
-    return Theory.create(dim, anchor, terms)
+    return Theory.create(dim, anchor, terms), tuple(sorted(env.nonzero, key=str))
 
 
 def from_system(system):

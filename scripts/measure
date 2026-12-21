@@ -1,0 +1,52 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/measure
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/measure [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+
+measure() {
+    name=$1
+    expected=$2
+    shift 2
+    rm -f "$out/$name.json"
+    case "$name" in
+        first|after) ;;
+        *) set -- "$@" --emit "$out/$name.lean"
+           if [ "$mode" = --verify ]; then set -- "$@" --verify; fi ;;
+    esac
+    result=0
+    uv run --locked python -m physics_cas measure "$@" --json "$out/$name.json" || result=$?
+    if [ "$result" -ne "$expected" ] || [ ! -s "$out/$name.json" ]; then
+        echo "Unexpected exit code $result for $name" >&2
+        exit 1
+    fi
+}
+
+measure exchange 0 examples/measure/exchange.toml
+measure drift 2 examples/measure/drift.toml
+measure first 0 --resume "$out/exchange.json" --read first=2393/10000
+measure retained 0 --resume "$out/first.json" --read second=2389/10000
+measure modes 0 examples/measure/modes.toml
+measure coupling 0 examples/measure/coupling.toml
+measure after 0 --resume "$out/coupling.json" --read electric=12661/100000
+uv run --locked python -m research.measure_checks "$out"
+
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in exchange drift first retained modes coupling after controls; do
+    record reports/measure "$name.json"
+done
+for name in exchange drift retained modes coupling; do
+    record examples/measure "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

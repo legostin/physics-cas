@@ -268,7 +268,11 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
         return result.stdout
 
     target = next(
-        (name for name in ("PhysicsCAS.Frames", "PhysicsCAS.Lab") if f"import {name}" in source),
+        (
+            name
+            for name in ("PhysicsCAS.Frames", "PhysicsCAS.Lab", "PhysicsCAS.Measure")
+            if f"import {name}" in source
+        ),
         "PhysicsCAS",
     )
     lake("build", target)

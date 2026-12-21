@@ -4,6 +4,18 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Choosing the next measurement
+
+~~~sh
+uv run --locked python -m physics_cas measure examples/measure/coupling.toml --json build/start.json
+uv run --locked python -m physics_cas measure --resume build/start.json --read electric=12661/100000 --json build/updated.json
+scripts/measure --replay
+~~~
+
+[Measure](measure.md) propagates bounded uncertainties through rational differential equations from `lab` and `radial`. For a finite set of hypotheses it searches for a minimum-cost subset of measurements that separates every pair, allowing a shared calibration offset. For one continuous parameter it bounds the worst remaining diameter after each possible next measurement. Check `optimal_cost` or `minimax_certified` before claiming optimality.
+
+In [study 011](../research/011-measure.md), a synthetic electric field reading narrows the outer interval for the coupling exponent by a factor of 6.6. With ten times the electric sensor error, a geometric reading wins the initial comparison. Lean checks consequences of supplied interval bounds. The ODE enclosures and optimization run in Python.
+
 ## Inferring couplings from the metric
 
 ~~~sh

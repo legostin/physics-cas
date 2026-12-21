@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "measure":
+        from .measure import main as measure_main
+
+        return measure_main(argv[1:])
     if argv and argv[0] == "radial":
         from .radial import main as radial_main
 
@@ -240,7 +244,7 @@ def main(argv=None):
         return lab_main(argv[1:])
     parser = argparse.ArgumentParser(
         description="Поиск первых интегралов на прямой и на плоскости",
-        epilog="Для моделей, синтеза, полей и сравнения теорий вызовите python -m physics_cas с командой lab, synth, field, curved, compare, frames или radial и флагом --help",
+        epilog="Для моделей, синтеза, полей и сравнения теорий вызовите python -m physics_cas с командой lab, synth, field, curved, compare, frames, radial или measure и флагом --help",
     )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(

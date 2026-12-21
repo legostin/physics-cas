@@ -1,0 +1,19 @@
+kind = "lab"
+step = "1/20"
+order = 10
+outputs = {left="x", right="y", combined="x+2*y"}
+
+[models]
+slow = {lab="oscillator.toml", parameters={a="1", b="1"}}
+horizontal = {lab="oscillator.toml", parameters={a="4", b="1"}}
+vertical = {lab="oscillator.toml", parameters={a="1", b="4"}}
+fast = {lab="oscillator.toml", parameters={a="4", b="4"}}
+
+[scenes.start]
+at = "0"
+initial = {x=["999/1000","1001/1000"], y=["999/1000","1001/1000"], vx="0", vy="0"}
+
+[probes]
+left = {scene="start", channel="left", at="1/2", error="1/100"}
+right = {scene="start", channel="right", at="1/2", error="1/100"}
+combined = {scene="start", channel="combined", at="1/2", error="1/100", cost=3}
