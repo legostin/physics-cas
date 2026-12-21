@@ -51,6 +51,10 @@ def witness(run, name, offsets, future):
 
 def generate(run):
     r = run.report
+    if "families" in r:
+        from . import families_lean
+
+        return families_lean.generate(run, THEOREM)
     if "coordinates" in r:
         from . import joint_lean
 

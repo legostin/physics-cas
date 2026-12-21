@@ -1,0 +1,17 @@
+kind = "response"
+families = {}
+
+[models.flat]
+bounds = {b=["-3","3"]}
+response = {value="b"}
+
+[models.rising]
+bounds = {b=["-3","3"]}
+response = {value="b+t"}
+
+[scenes.run]
+
+[probes]
+early = {scene="run", channel="value", at="0", error="1/8"}
+late = {scene="run", channel="value", at="1", error="1/8"}
+far = {scene="run", channel="value", at="8", error="1/8", cost=4}

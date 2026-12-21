@@ -4,6 +4,18 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Experiments that distinguish independently fitted families
+
+~~~sh
+uv run --locked python -m physics_cas measure examples/families/couplings.toml --bounds
+uv run --locked python -m physics_cas measure examples/families/bao.toml --bounds
+scripts/families --replay
+~~~
+
+[Family comparison](families.md) fits each model to the previous observations with its own unknowns and instrument offsets. It looks for linear combinations of future readings with disjoint ranges, or two fits that give the same readings. The optional `robust=true` setting compares the tolerance to increased future errors among minimum-cost plans.
+
+[Study 013](../research/013-families.md) distinguishes two scalar couplings using synthetic electric fields at two radii. A second experiment uses six published radial DESI DR2 measurements and hypothetical error bounds. Of 56 proposed triples, three distinguish the chosen expansion histories. One still works after a 20% increase in the future errors. These bounds have no joint statistical confidence level. [Lean](../examples/families/bao.lean) checks the supplied inequalities, explicit witnesses and cost implications. The physical assumptions and construction of the enclosures are external.
+
 ## Joint parameter inference and model selection
 
 ~~~sh

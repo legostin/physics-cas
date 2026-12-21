@@ -1,0 +1,27 @@
+kind = "radial"
+dimension = 4
+step = "1/16"
+order = 7
+families = {depth=8}
+observed = {near="84837/1000000", clock="1358744/1000000"}
+
+[models.exponential]
+bounds = {a=["0","2"], u=["3/10","2/5"]}
+flow = {initial={g="4"}, derivative={g="-a*g"}, gauge="g", energy="0"}
+
+[models.linear]
+bounds = {b=["0","2"], u=["3/10","2/5"]}
+flow = {initial={g="4"}, derivative={g="-4*b"}, gauge="g", energy="0"}
+
+[scenes.exterior]
+radius = "4"
+norm = "11/144"
+slope = "u"
+electric = "42/5"
+
+[probes]
+near = {scene="exterior", at="510000/123907", channel="norm", error="1/25000"}
+clock = {scene="exterior", at="56875/13428", channel="clock", error="1/4000"}
+first = {scene="exterior", at="510000/123907", channel="electric", error="1/100000"}
+second = {scene="exterior", at="56875/13428", channel="electric", error="1/100000"}
+geometry = {scene="exterior", at="56875/13428", channel="norm", error="1/12500"}

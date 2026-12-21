@@ -1,0 +1,520 @@
+{
+  "confirmed_compatible": [
+    "arch",
+    "ray"
+  ],
+  "cost_floor": 1,
+  "counterexamples": [
+    {
+      "models": [
+        "arch",
+        "ray"
+      ],
+      "must_include_one_of": [
+        "finish"
+      ],
+      "points": [
+        {
+          "cell": 0,
+          "values": []
+        },
+        {
+          "cell": 1,
+          "values": [
+            "-2239/2111"
+          ]
+        }
+      ],
+      "readings": {}
+    }
+  ],
+  "families": {
+    "arch": {
+      "cells": [
+        {
+          "box": [],
+          "inner_vertices": 1,
+          "outer_vertices": 1,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "1",
+              [],
+              "0"
+            ],
+            "finish": [
+              "0",
+              [],
+              "0"
+            ]
+          }
+        }
+      ],
+      "coordinates": [],
+      "predictions": {
+        "finish": [
+          [
+            "-1/8",
+            "1/8"
+          ]
+        ]
+      },
+      "projections": {},
+      "search": {
+        "pruned": 0,
+        "refinement_limited": 0,
+        "visited": 1
+      }
+    },
+    "ray": {
+      "cells": [
+        {
+          "box": [
+            [
+              "-575/512",
+              "-1087/1024"
+            ]
+          ],
+          "inner_vertices": 0,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-5004169/4194304",
+              [
+                "-2237/1024"
+              ],
+              "3969/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "-1087/1024",
+              "-1"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-4456321/4194304",
+              [
+                "-2111/1024"
+              ],
+              "3969/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "-1",
+              "-979/1024"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-4012009/4194304",
+              [
+                "-2003/1024"
+              ],
+              "2025/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "-979/1024",
+              "-467/512"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-3659569/4194304",
+              [
+                "-1913/1024"
+              ],
+              "2025/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "467/512",
+              "979/1024"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-3659569/4194304",
+              [
+                "1913/1024"
+              ],
+              "2025/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "979/1024",
+              "1"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-4012009/4194304",
+              [
+                "2003/1024"
+              ],
+              "2025/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "1",
+              "1087/1024"
+            ]
+          ],
+          "inner_vertices": 2,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-4456321/4194304",
+              [
+                "2111/1024"
+              ],
+              "3969/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        },
+        {
+          "box": [
+            [
+              "1087/1024",
+              "575/512"
+            ]
+          ],
+          "inner_vertices": 0,
+          "outer_vertices": 2,
+          "reason": null,
+          "signals": {
+            "anchor": [
+              "-5004169/4194304",
+              [
+                "2237/1024"
+              ],
+              "3969/4194304"
+            ],
+            "finish": [
+              "0",
+              [
+                "2"
+              ],
+              "0"
+            ]
+          }
+        }
+      ],
+      "coordinates": [
+        "a"
+      ],
+      "predictions": {
+        "finish": [
+          [
+            "-5149701/2290688",
+            "-854729/489728"
+          ],
+          [
+            "854729/489728",
+            "5149701/2290688"
+          ]
+        ]
+      },
+      "projections": {
+        "a": {
+          "diameter": [
+            "4478/2111",
+            "4863365/2290688"
+          ],
+          "inner": [
+            [
+              "-2239/2111",
+              "-3665805/3917824"
+            ],
+            [
+              "3665805/3917824",
+              "2239/2111"
+            ]
+          ],
+          "outer": [
+            [
+              "-4863365/4581376",
+              "-915945/979456"
+            ],
+            [
+              "915945/979456",
+              "4863365/4581376"
+            ]
+          ]
+        }
+      },
+      "search": {
+        "pruned": 0,
+        "refinement_limited": 0,
+        "visited": 15
+      }
+    }
+  },
+  "format": "physics-cas/measure/1",
+  "fractional_bits": 128,
+  "input": {
+    "families": {
+      "depth": 6
+    },
+    "kind": "lab",
+    "models": {
+      "arch": {
+        "lab": {
+          "kind": "flow",
+          "rates": [
+            "v",
+            "-2"
+          ],
+          "variables": [
+            "x",
+            "v"
+          ]
+        }
+      },
+      "ray": {
+        "bounds": {
+          "a": [
+            "-2",
+            "2"
+          ]
+        },
+        "lab": {
+          "kind": "flow",
+          "parameters": [
+            "a"
+          ],
+          "rates": [
+            "a",
+            "0"
+          ],
+          "variables": [
+            "x",
+            "v"
+          ]
+        }
+      }
+    },
+    "observed": {
+      "anchor": "1"
+    },
+    "order": 4,
+    "outputs": {
+      "position": "x",
+      "square": "x^2"
+    },
+    "probes": {
+      "anchor": {
+        "at": "1",
+        "channel": "square",
+        "error": "1/8",
+        "scene": "run"
+      },
+      "finish": {
+        "at": "2",
+        "channel": "position",
+        "error": "1/8",
+        "scene": "run"
+      }
+    },
+    "scenes": {
+      "run": {
+        "at": "0",
+        "initial": {
+          "v": "2",
+          "x": "0"
+        }
+      }
+    },
+    "step": "1/2"
+  },
+  "optimal_cost": true,
+  "order": 4,
+  "pairs": [
+    {
+      "models": [
+        "arch",
+        "ray"
+      ],
+      "overlap_from": {
+        "error_scale": "3665805/489728",
+        "points": [
+          {
+            "cell": 0,
+            "values": []
+          },
+          {
+            "cell": 4,
+            "values": [
+              "3665805/3917824"
+            ]
+          }
+        ],
+        "readings": {
+          "finish": "3665805/3917824"
+        }
+      },
+      "rules": [
+        {
+          "cells": [
+            [
+              0
+            ],
+            [
+              4,
+              5,
+              6,
+              7
+            ]
+          ],
+          "error_scale": "915945/122432",
+          "gap": "793513/489728",
+          "scores": [
+            [
+              "-1/8",
+              "1/8"
+            ],
+            [
+              "-5149701/2290688",
+              "-854729/489728"
+            ]
+          ],
+          "weights": {
+            "finish": "-1"
+          }
+        },
+        {
+          "cells": [
+            [
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "error_scale": "915945/122432",
+          "gap": "793513/489728",
+          "scores": [
+            [
+              "-1/8",
+              "1/8"
+            ],
+            [
+              "-5149701/2290688",
+              "-854729/489728"
+            ]
+          ],
+          "weights": {
+            "finish": "1"
+          }
+        }
+      ],
+      "separates_below": "915945/122432"
+    }
+  ],
+  "plan": {
+    "cost": 1,
+    "probes": [
+      "finish"
+    ]
+  },
+  "scope": "Independent parameter fits for each family. Uniform bounded errors, one fixed offset per instrument within each fit. Separation is conditional on the affine covers. Cost and precision refer to the given future probe menu.",
+  "solver": {
+    "columns": 15,
+    "games": 9
+  },
+  "status": "PLANNED",
+  "step": "1/2",
+  "survivors": [
+    "arch",
+    "ray"
+  ],
+  "sympy": "1.14.0"
+}

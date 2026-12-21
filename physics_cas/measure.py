@@ -116,18 +116,21 @@ def forecast(setups, step, order, parameter=None):
 
 def experiment(data):
     keys = {"kind", "step", "order", "probes", "scenes", "models", "bias", "observed", "scan"}
-    if not isinstance(data, dict) or data.get("kind") not in ("radial", "lab"):
-        raise ValueError("Нужен kind radial или lab")
+    if not isinstance(data, dict) or data.get("kind") not in ("radial", "lab", "response"):
+        raise ValueError("Нужен kind radial, lab или response")
     spherical = data["kind"] == "radial"
-    allowed = "dimension" if spherical else "outputs"
-    if set(data) - (keys | {allowed, "joint"}) or allowed not in data:
-        raise ValueError("Проверьте ключи опыта и поле " + allowed)
+    static = data["kind"] == "response"
+    if static and "families" not in data:
+        raise ValueError("Для response нужен режим families")
+    required = set() if static else {"dimension" if spherical else "outputs"}
+    if set(data) - (keys | required | {"joint", "families"}) or not required <= data.keys():
+        raise ValueError("Проверьте ключи опыта и поля модели")
     step = number(data.get("step", "1/40"))
     order = data.get("order", 10)
     scenes = dict(table(data.get("scenes")))
     models = table(data.get("models"))
     biases, probes, observed = instruments(data, scenes)
-    if not spherical:
+    if data["kind"] == "lab":
         table(data["outputs"])
     report = {
         "format": FORMAT,
@@ -138,6 +141,20 @@ def experiment(data):
         "step": str(step),
         "fractional_bits": validated.BITS,
     }
+    if "families" in data:
+        from .families import solve
+
+        if "joint" in data or "scan" in data:
+            raise ValueError("Выберите один режим поиска")
+        report["scope"] = (
+            "Independent parameter fits for each family. Uniform bounded errors, one fixed "
+            "offset per instrument within each fit. Separation is conditional on the affine "
+            "covers. Cost and precision refer to the given future probe menu."
+        )
+        report.update(
+            solve(data["families"], data, models, scenes, probes, biases, observed, step, order)
+        )
+        return Run(report, {}, probes, biases, observed)
     if "joint" in data:
         from .joint import solve
 
@@ -228,6 +245,11 @@ def decimal(q, *, upper):
 def summary(run, show):
     r = run.report
     print(r["status"])
+    if "families" in r:
+        from .families import summary as show_families
+
+        show_families(r, show)
+        return
     if "failure" in r:
         f = r["failure"]
         print(f["model"], f["reason"])

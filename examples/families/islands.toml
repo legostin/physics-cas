@@ -1,0 +1,30 @@
+kind = "lab"
+step = "1/2"
+order = 4
+families = {depth=6}
+observed = {anchor="1"}
+
+[models.arch.lab]
+kind = "flow"
+variables = ["x","v"]
+rates = ["v","-2"]
+
+[models.ray]
+bounds = {a=["-2","2"]}
+[models.ray.lab]
+kind = "flow"
+variables = ["x","v"]
+parameters = ["a"]
+rates = ["a","0"]
+
+[outputs]
+square = "x^2"
+position = "x"
+
+[scenes.run]
+at = "0"
+initial = {x="0",v="2"}
+
+[probes]
+anchor = {scene="run", channel="square", at="1", error="1/8"}
+finish = {scene="run", channel="position", at="2", error="1/8"}

@@ -25,6 +25,26 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_families_certificates(self):
+        for name in ("lines", "islands", "couplings", "bao", "wide"):
+            with self.subTest(model=name):
+                source = (EXAMPLES / "families" / f"{name}.lean").read_text()
+                verify(source, theorem=measure_lean.THEOREM)
+
+    def test_families_overstated_cost(self):
+        source = (EXAMPLES / "families/bao.lean").read_text()
+        wrong = source.replace("3 ≤ 1 * p0", "4 ≤ 1 * p0")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "omega"):
+            verify(wrong, theorem=measure_lean.THEOREM)
+
+    def test_families_wrong_winner(self):
+        source = (EXAMPLES / "families/bao.lean").read_text()
+        wrong = source.replace("1 ≤ p3 ∧ 1 ≤ p4 ∧ 1 ≤ p7", "1 ≤ p2 ∧ 1 ≤ p4 ∧ 1 ≤ p7")
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "omega"):
+            verify(wrong, theorem=measure_lean.THEOREM)
+
     def test_joint_certificates(self):
         for name in ("dilaton", "gradient", "discovery", "linear", "fall"):
             with self.subTest(model=name):

@@ -28,7 +28,7 @@ class Config:
     budget: int
 
 
-def parse(spec, probes, observed, biases):
+def parse(spec, probes, observed, biases, *, family=False):
     if not isinstance(spec, dict) or set(spec) - {
         "bounds",
         "target",
@@ -38,7 +38,7 @@ def parse(spec, probes, observed, biases):
     }:
         raise ValueError("Проверьте ключи joint")
     domains = spec.get("bounds")
-    if not isinstance(domains, dict) or not domains:
+    if not isinstance(domains, dict) or (not domains and not family):
         raise ValueError("Укажите непустую таблицу joint.bounds")
     symbols(list(domains))
     names = tuple(sorted(domains))
@@ -55,7 +55,7 @@ def parse(spec, probes, observed, biases):
             raise ValueError("Нужны строго возрастающие границы")
         initial.append(d)
     target = spec.get("target")
-    if target not in names:
+    if not family and target not in names:
         raise ValueError("Укажите целевой параметр joint.target")
     optional = spec.get("optional", [])
     symbols(optional)
@@ -72,10 +72,16 @@ def parse(spec, probes, observed, biases):
         or not 1 <= budget <= 4095
     ):
         raise ValueError("Проверьте depth (0–16) и budget (1–4095)")
-    if len({p.cost for k, p in probes.items() if k not in observed}) > 1:
+    if not family and len({p.cost for k, p in probes.items() if k not in observed}) > 1:
         raise ValueError("Для joint нужны равные стоимости будущих измерений")
     return Config(
-        names, tuple(initial), groups, names.index(target), tuple(sorted(optional)), depth, budget
+        names,
+        tuple(initial),
+        groups,
+        -1 if family else names.index(target),
+        tuple(sorted(optional)),
+        depth,
+        budget,
     )
 
 
@@ -125,7 +131,7 @@ def subdivide(config, cell):
         yield tuple(trimmed)
 
 
-def contract(config, setups, probes, biases, observed, step, order):
+def contract(config, setups, probes, biases, observed, step, order, *, evaluate=forecast):
     offsets = tuple(biases[k] for k in config.groups)
     queue = deque([(config.initial, 0)])
     visited = pruned = limited = 0
@@ -135,7 +141,7 @@ def contract(config, setups, probes, biases, observed, step, order):
         visited += 1
         domain = (*box, *offsets)
         try:
-            signals = forecast(setups, config.names, box, config.groups, step, order)
+            signals = evaluate(setups, config.names, box, config.groups, step, order)
         except Unresolved as exc:
             cell = Cell(domain, {}, (), (), vertices(domain, ()), (), str(exc))
             refine = True
@@ -149,7 +155,7 @@ def contract(config, setups, probes, biases, observed, step, order):
             inner = vertices(domain, sufficient)
             cell = Cell(domain, signals, necessary, sufficient, outer, inner)
             refine = any(8 * v.error > probes[k].error for k, v in signals.items())
-        if refine and level < config.depth and visited + len(queue) + 2 <= config.budget:
+        if box and refine and level < config.depth and visited + len(queue) + 2 <= config.budget:
             queue.extend((child, level + 1) for child in subdivide(config, cell))
         else:
             limited += int(refine)
