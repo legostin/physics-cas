@@ -24,6 +24,18 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_radial_formal_series(self):
+        from research.radial_checks import verify_lemmas
+
+        verify_lemmas()
+
+    def test_radial_reject_wrong_leading_term(self):
+        source = (EXAMPLES / "radial/Inverse.lean").read_text()
+        wrong = source.replace("-4*r*u*a", "-3*r*u*a", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals"):
+            verify(wrong, theorem="Radial.response")
+
     def test_frame_double_pole(self):
         verify((EXAMPLES / "frames/DoublePole.lean").read_text(), theorem="Frames.doublePole")
 

@@ -1,0 +1,105 @@
+{
+  "format": "physics-cas/radial/1",
+  "initial_data": "N(0), h(0) and positive s'(0) from the metric at each anchor",
+  "input": {
+    "library": {
+      "dimension": 4,
+      "models": {
+        "branch1_rational_1": {
+          "action": {
+            "energy": "(25*phi**2 + 6)/200",
+            "gauge": "phi**4 + 1"
+          }
+        },
+        "branch2_rational_1": {
+          "action": {
+            "energy": "(25*phi**2 + 6)/200",
+            "gauge": "1/(phi**4 + 1)"
+          }
+        }
+      }
+    },
+    "sample": {
+      "dimension": 4,
+      "measurements": {
+        "magnetic": {
+          "electric": "1/5",
+          "lapse": [
+            "0",
+            "1",
+            "-7/4",
+            "331/126",
+            "-277/112",
+            "9551/26460",
+            "2478361/635040",
+            "-52825319/6667920",
+            "4814330113/746807040",
+            "230926894361/40327580160",
+            "-3076369455031/117622108800",
+            "17444678799641/475289337600",
+            "-1820790820808737/284551405608960",
+            "-99047989972405657633/1220725530062438400",
+            "760983642016818785293/4272539355218534400",
+            "-769207437271232569012391/5383399587575353344000",
+            "-3587928946350530679907987/19140976311379034112000"
+          ],
+          "magnetic": "7/5",
+          "norm": [
+            "21/100",
+            "0",
+            "139/400",
+            "-503/600",
+            "32/25",
+            "-359953/201600",
+            "1983409/864000",
+            "-7933547/2822400",
+            "9367134269/2844979200",
+            "-2808178498969/768144384000",
+            "33226210680091/8961684480000",
+            "-57292321647797/18106260480000",
+            "538933916558344477/298101472542720000",
+            "1407030099898069753/7750638286110720000",
+            "-154103133009581150411/81381702004162560000",
+            "7280713499799835308523/4101637781009793024000",
+            "1492451620524259707477337/1093770074935944806400000"
+          ],
+          "radius": "2"
+        }
+      }
+    }
+  },
+  "mode": "test",
+  "models": {
+    "branch1_rational_1": {
+      "first_failure": null,
+      "gaps": {
+        "magnetic": {
+          "lapse": null,
+          "norm": null
+        }
+      }
+    },
+    "branch2_rational_1": {
+      "first_failure": 5,
+      "gaps": {
+        "magnetic": {
+          "lapse": {
+            "difference": "-8/35",
+            "order": 5
+          },
+          "norm": {
+            "difference": "12/125",
+            "order": 5
+          }
+        }
+      }
+    }
+  },
+  "order": 16,
+  "scope": "Local static spherical Einstein-frame Taylor coefficients in areal radius. Canonical scalar anchored at zero. Gauge fluxes fixed. No global continuation, horizon conditions, convergence radius or error model.",
+  "status": "MATCH",
+  "survivors": [
+    "branch1_rational_1"
+  ],
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "analytic_5d": 3,
+    "clock": 24,
+    "control_5d": 1,
+    "electric": 24,
+    "exterior_extra": 24,
+    "exterior_input": 1,
+    "exterior_through_12": 78,
+    "forecast_4d": 204,
+    "forecast_5d": 102,
+    "inverse_status": 6,
+    "isolated_fit": 1,
+    "isolated_test": 1,
+    "lapse": 24,
+    "norm": 24,
+    "rejected_at_5": 1,
+    "retained": 1,
+    "separation": 1,
+    "tensor_4d": 21,
+    "tensor_5d": 31
+  },
+  "response_cases": 24,
+  "total": 572
+}

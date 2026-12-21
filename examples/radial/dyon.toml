@@ -1,0 +1,34 @@
+dimension = 4
+order = 16
+
+[models.base.action]
+energy = "3/100+phi^2/8"
+
+[models.quartic.action]
+energy = "3/100+phi^2/8"
+gauge = "1+phi^4"
+
+[models.reciprocal.action]
+energy = "3/100+phi^2/8"
+gauge = "1/(1+phi^4)"
+
+[scenes.balanced]
+radius = "2"
+electric = "1"
+magnetic = "1"
+norm = "21/100"
+slope = "1"
+
+[scenes.scaled]
+radius = "2"
+electric = "2"
+magnetic = "2"
+norm = "21/100"
+slope = "1"
+
+[scenes.magnetic]
+radius = "2"
+electric = "1/5"
+magnetic = "7/5"
+norm = "21/100"
+slope = "1"

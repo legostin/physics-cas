@@ -1,0 +1,17 @@
+{
+  "dimension": 4,
+  "models": {
+    "branch1_exponential_1": {
+      "flow": {
+        "derivative": {
+          "g": "(-1)*g"
+        },
+        "energy": "0",
+        "gauge": "g",
+        "initial": {
+          "g": "4"
+        }
+      }
+    }
+  }
+}

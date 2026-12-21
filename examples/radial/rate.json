@@ -1,0 +1,19 @@
+{
+  "dimension": 5,
+  "models": {
+    "branch1_log_rate_1": {
+      "flow": {
+        "derivative": {
+          "g": "v",
+          "v": "g*(4+(-4)*g^3)/(45+(-48)*g^3)+(18)*g^4/(45+(-48)*g^3)^2"
+        },
+        "energy": "0",
+        "gauge": "g",
+        "initial": {
+          "g": "1",
+          "v": "0"
+        }
+      }
+    }
+  }
+}

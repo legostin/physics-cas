@@ -4,6 +4,17 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Inferring couplings from the metric
+
+~~~sh
+uv run --locked python -m physics_cas radial --infer examples/radial/dyons.json --only balanced --library build/laws.json
+uv run --locked python -m physics_cas radial --infer examples/radial/dyons.json --only magnetic --test build/laws.json
+~~~
+
+[Radial](radial.md) solves the local static spherical Einstein–Maxwell–scalar equations using exact series. Given the metric coefficients and fluxes, it can reconstruct canonical couplings and propose runnable models. The first command finds two reciprocal couplings. The second tests them without refitting. One fails at fifth order. Add `--order 4` to see both pass.
+
+In [study 010](../research/010-radial.md) the program also recovers an exponential coupling from an independently computed dilaton black hole metric. These tests use exact Taylor coefficients, a monotone scalar with a common orientation and an Einstein-frame metric. Global boundary conditions and measurement noise remain open.
+
 ## Testing local equivalence of actions
 
 ~~~sh

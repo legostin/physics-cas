@@ -1,0 +1,11 @@
+# Fresh radius, initial data and electric charge. The inferred law has no frame input.
+dimension = 5
+order = 16
+models = "rate.json"
+frames = "../../reports/frames/dimension.json"
+
+[scenes.new]
+radius = "3"
+electric = "2"
+norm = "4/5"
+slope = "1/3"

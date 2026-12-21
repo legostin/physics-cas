@@ -1,0 +1,17 @@
+{
+  "dimension": 4,
+  "models": {
+    "branch1_rational_1": {
+      "action": {
+        "energy": "(25*phi**2 + 6)/200",
+        "gauge": "phi**4 + 1"
+      }
+    },
+    "branch2_rational_1": {
+      "action": {
+        "energy": "(25*phi**2 + 6)/200",
+        "gauge": "1/(phi**4 + 1)"
+      }
+    }
+  }
+}

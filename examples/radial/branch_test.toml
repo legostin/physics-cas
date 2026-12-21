@@ -1,0 +1,10 @@
+dimension = 4
+order = 16
+models = "branches.json"
+
+[scenes.magnetic]
+radius = "2"
+electric = "1/5"
+magnetic = "7/5"
+norm = "21/100"
+slope = "1"

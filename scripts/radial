@@ -1,0 +1,57 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/radial
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/radial [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+radial() {
+    name=$1
+    shift
+    uv run --locked python -m physics_cas radial "$@" --json "$out/$name.json"
+}
+
+# The predictions below read the newly generated libraries in build/radial.
+for test in forecast branch_test exterior_test; do
+    cp "examples/radial/$test.toml" "$out/"
+done
+radial five examples/radial/five.toml --metric left "$out/geometry.json"
+radial recovered --infer "$out/geometry.json" --library "$out/rate.json"
+radial forecast "$out/forecast.toml"
+
+radial dyon examples/radial/dyon.toml --metric quartic "$out/dyons.json"
+radial ambiguous --infer "$out/dyons.json" --only balanced --library "$out/branches.json"
+radial branch_test "$out/branch_test.toml"
+radial predict --infer "$out/dyons.json" --only magnetic --test "$out/branches.json"
+radial short --infer "$out/dyons.json" --only balanced --order 9
+radial scaled --infer "$out/dyons.json" --only balanced --only scaled --order 9
+radial joint --infer "$out/dyons.json" --only balanced --only magnetic --order 9
+
+uv run --locked python -m research.dilaton "$out/exterior.json"
+radial exterior_fit --infer "$out/exterior.json" --library "$out/dilaton.json"
+radial exterior_test "$out/exterior_test.toml"
+
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.radial_checks "$out" --verify
+else
+    uv run --locked python -m research.radial_checks "$out"
+fi
+
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2.json" "$1/$2.json" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2.json" "$1/" ;;
+    esac
+}
+
+for item in geometry rate dyons branches exterior dilaton; do
+    record examples/radial "$item"
+done
+for item in five recovered forecast dyon ambiguous branch_test predict short scaled joint exterior_fit exterior_test controls; do
+    record reports/radial "$item"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

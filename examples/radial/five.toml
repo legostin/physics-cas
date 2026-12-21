@@ -1,0 +1,13 @@
+# Pair from study 009, on a new local solution with a nonzero scalar gradient.
+dimension = 5
+order = 12
+frames = "../../reports/frames/dimension.json"
+
+[models.tuned.action]
+gauge = "1+phi^2-15*phi^4"
+
+[scenes.electric]
+radius = "2"
+electric = "1"
+norm = "23/32"
+slope = "1"

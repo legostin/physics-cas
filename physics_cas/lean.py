@@ -251,7 +251,7 @@ def audit(log: str, theorem: str = THEOREM) -> list[str]:
     return sorted(names)
 
 
-def verify(source: str, *, theorem: str = THEOREM) -> list[str]:
+def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -> list[str]:
     """Run only on generated source. External Lean files are executable code."""
 
     def lake(*args):
@@ -277,6 +277,8 @@ def verify(source: str, *, theorem: str = THEOREM) -> list[str]:
         path.write_text(source, encoding="utf-8")
         log = lake("env", "lean", str(path.relative_to(ROOT)))
         axioms = set(audit(log, theorem))
+        for name in also:
+            axioms.update(audit(log, name))
         for extra in (POISSON_THEOREM, "Generated.variation", "Generated.currentConstraints"):
             if f"#print axioms {extra}" in source:
                 axioms.update(audit(log, extra))

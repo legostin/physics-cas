@@ -1,0 +1,10 @@
+# Use the inferred flow and a separate order-16 calculation.
+dimension = 4
+order = 16
+models = "dilaton.json"
+
+[scenes.exterior]
+radius = "4"
+electric = "42/5"
+norm = "11/144"
+slope = "7/20"
