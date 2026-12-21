@@ -1,0 +1,9 @@
+# A massive vector in 1+1 dimensions, tested against the massless gauge symmetry.
+axes = ["t", "x"]
+fields = ["At", "Ax"]
+parameters = ["m"]
+lagrangian = "((Ax_t - At_x)^2 + m^2*(At^2-Ax^2))/2"
+
+[[gauge]]
+At = ["0", "1", "0"]
+Ax = ["0", "0", "1"]

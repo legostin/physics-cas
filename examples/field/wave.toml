@@ -1,0 +1,6 @@
+axes = ["t", "x"]
+fields = ["u"]
+parameters = ["m"]
+lagrangian = "(u_t^2-u_x^2-m^2*u^2)/2"
+degree = 2
+translations = true

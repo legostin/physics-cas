@@ -1,0 +1,43 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/field [--verify|--replay]' >&2; exit 1; fi
+mode=${1:-}
+out=build/field
+case "$mode" in
+    ""|--verify|--replay) ;;
+    *) echo 'Usage: scripts/field [--verify|--replay]' >&2; exit 1 ;;
+esac
+
+run_field() {
+    uv run --locked python -m physics_cas field "$@"
+}
+
+uv run --locked python -m research.field_models --out "$out"
+for name in spin2 matter; do
+    cmp "$out/$name.toml" "examples/field/$name.toml"
+done
+
+if [ "$mode" = --replay ]; then
+    for name in wave spin2 matter proca; do
+        run_field --replay "reports/field/$name.json"
+    done
+    uv run --locked python -m research.field_checks --check
+    exit 0
+fi
+
+for name in wave spin2 matter; do
+    run_field "examples/field/$name.toml" --emit "$out/$name.lean" --json "$out/$name.json" ${mode:+"$mode"}
+done
+for n in 1 2 3; do
+    run_field --replay "$out/matter.json" --case "$n" --emit "$out/matter_$n.lean" ${mode:+"$mode"}
+done
+code=0
+run_field examples/field/proca.toml --json "$out/proca.json" || code=$?
+if [ "$code" -ne 2 ]; then echo 'Expected failed gauge identity' >&2; exit 1; fi
+uv run --locked python -m research.field_checks --json "$out/coupling.json"
+if [ "$mode" = --verify ]; then
+    mkdir -p reports/field
+    for name in wave spin2 matter proca coupling; do cp "$out/$name.json" reports/field/; done
+    for name in wave spin2 matter matter_1 matter_2 matter_3; do cp "$out/$name.lean" examples/field/; done
+fi

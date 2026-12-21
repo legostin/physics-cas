@@ -6,7 +6,7 @@ import unittest
 from dataclasses import replace
 from pathlib import Path
 
-from physics_cas import synthesis_lean
+from physics_cas import field_lean, synthesis_lean
 from physics_cas.discover import discover
 from physics_cas.family import analyze
 from physics_cas.lab import experiment
@@ -18,6 +18,27 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_field_reports(self):
+        for name in ("wave", "spin2", "matter", "matter_1", "matter_2", "matter_3"):
+            with self.subTest(example=name):
+                source = (EXAMPLES / "field" / f"{name}.lean").read_text()
+                if name != "spin2":
+                    self.assertIn("#print axioms Generated.currentConstraints", source)
+                verify(source, theorem=field_lean.THEOREM)
+
+    def test_field_derivative_and_constraint_rejections(self):
+        source = (EXAMPLES / "field" / "wave.lean").read_text()
+        for term, replacement in (
+            ("probe p_u_t p_u_t_t", "probe p_u_t p_u_x_x"),
+            ("(h1 : (1 : ℝ) * w1 = 0)", "(h1 : (1 : ℝ) * w1 = 1)"),
+        ):
+            wrong = source.replace(term, replacement, 1)
+            self.assertNotEqual(wrong, source)
+            with self.assertRaisesRegex(
+                RuntimeError, "failed|unsolved goals|not a valid ring|is not true"
+            ):
+                verify(wrong, theorem=field_lean.THEOREM)
+
     def test_synthesis_reports(self):
         for name in ("orbit", "first_probe", "recovered", "free_fall"):
             with self.subTest(model=name):

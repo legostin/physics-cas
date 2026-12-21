@@ -273,7 +273,7 @@ def verify(source: str, *, theorem: str = THEOREM) -> list[str]:
         path.write_text(source, encoding="utf-8")
         log = lake("env", "lean", str(path.relative_to(ROOT)))
         axioms = set(audit(log, theorem))
-        for extra in (POISSON_THEOREM, "Generated.variation"):
+        for extra in (POISSON_THEOREM, "Generated.variation", "Generated.currentConstraints"):
             if f"#print axioms {extra}" in source:
                 axioms.update(audit(log, extra))
         return sorted(axioms)

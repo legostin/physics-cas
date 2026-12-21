@@ -1,0 +1,2883 @@
+{
+  "defects": [
+    "0"
+  ],
+  "equations": {
+    "At": "At*e**2*u**2 + At*e**2*v**2 - At_x_x - At_y_y - At_z_z + Ax_t_x + Ay_t_y + Az_t_z - e*u*v_t + e*u_t*v",
+    "Ax": "At_t_x - Ax*e**2*u**2 - Ax*e**2*v**2 - Ax_t_t + Ax_y_y + Ax_z_z - Ay_x_y - Az_x_z + e*u*v_x - e*u_x*v",
+    "Ay": "At_t_y - Ax_x_y - Ay*e**2*u**2 - Ay*e**2*v**2 - Ay_t_t + Ay_x_x + Ay_z_z - Az_y_z + e*u*v_y - e*u_y*v",
+    "Az": "At_t_z - Ax_x_z - Ay_y_z - Az*e**2*u**2 - Az*e**2*v**2 - Az_t_t + Az_x_x + Az_y_y + e*u*v_z - e*u_z*v",
+    "u": "At**2*e**2*u - 2*At*e*v_t - At_t*e*v - Ax**2*e**2*u + 2*Ax*e*v_x + Ax_x*e*v - Ay**2*e**2*u + 2*Ay*e*v_y + Ay_y*e*v - Az**2*e**2*u + 2*Az*e*v_z + Az_z*e*v - k*u*w**2 - m**2*u - u_t_t + u_x_x + u_y_y + u_z_z",
+    "v": "At**2*e**2*v + 2*At*e*u_t + At_t*e*u - Ax**2*e**2*v - 2*Ax*e*u_x - Ax_x*e*u - Ay**2*e**2*v - 2*Ay*e*u_y - Ay_y*e*u - Az**2*e**2*v - 2*Az*e*u_z - Az_z*e*u - k*v*w**2 - m**2*v - v_t_t + v_x_x + v_y_y + v_z_z",
+    "w": "-k*u**2*w - k*v**2*w - n**2*w - w_t_t + w_x_x + w_y_y + w_z_z"
+  },
+  "fit": {
+    "free": [],
+    "parameters": {
+      "a": "e",
+      "b": "e**2",
+      "c": "0",
+      "d": "0"
+    },
+    "rank": 4,
+    "status": "UNIQUE_GENERIC"
+  },
+  "format": "physics-cas/field/1",
+  "initial_defects": [
+    "2*At*a*e*u*u_t + 2*At*a*e*v*v_t - 2*At*b*u*u_t - 2*At*b*v*v_t + At_t*a*e*u**2 + At_t*a*e*v**2 - At_t*b*u**2 - At_t*b*v**2 - At_t*c + At_t_t_t*d - At_t_x_x*d - At_t_y_y*d - At_t_z_z*d - 2*Ax*a*e*u*u_x - 2*Ax*a*e*v*v_x + 2*Ax*b*u*u_x + 2*Ax*b*v*v_x - Ax_t_t_x*d - Ax_x*a*e*u**2 - Ax_x*a*e*v**2 + Ax_x*b*u**2 + Ax_x*b*v**2 + Ax_x*c + Ax_x_x_x*d + Ax_x_y_y*d + Ax_x_z_z*d - 2*Ay*a*e*u*u_y - 2*Ay*a*e*v*v_y + 2*Ay*b*u*u_y + 2*Ay*b*v*v_y - Ay_t_t_y*d + Ay_x_x_y*d - Ay_y*a*e*u**2 - Ay_y*a*e*v**2 + Ay_y*b*u**2 + Ay_y*b*v**2 + Ay_y*c + Ay_y_y_y*d + Ay_y_z_z*d - 2*Az*a*e*u*u_z - 2*Az*a*e*v*v_z + 2*Az*b*u*u_z + 2*Az*b*v*v_z - Az_t_t_z*d + Az_x_x_z*d + Az_y_y_z*d - Az_z*a*e*u**2 - Az_z*a*e*v**2 + Az_z*b*u**2 + Az_z*b*v**2 + Az_z*c + Az_z_z_z*d + a*u*v_t_t - a*u*v_x_x - a*u*v_y_y - a*u*v_z_z - a*u_t_t*v + a*u_x_x*v + a*u_y_y*v + a*u_z_z*v - e*u*v_t_t + e*u*v_x_x + e*u*v_y_y + e*u*v_z_z + e*u_t_t*v - e*u_x_x*v - e*u_y_y*v - e*u_z_z*v"
+  ],
+  "input": {
+    "axes": [
+      "t",
+      "x",
+      "y",
+      "z"
+    ],
+    "current": [
+      {
+        "name": "flux",
+        "rows": [
+          [
+            "-(-Ftx*Ftx-Fty*Fty-Ftz*Ftz)",
+            "-(-(-Fxy*Fty-Fxz*Ftz))",
+            "-(-(-Fyx*Ftx-Fyz*Ftz))",
+            "-(-(-Fzx*Ftx-Fzy*Fty))"
+          ],
+          [
+            "-(-Fty*Fxy-Ftz*Fxz)",
+            "-(-(Fxt*Fxt-Fxy*Fxy-Fxz*Fxz))",
+            "-(-(Fyt*Fxt-Fyz*Fxz))",
+            "-(-(Fzt*Fxt-Fzy*Fxy))"
+          ],
+          [
+            "-(-Ftx*Fyx-Ftz*Fyz)",
+            "-(-(Fxt*Fyt-Fxz*Fyz))",
+            "-(-(Fyt*Fyt-Fyx*Fyx-Fyz*Fyz))",
+            "-(-(Fzt*Fyt-Fzx*Fyx))"
+          ],
+          [
+            "-(-Ftx*Fzx-Fty*Fzy)",
+            "-(-(Fxt*Fzt-Fxy*Fzy))",
+            "-(-(Fyt*Fzt-Fyx*Fzx))",
+            "-(-(Fzt*Fzt-Fzx*Fzx-Fzy*Fzy))"
+          ]
+        ]
+      },
+      {
+        "name": "traceF",
+        "rows": [
+          [
+            "FF",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "FF",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "FF",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "FF"
+          ]
+        ]
+      },
+      {
+        "name": "doublet",
+        "rows": [
+          [
+            "Ut*Ut+Vt*Vt",
+            "-(Ux*Ut+Vx*Vt)",
+            "-(Uy*Ut+Vy*Vt)",
+            "-(Uz*Ut+Vz*Vt)"
+          ],
+          [
+            "Ut*Ux+Vt*Vx",
+            "-(Ux*Ux+Vx*Vx)",
+            "-(Uy*Ux+Vy*Vx)",
+            "-(Uz*Ux+Vz*Vx)"
+          ],
+          [
+            "Ut*Uy+Vt*Vy",
+            "-(Ux*Uy+Vx*Vy)",
+            "-(Uy*Uy+Vy*Vy)",
+            "-(Uz*Uy+Vz*Vy)"
+          ],
+          [
+            "Ut*Uz+Vt*Vz",
+            "-(Ux*Uz+Vx*Vz)",
+            "-(Uy*Uz+Vy*Vz)",
+            "-(Uz*Uz+Vz*Vz)"
+          ]
+        ]
+      },
+      {
+        "name": "traceC",
+        "rows": [
+          [
+            "C",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "C",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "C",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "C"
+          ]
+        ]
+      },
+      {
+        "name": "massC",
+        "rows": [
+          [
+            "X",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "X",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "X",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "X"
+          ]
+        ]
+      },
+      {
+        "name": "singlet",
+        "rows": [
+          [
+            "w_t*w_t",
+            "-(w_x*w_t)",
+            "-(w_y*w_t)",
+            "-(w_z*w_t)"
+          ],
+          [
+            "w_t*w_x",
+            "-(w_x*w_x)",
+            "-(w_y*w_x)",
+            "-(w_z*w_x)"
+          ],
+          [
+            "w_t*w_y",
+            "-(w_x*w_y)",
+            "-(w_y*w_y)",
+            "-(w_z*w_y)"
+          ],
+          [
+            "w_t*w_z",
+            "-(w_x*w_z)",
+            "-(w_y*w_z)",
+            "-(w_z*w_z)"
+          ]
+        ]
+      },
+      {
+        "name": "traceN",
+        "rows": [
+          [
+            "N",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "N",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "N",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "N"
+          ]
+        ]
+      },
+      {
+        "name": "massN",
+        "rows": [
+          [
+            "W",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "W",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "W",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "W"
+          ]
+        ]
+      },
+      {
+        "name": "contact",
+        "rows": [
+          [
+            "X*W",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "X*W",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "X*W",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "X*W"
+          ]
+        ]
+      }
+    ],
+    "fields": [
+      "At",
+      "Ax",
+      "Ay",
+      "Az",
+      "u",
+      "v",
+      "w"
+    ],
+    "gauge": [
+      {
+        "At": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "Ax": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "Ay": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "Az": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "u": [
+          "-e*v",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "v": [
+          "e*u",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "lagrangian": "-FF/4 + (K+N-m^2*X-n^2*W-k*X*W)/2 + a*P + (b*AA*X+c*AA+d*divA^2)/2",
+    "let": {
+      "AA": "At^2-Ax^2-Ay^2-Az^2",
+      "C": "Ut^2-Ux^2-Uy^2-Uz^2+Vt^2-Vx^2-Vy^2-Vz^2",
+      "FF": "2*(-Ftx^2-Fty^2-Ftz^2+Fxy^2+Fxz^2+Fyz^2)",
+      "Ftx": "Ax_t-At_x",
+      "Fty": "Ay_t-At_y",
+      "Ftz": "Az_t-At_z",
+      "Fxt": "-Ftx",
+      "Fxy": "Ay_x-Ax_y",
+      "Fxz": "Az_x-Ax_z",
+      "Fyt": "-Fty",
+      "Fyx": "-Fxy",
+      "Fyz": "Az_y-Ay_z",
+      "Fzt": "-Ftz",
+      "Fzx": "-Fxz",
+      "Fzy": "-Fyz",
+      "K": "(u_t^2+v_t^2)-(u_x^2+v_x^2)-(u_y^2+v_y^2)-(u_z^2+v_z^2)",
+      "N": "w_t^2-w_x^2-w_y^2-w_z^2",
+      "P": "At*(v*u_t-u*v_t)-Ax*(v*u_x-u*v_x)-Ay*(v*u_y-u*v_y)-Az*(v*u_z-u*v_z)",
+      "Ut": "u_t+e*At*v",
+      "Ux": "u_x+e*Ax*v",
+      "Uy": "u_y+e*Ay*v",
+      "Uz": "u_z+e*Az*v",
+      "Vt": "v_t-e*At*u",
+      "Vx": "v_x-e*Ax*u",
+      "Vy": "v_y-e*Ay*u",
+      "Vz": "v_z-e*Az*u",
+      "W": "w^2",
+      "X": "u^2+v^2",
+      "divA": "At_t-Ax_x-Ay_y-Az_z"
+    },
+    "parameters": [
+      "e",
+      "k",
+      "m",
+      "n",
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "scan_zero": true,
+    "solve": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "lagrangian": "e**2*(u**2 + v**2)*(At**2 - Ax**2 - Ay**2 - Az**2)/2 + e*(At*(-u*v_t + u_t*v) - Ax*(-u*v_x + u_x*v) - Ay*(-u*v_y + u_y*v) - Az*(-u*v_z + u_z*v)) - k*w**2*(u**2 + v**2)/2 - m**2*(u**2 + v**2)/2 - n**2*w**2/2 + u_t**2/2 - u_x**2/2 - u_y**2/2 - u_z**2/2 + v_t**2/2 - v_x**2/2 - v_y**2/2 - v_z**2/2 + w_t**2/2 - w_x**2/2 - w_y**2/2 - w_z**2/2 + (-At_x + Ax_t)**2/2 + (-At_y + Ay_t)**2/2 + (-At_z + Az_t)**2/2 - (-Ax_y + Ay_x)**2/2 - (-Ax_z + Az_x)**2/2 - (-Ay_z + Az_y)**2/2",
+  "scan": {
+    "cases": [
+      {
+        "result": {
+          "defects": [
+            "0"
+          ],
+          "equations": {
+            "At": "-At_x_x - At_y_y - At_z_z + Ax_t_x + Ay_t_y + Az_t_z",
+            "Ax": "At_t_x - Ax_t_t + Ax_y_y + Ax_z_z - Ay_x_y - Az_x_z",
+            "Ay": "At_t_y - Ax_x_y - Ay_t_t + Ay_x_x + Ay_z_z - Az_y_z",
+            "Az": "At_t_z - Ax_x_z - Ay_y_z - Az_t_t + Az_x_x + Az_y_y",
+            "u": "-k*u*w**2 - m**2*u - u_t_t + u_x_x + u_y_y + u_z_z",
+            "v": "-k*v*w**2 - m**2*v - v_t_t + v_x_x + v_y_y + v_z_z",
+            "w": "-k*u**2*w - k*v**2*w - n**2*w - w_t_t + w_x_x + w_y_y + w_z_z"
+          },
+          "fit": {
+            "free": [],
+            "parameters": {
+              "a": "0",
+              "b": "0",
+              "c": "0",
+              "d": "0"
+            },
+            "rank": 4,
+            "status": "UNIQUE_GENERIC"
+          },
+          "format": "physics-cas/field/1",
+          "initial_defects": [
+            "-2*At*b*u*u_t - 2*At*b*v*v_t - At_t*b*u**2 - At_t*b*v**2 - At_t*c + At_t_t_t*d - At_t_x_x*d - At_t_y_y*d - At_t_z_z*d + 2*Ax*b*u*u_x + 2*Ax*b*v*v_x - Ax_t_t_x*d + Ax_x*b*u**2 + Ax_x*b*v**2 + Ax_x*c + Ax_x_x_x*d + Ax_x_y_y*d + Ax_x_z_z*d + 2*Ay*b*u*u_y + 2*Ay*b*v*v_y - Ay_t_t_y*d + Ay_x_x_y*d + Ay_y*b*u**2 + Ay_y*b*v**2 + Ay_y*c + Ay_y_y_y*d + Ay_y_z_z*d + 2*Az*b*u*u_z + 2*Az*b*v*v_z - Az_t_t_z*d + Az_x_x_z*d + Az_y_y_z*d + Az_z*b*u**2 + Az_z*b*v**2 + Az_z*c + Az_z_z_z*d + a*u*v_t_t - a*u*v_x_x - a*u*v_y_y - a*u*v_z_z - a*u_t_t*v + a*u_x_x*v + a*u_y_y*v + a*u_z_z*v"
+          ],
+          "input": {
+            "axes": [
+              "t",
+              "x",
+              "y",
+              "z"
+            ],
+            "current": [
+              {
+                "name": "flux",
+                "rows": [
+                  [
+                    "-(-Ftx*Ftx-Fty*Fty-Ftz*Ftz)",
+                    "-(-(-Fxy*Fty-Fxz*Ftz))",
+                    "-(-(-Fyx*Ftx-Fyz*Ftz))",
+                    "-(-(-Fzx*Ftx-Fzy*Fty))"
+                  ],
+                  [
+                    "-(-Fty*Fxy-Ftz*Fxz)",
+                    "-(-(Fxt*Fxt-Fxy*Fxy-Fxz*Fxz))",
+                    "-(-(Fyt*Fxt-Fyz*Fxz))",
+                    "-(-(Fzt*Fxt-Fzy*Fxy))"
+                  ],
+                  [
+                    "-(-Ftx*Fyx-Ftz*Fyz)",
+                    "-(-(Fxt*Fyt-Fxz*Fyz))",
+                    "-(-(Fyt*Fyt-Fyx*Fyx-Fyz*Fyz))",
+                    "-(-(Fzt*Fyt-Fzx*Fyx))"
+                  ],
+                  [
+                    "-(-Ftx*Fzx-Fty*Fzy)",
+                    "-(-(Fxt*Fzt-Fxy*Fzy))",
+                    "-(-(Fyt*Fzt-Fyx*Fzx))",
+                    "-(-(Fzt*Fzt-Fzx*Fzx-Fzy*Fzy))"
+                  ]
+                ]
+              },
+              {
+                "name": "traceF",
+                "rows": [
+                  [
+                    "FF",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "FF",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "FF",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "FF"
+                  ]
+                ]
+              },
+              {
+                "name": "doublet",
+                "rows": [
+                  [
+                    "Ut*Ut+Vt*Vt",
+                    "-(Ux*Ut+Vx*Vt)",
+                    "-(Uy*Ut+Vy*Vt)",
+                    "-(Uz*Ut+Vz*Vt)"
+                  ],
+                  [
+                    "Ut*Ux+Vt*Vx",
+                    "-(Ux*Ux+Vx*Vx)",
+                    "-(Uy*Ux+Vy*Vx)",
+                    "-(Uz*Ux+Vz*Vx)"
+                  ],
+                  [
+                    "Ut*Uy+Vt*Vy",
+                    "-(Ux*Uy+Vx*Vy)",
+                    "-(Uy*Uy+Vy*Vy)",
+                    "-(Uz*Uy+Vz*Vy)"
+                  ],
+                  [
+                    "Ut*Uz+Vt*Vz",
+                    "-(Ux*Uz+Vx*Vz)",
+                    "-(Uy*Uz+Vy*Vz)",
+                    "-(Uz*Uz+Vz*Vz)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceC",
+                "rows": [
+                  [
+                    "C",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "C",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "C",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "C"
+                  ]
+                ]
+              },
+              {
+                "name": "massC",
+                "rows": [
+                  [
+                    "X",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X"
+                  ]
+                ]
+              },
+              {
+                "name": "singlet",
+                "rows": [
+                  [
+                    "w_t*w_t",
+                    "-(w_x*w_t)",
+                    "-(w_y*w_t)",
+                    "-(w_z*w_t)"
+                  ],
+                  [
+                    "w_t*w_x",
+                    "-(w_x*w_x)",
+                    "-(w_y*w_x)",
+                    "-(w_z*w_x)"
+                  ],
+                  [
+                    "w_t*w_y",
+                    "-(w_x*w_y)",
+                    "-(w_y*w_y)",
+                    "-(w_z*w_y)"
+                  ],
+                  [
+                    "w_t*w_z",
+                    "-(w_x*w_z)",
+                    "-(w_y*w_z)",
+                    "-(w_z*w_z)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceN",
+                "rows": [
+                  [
+                    "N",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "N",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "N",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "N"
+                  ]
+                ]
+              },
+              {
+                "name": "massN",
+                "rows": [
+                  [
+                    "W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "W"
+                  ]
+                ]
+              },
+              {
+                "name": "contact",
+                "rows": [
+                  [
+                    "X*W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X*W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X*W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X*W"
+                  ]
+                ]
+              }
+            ],
+            "fields": [
+              "At",
+              "Ax",
+              "Ay",
+              "Az",
+              "u",
+              "v",
+              "w"
+            ],
+            "fixed": {
+              "e": "0"
+            },
+            "gauge": [
+              {
+                "At": [
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "Ax": [
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "Ay": [
+                  "0",
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                "Az": [
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                "u": [
+                  "-e*v",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "v": [
+                  "e*u",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              }
+            ],
+            "lagrangian": "-FF/4 + (K+N-m^2*X-n^2*W-k*X*W)/2 + a*P + (b*AA*X+c*AA+d*divA^2)/2",
+            "let": {
+              "AA": "At^2-Ax^2-Ay^2-Az^2",
+              "C": "Ut^2-Ux^2-Uy^2-Uz^2+Vt^2-Vx^2-Vy^2-Vz^2",
+              "FF": "2*(-Ftx^2-Fty^2-Ftz^2+Fxy^2+Fxz^2+Fyz^2)",
+              "Ftx": "Ax_t-At_x",
+              "Fty": "Ay_t-At_y",
+              "Ftz": "Az_t-At_z",
+              "Fxt": "-Ftx",
+              "Fxy": "Ay_x-Ax_y",
+              "Fxz": "Az_x-Ax_z",
+              "Fyt": "-Fty",
+              "Fyx": "-Fxy",
+              "Fyz": "Az_y-Ay_z",
+              "Fzt": "-Ftz",
+              "Fzx": "-Fxz",
+              "Fzy": "-Fyz",
+              "K": "(u_t^2+v_t^2)-(u_x^2+v_x^2)-(u_y^2+v_y^2)-(u_z^2+v_z^2)",
+              "N": "w_t^2-w_x^2-w_y^2-w_z^2",
+              "P": "At*(v*u_t-u*v_t)-Ax*(v*u_x-u*v_x)-Ay*(v*u_y-u*v_y)-Az*(v*u_z-u*v_z)",
+              "Ut": "u_t+e*At*v",
+              "Ux": "u_x+e*Ax*v",
+              "Uy": "u_y+e*Ay*v",
+              "Uz": "u_z+e*Az*v",
+              "Vt": "v_t-e*At*u",
+              "Vx": "v_x-e*Ax*u",
+              "Vy": "v_y-e*Ay*u",
+              "Vz": "v_z-e*Az*u",
+              "W": "w^2",
+              "X": "u^2+v^2",
+              "divA": "At_t-Ax_x-Ay_y-Az_z"
+            },
+            "parameters": [
+              "e",
+              "k",
+              "m",
+              "n",
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "solve": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          },
+          "lagrangian": "-k*w**2*(u**2 + v**2)/2 - m**2*(u**2 + v**2)/2 - n**2*w**2/2 + u_t**2/2 - u_x**2/2 - u_y**2/2 - u_z**2/2 + v_t**2/2 - v_x**2/2 - v_y**2/2 - v_z**2/2 + w_t**2/2 - w_x**2/2 - w_y**2/2 - w_z**2/2 + (-At_x + Ax_t)**2/2 + (-At_y + Ay_t)**2/2 + (-At_z + Az_t)**2/2 - (-Ax_y + Ay_x)**2/2 - (-Ax_z + Az_x)**2/2 - (-Ay_z + Az_y)**2/2",
+          "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+          "search": {
+            "basis": [
+              {
+                "currents": [
+                  [
+                    "-2*(-At_x + Ax_t)**2 - 4*(-At_x + Ax_t)*(At_x - Ax_t) + 2*(-At_y + Ay_t)**2 + 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2",
+                    "4*(-At_y + Ay_t)*(Ax_y - Ay_x) - 4*(-At_z + Az_t)*(-Ax_z + Az_x)",
+                    "4*(-At_x + Ax_t)*(-Ax_y + Ay_x) - 4*(-At_z + Az_t)*(-Ay_z + Az_y)",
+                    "4*(-At_x + Ax_t)*(-Ax_z + Az_x) - 4*(-At_y + Ay_t)*(Ay_z - Az_y)"
+                  ],
+                  [
+                    "-4*(At_y - Ay_t)*(-Ax_y + Ay_x) + 4*(-At_z + Az_t)*(-Ax_z + Az_x)",
+                    "-2*(-At_x + Ax_t)**2 + 4*(At_x - Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 - 2*(-Ax_y + Ay_x)**2 - 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_y - Ay_x) + 4*(-At_z + Az_t)*(-Ay_z + Az_y)",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y)",
+                    "-2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 + 4*(At_y - Ay_t)**2 - 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 - 4*(Ax_y - Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 2*(-Ay_z + Az_y)**2",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_z - Az_x) + 4*(-At_y + Ay_t)*(Ay_z - Az_y)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y)",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x)",
+                    "-2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 + 4*(At_z - Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 4*(Ax_z - Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 4*(Ay_z - Az_y)**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "4*At_x - 4*Ax_t",
+                    "4*At_y - 4*Ay_t",
+                    "4*At_z - 4*Az_t",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_x + 4*Ax_t",
+                    "0",
+                    "4*Ax_y - 4*Ay_x",
+                    "4*Ax_z - 4*Az_x",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_y + 4*Ay_t",
+                    "-4*Ax_y + 4*Ay_x",
+                    "0",
+                    "4*Ay_z - 4*Az_y",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_z + 4*Az_t",
+                    "-4*Ax_z + 4*Az_x",
+                    "-4*Ay_z + 4*Az_y",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "weights": [
+                  "4",
+                  "1",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "currents": [
+                  [
+                    "k*w**2*(u**2 + v**2) + m**2*(u**2 + v**2) + n**2*w**2 + u_t**2 + u_x**2 + u_y**2 + u_z**2 + v_t**2 + v_x**2 + v_y**2 + v_z**2 + w_t**2 + w_x**2 + w_y**2 + w_z**2",
+                    "-2*u_t*u_x - 2*v_t*v_x - 2*w_t*w_x",
+                    "-2*u_t*u_y - 2*v_t*v_y - 2*w_t*w_y",
+                    "-2*u_t*u_z - 2*v_t*v_z - 2*w_t*w_z"
+                  ],
+                  [
+                    "2*u_t*u_x + 2*v_t*v_x + 2*w_t*w_x",
+                    "k*w**2*(u**2 + v**2) + m**2*(u**2 + v**2) + n**2*w**2 - u_t**2 - u_x**2 + u_y**2 + u_z**2 - v_t**2 - v_x**2 + v_y**2 + v_z**2 - w_t**2 - w_x**2 + w_y**2 + w_z**2",
+                    "-2*u_x*u_y - 2*v_x*v_y - 2*w_x*w_y",
+                    "-2*u_x*u_z - 2*v_x*v_z - 2*w_x*w_z"
+                  ],
+                  [
+                    "2*u_t*u_y + 2*v_t*v_y + 2*w_t*w_y",
+                    "-2*u_x*u_y - 2*v_x*v_y - 2*w_x*w_y",
+                    "k*w**2*(u**2 + v**2) + m**2*(u**2 + v**2) + n**2*w**2 - u_t**2 + u_x**2 - u_y**2 + u_z**2 - v_t**2 + v_x**2 - v_y**2 + v_z**2 - w_t**2 + w_x**2 - w_y**2 + w_z**2",
+                    "-2*u_y*u_z - 2*v_y*v_z - 2*w_y*w_z"
+                  ],
+                  [
+                    "2*u_t*u_z + 2*v_t*v_z + 2*w_t*w_z",
+                    "-2*u_x*u_z - 2*v_x*v_z - 2*w_x*w_z",
+                    "-2*u_y*u_z - 2*v_y*v_z - 2*w_y*w_z",
+                    "k*w**2*(u**2 + v**2) + m**2*(u**2 + v**2) + n**2*w**2 - u_t**2 + u_x**2 + u_y**2 - u_z**2 - v_t**2 + v_x**2 + v_y**2 - v_z**2 - w_t**2 + w_x**2 + w_y**2 - w_z**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_t",
+                    "-2*v_t",
+                    "-2*w_t"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_x",
+                    "-2*v_x",
+                    "-2*w_x"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_y",
+                    "-2*v_y",
+                    "-2*w_y"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_z",
+                    "-2*v_z",
+                    "-2*w_z"
+                  ]
+                ],
+                "weights": [
+                  "0",
+                  "0",
+                  "2",
+                  "-1",
+                  "m**2",
+                  "2",
+                  "-1",
+                  "n**2",
+                  "k"
+                ]
+              }
+            ],
+            "coefficient_rows": 194,
+            "columns": [
+              "flux",
+              "traceF",
+              "doublet",
+              "traceC",
+              "massC",
+              "singlet",
+              "traceN",
+              "massN",
+              "contact"
+            ],
+            "identically_divergence_free": [],
+            "minor": "-1",
+            "minor_factors": [],
+            "pivots": [
+              "At_t_x",
+              "At_t_y",
+              "At_t_z",
+              "At_x_x",
+              "u_t_t",
+              "v_t_t",
+              "w_t_t"
+            ],
+            "rank": 7,
+            "rows_per_current": 4,
+            "witness": {
+              "constraints": [
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "u_t*u_x_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "w_t*w_x_x"
+                },
+                {
+                  "coefficients": [
+                    "1",
+                    "-4",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "At_x*Ay_x_y"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "-k",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "2"
+                  ],
+                  "component": 2,
+                  "monomial": "u*u_x*w**2"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-k",
+                    "0",
+                    "0",
+                    "2"
+                  ],
+                  "component": 2,
+                  "monomial": "u**2*w*w_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "-m**2",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "u*u_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-n**2",
+                    "0",
+                    "2",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "w*w_x"
+                }
+              ],
+              "determinant": "-128*k",
+              "exceptional_factors": [
+                "k"
+              ],
+              "pivot_columns": [
+                9,
+                8,
+                7,
+                6,
+                5,
+                4,
+                2
+              ]
+            }
+          },
+          "status": "SYMBOLIC",
+          "sympy": "1.14.0"
+        },
+        "zero": [
+          "e"
+        ]
+      },
+      {
+        "result": {
+          "defects": [
+            "0"
+          ],
+          "equations": {
+            "At": "At*e**2*u**2 + At*e**2*v**2 - At_x_x - At_y_y - At_z_z + Ax_t_x + Ay_t_y + Az_t_z - e*u*v_t + e*u_t*v",
+            "Ax": "At_t_x - Ax*e**2*u**2 - Ax*e**2*v**2 - Ax_t_t + Ax_y_y + Ax_z_z - Ay_x_y - Az_x_z + e*u*v_x - e*u_x*v",
+            "Ay": "At_t_y - Ax_x_y - Ay*e**2*u**2 - Ay*e**2*v**2 - Ay_t_t + Ay_x_x + Ay_z_z - Az_y_z + e*u*v_y - e*u_y*v",
+            "Az": "At_t_z - Ax_x_z - Ay_y_z - Az*e**2*u**2 - Az*e**2*v**2 - Az_t_t + Az_x_x + Az_y_y + e*u*v_z - e*u_z*v",
+            "u": "At**2*e**2*u - 2*At*e*v_t - At_t*e*v - Ax**2*e**2*u + 2*Ax*e*v_x + Ax_x*e*v - Ay**2*e**2*u + 2*Ay*e*v_y + Ay_y*e*v - Az**2*e**2*u + 2*Az*e*v_z + Az_z*e*v - m**2*u - u_t_t + u_x_x + u_y_y + u_z_z",
+            "v": "At**2*e**2*v + 2*At*e*u_t + At_t*e*u - Ax**2*e**2*v - 2*Ax*e*u_x - Ax_x*e*u - Ay**2*e**2*v - 2*Ay*e*u_y - Ay_y*e*u - Az**2*e**2*v - 2*Az*e*u_z - Az_z*e*u - m**2*v - v_t_t + v_x_x + v_y_y + v_z_z",
+            "w": "-n**2*w - w_t_t + w_x_x + w_y_y + w_z_z"
+          },
+          "fit": {
+            "free": [],
+            "parameters": {
+              "a": "e",
+              "b": "e**2",
+              "c": "0",
+              "d": "0"
+            },
+            "rank": 4,
+            "status": "UNIQUE_GENERIC"
+          },
+          "format": "physics-cas/field/1",
+          "initial_defects": [
+            "2*At*a*e*u*u_t + 2*At*a*e*v*v_t - 2*At*b*u*u_t - 2*At*b*v*v_t + At_t*a*e*u**2 + At_t*a*e*v**2 - At_t*b*u**2 - At_t*b*v**2 - At_t*c + At_t_t_t*d - At_t_x_x*d - At_t_y_y*d - At_t_z_z*d - 2*Ax*a*e*u*u_x - 2*Ax*a*e*v*v_x + 2*Ax*b*u*u_x + 2*Ax*b*v*v_x - Ax_t_t_x*d - Ax_x*a*e*u**2 - Ax_x*a*e*v**2 + Ax_x*b*u**2 + Ax_x*b*v**2 + Ax_x*c + Ax_x_x_x*d + Ax_x_y_y*d + Ax_x_z_z*d - 2*Ay*a*e*u*u_y - 2*Ay*a*e*v*v_y + 2*Ay*b*u*u_y + 2*Ay*b*v*v_y - Ay_t_t_y*d + Ay_x_x_y*d - Ay_y*a*e*u**2 - Ay_y*a*e*v**2 + Ay_y*b*u**2 + Ay_y*b*v**2 + Ay_y*c + Ay_y_y_y*d + Ay_y_z_z*d - 2*Az*a*e*u*u_z - 2*Az*a*e*v*v_z + 2*Az*b*u*u_z + 2*Az*b*v*v_z - Az_t_t_z*d + Az_x_x_z*d + Az_y_y_z*d - Az_z*a*e*u**2 - Az_z*a*e*v**2 + Az_z*b*u**2 + Az_z*b*v**2 + Az_z*c + Az_z_z_z*d + a*u*v_t_t - a*u*v_x_x - a*u*v_y_y - a*u*v_z_z - a*u_t_t*v + a*u_x_x*v + a*u_y_y*v + a*u_z_z*v - e*u*v_t_t + e*u*v_x_x + e*u*v_y_y + e*u*v_z_z + e*u_t_t*v - e*u_x_x*v - e*u_y_y*v - e*u_z_z*v"
+          ],
+          "input": {
+            "axes": [
+              "t",
+              "x",
+              "y",
+              "z"
+            ],
+            "current": [
+              {
+                "name": "flux",
+                "rows": [
+                  [
+                    "-(-Ftx*Ftx-Fty*Fty-Ftz*Ftz)",
+                    "-(-(-Fxy*Fty-Fxz*Ftz))",
+                    "-(-(-Fyx*Ftx-Fyz*Ftz))",
+                    "-(-(-Fzx*Ftx-Fzy*Fty))"
+                  ],
+                  [
+                    "-(-Fty*Fxy-Ftz*Fxz)",
+                    "-(-(Fxt*Fxt-Fxy*Fxy-Fxz*Fxz))",
+                    "-(-(Fyt*Fxt-Fyz*Fxz))",
+                    "-(-(Fzt*Fxt-Fzy*Fxy))"
+                  ],
+                  [
+                    "-(-Ftx*Fyx-Ftz*Fyz)",
+                    "-(-(Fxt*Fyt-Fxz*Fyz))",
+                    "-(-(Fyt*Fyt-Fyx*Fyx-Fyz*Fyz))",
+                    "-(-(Fzt*Fyt-Fzx*Fyx))"
+                  ],
+                  [
+                    "-(-Ftx*Fzx-Fty*Fzy)",
+                    "-(-(Fxt*Fzt-Fxy*Fzy))",
+                    "-(-(Fyt*Fzt-Fyx*Fzx))",
+                    "-(-(Fzt*Fzt-Fzx*Fzx-Fzy*Fzy))"
+                  ]
+                ]
+              },
+              {
+                "name": "traceF",
+                "rows": [
+                  [
+                    "FF",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "FF",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "FF",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "FF"
+                  ]
+                ]
+              },
+              {
+                "name": "doublet",
+                "rows": [
+                  [
+                    "Ut*Ut+Vt*Vt",
+                    "-(Ux*Ut+Vx*Vt)",
+                    "-(Uy*Ut+Vy*Vt)",
+                    "-(Uz*Ut+Vz*Vt)"
+                  ],
+                  [
+                    "Ut*Ux+Vt*Vx",
+                    "-(Ux*Ux+Vx*Vx)",
+                    "-(Uy*Ux+Vy*Vx)",
+                    "-(Uz*Ux+Vz*Vx)"
+                  ],
+                  [
+                    "Ut*Uy+Vt*Vy",
+                    "-(Ux*Uy+Vx*Vy)",
+                    "-(Uy*Uy+Vy*Vy)",
+                    "-(Uz*Uy+Vz*Vy)"
+                  ],
+                  [
+                    "Ut*Uz+Vt*Vz",
+                    "-(Ux*Uz+Vx*Vz)",
+                    "-(Uy*Uz+Vy*Vz)",
+                    "-(Uz*Uz+Vz*Vz)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceC",
+                "rows": [
+                  [
+                    "C",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "C",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "C",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "C"
+                  ]
+                ]
+              },
+              {
+                "name": "massC",
+                "rows": [
+                  [
+                    "X",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X"
+                  ]
+                ]
+              },
+              {
+                "name": "singlet",
+                "rows": [
+                  [
+                    "w_t*w_t",
+                    "-(w_x*w_t)",
+                    "-(w_y*w_t)",
+                    "-(w_z*w_t)"
+                  ],
+                  [
+                    "w_t*w_x",
+                    "-(w_x*w_x)",
+                    "-(w_y*w_x)",
+                    "-(w_z*w_x)"
+                  ],
+                  [
+                    "w_t*w_y",
+                    "-(w_x*w_y)",
+                    "-(w_y*w_y)",
+                    "-(w_z*w_y)"
+                  ],
+                  [
+                    "w_t*w_z",
+                    "-(w_x*w_z)",
+                    "-(w_y*w_z)",
+                    "-(w_z*w_z)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceN",
+                "rows": [
+                  [
+                    "N",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "N",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "N",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "N"
+                  ]
+                ]
+              },
+              {
+                "name": "massN",
+                "rows": [
+                  [
+                    "W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "W"
+                  ]
+                ]
+              },
+              {
+                "name": "contact",
+                "rows": [
+                  [
+                    "X*W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X*W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X*W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X*W"
+                  ]
+                ]
+              }
+            ],
+            "fields": [
+              "At",
+              "Ax",
+              "Ay",
+              "Az",
+              "u",
+              "v",
+              "w"
+            ],
+            "fixed": {
+              "k": "0"
+            },
+            "gauge": [
+              {
+                "At": [
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "Ax": [
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "Ay": [
+                  "0",
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                "Az": [
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                "u": [
+                  "-e*v",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "v": [
+                  "e*u",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              }
+            ],
+            "lagrangian": "-FF/4 + (K+N-m^2*X-n^2*W-k*X*W)/2 + a*P + (b*AA*X+c*AA+d*divA^2)/2",
+            "let": {
+              "AA": "At^2-Ax^2-Ay^2-Az^2",
+              "C": "Ut^2-Ux^2-Uy^2-Uz^2+Vt^2-Vx^2-Vy^2-Vz^2",
+              "FF": "2*(-Ftx^2-Fty^2-Ftz^2+Fxy^2+Fxz^2+Fyz^2)",
+              "Ftx": "Ax_t-At_x",
+              "Fty": "Ay_t-At_y",
+              "Ftz": "Az_t-At_z",
+              "Fxt": "-Ftx",
+              "Fxy": "Ay_x-Ax_y",
+              "Fxz": "Az_x-Ax_z",
+              "Fyt": "-Fty",
+              "Fyx": "-Fxy",
+              "Fyz": "Az_y-Ay_z",
+              "Fzt": "-Ftz",
+              "Fzx": "-Fxz",
+              "Fzy": "-Fyz",
+              "K": "(u_t^2+v_t^2)-(u_x^2+v_x^2)-(u_y^2+v_y^2)-(u_z^2+v_z^2)",
+              "N": "w_t^2-w_x^2-w_y^2-w_z^2",
+              "P": "At*(v*u_t-u*v_t)-Ax*(v*u_x-u*v_x)-Ay*(v*u_y-u*v_y)-Az*(v*u_z-u*v_z)",
+              "Ut": "u_t+e*At*v",
+              "Ux": "u_x+e*Ax*v",
+              "Uy": "u_y+e*Ay*v",
+              "Uz": "u_z+e*Az*v",
+              "Vt": "v_t-e*At*u",
+              "Vx": "v_x-e*Ax*u",
+              "Vy": "v_y-e*Ay*u",
+              "Vz": "v_z-e*Az*u",
+              "W": "w^2",
+              "X": "u^2+v^2",
+              "divA": "At_t-Ax_x-Ay_y-Az_z"
+            },
+            "parameters": [
+              "e",
+              "k",
+              "m",
+              "n",
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "solve": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          },
+          "lagrangian": "e**2*(u**2 + v**2)*(At**2 - Ax**2 - Ay**2 - Az**2)/2 + e*(At*(-u*v_t + u_t*v) - Ax*(-u*v_x + u_x*v) - Ay*(-u*v_y + u_y*v) - Az*(-u*v_z + u_z*v)) - m**2*(u**2 + v**2)/2 - n**2*w**2/2 + u_t**2/2 - u_x**2/2 - u_y**2/2 - u_z**2/2 + v_t**2/2 - v_x**2/2 - v_y**2/2 - v_z**2/2 + w_t**2/2 - w_x**2/2 - w_y**2/2 - w_z**2/2 + (-At_x + Ax_t)**2/2 + (-At_y + Ay_t)**2/2 + (-At_z + Az_t)**2/2 - (-Ax_y + Ay_x)**2/2 - (-Ax_z + Az_x)**2/2 - (-Ay_z + Az_y)**2/2",
+          "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+          "search": {
+            "basis": [
+              {
+                "currents": [
+                  [
+                    "2*m**2*(u**2 + v**2) - 2*(-At_x + Ax_t)**2 - 4*(-At_x + Ax_t)*(At_x - Ax_t) + 2*(-At_y + Ay_t)**2 + 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2 + 2*(-At*e*u + v_t)**2 + 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+                    "4*(-At_y + Ay_t)*(Ax_y - Ay_x) - 4*(-At_z + Az_t)*(-Ax_z + Az_x) - 4*(-At*e*u + v_t)*(-Ax*e*u + v_x) - 4*(At*e*v + u_t)*(Ax*e*v + u_x)",
+                    "4*(-At_x + Ax_t)*(-Ax_y + Ay_x) - 4*(-At_z + Az_t)*(-Ay_z + Az_y) - 4*(-At*e*u + v_t)*(-Ay*e*u + v_y) - 4*(At*e*v + u_t)*(Ay*e*v + u_y)",
+                    "4*(-At_x + Ax_t)*(-Ax_z + Az_x) - 4*(-At_y + Ay_t)*(Ay_z - Az_y) - 4*(-At*e*u + v_t)*(-Az*e*u + v_z) - 4*(At*e*v + u_t)*(Az*e*v + u_z)"
+                  ],
+                  [
+                    "-4*(At_y - Ay_t)*(-Ax_y + Ay_x) + 4*(-At_z + Az_t)*(-Ax_z + Az_x) + 4*(-At*e*u + v_t)*(-Ax*e*u + v_x) + 4*(At*e*v + u_t)*(Ax*e*v + u_x)",
+                    "2*m**2*(u**2 + v**2) - 2*(-At_x + Ax_t)**2 + 4*(At_x - Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 - 2*(-Ax_y + Ay_x)**2 - 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 - 2*(-Ax*e*u + v_x)**2 - 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y) - 4*(-Ax*e*u + v_x)*(-Ay*e*u + v_y) - 4*(Ax*e*v + u_x)*(Ay*e*v + u_y)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y) - 4*(-Ax*e*u + v_x)*(-Az*e*u + v_z) - 4*(Ax*e*v + u_x)*(Az*e*v + u_z)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_y - Ay_x) + 4*(-At_z + Az_t)*(-Ay_z + Az_y) + 4*(-At*e*u + v_t)*(-Ay*e*u + v_y) + 4*(At*e*v + u_t)*(Ay*e*v + u_y)",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y) - 4*(-Ax*e*u + v_x)*(-Ay*e*u + v_y) - 4*(Ax*e*v + u_x)*(Ay*e*v + u_y)",
+                    "2*m**2*(u**2 + v**2) - 2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 + 4*(At_y - Ay_t)**2 - 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 - 4*(Ax_y - Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 2*(-Ay_z + Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 - 2*(-Ay*e*u + v_y)**2 - 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x) - 4*(-Ay*e*u + v_y)*(-Az*e*u + v_z) - 4*(Ay*e*v + u_y)*(Az*e*v + u_z)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_z - Az_x) + 4*(-At_y + Ay_t)*(Ay_z - Az_y) + 4*(-At*e*u + v_t)*(-Az*e*u + v_z) + 4*(At*e*v + u_t)*(Az*e*v + u_z)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y) - 4*(-Ax*e*u + v_x)*(-Az*e*u + v_z) - 4*(Ax*e*v + u_x)*(Az*e*v + u_z)",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x) - 4*(-Ay*e*u + v_y)*(-Az*e*u + v_z) - 4*(Ay*e*v + u_y)*(Az*e*v + u_z)",
+                    "2*m**2*(u**2 + v**2) - 2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 + 4*(At_z - Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 4*(Ax_z - Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 4*(Ay_z - Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 - 2*(-Az*e*u + v_z)**2 - 2*(Az*e*v + u_z)**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "4*At_x - 4*Ax_t",
+                    "4*At_y - 4*Ay_t",
+                    "4*At_z - 4*Az_t",
+                    "-4*At*e*v - 4*u_t",
+                    "4*At*e*u - 4*v_t",
+                    "0"
+                  ],
+                  [
+                    "-4*At_x + 4*Ax_t",
+                    "0",
+                    "4*Ax_y - 4*Ay_x",
+                    "4*Ax_z - 4*Az_x",
+                    "-4*Ax*e*v - 4*u_x",
+                    "4*Ax*e*u - 4*v_x",
+                    "0"
+                  ],
+                  [
+                    "-4*At_y + 4*Ay_t",
+                    "-4*Ax_y + 4*Ay_x",
+                    "0",
+                    "4*Ay_z - 4*Az_y",
+                    "-4*Ay*e*v - 4*u_y",
+                    "4*Ay*e*u - 4*v_y",
+                    "0"
+                  ],
+                  [
+                    "-4*At_z + 4*Az_t",
+                    "-4*Ax_z + 4*Az_x",
+                    "-4*Ay_z + 4*Az_y",
+                    "0",
+                    "-4*Az*e*v - 4*u_z",
+                    "4*Az*e*u - 4*v_z",
+                    "0"
+                  ]
+                ],
+                "weights": [
+                  "4",
+                  "1",
+                  "4",
+                  "-2",
+                  "2*m**2",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "currents": [
+                  [
+                    "n**2*w**2 + w_t**2 + w_x**2 + w_y**2 + w_z**2",
+                    "-2*w_t*w_x",
+                    "-2*w_t*w_y",
+                    "-2*w_t*w_z"
+                  ],
+                  [
+                    "2*w_t*w_x",
+                    "n**2*w**2 - w_t**2 - w_x**2 + w_y**2 + w_z**2",
+                    "-2*w_x*w_y",
+                    "-2*w_x*w_z"
+                  ],
+                  [
+                    "2*w_t*w_y",
+                    "-2*w_x*w_y",
+                    "n**2*w**2 - w_t**2 + w_x**2 - w_y**2 + w_z**2",
+                    "-2*w_y*w_z"
+                  ],
+                  [
+                    "2*w_t*w_z",
+                    "-2*w_x*w_z",
+                    "-2*w_y*w_z",
+                    "n**2*w**2 - w_t**2 + w_x**2 + w_y**2 - w_z**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_t"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_x"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_y"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_z"
+                  ]
+                ],
+                "weights": [
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "2",
+                  "-1",
+                  "n**2",
+                  "0"
+                ]
+              }
+            ],
+            "coefficient_rows": 410,
+            "columns": [
+              "flux",
+              "traceF",
+              "doublet",
+              "traceC",
+              "massC",
+              "singlet",
+              "traceN",
+              "massN",
+              "contact"
+            ],
+            "identically_divergence_free": [],
+            "minor": "-1",
+            "minor_factors": [],
+            "pivots": [
+              "At_t_x",
+              "At_t_y",
+              "At_t_z",
+              "At_x_x",
+              "u_t_t",
+              "v_t_t",
+              "w_t_t"
+            ],
+            "rank": 7,
+            "rows_per_current": 4,
+            "witness": {
+              "constraints": [
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "2"
+                  ],
+                  "component": 1,
+                  "monomial": "u*u_t*w**2"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "u_t*u_x_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "w_t*w_x_x"
+                },
+                {
+                  "coefficients": [
+                    "1",
+                    "-4",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "At_x*Ay_x_y"
+                },
+                {
+                  "coefficients": [
+                    "e",
+                    "0",
+                    "-e",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "Ax_y*u_y*v"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "-m**2",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "u*u_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-n**2",
+                    "0",
+                    "2",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "w*w_x"
+                }
+              ],
+              "determinant": "128*e",
+              "exceptional_factors": [
+                "e"
+              ],
+              "pivot_columns": [
+                9,
+                8,
+                7,
+                5,
+                4,
+                3,
+                2
+              ]
+            }
+          },
+          "status": "SYMBOLIC",
+          "sympy": "1.14.0"
+        },
+        "zero": [
+          "k"
+        ]
+      },
+      {
+        "result": {
+          "defects": [
+            "0"
+          ],
+          "equations": {
+            "At": "-At_x_x - At_y_y - At_z_z + Ax_t_x + Ay_t_y + Az_t_z",
+            "Ax": "At_t_x - Ax_t_t + Ax_y_y + Ax_z_z - Ay_x_y - Az_x_z",
+            "Ay": "At_t_y - Ax_x_y - Ay_t_t + Ay_x_x + Ay_z_z - Az_y_z",
+            "Az": "At_t_z - Ax_x_z - Ay_y_z - Az_t_t + Az_x_x + Az_y_y",
+            "u": "-m**2*u - u_t_t + u_x_x + u_y_y + u_z_z",
+            "v": "-m**2*v - v_t_t + v_x_x + v_y_y + v_z_z",
+            "w": "-n**2*w - w_t_t + w_x_x + w_y_y + w_z_z"
+          },
+          "fit": {
+            "free": [],
+            "parameters": {
+              "a": "0",
+              "b": "0",
+              "c": "0",
+              "d": "0"
+            },
+            "rank": 4,
+            "status": "UNIQUE_GENERIC"
+          },
+          "format": "physics-cas/field/1",
+          "initial_defects": [
+            "-2*At*b*u*u_t - 2*At*b*v*v_t - At_t*b*u**2 - At_t*b*v**2 - At_t*c + At_t_t_t*d - At_t_x_x*d - At_t_y_y*d - At_t_z_z*d + 2*Ax*b*u*u_x + 2*Ax*b*v*v_x - Ax_t_t_x*d + Ax_x*b*u**2 + Ax_x*b*v**2 + Ax_x*c + Ax_x_x_x*d + Ax_x_y_y*d + Ax_x_z_z*d + 2*Ay*b*u*u_y + 2*Ay*b*v*v_y - Ay_t_t_y*d + Ay_x_x_y*d + Ay_y*b*u**2 + Ay_y*b*v**2 + Ay_y*c + Ay_y_y_y*d + Ay_y_z_z*d + 2*Az*b*u*u_z + 2*Az*b*v*v_z - Az_t_t_z*d + Az_x_x_z*d + Az_y_y_z*d + Az_z*b*u**2 + Az_z*b*v**2 + Az_z*c + Az_z_z_z*d + a*u*v_t_t - a*u*v_x_x - a*u*v_y_y - a*u*v_z_z - a*u_t_t*v + a*u_x_x*v + a*u_y_y*v + a*u_z_z*v"
+          ],
+          "input": {
+            "axes": [
+              "t",
+              "x",
+              "y",
+              "z"
+            ],
+            "current": [
+              {
+                "name": "flux",
+                "rows": [
+                  [
+                    "-(-Ftx*Ftx-Fty*Fty-Ftz*Ftz)",
+                    "-(-(-Fxy*Fty-Fxz*Ftz))",
+                    "-(-(-Fyx*Ftx-Fyz*Ftz))",
+                    "-(-(-Fzx*Ftx-Fzy*Fty))"
+                  ],
+                  [
+                    "-(-Fty*Fxy-Ftz*Fxz)",
+                    "-(-(Fxt*Fxt-Fxy*Fxy-Fxz*Fxz))",
+                    "-(-(Fyt*Fxt-Fyz*Fxz))",
+                    "-(-(Fzt*Fxt-Fzy*Fxy))"
+                  ],
+                  [
+                    "-(-Ftx*Fyx-Ftz*Fyz)",
+                    "-(-(Fxt*Fyt-Fxz*Fyz))",
+                    "-(-(Fyt*Fyt-Fyx*Fyx-Fyz*Fyz))",
+                    "-(-(Fzt*Fyt-Fzx*Fyx))"
+                  ],
+                  [
+                    "-(-Ftx*Fzx-Fty*Fzy)",
+                    "-(-(Fxt*Fzt-Fxy*Fzy))",
+                    "-(-(Fyt*Fzt-Fyx*Fzx))",
+                    "-(-(Fzt*Fzt-Fzx*Fzx-Fzy*Fzy))"
+                  ]
+                ]
+              },
+              {
+                "name": "traceF",
+                "rows": [
+                  [
+                    "FF",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "FF",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "FF",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "FF"
+                  ]
+                ]
+              },
+              {
+                "name": "doublet",
+                "rows": [
+                  [
+                    "Ut*Ut+Vt*Vt",
+                    "-(Ux*Ut+Vx*Vt)",
+                    "-(Uy*Ut+Vy*Vt)",
+                    "-(Uz*Ut+Vz*Vt)"
+                  ],
+                  [
+                    "Ut*Ux+Vt*Vx",
+                    "-(Ux*Ux+Vx*Vx)",
+                    "-(Uy*Ux+Vy*Vx)",
+                    "-(Uz*Ux+Vz*Vx)"
+                  ],
+                  [
+                    "Ut*Uy+Vt*Vy",
+                    "-(Ux*Uy+Vx*Vy)",
+                    "-(Uy*Uy+Vy*Vy)",
+                    "-(Uz*Uy+Vz*Vy)"
+                  ],
+                  [
+                    "Ut*Uz+Vt*Vz",
+                    "-(Ux*Uz+Vx*Vz)",
+                    "-(Uy*Uz+Vy*Vz)",
+                    "-(Uz*Uz+Vz*Vz)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceC",
+                "rows": [
+                  [
+                    "C",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "C",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "C",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "C"
+                  ]
+                ]
+              },
+              {
+                "name": "massC",
+                "rows": [
+                  [
+                    "X",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X"
+                  ]
+                ]
+              },
+              {
+                "name": "singlet",
+                "rows": [
+                  [
+                    "w_t*w_t",
+                    "-(w_x*w_t)",
+                    "-(w_y*w_t)",
+                    "-(w_z*w_t)"
+                  ],
+                  [
+                    "w_t*w_x",
+                    "-(w_x*w_x)",
+                    "-(w_y*w_x)",
+                    "-(w_z*w_x)"
+                  ],
+                  [
+                    "w_t*w_y",
+                    "-(w_x*w_y)",
+                    "-(w_y*w_y)",
+                    "-(w_z*w_y)"
+                  ],
+                  [
+                    "w_t*w_z",
+                    "-(w_x*w_z)",
+                    "-(w_y*w_z)",
+                    "-(w_z*w_z)"
+                  ]
+                ]
+              },
+              {
+                "name": "traceN",
+                "rows": [
+                  [
+                    "N",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "N",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "N",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "N"
+                  ]
+                ]
+              },
+              {
+                "name": "massN",
+                "rows": [
+                  [
+                    "W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "W"
+                  ]
+                ]
+              },
+              {
+                "name": "contact",
+                "rows": [
+                  [
+                    "X*W",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "X*W",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "X*W",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "X*W"
+                  ]
+                ]
+              }
+            ],
+            "fields": [
+              "At",
+              "Ax",
+              "Ay",
+              "Az",
+              "u",
+              "v",
+              "w"
+            ],
+            "fixed": {
+              "e": "0",
+              "k": "0"
+            },
+            "gauge": [
+              {
+                "At": [
+                  "0",
+                  "1",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "Ax": [
+                  "0",
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ],
+                "Ay": [
+                  "0",
+                  "0",
+                  "0",
+                  "1",
+                  "0"
+                ],
+                "Az": [
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "1"
+                ],
+                "u": [
+                  "-e*v",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                "v": [
+                  "e*u",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              }
+            ],
+            "lagrangian": "-FF/4 + (K+N-m^2*X-n^2*W-k*X*W)/2 + a*P + (b*AA*X+c*AA+d*divA^2)/2",
+            "let": {
+              "AA": "At^2-Ax^2-Ay^2-Az^2",
+              "C": "Ut^2-Ux^2-Uy^2-Uz^2+Vt^2-Vx^2-Vy^2-Vz^2",
+              "FF": "2*(-Ftx^2-Fty^2-Ftz^2+Fxy^2+Fxz^2+Fyz^2)",
+              "Ftx": "Ax_t-At_x",
+              "Fty": "Ay_t-At_y",
+              "Ftz": "Az_t-At_z",
+              "Fxt": "-Ftx",
+              "Fxy": "Ay_x-Ax_y",
+              "Fxz": "Az_x-Ax_z",
+              "Fyt": "-Fty",
+              "Fyx": "-Fxy",
+              "Fyz": "Az_y-Ay_z",
+              "Fzt": "-Ftz",
+              "Fzx": "-Fxz",
+              "Fzy": "-Fyz",
+              "K": "(u_t^2+v_t^2)-(u_x^2+v_x^2)-(u_y^2+v_y^2)-(u_z^2+v_z^2)",
+              "N": "w_t^2-w_x^2-w_y^2-w_z^2",
+              "P": "At*(v*u_t-u*v_t)-Ax*(v*u_x-u*v_x)-Ay*(v*u_y-u*v_y)-Az*(v*u_z-u*v_z)",
+              "Ut": "u_t+e*At*v",
+              "Ux": "u_x+e*Ax*v",
+              "Uy": "u_y+e*Ay*v",
+              "Uz": "u_z+e*Az*v",
+              "Vt": "v_t-e*At*u",
+              "Vx": "v_x-e*Ax*u",
+              "Vy": "v_y-e*Ay*u",
+              "Vz": "v_z-e*Az*u",
+              "W": "w^2",
+              "X": "u^2+v^2",
+              "divA": "At_t-Ax_x-Ay_y-Az_z"
+            },
+            "parameters": [
+              "e",
+              "k",
+              "m",
+              "n",
+              "a",
+              "b",
+              "c",
+              "d"
+            ],
+            "solve": [
+              "a",
+              "b",
+              "c",
+              "d"
+            ]
+          },
+          "lagrangian": "-m**2*(u**2 + v**2)/2 - n**2*w**2/2 + u_t**2/2 - u_x**2/2 - u_y**2/2 - u_z**2/2 + v_t**2/2 - v_x**2/2 - v_y**2/2 - v_z**2/2 + w_t**2/2 - w_x**2/2 - w_y**2/2 - w_z**2/2 + (-At_x + Ax_t)**2/2 + (-At_y + Ay_t)**2/2 + (-At_z + Az_t)**2/2 - (-Ax_y + Ay_x)**2/2 - (-Ax_z + Az_x)**2/2 - (-Ay_z + Az_y)**2/2",
+          "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+          "search": {
+            "basis": [
+              {
+                "currents": [
+                  [
+                    "-2*(-At_x + Ax_t)**2 - 4*(-At_x + Ax_t)*(At_x - Ax_t) + 2*(-At_y + Ay_t)**2 + 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2",
+                    "4*(-At_y + Ay_t)*(Ax_y - Ay_x) - 4*(-At_z + Az_t)*(-Ax_z + Az_x)",
+                    "4*(-At_x + Ax_t)*(-Ax_y + Ay_x) - 4*(-At_z + Az_t)*(-Ay_z + Az_y)",
+                    "4*(-At_x + Ax_t)*(-Ax_z + Az_x) - 4*(-At_y + Ay_t)*(Ay_z - Az_y)"
+                  ],
+                  [
+                    "-4*(At_y - Ay_t)*(-Ax_y + Ay_x) + 4*(-At_z + Az_t)*(-Ax_z + Az_x)",
+                    "-2*(-At_x + Ax_t)**2 + 4*(At_x - Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 - 2*(-Ax_y + Ay_x)**2 - 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_y - Ay_x) + 4*(-At_z + Az_t)*(-Ay_z + Az_y)",
+                    "4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y)",
+                    "-2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 + 4*(At_y - Ay_t)**2 - 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 - 4*(Ax_y - Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 2*(-Ay_z + Az_y)**2",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x)"
+                  ],
+                  [
+                    "-4*(At_x - Ax_t)*(Ax_z - Az_x) + 4*(-At_y + Ay_t)*(Ay_z - Az_y)",
+                    "4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y)",
+                    "4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x)",
+                    "-2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 + 4*(At_z - Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 4*(Ax_z - Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 4*(Ay_z - Az_y)**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "4*At_x - 4*Ax_t",
+                    "4*At_y - 4*Ay_t",
+                    "4*At_z - 4*Az_t",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_x + 4*Ax_t",
+                    "0",
+                    "4*Ax_y - 4*Ay_x",
+                    "4*Ax_z - 4*Az_x",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_y + 4*Ay_t",
+                    "-4*Ax_y + 4*Ay_x",
+                    "0",
+                    "4*Ay_z - 4*Az_y",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "-4*At_z + 4*Az_t",
+                    "-4*Ax_z + 4*Az_x",
+                    "-4*Ay_z + 4*Az_y",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ]
+                ],
+                "weights": [
+                  "4",
+                  "1",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "currents": [
+                  [
+                    "m**2*(u**2 + v**2) + u_t**2 + u_x**2 + u_y**2 + u_z**2 + v_t**2 + v_x**2 + v_y**2 + v_z**2",
+                    "-2*u_t*u_x - 2*v_t*v_x",
+                    "-2*u_t*u_y - 2*v_t*v_y",
+                    "-2*u_t*u_z - 2*v_t*v_z"
+                  ],
+                  [
+                    "2*u_t*u_x + 2*v_t*v_x",
+                    "m**2*(u**2 + v**2) - u_t**2 - u_x**2 + u_y**2 + u_z**2 - v_t**2 - v_x**2 + v_y**2 + v_z**2",
+                    "-2*u_x*u_y - 2*v_x*v_y",
+                    "-2*u_x*u_z - 2*v_x*v_z"
+                  ],
+                  [
+                    "2*u_t*u_y + 2*v_t*v_y",
+                    "-2*u_x*u_y - 2*v_x*v_y",
+                    "m**2*(u**2 + v**2) - u_t**2 + u_x**2 - u_y**2 + u_z**2 - v_t**2 + v_x**2 - v_y**2 + v_z**2",
+                    "-2*u_y*u_z - 2*v_y*v_z"
+                  ],
+                  [
+                    "2*u_t*u_z + 2*v_t*v_z",
+                    "-2*u_x*u_z - 2*v_x*v_z",
+                    "-2*u_y*u_z - 2*v_y*v_z",
+                    "m**2*(u**2 + v**2) - u_t**2 + u_x**2 + u_y**2 - u_z**2 - v_t**2 + v_x**2 + v_y**2 - v_z**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_t",
+                    "-2*v_t",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_x",
+                    "-2*v_x",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_y",
+                    "-2*v_y",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*u_z",
+                    "-2*v_z",
+                    "0"
+                  ]
+                ],
+                "weights": [
+                  "0",
+                  "0",
+                  "2",
+                  "-1",
+                  "m**2",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "currents": [
+                  [
+                    "n**2*w**2 + w_t**2 + w_x**2 + w_y**2 + w_z**2",
+                    "-2*w_t*w_x",
+                    "-2*w_t*w_y",
+                    "-2*w_t*w_z"
+                  ],
+                  [
+                    "2*w_t*w_x",
+                    "n**2*w**2 - w_t**2 - w_x**2 + w_y**2 + w_z**2",
+                    "-2*w_x*w_y",
+                    "-2*w_x*w_z"
+                  ],
+                  [
+                    "2*w_t*w_y",
+                    "-2*w_x*w_y",
+                    "n**2*w**2 - w_t**2 + w_x**2 - w_y**2 + w_z**2",
+                    "-2*w_y*w_z"
+                  ],
+                  [
+                    "2*w_t*w_z",
+                    "-2*w_x*w_z",
+                    "-2*w_y*w_z",
+                    "n**2*w**2 - w_t**2 + w_x**2 + w_y**2 - w_z**2"
+                  ]
+                ],
+                "multipliers": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_t"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_x"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_y"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-2*w_z"
+                  ]
+                ],
+                "weights": [
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "2",
+                  "-1",
+                  "n**2",
+                  "0"
+                ]
+              }
+            ],
+            "coefficient_rows": 194,
+            "columns": [
+              "flux",
+              "traceF",
+              "doublet",
+              "traceC",
+              "massC",
+              "singlet",
+              "traceN",
+              "massN",
+              "contact"
+            ],
+            "identically_divergence_free": [],
+            "minor": "-1",
+            "minor_factors": [],
+            "pivots": [
+              "At_t_x",
+              "At_t_y",
+              "At_t_z",
+              "At_x_x",
+              "u_t_t",
+              "v_t_t",
+              "w_t_t"
+            ],
+            "rank": 6,
+            "rows_per_current": 4,
+            "witness": {
+              "constraints": [
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "2"
+                  ],
+                  "component": 1,
+                  "monomial": "u*u_t*w**2"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "u_t*u_x_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "w_t*w_x_x"
+                },
+                {
+                  "coefficients": [
+                    "1",
+                    "-4",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 1,
+                  "monomial": "At_x*Ay_x_y"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "-m**2",
+                    "0",
+                    "2",
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "u*u_x"
+                },
+                {
+                  "coefficients": [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-n**2",
+                    "0",
+                    "2",
+                    "0"
+                  ],
+                  "component": 2,
+                  "monomial": "w*w_x"
+                }
+              ],
+              "determinant": "128",
+              "exceptional_factors": [],
+              "pivot_columns": [
+                9,
+                8,
+                7,
+                5,
+                4,
+                2
+              ]
+            }
+          },
+          "status": "SYMBOLIC",
+          "sympy": "1.14.0"
+        },
+        "zero": [
+          "e",
+          "k"
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+  "search": {
+    "basis": [
+      {
+        "currents": [
+          [
+            "2*k*w**2*(u**2 + v**2) + 2*m**2*(u**2 + v**2) + 2*n**2*w**2 + 2*w_t**2 + 2*w_x**2 + 2*w_y**2 + 2*w_z**2 - 2*(-At_x + Ax_t)**2 - 4*(-At_x + Ax_t)*(At_x - Ax_t) + 2*(-At_y + Ay_t)**2 + 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2 + 2*(-At*e*u + v_t)**2 + 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+            "-4*w_t*w_x + 4*(-At_y + Ay_t)*(Ax_y - Ay_x) - 4*(-At_z + Az_t)*(-Ax_z + Az_x) - 4*(-At*e*u + v_t)*(-Ax*e*u + v_x) - 4*(At*e*v + u_t)*(Ax*e*v + u_x)",
+            "-4*w_t*w_y + 4*(-At_x + Ax_t)*(-Ax_y + Ay_x) - 4*(-At_z + Az_t)*(-Ay_z + Az_y) - 4*(-At*e*u + v_t)*(-Ay*e*u + v_y) - 4*(At*e*v + u_t)*(Ay*e*v + u_y)",
+            "-4*w_t*w_z + 4*(-At_x + Ax_t)*(-Ax_z + Az_x) - 4*(-At_y + Ay_t)*(Ay_z - Az_y) - 4*(-At*e*u + v_t)*(-Az*e*u + v_z) - 4*(At*e*v + u_t)*(Az*e*v + u_z)"
+          ],
+          [
+            "4*w_t*w_x - 4*(At_y - Ay_t)*(-Ax_y + Ay_x) + 4*(-At_z + Az_t)*(-Ax_z + Az_x) + 4*(-At*e*u + v_t)*(-Ax*e*u + v_x) + 4*(At*e*v + u_t)*(Ax*e*v + u_x)",
+            "2*k*w**2*(u**2 + v**2) + 2*m**2*(u**2 + v**2) + 2*n**2*w**2 - 2*w_t**2 - 2*w_x**2 + 2*w_y**2 + 2*w_z**2 - 2*(-At_x + Ax_t)**2 + 4*(At_x - Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 - 2*(-Ax_y + Ay_x)**2 - 2*(-Ax_z + Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 - 2*(-Ax*e*u + v_x)**2 - 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+            "-4*w_x*w_y + 4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y) - 4*(-Ax*e*u + v_x)*(-Ay*e*u + v_y) - 4*(Ax*e*v + u_x)*(Ay*e*v + u_y)",
+            "-4*w_x*w_z + 4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y) - 4*(-Ax*e*u + v_x)*(-Az*e*u + v_z) - 4*(Ax*e*v + u_x)*(Az*e*v + u_z)"
+          ],
+          [
+            "4*w_t*w_y - 4*(At_x - Ax_t)*(Ax_y - Ay_x) + 4*(-At_z + Az_t)*(-Ay_z + Az_y) + 4*(-At*e*u + v_t)*(-Ay*e*u + v_y) + 4*(At*e*v + u_t)*(Ay*e*v + u_y)",
+            "-4*w_x*w_y + 4*(At_x - Ax_t)*(At_y - Ay_t) - 4*(-Ax_z + Az_x)*(-Ay_z + Az_y) - 4*(-Ax*e*u + v_x)*(-Ay*e*u + v_y) - 4*(Ax*e*v + u_x)*(Ay*e*v + u_y)",
+            "2*k*w**2*(u**2 + v**2) + 2*m**2*(u**2 + v**2) + 2*n**2*w**2 - 2*w_t**2 + 2*w_x**2 - 2*w_y**2 + 2*w_z**2 - 2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 + 4*(At_y - Ay_t)**2 - 2*(-At_z + Az_t)**2 + 2*(-Ax_y + Ay_x)**2 - 4*(Ax_y - Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 2*(-Ay_z + Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 - 2*(-Ay*e*u + v_y)**2 - 2*(Ay*e*v + u_y)**2 + 2*(-Az*e*u + v_z)**2 + 2*(Az*e*v + u_z)**2",
+            "-4*w_y*w_z + 4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x) - 4*(-Ay*e*u + v_y)*(-Az*e*u + v_z) - 4*(Ay*e*v + u_y)*(Az*e*v + u_z)"
+          ],
+          [
+            "4*w_t*w_z - 4*(At_x - Ax_t)*(Ax_z - Az_x) + 4*(-At_y + Ay_t)*(Ay_z - Az_y) + 4*(-At*e*u + v_t)*(-Az*e*u + v_z) + 4*(At*e*v + u_t)*(Az*e*v + u_z)",
+            "-4*w_x*w_z + 4*(At_x - Ax_t)*(At_z - Az_t) - 4*(-Ax_y + Ay_x)*(Ay_z - Az_y) - 4*(-Ax*e*u + v_x)*(-Az*e*u + v_z) - 4*(Ax*e*v + u_x)*(Az*e*v + u_z)",
+            "-4*w_y*w_z + 4*(At_y - Ay_t)*(At_z - Az_t) - 4*(Ax_y - Ay_x)*(Ax_z - Az_x) - 4*(-Ay*e*u + v_y)*(-Az*e*u + v_z) - 4*(Ay*e*v + u_y)*(Az*e*v + u_z)",
+            "2*k*w**2*(u**2 + v**2) + 2*m**2*(u**2 + v**2) + 2*n**2*w**2 - 2*w_t**2 + 2*w_x**2 + 2*w_y**2 - 2*w_z**2 - 2*(-At_x + Ax_t)**2 - 2*(-At_y + Ay_t)**2 - 2*(-At_z + Az_t)**2 + 4*(At_z - Az_t)**2 + 2*(-Ax_y + Ay_x)**2 + 2*(-Ax_z + Az_x)**2 - 4*(Ax_z - Az_x)**2 + 2*(-Ay_z + Az_y)**2 - 4*(Ay_z - Az_y)**2 - 2*(-At*e*u + v_t)**2 - 2*(At*e*v + u_t)**2 + 2*(-Ax*e*u + v_x)**2 + 2*(Ax*e*v + u_x)**2 + 2*(-Ay*e*u + v_y)**2 + 2*(Ay*e*v + u_y)**2 - 2*(-Az*e*u + v_z)**2 - 2*(Az*e*v + u_z)**2"
+          ]
+        ],
+        "multipliers": [
+          [
+            "0",
+            "4*At_x - 4*Ax_t",
+            "4*At_y - 4*Ay_t",
+            "4*At_z - 4*Az_t",
+            "-4*At*e*v - 4*u_t",
+            "4*At*e*u - 4*v_t",
+            "-4*w_t"
+          ],
+          [
+            "-4*At_x + 4*Ax_t",
+            "0",
+            "4*Ax_y - 4*Ay_x",
+            "4*Ax_z - 4*Az_x",
+            "-4*Ax*e*v - 4*u_x",
+            "4*Ax*e*u - 4*v_x",
+            "-4*w_x"
+          ],
+          [
+            "-4*At_y + 4*Ay_t",
+            "-4*Ax_y + 4*Ay_x",
+            "0",
+            "4*Ay_z - 4*Az_y",
+            "-4*Ay*e*v - 4*u_y",
+            "4*Ay*e*u - 4*v_y",
+            "-4*w_y"
+          ],
+          [
+            "-4*At_z + 4*Az_t",
+            "-4*Ax_z + 4*Az_x",
+            "-4*Ay_z + 4*Az_y",
+            "0",
+            "-4*Az*e*v - 4*u_z",
+            "4*Az*e*u - 4*v_z",
+            "-4*w_z"
+          ]
+        ],
+        "weights": [
+          "4",
+          "1",
+          "4",
+          "-2",
+          "2*m**2",
+          "4",
+          "-2",
+          "2*n**2",
+          "2*k"
+        ]
+      }
+    ],
+    "coefficient_rows": 410,
+    "columns": [
+      "flux",
+      "traceF",
+      "doublet",
+      "traceC",
+      "massC",
+      "singlet",
+      "traceN",
+      "massN",
+      "contact"
+    ],
+    "identically_divergence_free": [],
+    "minor": "-1",
+    "minor_factors": [],
+    "pivots": [
+      "At_t_x",
+      "At_t_y",
+      "At_t_z",
+      "At_x_x",
+      "u_t_t",
+      "v_t_t",
+      "w_t_t"
+    ],
+    "rank": 8,
+    "rows_per_current": 4,
+    "witness": {
+      "constraints": [
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "1",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "component": 1,
+          "monomial": "u_t*u_x_x"
+        },
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "2",
+            "0",
+            "0"
+          ],
+          "component": 1,
+          "monomial": "w_t*w_x_x"
+        },
+        {
+          "coefficients": [
+            "1",
+            "-4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "component": 1,
+          "monomial": "At_x*Ay_x_y"
+        },
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "-k",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "2"
+          ],
+          "component": 2,
+          "monomial": "u*u_x*w**2"
+        },
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-k",
+            "0",
+            "0",
+            "2"
+          ],
+          "component": 2,
+          "monomial": "u**2*w*w_x"
+        },
+        {
+          "coefficients": [
+            "e",
+            "0",
+            "-e",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "component": 2,
+          "monomial": "Ax_y*u_y*v"
+        },
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "-m**2",
+            "0",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "component": 2,
+          "monomial": "u*u_x"
+        },
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-n**2",
+            "0",
+            "2",
+            "0"
+          ],
+          "component": 2,
+          "monomial": "w*w_x"
+        }
+      ],
+      "determinant": "-128*e*k",
+      "exceptional_factors": [
+        "e",
+        "k"
+      ],
+      "pivot_columns": [
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ]
+    }
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

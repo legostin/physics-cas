@@ -4,6 +4,20 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Classical fields and weak gravitational sources
+
+~~~sh
+uv run --locked python -m physics_cas field examples/field/wave.toml
+uv run --locked python -m physics_cas field examples/field/matter.toml --json build/matter.json
+scripts/field --replay
+# After scripts/setup
+uv run --locked python -m physics_cas field --replay build/matter.json --case 2 --verify
+~~~
+
+The [field laboratory](field.md) handles polynomial first-order densities with up to four independent coordinates. It derives Euler equations, fits action coefficients using specified local gauge transformations and searches for conserved currents modulo identically vanishing divergences. Use `degree` to enumerate monomials, or supply `[[current]]` columns. For a tensor each row holds one vector current. The same column weight applies to every row.
+
+The [spin-two source study](../research/006-source.md) recovers the linearized Einstein operator up to normalization. A separate search in a nine-tensor library yields a single conserved source up to scale when both interactions are present. The electromagnetic, charged and neutral sectors then have equal weights. Turning off both interactions gives three independent weights. This classical calculation omits gravitational backreaction. Lean checks local differential identities and the implications of selected coefficient equations. Model compilation and extraction of those equations are checked separately in SymPy.
+
 ## Synthesis and experimental design
 
 ~~~sh

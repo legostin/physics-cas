@@ -1,0 +1,220 @@
+{
+  "defects": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "equations": {
+    "htt": "hxx_y_y + hxx_z_z - 2*hxy_x_y - 2*hxz_x_z + hyy_x_x + hyy_z_z - 2*hyz_y_z + hzz_x_x + hzz_y_y",
+    "htx": "-2*htx_y_y - 2*htx_z_z + 2*hty_x_y + 2*htz_x_z + 2*hxy_t_y + 2*hxz_t_z - 2*hyy_t_x - 2*hzz_t_x",
+    "hty": "2*htx_x_y - 2*hty_x_x - 2*hty_z_z + 2*htz_y_z - 2*hxx_t_y + 2*hxy_t_x + 2*hyz_t_z - 2*hzz_t_y",
+    "htz": "2*htx_x_z + 2*hty_y_z - 2*htz_x_x - 2*htz_y_y - 2*hxx_t_z + 2*hxz_t_x - 2*hyy_t_z + 2*hyz_t_y",
+    "hxx": "htt_y_y + htt_z_z - 2*hty_t_y - 2*htz_t_z + hyy_t_t - hyy_z_z + 2*hyz_y_z + hzz_t_t - hzz_y_y",
+    "hxy": "-2*htt_x_y + 2*htx_t_y + 2*hty_t_x - 2*hxy_t_t + 2*hxy_z_z - 2*hxz_y_z - 2*hyz_x_z + 2*hzz_x_y",
+    "hxz": "-2*htt_x_z + 2*htx_t_z + 2*htz_t_x - 2*hxy_y_z - 2*hxz_t_t + 2*hxz_y_y + 2*hyy_x_z - 2*hyz_x_y",
+    "hyy": "htt_x_x + htt_z_z - 2*htx_t_x - 2*htz_t_z + hxx_t_t - hxx_z_z + 2*hxz_x_z + hzz_t_t - hzz_x_x",
+    "hyz": "-2*htt_y_z + 2*hty_t_z + 2*htz_t_y + 2*hxx_y_z - 2*hxy_x_z - 2*hxz_x_y - 2*hyz_t_t + 2*hyz_x_x",
+    "hzz": "htt_x_x + htt_y_y - 2*htx_t_x - 2*hty_t_y + hxx_t_t - hxx_y_y + 2*hxy_x_y + hyy_t_t - hyy_x_x"
+  },
+  "fit": {
+    "free": [],
+    "parameters": {
+      "a": "-1",
+      "b": "1",
+      "c": "-1/2",
+      "d": "0",
+      "f": "0"
+    },
+    "rank": 5,
+    "status": "UNIQUE_GENERIC"
+  },
+  "format": "physics-cas/field/1",
+  "initial_defects": [
+    "4*a*htt_t_t_t - 2*a*htt_t_x_x - 2*a*htt_t_y_y - 2*a*htt_t_z_z - 6*a*htx_t_t_x + 2*a*htx_x_x_x + 2*a*htx_x_y_y + 2*a*htx_x_z_z - 6*a*hty_t_t_y + 2*a*hty_x_x_y + 2*a*hty_y_y_y + 2*a*hty_y_z_z - 6*a*htz_t_t_z + 2*a*htz_x_x_z + 2*a*htz_y_y_z + 2*a*htz_z_z_z + 2*a*hxx_t_x_x + 4*a*hxy_t_x_y + 4*a*hxz_t_x_z + 2*a*hyy_t_y_y + 4*a*hyz_t_y_z + 2*a*hzz_t_z_z + 4*b*htt_t_t_t - 2*b*htt_t_x_x - 2*b*htt_t_y_y - 2*b*htt_t_z_z - 4*b*htx_t_t_x - 4*b*hty_t_t_y - 4*b*htz_t_t_z - 2*b*hxx_t_t_t + 4*b*hxx_t_x_x + 2*b*hxx_t_y_y + 2*b*hxx_t_z_z + 4*b*hxy_t_x_y + 4*b*hxz_t_x_z - 2*b*hyy_t_t_t + 2*b*hyy_t_x_x + 4*b*hyy_t_y_y + 2*b*hyy_t_z_z + 4*b*hyz_t_y_z - 2*b*hzz_t_t_t + 2*b*hzz_t_x_x + 2*b*hzz_t_y_y + 4*b*hzz_t_z_z + 4*c*htt_t_t_t - 4*c*htt_t_x_x - 4*c*htt_t_y_y - 4*c*htt_t_z_z - 4*c*hxx_t_t_t + 4*c*hxx_t_x_x + 4*c*hxx_t_y_y + 4*c*hxx_t_z_z - 4*c*hyy_t_t_t + 4*c*hyy_t_x_x + 4*c*hyy_t_y_y + 4*c*hyy_t_z_z - 4*c*hzz_t_t_t + 4*c*hzz_t_x_x + 4*c*hzz_t_y_y + 4*c*hzz_t_z_z - 4*d*htt_t + 4*d*htx_x + 4*d*hty_y + 4*d*htz_z - 4*f*htt_t + 4*f*hxx_t + 4*f*hyy_t + 4*f*hzz_t + 2*htt_t_t_t - 2*htt_t_x_x - 2*htt_t_y_y - 2*htt_t_z_z - 2*htx_t_t_x + 2*htx_x_x_x + 2*htx_x_y_y + 2*htx_x_z_z - 2*hty_t_t_y + 2*hty_x_x_y + 2*hty_y_y_y + 2*hty_y_z_z - 2*htz_t_t_z + 2*htz_x_x_z + 2*htz_y_y_z + 2*htz_z_z_z",
+    "-2*a*htt_t_t_x - 2*a*htx_t_t_t + 6*a*htx_t_x_x + 2*a*htx_t_y_y + 2*a*htx_t_z_z + 4*a*hty_t_x_y + 4*a*htz_t_x_z + 2*a*hxx_t_t_x - 4*a*hxx_x_x_x - 2*a*hxx_x_y_y - 2*a*hxx_x_z_z + 2*a*hxy_t_t_y - 6*a*hxy_x_x_y - 2*a*hxy_y_y_y - 2*a*hxy_y_z_z + 2*a*hxz_t_t_z - 6*a*hxz_x_x_z - 2*a*hxz_y_y_z - 2*a*hxz_z_z_z - 2*a*hyy_x_y_y - 4*a*hyz_x_y_z - 2*a*hzz_x_z_z - 4*b*htt_t_t_x + 2*b*htt_x_x_x + 2*b*htt_x_y_y + 2*b*htt_x_z_z + 4*b*htx_t_x_x + 4*b*hty_t_x_y + 4*b*htz_t_x_z + 2*b*hxx_t_t_x - 4*b*hxx_x_x_x - 2*b*hxx_x_y_y - 2*b*hxx_x_z_z - 4*b*hxy_x_x_y - 4*b*hxz_x_x_z + 2*b*hyy_t_t_x - 2*b*hyy_x_x_x - 4*b*hyy_x_y_y - 2*b*hyy_x_z_z - 4*b*hyz_x_y_z + 2*b*hzz_t_t_x - 2*b*hzz_x_x_x - 2*b*hzz_x_y_y - 4*b*hzz_x_z_z - 4*c*htt_t_t_x + 4*c*htt_x_x_x + 4*c*htt_x_y_y + 4*c*htt_x_z_z + 4*c*hxx_t_t_x - 4*c*hxx_x_x_x - 4*c*hxx_x_y_y - 4*c*hxx_x_z_z + 4*c*hyy_t_t_x - 4*c*hyy_x_x_x - 4*c*hyy_x_y_y - 4*c*hyy_x_z_z + 4*c*hzz_t_t_x - 4*c*hzz_x_x_x - 4*c*hzz_x_y_y - 4*c*hzz_x_z_z + 4*d*htx_t - 4*d*hxx_x - 4*d*hxy_y - 4*d*hxz_z + 4*f*htt_x - 4*f*hxx_x - 4*f*hyy_x - 4*f*hzz_x - 2*htx_t_t_t + 2*htx_t_x_x + 2*htx_t_y_y + 2*htx_t_z_z + 2*hxx_t_t_x - 2*hxx_x_x_x - 2*hxx_x_y_y - 2*hxx_x_z_z + 2*hxy_t_t_y - 2*hxy_x_x_y - 2*hxy_y_y_y - 2*hxy_y_z_z + 2*hxz_t_t_z - 2*hxz_x_x_z - 2*hxz_y_y_z - 2*hxz_z_z_z",
+    "-2*a*htt_t_t_y + 4*a*htx_t_x_y - 2*a*hty_t_t_t + 2*a*hty_t_x_x + 6*a*hty_t_y_y + 2*a*hty_t_z_z + 4*a*htz_t_y_z - 2*a*hxx_x_x_y + 2*a*hxy_t_t_x - 2*a*hxy_x_x_x - 6*a*hxy_x_y_y - 2*a*hxy_x_z_z - 4*a*hxz_x_y_z + 2*a*hyy_t_t_y - 2*a*hyy_x_x_y - 4*a*hyy_y_y_y - 2*a*hyy_y_z_z + 2*a*hyz_t_t_z - 2*a*hyz_x_x_z - 6*a*hyz_y_y_z - 2*a*hyz_z_z_z - 2*a*hzz_y_z_z - 4*b*htt_t_t_y + 2*b*htt_x_x_y + 2*b*htt_y_y_y + 2*b*htt_y_z_z + 4*b*htx_t_x_y + 4*b*hty_t_y_y + 4*b*htz_t_y_z + 2*b*hxx_t_t_y - 4*b*hxx_x_x_y - 2*b*hxx_y_y_y - 2*b*hxx_y_z_z - 4*b*hxy_x_y_y - 4*b*hxz_x_y_z + 2*b*hyy_t_t_y - 2*b*hyy_x_x_y - 4*b*hyy_y_y_y - 2*b*hyy_y_z_z - 4*b*hyz_y_y_z + 2*b*hzz_t_t_y - 2*b*hzz_x_x_y - 2*b*hzz_y_y_y - 4*b*hzz_y_z_z - 4*c*htt_t_t_y + 4*c*htt_x_x_y + 4*c*htt_y_y_y + 4*c*htt_y_z_z + 4*c*hxx_t_t_y - 4*c*hxx_x_x_y - 4*c*hxx_y_y_y - 4*c*hxx_y_z_z + 4*c*hyy_t_t_y - 4*c*hyy_x_x_y - 4*c*hyy_y_y_y - 4*c*hyy_y_z_z + 4*c*hzz_t_t_y - 4*c*hzz_x_x_y - 4*c*hzz_y_y_y - 4*c*hzz_y_z_z + 4*d*hty_t - 4*d*hxy_x - 4*d*hyy_y - 4*d*hyz_z + 4*f*htt_y - 4*f*hxx_y - 4*f*hyy_y - 4*f*hzz_y - 2*hty_t_t_t + 2*hty_t_x_x + 2*hty_t_y_y + 2*hty_t_z_z + 2*hxy_t_t_x - 2*hxy_x_x_x - 2*hxy_x_y_y - 2*hxy_x_z_z + 2*hyy_t_t_y - 2*hyy_x_x_y - 2*hyy_y_y_y - 2*hyy_y_z_z + 2*hyz_t_t_z - 2*hyz_x_x_z - 2*hyz_y_y_z - 2*hyz_z_z_z",
+    "-2*a*htt_t_t_z + 4*a*htx_t_x_z + 4*a*hty_t_y_z - 2*a*htz_t_t_t + 2*a*htz_t_x_x + 2*a*htz_t_y_y + 6*a*htz_t_z_z - 2*a*hxx_x_x_z - 4*a*hxy_x_y_z + 2*a*hxz_t_t_x - 2*a*hxz_x_x_x - 2*a*hxz_x_y_y - 6*a*hxz_x_z_z - 2*a*hyy_y_y_z + 2*a*hyz_t_t_y - 2*a*hyz_x_x_y - 2*a*hyz_y_y_y - 6*a*hyz_y_z_z + 2*a*hzz_t_t_z - 2*a*hzz_x_x_z - 2*a*hzz_y_y_z - 4*a*hzz_z_z_z - 4*b*htt_t_t_z + 2*b*htt_x_x_z + 2*b*htt_y_y_z + 2*b*htt_z_z_z + 4*b*htx_t_x_z + 4*b*hty_t_y_z + 4*b*htz_t_z_z + 2*b*hxx_t_t_z - 4*b*hxx_x_x_z - 2*b*hxx_y_y_z - 2*b*hxx_z_z_z - 4*b*hxy_x_y_z - 4*b*hxz_x_z_z + 2*b*hyy_t_t_z - 2*b*hyy_x_x_z - 4*b*hyy_y_y_z - 2*b*hyy_z_z_z - 4*b*hyz_y_z_z + 2*b*hzz_t_t_z - 2*b*hzz_x_x_z - 2*b*hzz_y_y_z - 4*b*hzz_z_z_z - 4*c*htt_t_t_z + 4*c*htt_x_x_z + 4*c*htt_y_y_z + 4*c*htt_z_z_z + 4*c*hxx_t_t_z - 4*c*hxx_x_x_z - 4*c*hxx_y_y_z - 4*c*hxx_z_z_z + 4*c*hyy_t_t_z - 4*c*hyy_x_x_z - 4*c*hyy_y_y_z - 4*c*hyy_z_z_z + 4*c*hzz_t_t_z - 4*c*hzz_x_x_z - 4*c*hzz_y_y_z - 4*c*hzz_z_z_z + 4*d*htz_t - 4*d*hxz_x - 4*d*hyz_y - 4*d*hzz_z + 4*f*htt_z - 4*f*hxx_z - 4*f*hyy_z - 4*f*hzz_z - 2*htz_t_t_t + 2*htz_t_x_x + 2*htz_t_y_y + 2*htz_t_z_z + 2*hxz_t_t_x - 2*hxz_x_x_x - 2*hxz_x_y_y - 2*hxz_x_z_z + 2*hyz_t_t_y - 2*hyz_x_x_y - 2*hyz_y_y_y - 2*hyz_y_z_z + 2*hzz_t_t_z - 2*hzz_x_x_z - 2*hzz_y_y_z - 2*hzz_z_z_z"
+  ],
+  "input": {
+    "axes": [
+      "t",
+      "x",
+      "y",
+      "z"
+    ],
+    "fields": [
+      "htt",
+      "htx",
+      "hty",
+      "htz",
+      "hxx",
+      "hxy",
+      "hxz",
+      "hyy",
+      "hyz",
+      "hzz"
+    ],
+    "gauge": [
+      {
+        "htt": [
+          "0",
+          "2",
+          "0",
+          "0",
+          "0"
+        ],
+        "htx": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "hty": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "htz": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "htx": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "hxx": [
+          "0",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        "hxy": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "hxz": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "hty": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "hxy": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "hyy": [
+          "0",
+          "0",
+          "0",
+          "2",
+          "0"
+        ],
+        "hyz": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      {
+        "htz": [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "hxz": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        "hyz": [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "hzz": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ]
+      }
+    ],
+    "lagrangian": "K/2 + a*VV + b*VT + c*TT + d*mass + f*tr^2",
+    "let": {
+      "K": "Kt-Kx-Ky-Kz",
+      "Kt": "htt_t^2-htx_t^2-hty_t^2-htz_t^2-htx_t^2+hxx_t^2+hxy_t^2+hxz_t^2-hty_t^2+hxy_t^2+hyy_t^2+hyz_t^2-htz_t^2+hxz_t^2+hyz_t^2+hzz_t^2",
+      "Kx": "htt_x^2-htx_x^2-hty_x^2-htz_x^2-htx_x^2+hxx_x^2+hxy_x^2+hxz_x^2-hty_x^2+hxy_x^2+hyy_x^2+hyz_x^2-htz_x^2+hxz_x^2+hyz_x^2+hzz_x^2",
+      "Ky": "htt_y^2-htx_y^2-hty_y^2-htz_y^2-htx_y^2+hxx_y^2+hxy_y^2+hxz_y^2-hty_y^2+hxy_y^2+hyy_y^2+hyz_y^2-htz_y^2+hxz_y^2+hyz_y^2+hzz_y^2",
+      "Kz": "htt_z^2-htx_z^2-hty_z^2-htz_z^2-htx_z^2+hxx_z^2+hxy_z^2+hxz_z^2-hty_z^2+hxy_z^2+hyy_z^2+hyz_z^2-htz_z^2+hxz_z^2+hyz_z^2+hzz_z^2",
+      "TT": "Tt^2-Tx^2-Ty^2-Tz^2",
+      "Tt": "htt_t-hxx_t-hyy_t-hzz_t",
+      "Tx": "htt_x-hxx_x-hyy_x-hzz_x",
+      "Ty": "htt_y-hxx_y-hyy_y-hzz_y",
+      "Tz": "htt_z-hxx_z-hyy_z-hzz_z",
+      "VT": "Vt*Tt-Vx*Tx-Vy*Ty-Vz*Tz",
+      "VV": "Vt^2-Vx^2-Vy^2-Vz^2",
+      "Vt": "htt_t-htx_x-hty_y-htz_z",
+      "Vx": "htx_t-hxx_x-hxy_y-hxz_z",
+      "Vy": "hty_t-hxy_x-hyy_y-hyz_z",
+      "Vz": "htz_t-hxz_x-hyz_y-hzz_z",
+      "mass": "htt^2-htx^2-hty^2-htz^2-htx^2+hxx^2+hxy^2+hxz^2-hty^2+hxy^2+hyy^2+hyz^2-htz^2+hxz^2+hyz^2+hzz^2",
+      "tr": "htt-hxx-hyy-hzz"
+    },
+    "parameters": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "f"
+    ],
+    "solve": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "f"
+    ]
+  },
+  "lagrangian": "htt_t**2/2 - htt_x**2/2 - htt_y**2/2 - htt_z**2/2 - htx_t**2 + htx_x**2 + htx_y**2 + htx_z**2 - hty_t**2 + hty_x**2 + hty_y**2 + hty_z**2 - htz_t**2 + htz_x**2 + htz_y**2 + htz_z**2 + hxx_t**2/2 - hxx_x**2/2 - hxx_y**2/2 - hxx_z**2/2 + hxy_t**2 - hxy_x**2 - hxy_y**2 - hxy_z**2 + hxz_t**2 - hxz_x**2 - hxz_y**2 - hxz_z**2 + hyy_t**2/2 - hyy_x**2/2 - hyy_y**2/2 - hyy_z**2/2 + hyz_t**2 - hyz_x**2 - hyz_y**2 - hyz_z**2 + hzz_t**2/2 - hzz_x**2/2 - hzz_y**2/2 - hzz_z**2/2 - (htt_t - htx_x - hty_y - htz_z)**2 + (htt_t - htx_x - hty_y - htz_z)*(htt_t - hxx_t - hyy_t - hzz_t) - (htt_t - hxx_t - hyy_t - hzz_t)**2/2 + (htt_x - hxx_x - hyy_x - hzz_x)**2/2 - (htt_x - hxx_x - hyy_x - hzz_x)*(htx_t - hxx_x - hxy_y - hxz_z) + (htt_y - hxx_y - hyy_y - hzz_y)**2/2 - (htt_y - hxx_y - hyy_y - hzz_y)*(hty_t - hxy_x - hyy_y - hyz_z) + (htt_z - hxx_z - hyy_z - hzz_z)**2/2 - (htt_z - hxx_z - hyy_z - hzz_z)*(htz_t - hxz_x - hyz_y - hzz_z) + (htx_t - hxx_x - hxy_y - hxz_z)**2 + (hty_t - hxy_x - hyy_y - hyz_z)**2 + (htz_t - hxz_x - hyz_y - hzz_z)**2",
+  "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

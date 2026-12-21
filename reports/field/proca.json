@@ -1,0 +1,45 @@
+{
+  "defects": [
+    "-At_t*m**2 + Ax_x*m**2"
+  ],
+  "equations": {
+    "At": "At*m**2 - At_x_x + Ax_t_x",
+    "Ax": "At_t_x - Ax*m**2 - Ax_t_t"
+  },
+  "format": "physics-cas/field/1",
+  "initial_defects": [
+    "-At_t*m**2 + Ax_x*m**2"
+  ],
+  "input": {
+    "axes": [
+      "t",
+      "x"
+    ],
+    "fields": [
+      "At",
+      "Ax"
+    ],
+    "gauge": [
+      {
+        "At": [
+          "0",
+          "1",
+          "0"
+        ],
+        "Ax": [
+          "0",
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "lagrangian": "((Ax_t - At_x)^2 + m^2*(At^2-Ax^2))/2",
+    "parameters": [
+      "m"
+    ]
+  },
+  "lagrangian": "m**2*(At**2 - Ax**2)/2 + (-At_x + Ax_t)**2/2",
+  "scope": "Polynomial local identities at generic parameters, commuting partial derivatives",
+  "status": "FAILED_IDENTITIES",
+  "sympy": "1.14.0"
+}

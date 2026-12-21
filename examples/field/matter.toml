@@ -1,0 +1,126 @@
+axes = ["t", "x", "y", "z"]
+fields = ["At", "Ax", "Ay", "Az", "u", "v", "w"]
+parameters = ["e", "k", "m", "n", "a", "b", "c", "d"]
+solve = ["a", "b", "c", "d"]
+lagrangian = "-FF/4 + (K+N-m^2*X-n^2*W-k*X*W)/2 + a*P + (b*AA*X+c*AA+d*divA^2)/2"
+scan_zero = true
+
+[let]
+X = "u^2+v^2"
+W = "w^2"
+AA = "At^2-Ax^2-Ay^2-Az^2"
+divA = "At_t-Ax_x-Ay_y-Az_z"
+Ftx = "Ax_t-At_x"
+Fxt = "-Ftx"
+Fty = "Ay_t-At_y"
+Fyt = "-Fty"
+Ftz = "Az_t-At_z"
+Fzt = "-Ftz"
+Fxy = "Ay_x-Ax_y"
+Fyx = "-Fxy"
+Fxz = "Az_x-Ax_z"
+Fzx = "-Fxz"
+Fyz = "Az_y-Ay_z"
+Fzy = "-Fyz"
+Ut = "u_t+e*At*v"
+Vt = "v_t-e*At*u"
+Ux = "u_x+e*Ax*v"
+Vx = "v_x-e*Ax*u"
+Uy = "u_y+e*Ay*v"
+Vy = "v_y-e*Ay*u"
+Uz = "u_z+e*Az*v"
+Vz = "v_z-e*Az*u"
+FF = "2*(-Ftx^2-Fty^2-Ftz^2+Fxy^2+Fxz^2+Fyz^2)"
+K = "(u_t^2+v_t^2)-(u_x^2+v_x^2)-(u_y^2+v_y^2)-(u_z^2+v_z^2)"
+P = "At*(v*u_t-u*v_t)-Ax*(v*u_x-u*v_x)-Ay*(v*u_y-u*v_y)-Az*(v*u_z-u*v_z)"
+C = "Ut^2-Ux^2-Uy^2-Uz^2+Vt^2-Vx^2-Vy^2-Vz^2"
+N = "w_t^2-w_x^2-w_y^2-w_z^2"
+
+[[gauge]]
+u = ["-e*v", "0", "0", "0", "0"]
+v = ["e*u", "0", "0", "0", "0"]
+At = ["0", "1", "0", "0", "0"]
+Ax = ["0", "0", "1", "0", "0"]
+Ay = ["0", "0", "0", "1", "0"]
+Az = ["0", "0", "0", "0", "1"]
+
+[[current]]
+name = "flux"
+rows = [
+  ["-(-Ftx*Ftx-Fty*Fty-Ftz*Ftz)", "-(-(-Fxy*Fty-Fxz*Ftz))", "-(-(-Fyx*Ftx-Fyz*Ftz))", "-(-(-Fzx*Ftx-Fzy*Fty))"],
+  ["-(-Fty*Fxy-Ftz*Fxz)", "-(-(Fxt*Fxt-Fxy*Fxy-Fxz*Fxz))", "-(-(Fyt*Fxt-Fyz*Fxz))", "-(-(Fzt*Fxt-Fzy*Fxy))"],
+  ["-(-Ftx*Fyx-Ftz*Fyz)", "-(-(Fxt*Fyt-Fxz*Fyz))", "-(-(Fyt*Fyt-Fyx*Fyx-Fyz*Fyz))", "-(-(Fzt*Fyt-Fzx*Fyx))"],
+  ["-(-Ftx*Fzx-Fty*Fzy)", "-(-(Fxt*Fzt-Fxy*Fzy))", "-(-(Fyt*Fzt-Fyx*Fzx))", "-(-(Fzt*Fzt-Fzx*Fzx-Fzy*Fzy))"],
+]
+
+[[current]]
+name = "traceF"
+rows = [
+  ["FF", "0", "0", "0"],
+  ["0", "FF", "0", "0"],
+  ["0", "0", "FF", "0"],
+  ["0", "0", "0", "FF"],
+]
+
+[[current]]
+name = "doublet"
+rows = [
+  ["Ut*Ut+Vt*Vt", "-(Ux*Ut+Vx*Vt)", "-(Uy*Ut+Vy*Vt)", "-(Uz*Ut+Vz*Vt)"],
+  ["Ut*Ux+Vt*Vx", "-(Ux*Ux+Vx*Vx)", "-(Uy*Ux+Vy*Vx)", "-(Uz*Ux+Vz*Vx)"],
+  ["Ut*Uy+Vt*Vy", "-(Ux*Uy+Vx*Vy)", "-(Uy*Uy+Vy*Vy)", "-(Uz*Uy+Vz*Vy)"],
+  ["Ut*Uz+Vt*Vz", "-(Ux*Uz+Vx*Vz)", "-(Uy*Uz+Vy*Vz)", "-(Uz*Uz+Vz*Vz)"],
+]
+
+[[current]]
+name = "traceC"
+rows = [
+  ["C", "0", "0", "0"],
+  ["0", "C", "0", "0"],
+  ["0", "0", "C", "0"],
+  ["0", "0", "0", "C"],
+]
+
+[[current]]
+name = "massC"
+rows = [
+  ["X", "0", "0", "0"],
+  ["0", "X", "0", "0"],
+  ["0", "0", "X", "0"],
+  ["0", "0", "0", "X"],
+]
+
+[[current]]
+name = "singlet"
+rows = [
+  ["w_t*w_t", "-(w_x*w_t)", "-(w_y*w_t)", "-(w_z*w_t)"],
+  ["w_t*w_x", "-(w_x*w_x)", "-(w_y*w_x)", "-(w_z*w_x)"],
+  ["w_t*w_y", "-(w_x*w_y)", "-(w_y*w_y)", "-(w_z*w_y)"],
+  ["w_t*w_z", "-(w_x*w_z)", "-(w_y*w_z)", "-(w_z*w_z)"],
+]
+
+[[current]]
+name = "traceN"
+rows = [
+  ["N", "0", "0", "0"],
+  ["0", "N", "0", "0"],
+  ["0", "0", "N", "0"],
+  ["0", "0", "0", "N"],
+]
+
+[[current]]
+name = "massN"
+rows = [
+  ["W", "0", "0", "0"],
+  ["0", "W", "0", "0"],
+  ["0", "0", "W", "0"],
+  ["0", "0", "0", "W"],
+]
+
+[[current]]
+name = "contact"
+rows = [
+  ["X*W", "0", "0", "0"],
+  ["0", "X*W", "0", "0"],
+  ["0", "0", "X*W", "0"],
+  ["0", "0", "0", "X*W"],
+]

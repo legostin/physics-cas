@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "bianchi": 4,
+    "coefficient_entries": 72,
+    "contact_transfer": 4,
+    "doublet_transfer": 4,
+    "gauge_invariance": 16,
+    "linearized_einstein": 10,
+    "matter_equations": 7,
+    "maxwell_transfer": 4,
+    "shell_substitution": 7,
+    "singlet_transfer": 4,
+    "source_consistency": 4,
+    "tensor_identification": 16
+  },
+  "scope": "Local polynomial identities for matter on a flat background and a linear spin-two source. No gravitational backreaction.",
+  "source_minor": "-128*e*k",
+  "strata": [
+    {
+      "dimension": 1,
+      "fixed": {},
+      "minor": "-128*e*k",
+      "rank": 8
+    },
+    {
+      "dimension": 2,
+      "fixed": {
+        "e": "0"
+      },
+      "minor": "-128*k",
+      "rank": 7
+    },
+    {
+      "dimension": 2,
+      "fixed": {
+        "k": "0"
+      },
+      "minor": "128*e",
+      "rank": 7
+    },
+    {
+      "dimension": 3,
+      "fixed": {
+        "e": "0",
+        "k": "0"
+      },
+      "minor": "128",
+      "rank": 6
+    }
+  ]
+}

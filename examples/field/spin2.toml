@@ -1,0 +1,49 @@
+axes = ["t", "x", "y", "z"]
+fields = ["htt", "htx", "hty", "htz", "hxx", "hxy", "hxz", "hyy", "hyz", "hzz"]
+parameters = ["a", "b", "c", "d", "f"]
+solve = ["a", "b", "c", "d", "f"]
+lagrangian = "K/2 + a*VV + b*VT + c*TT + d*mass + f*tr^2"
+
+[let]
+tr = "htt-hxx-hyy-hzz"
+Vt = "htt_t-htx_x-hty_y-htz_z"
+Tt = "htt_t-hxx_t-hyy_t-hzz_t"
+Kt = "htt_t^2-htx_t^2-hty_t^2-htz_t^2-htx_t^2+hxx_t^2+hxy_t^2+hxz_t^2-hty_t^2+hxy_t^2+hyy_t^2+hyz_t^2-htz_t^2+hxz_t^2+hyz_t^2+hzz_t^2"
+Vx = "htx_t-hxx_x-hxy_y-hxz_z"
+Tx = "htt_x-hxx_x-hyy_x-hzz_x"
+Kx = "htt_x^2-htx_x^2-hty_x^2-htz_x^2-htx_x^2+hxx_x^2+hxy_x^2+hxz_x^2-hty_x^2+hxy_x^2+hyy_x^2+hyz_x^2-htz_x^2+hxz_x^2+hyz_x^2+hzz_x^2"
+Vy = "hty_t-hxy_x-hyy_y-hyz_z"
+Ty = "htt_y-hxx_y-hyy_y-hzz_y"
+Ky = "htt_y^2-htx_y^2-hty_y^2-htz_y^2-htx_y^2+hxx_y^2+hxy_y^2+hxz_y^2-hty_y^2+hxy_y^2+hyy_y^2+hyz_y^2-htz_y^2+hxz_y^2+hyz_y^2+hzz_y^2"
+Vz = "htz_t-hxz_x-hyz_y-hzz_z"
+Tz = "htt_z-hxx_z-hyy_z-hzz_z"
+Kz = "htt_z^2-htx_z^2-hty_z^2-htz_z^2-htx_z^2+hxx_z^2+hxy_z^2+hxz_z^2-hty_z^2+hxy_z^2+hyy_z^2+hyz_z^2-htz_z^2+hxz_z^2+hyz_z^2+hzz_z^2"
+K = "Kt-Kx-Ky-Kz"
+mass = "htt^2-htx^2-hty^2-htz^2-htx^2+hxx^2+hxy^2+hxz^2-hty^2+hxy^2+hyy^2+hyz^2-htz^2+hxz^2+hyz^2+hzz^2"
+VV = "Vt^2-Vx^2-Vy^2-Vz^2"
+VT = "Vt*Tt-Vx*Tx-Vy*Ty-Vz*Tz"
+TT = "Tt^2-Tx^2-Ty^2-Tz^2"
+
+[[gauge]]
+htt = ["0", "2", "0", "0", "0"]
+htx = ["0", "0", "1", "0", "0"]
+hty = ["0", "0", "0", "1", "0"]
+htz = ["0", "0", "0", "0", "1"]
+
+[[gauge]]
+htx = ["0", "1", "0", "0", "0"]
+hxx = ["0", "0", "2", "0", "0"]
+hxy = ["0", "0", "0", "1", "0"]
+hxz = ["0", "0", "0", "0", "1"]
+
+[[gauge]]
+hty = ["0", "1", "0", "0", "0"]
+hxy = ["0", "0", "1", "0", "0"]
+hyy = ["0", "0", "0", "2", "0"]
+hyz = ["0", "0", "0", "0", "1"]
+
+[[gauge]]
+htz = ["0", "1", "0", "0", "0"]
+hxz = ["0", "0", "1", "0", "0"]
+hyz = ["0", "0", "0", "1", "0"]
+hzz = ["0", "0", "0", "0", "2"]
