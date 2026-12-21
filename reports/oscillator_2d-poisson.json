@@ -1,0 +1,123 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/oscillator_2d.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "degree": 2,
+  "momenta": true,
+  "inverse_radius": false,
+  "parameters": {
+    "k": "M T^-2"
+  },
+  "force_preserving_shifts": [],
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "-k*x",
+        "-k*y"
+      ],
+      "monomials": 14,
+      "matrix_rank": 10,
+      "nullity": 4,
+      "functional_rank": 3,
+      "independent": [
+        1,
+        2,
+        3
+      ],
+      "invariants": [
+        {
+          "expression": "-px*y + py*x",
+          "in_velocities": "-m*vx*y + m*vy*x",
+          "dimension": "M L^2 T^-1"
+        },
+        {
+          "expression": "k*m*y**2 + py**2",
+          "in_velocities": "k*m*y**2 + m**2*vy**2",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "k*m*x*y + px*py",
+          "in_velocities": "k*m*x*y + m**2*vx*vy",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "k*m*x**2 + px**2",
+          "in_velocities": "k*m*x**2 + m**2*vx**2",
+          "dimension": "M^2 L^2 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "poisson": {
+        "field": "0",
+        "hamiltonian": "(I2 + I4)/(2*m)",
+        "generators": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "relations": {
+          "I4": "2*H*m - I2"
+        },
+        "nonzero": [],
+        "closure": "linear",
+        "brackets": [
+          {
+            "left": "I1",
+            "right": "I2",
+            "expression": "-2*I3"
+          },
+          {
+            "left": "I1",
+            "right": "I3",
+            "expression": "-2*(H*m - I2)"
+          },
+          {
+            "left": "I2",
+            "right": "I3",
+            "expression": "-2*I1*k*m"
+          }
+        ],
+        "unresolved": [],
+        "classification_status": "SYMBOLIC",
+        "identities_status": "VERIFIED",
+        "cyclic": {
+          "basis": [
+            "I1",
+            "-H*m + I2",
+            "I3"
+          ],
+          "coefficients": [
+            "-2",
+            "-2*k*m",
+            "-2"
+          ],
+          "killing_diagonal": [
+            "-8",
+            "-8*k*m",
+            "-8*k*m"
+          ],
+          "casimir": "-2*H**2*m**2 + 4*H*I2*m - 2*I1**2*k*m - 2*I2**2 - 2*I3**2",
+          "casimir_value": "-2*H**2*m**2",
+          "real_forms": {
+            "k < 0": "so(2,1)",
+            "k = 0": "iso(2)",
+            "k > 0": "so(3)"
+          }
+        }
+      },
+      "proof_file": "examples/OscillatorPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

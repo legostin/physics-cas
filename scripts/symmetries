@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+case "${1:-}" in
+    "") out=build/symmetries; proofs=$out ;;
+    --verify) out=reports; proofs=examples ;;
+    *) echo 'Usage: scripts/symmetries [--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/symmetries [--verify]' >&2; exit 1; fi
+
+run_algebra() {
+    model=$1 theorem=$2
+    shift 2
+    uv run --locked python -m physics_cas "examples/$model.toml" --poisson \
+        --emit "$proofs/$theorem.lean" --json "$out/$model-poisson.json" "$@"
+}
+
+run_algebra kepler KeplerPoisson "$@"
+run_algebra oscillator_2d OscillatorPoisson "$@"
+run_algebra resonance ResonancePoisson "$@"
+run_algebra fields FieldsPoisson "$@"

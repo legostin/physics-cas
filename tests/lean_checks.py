@@ -59,6 +59,20 @@ class LeanChecks(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "ring failed|unsolved goals"):
             verify(wrong)
 
+    def test_poisson_relations(self):
+        for name in ("Kepler", "Oscillator", "Resonance", "Fields"):
+            with self.subTest(name=name):
+                source = (EXAMPLES / f"{name}Poisson.lean").read_text()
+                self.assertIn("#print axioms Generated.poissonRelations", source)
+                verify(source)
+
+    def test_reject_wrong_bracket_sign(self):
+        source = (EXAMPLES / "KeplerPoisson.lean").read_text()
+        wrong = source.replace("I2 I3 = I4.val", "I2 I3 = -I4.val", 1)
+        self.assertNotEqual(source, wrong)
+        with self.assertRaisesRegex(RuntimeError, "ring failed|unsolved goals"):
+            verify(wrong)
+
     def test_velocity_dependent_forces(self):
         for model in (
             read_model(EXAMPLES / "radial_drag.toml"),

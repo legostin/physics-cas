@@ -35,6 +35,17 @@ scripts/lake env lean examples/Kepler.lean
 
 Compare the generated file with the [published theorem](../examples/Kepler.lean). The inverse-radius derivative follows from differentiating the geometric constraint on an open interval. The proof uses [dimensioned signals](../PhysicsCAS.lean) whose derivatives carry Mathlib proofs.
 
+## Discover symmetries
+
+~~~sh
+uv run --locked python -m physics_cas examples/kepler.toml --poisson
+scripts/symmetries
+# After scripts/setup
+scripts/symmetries --verify
+~~~
+
+The solver reconstructs the Hamiltonian from the discovered integrals and searches for linear and quadratic Poisson relations. Mechanical momenta include a magnetic contribution to their bracket. For Kepler motion, the [output](../reports/kepler-poisson.json) contains the three brackets, the Casimir identity and real forms by energy. Lean [checks the identities](../examples/KeplerPoisson.lean). Classification is symbolic. Compare the [resonant oscillator](../reports/resonance-poisson.json) with quadratic closure. See the [research log](../research/) and [catalogue of results](../solved/).
+
 ## Reproduce an experiment
 
 ~~~sh

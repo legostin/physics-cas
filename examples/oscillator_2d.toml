@@ -1,0 +1,3 @@
+# Isotropic harmonic oscillator
+force = ["-k*x", "-k*y"]
+degree = 2

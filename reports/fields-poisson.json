@@ -1,0 +1,78 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/fields.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy",
+    "rho"
+  ],
+  "degree": 3,
+  "momenta": true,
+  "inverse_radius": true,
+  "parameters": {
+    "gravity": "M L^3 T^-2",
+    "electric": "M L^3 T^-2",
+    "magnetic": "M T^-1"
+  },
+  "force_preserving_shifts": [
+    {
+      "gravity": "1",
+      "electric": "1"
+    }
+  ],
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "electric*rho**3*x - gravity*rho**3*x + magnetic*vy",
+        "electric*rho**3*y - gravity*rho**3*y - magnetic*vx"
+      ],
+      "monomials": 55,
+      "matrix_rank": 53,
+      "nullity": 2,
+      "functional_rank": 2,
+      "independent": [
+        1,
+        2
+      ],
+      "invariants": [
+        {
+          "expression": "px**2 + py**2 + rho*(2*electric*m - 2*gravity*m)",
+          "in_velocities": "m**2*vx**2 + m**2*vy**2 + rho*(2*electric*m - 2*gravity*m)",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "magnetic*x**2 + magnetic*y**2 - 2*px*y + 2*py*x",
+          "in_velocities": "-2*m*vx*y + 2*m*vy*x + magnetic*x**2 + magnetic*y**2",
+          "dimension": "M L^2 T^-1"
+        }
+      ],
+      "status": "VERIFIED",
+      "poisson": {
+        "field": "magnetic",
+        "hamiltonian": "I1/(2*m)",
+        "generators": [
+          "I2"
+        ],
+        "relations": {
+          "I1": "2*H*m"
+        },
+        "nonzero": [],
+        "closure": "abelian",
+        "brackets": [],
+        "unresolved": [],
+        "classification_status": "SYMBOLIC",
+        "identities_status": "VERIFIED"
+      },
+      "proof_file": "examples/FieldsPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

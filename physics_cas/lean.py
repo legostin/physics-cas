@@ -24,6 +24,7 @@ from .model import (
 
 ROOT = Path(__file__).resolve().parents[1]
 THEOREM = "Generated.conservation"
+POISSON_THEOREM = "Generated.poissonRelations"
 AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -239,8 +240,8 @@ end Generated
 """
 
 
-def audit(log: str) -> list[str]:
-    pattern = rf"'{re.escape(THEOREM)}' depends on axioms:\s*\[([^\]]*)\]"
+def audit(log: str, theorem: str = THEOREM) -> list[str]:
+    pattern = rf"'{re.escape(theorem)}' depends on axioms:\s*\[([^\]]*)\]"
     matches = re.findall(pattern, log)
     if len(matches) != 1 or "sorry" in log:
         raise RuntimeError("Нет однозначного отчёта Lean об аксиомах.\n" + log)
@@ -270,4 +271,8 @@ def verify(source: str) -> list[str]:
     with tempfile.TemporaryDirectory(dir=ROOT / ".lake") as tmp:
         path = Path(tmp) / "Proof.lean"
         path.write_text(source, encoding="utf-8")
-        return audit(lake("env", "lean", str(path.relative_to(ROOT))))
+        log = lake("env", "lean", str(path.relative_to(ROOT)))
+        axioms = set(audit(log))
+        if f"#print axioms {POISSON_THEOREM}" in source:
+            axioms.update(audit(log, POISSON_THEOREM))
+        return sorted(axioms)

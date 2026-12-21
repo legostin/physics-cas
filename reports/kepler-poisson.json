@@ -1,0 +1,124 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/kepler.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy",
+    "rho"
+  ],
+  "degree": 3,
+  "momenta": true,
+  "inverse_radius": true,
+  "parameters": {
+    "g": "M L^3 T^-2"
+  },
+  "force_preserving_shifts": [],
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "-g*rho**3*x",
+        "-g*rho**3*y"
+      ],
+      "monomials": 55,
+      "matrix_rank": 51,
+      "nullity": 4,
+      "functional_rank": 3,
+      "independent": [
+        1,
+        2,
+        3
+      ],
+      "invariants": [
+        {
+          "expression": "2*g*m*rho - px**2 - py**2",
+          "in_velocities": "2*g*m*rho - m**2*vx**2 - m**2*vy**2",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "-px*y + py*x",
+          "in_velocities": "-m*vx*y + m*vy*x",
+          "dimension": "M L^2 T^-1"
+        },
+        {
+          "expression": "g*m*rho*x + px*py*y - py**2*x",
+          "in_velocities": "g*m*rho*x + m**2*vx*vy*y - m**2*vy**2*x",
+          "dimension": "M^2 L^3 T^-2"
+        },
+        {
+          "expression": "g*m*rho*y - px**2*y + px*py*x",
+          "in_velocities": "g*m*rho*y - m**2*vx**2*y + m**2*vx*vy*x",
+          "dimension": "M^2 L^3 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "poisson": {
+        "field": "0",
+        "hamiltonian": "-I1/(2*m)",
+        "generators": [
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "relations": {
+          "I1": "-2*H*m"
+        },
+        "nonzero": [],
+        "closure": "linear",
+        "brackets": [
+          {
+            "left": "I2",
+            "right": "I3",
+            "expression": "I4"
+          },
+          {
+            "left": "I2",
+            "right": "I4",
+            "expression": "-I3"
+          },
+          {
+            "left": "I3",
+            "right": "I4",
+            "expression": "-2*H*I2*m"
+          }
+        ],
+        "unresolved": [],
+        "classification_status": "SYMBOLIC",
+        "identities_status": "VERIFIED",
+        "cyclic": {
+          "basis": [
+            "I2",
+            "I3",
+            "I4"
+          ],
+          "coefficients": [
+            "1",
+            "-2*H*m",
+            "1"
+          ],
+          "killing_diagonal": [
+            "-2",
+            "4*H*m",
+            "4*H*m"
+          ],
+          "casimir": "-2*H*I2**2*m + I3**2 + I4**2",
+          "casimir_value": "g**2*m**2",
+          "real_forms": {
+            "H < 0": "so(3)",
+            "H = 0": "iso(2)",
+            "H > 0": "so(2,1)"
+          }
+        }
+      },
+      "proof_file": "examples/KeplerPoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

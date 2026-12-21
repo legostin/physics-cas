@@ -74,4 +74,31 @@ theorem conserved (a : Signal I d) (ho : IsOpen I) (hc : IsPreconnected I)
   · exact fun u hu => (a.derivative u hu).deriv.trans (hz u hu)
 
 end Signal
+
+namespace Phase
+
+-- A line through the given point with prescribed tangent. Only its first
+-- derivative at zero is used. It need not be a solution of the dynamics.
+def probe (d : Dim) (a b : ℝ) : Signal Set.univ d :=
+  ⟨fun t => a + t * b, fun _ => b, fun t _ => by
+    simpa using ((hasDerivAt_id' t).mul_const b).const_add a⟩
+
+structure Differential where
+  val : ℝ
+  dx : ℝ
+  dy : ℝ
+  dvx : ℝ
+  dvy : ℝ
+
+def sample {d : Dim} (f : ℝ → ℝ → ℝ → ℝ → Signal Set.univ d) : Differential :=
+  ⟨(f 0 0 0 0).value 0, (f 1 0 0 0).rate 0, (f 0 1 0 0).rate 0,
+    (f 0 0 1 0).rate 0, (f 0 0 0 1).rate 0⟩
+
+-- Mechanical momenta are m v. For a perpendicular magnetic field
+-- B includes the charge and {m vx, m vy} = B.
+def bracket (m B : ℝ) (f g : Differential) : ℝ :=
+  (f.dx*g.dvx - f.dvx*g.dx + f.dy*g.dvy - f.dvy*g.dy) / m +
+    B * (f.dvx*g.dvy - f.dvy*g.dvx) / m^2
+
+end Phase
 end PhysicsCAS

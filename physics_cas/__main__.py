@@ -10,12 +10,63 @@ import sympy as sp
 
 from .discover import discover, momentum_map
 from .family import analyze, independent_indices, parameter_shifts
-from .lean import generate, verify
+from .lean import POISSON_THEOREM, generate, verify
 from .model import axes, read_model
+from .poisson import analyze_poisson
+from .poisson import report as poisson_report
+from .poisson_lean import certificate
 
 
 def formula(expr):
     return str(expr).replace("**", "^")
+
+
+def show_poisson(algebra):
+    print(
+        f"Скобки Пуассона · {{px, py}} = {formula(algebra.field)}"
+        if algebra.field
+        else "Канонические скобки Пуассона"
+    )
+    if algebra.nonzero:
+        print(
+            "Условия для коэффициентов · " + ", ".join(f"{formula(p)} ≠ 0" for p in algebra.nonzero)
+        )
+    if algebra.hamiltonian is not None:
+        print("H =", formula(algebra.hamiltonian), "· коммутирует с интегралами")
+    else:
+        print("Гамильтониан не найден в линейной оболочке базиса.")
+    for name, expr in algebra.relations.items():
+        print(f"{name} = {formula(expr)}")
+    print(
+        "Генераторы при фиксированном H ·" if algebra.hamiltonian is not None else "Генераторы ·",
+        ", ".join(map(str, algebra.generators)) or "нет дополнительных",
+    )
+    for (i, j), expr in algebra.brackets.items():
+        print(f"{{{i}, {j}}} = {formula(expr)}")
+    for (i, j), expr in algebra.unreduced.items():
+        print(f"UNRESOLVED · {{{i}, {j}}} = {formula(expr)} в скоростях")
+    print(
+        "Замыкание · "
+        + {
+            "abelian": "коммутативное",
+            "linear": "линейное",
+            "quadratic": "квадратичное",
+            "affine": "с центральным слагаемым",
+            "unresolved": "не установлено",
+        }[algebra.closure]
+    )
+    if algebra.cyclic:
+        data = algebra.cyclic
+        print("Циклический базис · " + ", ".join(map(formula, data["basis"])))
+        print("Диагональ формы Киллинга · " + ", ".join(map(formula, data["killing_diagonal"])))
+        value = data["casimir_value"]
+        print(
+            "Казимир · "
+            + formula(data["casimir"])
+            + (f" = {formula(value)}" if value is not None else "")
+        )
+        for condition, kind in data["real_forms"].items():
+            print(f"{condition}  →  {kind}")
 
 
 def describe_case(model, result, condition, path, args):
@@ -57,9 +108,16 @@ def describe_case(model, result, condition, path, args):
     )
     print("SYMBOLIC · Для каждого элемента базиса m·dI/dt = 0.", flush=True)
     record["status"] = "SYMBOLIC"
+    algebra = None
+    if args.poisson:
+        algebra = analyze_poisson(model, result)
+        record["poisson"] = poisson_report(algebra)
+        show_poisson(algebra)
     if not (path or args.verify or args.portrait):
         return record
     source = generate(model, result.invariants)
+    extra = certificate(model, result, algebra) if algebra else ""
+    source += extra
     if path:
         path.parent.mkdir(exist_ok=True, parents=True)
         path.write_text(source, encoding="utf-8")
@@ -69,6 +127,11 @@ def describe_case(model, result, condition, path, args):
     if axioms is not None:
         print("VERIFIED · Lean · Generated.conservation · " + ", ".join(axioms), flush=True)
         record.update(status="VERIFIED", axioms=axioms)
+        if extra:
+            print(
+                f"VERIFIED · Lean · {POISSON_THEOREM} · классификация алгебры остаётся символьной"
+            )
+            record["poisson"]["identities_status"] = "VERIFIED"
     if args.portrait:
         from .portrait import portrait
 
@@ -149,6 +212,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Поиск первых интегралов на прямой и на плоскости")
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(
+        "--poisson", action="store_true", help="Найти алгебру скобок Пуассона, включает --momenta"
+    )
+    parser.add_argument(
         "--momenta", action="store_true", help="Искать полиномы по координатам и импульсам p = m·v"
     )
     parser.add_argument(
@@ -173,6 +239,7 @@ def main(argv=None):
         "--portrait", type=Path, metavar="FILE.html", help="Фазовый портрет Даффинга"
     )
     args = parser.parse_args(argv)
+    args.momenta = args.momenta or args.poisson
     try:
         if args.emit and args.emit.suffix != ".lean":
             parser.error("--emit ожидает путь .lean")
@@ -182,6 +249,8 @@ def main(argv=None):
             parser.error("--json ожидает путь .json")
         if args.vary is not None and (not args.vary or args.portrait):
             parser.error("--vary требует имя коэффициента и несовместим с --portrait")
+        if args.poisson and args.portrait:
+            parser.error("--poisson несовместим с --portrait")
         model = read_model(args.model)
         if args.degree is not None:
             model = replace(model, degree=args.degree)
@@ -192,7 +261,9 @@ def main(argv=None):
                 json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
             print(f"Отчёт: {args.json}")
-        if report.get("family", {}).get("unresolved_factors"):
+        if report.get("family", {}).get("unresolved_factors") or any(
+            case.get("poisson", {}).get("unresolved") for case in report["cases"]
+        ):
             return 3
         return 0 if any(case["nullity"] for case in report["cases"]) else 2
     except (OSError, ValueError, ArithmeticError, RuntimeError) as exc:

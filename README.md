@@ -1,6 +1,6 @@
 # Physics CAS
 
-[English guide](docs/english.md) · [Исследования](RESEARCH.md) · [Модели и доказательства](examples/) · [Отчёты](reports/)
+[English guide](docs/english.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
 Прототип поиска первых интегралов движения на прямой и на плоскости.
 Задайте силу и максимальную степень полинома. Программа ищет базис
@@ -36,6 +36,24 @@ uv run --locked python -m physics_cas examples/central.toml --momenta
 uv run --locked python -m physics_cas examples/duffing.toml
 uv run --locked python -m physics_cas examples/drag.toml
 ~~~
+
+## Скобки Пуассона и скрытые симметрии
+
+~~~sh
+uv run --locked python -m physics_cas examples/kepler.toml --poisson
+# После scripts/setup
+uv run --locked python -m physics_cas examples/kepler.toml --poisson \
+  --verify --emit build/KeplerPoisson.lean --json build/kepler-poisson.json
+scripts/symmetries --verify
+~~~
+
+Флаг --poisson включает вывод механических импульсов. Из найденного базиса
+программа восстанавливает энергию, вычисляет скобки и ищет линейные или
+квадратичные связи. В [опыте с Кеплером](research/001-poisson.md) тип алгебры
+зависит от знака энергии. В [отчёте](reports/kepler-poisson.json) поле
+identities_status относится к проверенным формулам, classification_status
+к символьной классификации. Сопротивление движению выходит за рамки
+используемой гамильтоновой модели.
 
 ## Исследование семейства сил
 

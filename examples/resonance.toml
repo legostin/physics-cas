@@ -1,0 +1,3 @@
+# Frequencies in the ratio 1 to 2 for k > 0.
+force = ["-k*x", "-k*y - k*y - k*y - k*y"]
+degree = 3

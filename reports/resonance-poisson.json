@@ -1,0 +1,99 @@
+{
+  "format": "physics-cas/1",
+  "model": "examples/resonance.toml",
+  "sympy": "1.14.0",
+  "state": [
+    "x",
+    "y",
+    "vx",
+    "vy"
+  ],
+  "degree": 3,
+  "momenta": true,
+  "inverse_radius": false,
+  "parameters": {
+    "k": "M T^-2"
+  },
+  "force_preserving_shifts": [],
+  "cases": [
+    {
+      "condition": null,
+      "force": [
+        "-k*x",
+        "-4*k*y"
+      ],
+      "monomials": 34,
+      "matrix_rank": 30,
+      "nullity": 4,
+      "functional_rank": 3,
+      "independent": [
+        1,
+        2,
+        3
+      ],
+      "invariants": [
+        {
+          "expression": "4*k*m*y**2 + py**2",
+          "in_velocities": "4*k*m*y**2 + m**2*vy**2",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "k*m*x**2 + px**2",
+          "in_velocities": "k*m*x**2 + m**2*vx**2",
+          "dimension": "M^2 L^2 T^-2"
+        },
+        {
+          "expression": "4*k*m*px*x*y - k*m*py*x**2 + px**2*py",
+          "in_velocities": "4*k*m**2*vx*x*y - k*m**2*vy*x**2 + m**3*vx**2*vy",
+          "dimension": "M^3 L^3 T^-3"
+        },
+        {
+          "expression": "k*m*x**2*y - px**2*y + px*py*x",
+          "in_velocities": "k*m*x**2*y - m**2*vx**2*y + m**2*vx*vy*x",
+          "dimension": "M^2 L^3 T^-2"
+        }
+      ],
+      "status": "VERIFIED",
+      "poisson": {
+        "field": "0",
+        "hamiltonian": "(I1 + I2)/(2*m)",
+        "generators": [
+          "I1",
+          "I3",
+          "I4"
+        ],
+        "relations": {
+          "I2": "2*H*m - I1"
+        },
+        "nonzero": [],
+        "closure": "quadratic",
+        "brackets": [
+          {
+            "left": "I1",
+            "right": "I3",
+            "expression": "-8*I4*k*m"
+          },
+          {
+            "left": "I1",
+            "right": "I4",
+            "expression": "2*I3"
+          },
+          {
+            "left": "I3",
+            "right": "I4",
+            "expression": "(2*H*m - 3*I1)*(2*H*m - I1)"
+          }
+        ],
+        "unresolved": [],
+        "classification_status": "SYMBOLIC",
+        "identities_status": "VERIFIED"
+      },
+      "proof_file": "examples/ResonancePoisson.lean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}
