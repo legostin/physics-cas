@@ -1,6 +1,7 @@
 """Integration suite. Run after scripts/setup with python -m unittest tests.lean_checks."""
 
 import subprocess
+import tempfile
 import unittest
 from dataclasses import replace
 from pathlib import Path
@@ -70,7 +71,7 @@ class LeanChecks(unittest.TestCase):
     def test_magnetic_lemmas(self):
         root = EXAMPLES.parent
         subprocess.run(
-            [root / "scripts/lake", "build", "PhysicsCAS"],
+            [root / "scripts/lake", "build", "PhysicsCAS", "PhysicsCAS.Magnetic"],
             cwd=root,
             check=True,
             capture_output=True,
@@ -84,6 +85,34 @@ class LeanChecks(unittest.TestCase):
         )
         for name in ("gradients_vanish", "angular_branches"):
             audit(result.stdout, "MagneticRigidity." + name)
+
+        for name in (
+            "Cubic.interpolate",
+            "transport",
+            "IntegralOn.equations",
+            "IntegralOn.compatible",
+            "IntegralOn.tangent",
+            "necessary_dependence",
+            "rigidity_of_dense",
+        ):
+            audit(result.stdout, "PhysicsCAS.Magnetic." + name)
+
+    def test_reject_wrong_transport_sign(self):
+        root = EXAMPLES.parent
+        source = (root / "PhysicsCAS/Magnetic/Transport.lean").read_text()
+        wrong = source.replace("D X I.u z + I.T z * B z", "D X I.u z - I.T z * B z", 1)
+        self.assertNotEqual(source, wrong)
+        with tempfile.TemporaryDirectory(dir=root / ".lake") as tmp:
+            path = Path(tmp) / "WrongTransport.lean"
+            path.write_text(wrong)
+            result = subprocess.run(
+                [root / "scripts/lake", "env", "lean", path.relative_to(root)],
+                cwd=root,
+                text=True,
+                capture_output=True,
+            )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertRegex(result.stdout, "unsolved goals|ring failed")
 
     def test_reject_wrong_bracket_sign(self):
         source = (EXAMPLES / "KeplerPoisson.lean").read_text()

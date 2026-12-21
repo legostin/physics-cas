@@ -1,9 +1,11 @@
 import PhysicsCAS
+import PhysicsCAS.Magnetic
 
 /-!
-Conditional part of the magnetic argument. The two rows are the linear
-parts of the integrals. We assume the determining equations and density.
-No jet determinant, normal form or PDE classification is assumed proved here.
+The local and dense rigidity theorems in PhysicsCAS.Magnetic now derive
+the determining equations from the magnetic flow. The original abstract
+lemma and the algebraic case split are retained below. Neither the jet
+determinant nor the complete case classification has a Lean proof here.
 -/
 
 namespace MagneticRigidity
@@ -61,3 +63,10 @@ end MagneticRigidity
 
 #print axioms MagneticRigidity.gradients_vanish
 #print axioms MagneticRigidity.angular_branches
+#print axioms PhysicsCAS.Magnetic.Cubic.interpolate
+#print axioms PhysicsCAS.Magnetic.transport
+#print axioms PhysicsCAS.Magnetic.IntegralOn.equations
+#print axioms PhysicsCAS.Magnetic.IntegralOn.compatible
+#print axioms PhysicsCAS.Magnetic.IntegralOn.tangent
+#print axioms PhysicsCAS.Magnetic.necessary_dependence
+#print axioms PhysicsCAS.Magnetic.rigidity_of_dense
