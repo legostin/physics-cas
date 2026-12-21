@@ -1,0 +1,71 @@
+{
+  "fit": {
+    "equations": 3,
+    "free": [],
+    "parameters": {
+      "b": "a",
+      "damping": "0"
+    },
+    "rank": 2,
+    "status": "UNIQUE_GENERIC"
+  },
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {
+    "d/dt -vx*y + vy*x": "a*x*y - b*x*y + damping*vx*y - damping*vy*x"
+  },
+  "input": {
+    "conserve": [
+      "x*vy - y*vx"
+    ],
+    "degree": 2,
+    "kind": "flow",
+    "parameters": [
+      "a",
+      "b",
+      "damping"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "-a*x - damping*vx",
+      "-b*y - damping*vy"
+    ],
+    "solve": [
+      "b",
+      "damping"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "vx": "-a*x",
+    "vy": "-a*y",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 14,
+    "functional_rank": 3,
+    "independent": [
+      1,
+      2,
+      3
+    ],
+    "invariants": [
+      "vx*y - vy*x",
+      "a*x**2 + vx**2",
+      "a*x*y + vx*vy",
+      "a*y**2 + vy**2"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

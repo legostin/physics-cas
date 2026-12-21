@@ -8,6 +8,7 @@ from pathlib import Path
 
 from physics_cas.discover import discover
 from physics_cas.family import analyze
+from physics_cas.lab import experiment
 from physics_cas.lean import audit, generate, verify
 from physics_cas.model import Model, parse_force, read_model
 
@@ -15,6 +16,35 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_lab_radial_multiplier(self):
+        model = {
+            "kind": "flow",
+            "variables": ["x", "y", "z"],
+            "rates": ["x/r", "y/r", "1"],
+            "radius": ["x", "y"],
+            "extra": ["z-r"],
+        }
+        proof = experiment(model).certificate()
+        self.assertIn("* hr u hu", proof)
+        verify(proof)
+
+    def test_lab_reject_changed_dynamics(self):
+        proof = (EXAMPLES / "lab" / "restore_rotation.lean").read_text(encoding="utf-8")
+        wrong = proof.replace("(-1 : ℝ) * p_a", "(1 : ℝ) * p_a", 1)
+        self.assertNotEqual(wrong, proof)
+        with self.assertRaisesRegex(RuntimeError, "ring.*failed|unsolved goals|not a valid ring"):
+            verify(wrong)
+
+    def test_lab_conservation(self):
+        for name in ("restore_rotation", "quadratic_flow", "hyperbolic", "point_lift"):
+            with self.subTest(model=name):
+                verify((EXAMPLES / "lab" / f"{name}.lean").read_text(encoding="utf-8"))
+        verify(
+            experiment(
+                {"kind": "flow", "variables": ["x"], "rates": ["0"], "degree": 1}
+            ).certificate()
+        )
+
     def test_replay(self):
         for model_name in ("duffing", "harmonic", "quintic", "free", "drag"):
             with self.subTest(model=model_name):

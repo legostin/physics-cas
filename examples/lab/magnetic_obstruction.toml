@@ -1,0 +1,10 @@
+# Expected failure. Constant magnetic field, fixed fiber length.
+kind = "lift"
+variables = ["x", "y"]
+parameters = ["B","k","alpha"]
+gravity = "0"
+electric = "0"
+vector = ["-B*y/2", "B*x/2"]
+scale = "k"
+charge_mass = "alpha"
+vacuum = true

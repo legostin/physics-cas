@@ -209,7 +209,15 @@ def run(model, args):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Поиск первых интегралов на прямой и на плоскости")
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "lab":
+        from .lab import main as lab_main
+
+        return lab_main(argv[1:])
+    parser = argparse.ArgumentParser(
+        description="Поиск первых интегралов на прямой и на плоскости",
+        epilog="Общие системы, метрики и подбор моделей — python -m physics_cas lab --help",
+    )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(
         "--poisson", action="store_true", help="Найти алгебру скобок Пуассона, включает --momenta"

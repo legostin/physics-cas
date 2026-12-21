@@ -1,0 +1,6 @@
+# Free coefficients. No specified energy, angular momentum or kinetic metric.
+kind = "flow"
+variables = ["x","y","z"]
+parameters = ["a","b","c"]
+rates = ["a*y*z", "b*x*z", "c*x*y"]
+degree = 2

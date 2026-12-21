@@ -60,7 +60,7 @@ def latex():
 
         def link(m):
             target = urljoin(URL, m[2]).replace("#", r"\#").replace("_", r"\_")
-            return r"\href{" + target + "}{" + m[1].replace("*","") + "}"
+            return r"\href{" + target + "}{" + m[1].replace("*", "") + "}"
 
         paragraph = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, paragraph)
         paragraph = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", paragraph)

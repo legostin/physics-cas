@@ -2,7 +2,23 @@
 
 [Русская документация](../README.md) · [Models and proofs](../examples/) · [Research reports](../reports/)
 
-Physics CAS is a research prototype for finding conserved quantities in one-dimensional and planar mechanics. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
+Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
+
+## Model laboratory
+
+The [lab guide in Russian](lab.md) covers autonomous flows, geodesic equations for a supplied metric, and [static force models](../research/003-geometry.md). From the repository root, run
+
+~~~sh
+uv run --locked python -m physics_cas lab examples/lab/restore_rotation.toml
+uv run --locked python -m physics_cas lab examples/lab/point_lift.toml --json build/point.json
+scripts/lab --replay
+# After scripts/setup
+uv run --locked python -m physics_cas lab --replay build/point.json --verify
+~~~
+
+Use [flow](../examples/lab/quadratic_flow.toml) for arbitrary first-order equations, [metric](../examples/lab/hyperbolic.toml) for a symmetric matrix in a regular chart, or [lift](../examples/lab/point_lift.toml) for static potentials. A degree bound generates monomials and `extra` adds specified functions. Use `conserve` or `vacuum` with `solve` to fit parameters by affine identities. The system rebuilds the model after substitution. Lab uses normalized coordinates without dimension checks.
+
+Reports store symbolic results, input and the SymPy version. Replay compares a fresh calculation with the entire report. It also succeeds for a reproducible [failed vacuum condition](../reports/lab/magnetic_obstruction.json). Lean checks conservation along solutions of the final ODE. Geometry, fitting and functional rank remain symbolic.
 
 ## Try the Kepler problem
 

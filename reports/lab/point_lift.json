@@ -1,0 +1,153 @@
+{
+  "fit": {
+    "equations": 7,
+    "free": [],
+    "parameters": {
+      "a2": "eta**2*k**2/4",
+      "a3": "0",
+      "a4": "0"
+    },
+    "rank": 3,
+    "status": "UNIQUE_GENERIC"
+  },
+  "format": "physics-cas/lab/1",
+  "geometry": {
+    "coordinates": [
+      "x",
+      "y",
+      "z",
+      "time",
+      "null",
+      "fiber"
+    ],
+    "cyclic": [
+      "time",
+      "null",
+      "fiber"
+    ],
+    "determinant": "-1",
+    "fiber_speed": "alpha/k + eta*k/sqrt(x**2 + y**2 + z**2)",
+    "metric": [
+      {
+        "i": "x",
+        "j": "x",
+        "value": "1"
+      },
+      {
+        "i": "y",
+        "j": "y",
+        "value": "1"
+      },
+      {
+        "i": "z",
+        "j": "z",
+        "value": "1"
+      },
+      {
+        "i": "time",
+        "j": "time",
+        "value": "eta**2*k**2/(2*(x**2 + y**2 + z**2)) + 2*mu/sqrt(x**2 + y**2 + z**2)"
+      },
+      {
+        "i": "time",
+        "j": "null",
+        "value": "1"
+      },
+      {
+        "i": "time",
+        "j": "fiber",
+        "value": "-eta*k/sqrt(x**2 + y**2 + z**2)"
+      },
+      {
+        "i": "fiber",
+        "j": "fiber",
+        "value": "1"
+      }
+    ],
+    "null_speed": "(-alpha**2*x**2*sqrt(x**2 + y**2 + z**2)/2 - alpha**2*y**2*sqrt(x**2 + y**2 + z**2)/2 - alpha**2*z**2*sqrt(x**2 + y**2 + z**2)/2 + eta**2*k**4*sqrt(x**2 + y**2 + z**2)/4 - k**2*mu*x**2 - k**2*mu*y**2 - k**2*mu*z**2 - k**2*vx**2*x**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vx**2*y**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vx**2*z**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vy**2*x**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vy**2*y**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vy**2*z**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vz**2*x**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vz**2*y**2*sqrt(x**2 + y**2 + z**2)/2 - k**2*vz**2*z**2*sqrt(x**2 + y**2 + z**2)/2)/(k**2*(x**2 + y**2 + z**2)**(3/2))",
+    "ricci": [],
+    "ricci_flat_identity": true,
+    "scalar_curvature": "0"
+  },
+  "initial_nonzero": [
+    "k",
+    "x**2 + y**2 + z**2"
+  ],
+  "initial_residuals": {
+    "Ric(time,time)": "(4*a2*x**2*sqrt(x**2 + y**2 + z**2) + 4*a2*y**2*sqrt(x**2 + y**2 + z**2) + 4*a2*z**2*sqrt(x**2 + y**2 + z**2) + 12*a3*x**2 + 12*a3*y**2 + 12*a3*z**2 + 24*a4*sqrt(x**2 + y**2 + z**2) - eta**2*k**2*x**2*sqrt(x**2 + y**2 + z**2) - eta**2*k**2*y**2*sqrt(x**2 + y**2 + z**2) - eta**2*k**2*z**2*sqrt(x**2 + y**2 + z**2))/(2*(x**2 + y**2 + z**2)**(7/2))"
+  },
+  "input": {
+    "charge_mass": "alpha",
+    "degree": 2,
+    "electric": "eta/r",
+    "extra": [
+      "1/r",
+      "1/r^2"
+    ],
+    "gravity": "-mu/r + a2/r^2 + a3/r^3 + a4/r^4",
+    "kind": "lift",
+    "parameters": [
+      "mu",
+      "eta",
+      "k",
+      "alpha",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "radius": [
+      "x",
+      "y",
+      "z"
+    ],
+    "scale": "k",
+    "solve": [
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "vacuum": true,
+    "variables": [
+      "x",
+      "y",
+      "z"
+    ],
+    "vector": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "nonzero": [
+    "k",
+    "x**2 + y**2 + z**2"
+  ],
+  "rates": {
+    "vx": "x*(2*alpha*eta*r + eta**2*k**2 - 2*mu*r)/(2*r**4)",
+    "vy": "y*(2*alpha*eta*r + eta**2*k**2 - 2*mu*r)/(2*r**4)",
+    "vz": "z*(2*alpha*eta*r + eta**2*k**2 - 2*mu*r)/(2*r**4)",
+    "x": "vx",
+    "y": "vy",
+    "z": "vz"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 29,
+    "functional_rank": 4,
+    "independent": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "invariants": [
+      "vx*y - vy*x",
+      "vx*z - vz*x",
+      "vy*z - vz*y",
+      "eta**2*k**2/r**2 + 2*vx**2 + 2*vy**2 + 2*vz**2 + (4*alpha*eta - 4*mu)/r"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

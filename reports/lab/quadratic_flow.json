@@ -1,0 +1,46 @@
+{
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {},
+  "input": {
+    "degree": 2,
+    "kind": "flow",
+    "parameters": [
+      "a",
+      "b",
+      "c"
+    ],
+    "rates": [
+      "a*y*z",
+      "b*x*z",
+      "c*x*y"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "x": "a*y*z",
+    "y": "b*x*z",
+    "z": "c*x*y"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 9,
+    "functional_rank": 2,
+    "independent": [
+      1,
+      2
+    ],
+    "invariants": [
+      "a*y**2 - b*x**2",
+      "a*z**2 - c*x**2"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

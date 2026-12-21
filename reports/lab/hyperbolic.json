@@ -1,0 +1,94 @@
+{
+  "format": "physics-cas/lab/1",
+  "geometry": {
+    "coordinates": [
+      "x",
+      "y"
+    ],
+    "cyclic": [
+      "x"
+    ],
+    "determinant": "y**(-4)",
+    "metric": [
+      {
+        "i": "x",
+        "j": "x",
+        "value": "y**(-2)"
+      },
+      {
+        "i": "y",
+        "j": "y",
+        "value": "y**(-2)"
+      }
+    ],
+    "ricci": [
+      {
+        "i": "x",
+        "j": "x",
+        "value": "-1/y**2"
+      },
+      {
+        "i": "y",
+        "j": "y",
+        "value": "-1/y**2"
+      }
+    ],
+    "ricci_flat_identity": false,
+    "scalar_curvature": "-2"
+  },
+  "initial_nonzero": [
+    "y"
+  ],
+  "initial_residuals": {},
+  "input": {
+    "extra": [
+      "vx/y^2",
+      "(x*vx+y*vy)/y^2",
+      "((x^2-y^2)*vx+2*x*y*vy)/y^2",
+      "(vx^2+vy^2)/y^2"
+    ],
+    "kind": "metric",
+    "matrix": [
+      [
+        "1/y^2",
+        "0"
+      ],
+      [
+        "0",
+        "1/y^2"
+      ]
+    ],
+    "variables": [
+      "x",
+      "y"
+    ]
+  },
+  "nonzero": [
+    "y"
+  ],
+  "rates": {
+    "vx": "2*vx*vy/y",
+    "vy": "(-vx**2 + vy**2)/y",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 4,
+    "functional_rank": 3,
+    "independent": [
+      1,
+      2,
+      3
+    ],
+    "invariants": [
+      "vx/y**2",
+      "(vx*x + vy*y)/y**2",
+      "(vx*(x**2 - y**2) + 2*vy*x*y)/y**2",
+      "(vx**2 + vy**2)/y**2"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

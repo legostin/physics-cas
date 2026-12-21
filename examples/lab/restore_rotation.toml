@@ -1,0 +1,8 @@
+# Recover rotational symmetry from the required conserved quantity.
+kind = "flow"
+variables = ["x", "y", "vx", "vy"]
+parameters = ["a", "b", "damping"]
+rates = ["vx", "vy", "-a*x - damping*vx", "-b*y - damping*vy"]
+conserve = ["x*vy - y*vx"]
+solve = ["b", "damping"]
+degree = 2

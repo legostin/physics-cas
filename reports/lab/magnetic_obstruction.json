@@ -1,0 +1,143 @@
+{
+  "format": "physics-cas/lab/1",
+  "geometry": {
+    "coordinates": [
+      "x",
+      "y",
+      "time",
+      "null",
+      "fiber"
+    ],
+    "cyclic": [
+      "time",
+      "null",
+      "fiber"
+    ],
+    "determinant": "-1",
+    "fiber_speed": "(B*k**2*(vx*y - vy*x)/2 + alpha)/k",
+    "metric": [
+      {
+        "i": "x",
+        "j": "x",
+        "value": "B**2*k**2*y**2/4 + 1"
+      },
+      {
+        "i": "x",
+        "j": "y",
+        "value": "-B**2*k**2*x*y/4"
+      },
+      {
+        "i": "x",
+        "j": "fiber",
+        "value": "-B*k*y/2"
+      },
+      {
+        "i": "y",
+        "j": "y",
+        "value": "B**2*k**2*x**2/4 + 1"
+      },
+      {
+        "i": "y",
+        "j": "fiber",
+        "value": "B*k*x/2"
+      },
+      {
+        "i": "time",
+        "j": "null",
+        "value": "1"
+      },
+      {
+        "i": "fiber",
+        "j": "fiber",
+        "value": "1"
+      }
+    ],
+    "null_speed": "(-alpha**2 + k**2*(-vx**2 - vy**2))/(2*k**2)",
+    "ricci": [
+      {
+        "i": "x",
+        "j": "x",
+        "value": "B**4*k**4*y**2/8 - B**2*k**2/2"
+      },
+      {
+        "i": "x",
+        "j": "y",
+        "value": "-B**4*k**4*x*y/8"
+      },
+      {
+        "i": "x",
+        "j": "fiber",
+        "value": "-B**3*k**3*y/4"
+      },
+      {
+        "i": "y",
+        "j": "y",
+        "value": "B**4*k**4*x**2/8 - B**2*k**2/2"
+      },
+      {
+        "i": "y",
+        "j": "fiber",
+        "value": "B**3*k**3*x/4"
+      },
+      {
+        "i": "fiber",
+        "j": "fiber",
+        "value": "B**2*k**2/2"
+      }
+    ],
+    "ricci_flat_identity": false,
+    "scalar_curvature": "-B**2*k**2/2"
+  },
+  "initial_nonzero": [
+    "k"
+  ],
+  "initial_residuals": {
+    "Ric(fiber,fiber)": "B**2*k**2/2",
+    "Ric(x,fiber)": "-B**3*k**3*y/4",
+    "Ric(x,x)": "B**2*k**2*(B*k*y - 2)*(B*k*y + 2)/8",
+    "Ric(x,y)": "-B**4*k**4*x*y/8",
+    "Ric(y,fiber)": "B**3*k**3*x/4",
+    "Ric(y,y)": "B**2*k**2*(B*k*x - 2)*(B*k*x + 2)/8"
+  },
+  "input": {
+    "charge_mass": "alpha",
+    "electric": "0",
+    "gravity": "0",
+    "kind": "lift",
+    "parameters": [
+      "B",
+      "k",
+      "alpha"
+    ],
+    "scale": "k",
+    "vacuum": true,
+    "variables": [
+      "x",
+      "y"
+    ],
+    "vector": [
+      "-B*y/2",
+      "B*x/2"
+    ]
+  },
+  "nonzero": [
+    "k"
+  ],
+  "rates": {
+    "vx": "B*alpha*vy",
+    "vy": "-B*alpha*vx",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {
+    "Ric(fiber,fiber)": "B**2*k**2/2",
+    "Ric(x,fiber)": "-B**3*k**3*y/4",
+    "Ric(x,x)": "B**2*k**2*(B*k*y - 2)*(B*k*y + 2)/8",
+    "Ric(x,y)": "-B**4*k**4*x*y/8",
+    "Ric(y,fiber)": "B**3*k**3*x/4",
+    "Ric(y,y)": "B**2*k**2*(B*k*x - 2)*(B*k*x + 2)/8"
+  },
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "status": "FAILED_IDENTITIES",
+  "sympy": "1.14.0"
+}

@@ -1,0 +1,14 @@
+# A family of six-dimensional static geometries outside r = 0.
+kind = "lift"
+variables = ["x","y","z"]
+radius = ["x","y","z"]
+parameters = ["mu","eta","k","alpha","a2","a3","a4"]
+gravity = "-mu/r + a2/r^2 + a3/r^3 + a4/r^4"
+electric = "eta/r"
+vector = ["0","0","0"]
+scale = "k"
+charge_mass = "alpha"
+vacuum = true
+solve = ["a2","a3","a4"]
+degree = 2
+extra = ["1/r","1/r^2"]

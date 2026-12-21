@@ -1,0 +1,5 @@
+# Poincare half-plane on either connected chart y != 0.
+kind = "metric"
+variables = ["x", "y"]
+matrix = [["1/y^2","0"],["0","1/y^2"]]
+extra = ["vx/y^2","(x*vx+y*vy)/y^2","((x^2-y^2)*vx+2*x*y*vy)/y^2","(vx^2+vy^2)/y^2"]
