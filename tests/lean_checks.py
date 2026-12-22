@@ -25,6 +25,28 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_profile_proofs(self):
+        from physics_cas.profile_lean import LEMMAS
+        from research.profile_checks import CASES
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"profile/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_profile_reject_false_limit(self):
+        src = (EXAMPLES / "profile/ngc.lean").read_text()
+        limit = "≤ (-12893793729169/33610596062539 : ℝ)"
+        self.assertIn(limit, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(limit, "≤ (-12893793729170/33610596062539 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+            )
+
     def test_resolve_proofs(self):
         from physics_cas.resolve_lean import LEMMAS
         from research.resolve_checks import CASES

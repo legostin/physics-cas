@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img" aria-labelledby="title desc">
+<title id="title">Прогнозы на втором радиусе галактик SPARC</title>
+<desc id="desc">На общих 70 галактиках более строгий профиль даёт вдвое более узкий типичный прогноз. У ESO116-G012 он завышает скорость.</desc>
+<rect width="1200" height="615" fill="#f8fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42.00" y="44" font-size="15" fill="#007666" font-weight="700" text-anchor="start">PHYSICS CAS     /     034     +     SPARC</text>
+<text x="40.00" y="94" font-size="36" fill="#112d45" font-weight="700" text-anchor="start">Как меняется прогноз при ослаблении условий на гало</text>
+<text x="42.00" y="133" font-size="20" fill="#415f76" font-weight="400" text-anchor="start">Скорость на втором радиусе скрыта. Остальные точки ограничивают форму профиля и калибровку.</text>
+<path d="M40.00 160 L1160.00 160" stroke="#cbd8df" stroke-width="1"/>
+<path d="M610.00 185 L610.00 488" stroke="#cbd8df" stroke-width="1"/>
+<text x="42.00" y="204" font-size="23" fill="#112d45" font-weight="700" text-anchor="start">Одни и те же 70 галактик</text>
+<text x="42.00" y="237" font-size="16" fill="#415f76" font-weight="400" text-anchor="start">Медианная ширина прогноза / скорость</text>
+<text x="570.00" y="237" font-size="16" fill="#415f76" font-weight="400" text-anchor="end">Пересечения</text>
+<text x="644.00" y="204" font-size="23" fill="#112d45" font-weight="700" text-anchor="start">ESO116-G012  ·  1,38 кпк</text>
+<text x="644.00" y="237" font-size="16" fill="#415f76" font-weight="400" text-anchor="start">Скорость вращения, км/с</text>
+<path d="M766.00 267 L766.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="766.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">30</text>
+<path d="M842.00 267 L842.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="842.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">40</text>
+<path d="M918.00 267 L918.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="918.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">50</text>
+<path d="M994.00 267 L994.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="994.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">60</text>
+<path d="M1070.00 267 L1070.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="1070.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">70</text>
+<path d="M1146.00 267 L1146.00 455" stroke="#cbd8df" stroke-width="1"/>
+<text x="1146.00" y="480" font-size="15" fill="#415f76" font-weight="400" text-anchor="middle">80</text>
+<text x="644.00" y="287" font-size="17" fill="#112d45" font-weight="700" text-anchor="start">Измерено</text>
+<path d="M906.90 281 L951.90 281" stroke="#112d45" stroke-width="6"/>
+<path d="M906.90 273 L906.90 289" stroke="#112d45" stroke-width="2"/>
+<path d="M951.90 273 L951.90 289" stroke="#112d45" stroke-width="2"/>
+<text x="42.00" y="292" font-size="18" fill="#112d45" font-weight="700" text-anchor="start">rρ убывает</text>
+<path d="M165.00 286 L229.35 286" stroke="#b03f26" stroke-width="14"/>
+<text x="243.35" y="292" font-size="17" fill="#b03f26" font-weight="700" text-anchor="start">14,0 %</text>
+<text x="570.00" y="292" font-size="18" fill="#112d45" font-weight="700" text-anchor="end">66 / 70</text>
+<text x="644.00" y="340" font-size="17" fill="#b03f26" font-weight="700" text-anchor="start">rρ убывает</text>
+<path d="M971.43 334 L978.78 334" stroke="#b03f26" stroke-width="6"/>
+<path d="M971.43 326 L971.43 342" stroke="#b03f26" stroke-width="2"/>
+<path d="M978.78 326 L978.78 342" stroke="#b03f26" stroke-width="2"/>
+<text x="42.00" y="367" font-size="18" fill="#112d45" font-weight="700" text-anchor="start">ρ убывает</text>
+<path d="M165.00 361 L294.14 361" stroke="#007666" stroke-width="14"/>
+<text x="308.14" y="367" font-size="17" fill="#007666" font-weight="700" text-anchor="start">28,1 %</text>
+<text x="570.00" y="367" font-size="18" fill="#112d45" font-weight="700" text-anchor="end">70 / 70</text>
+<text x="644.00" y="392" font-size="17" fill="#007666" font-weight="700" text-anchor="start">ρ убывает</text>
+<path d="M923.22 386 L1077.23 386" stroke="#007666" stroke-width="6"/>
+<path d="M923.22 378 L923.22 394" stroke="#007666" stroke-width="2"/>
+<path d="M1077.23 378 L1077.23 394" stroke="#007666" stroke-width="2"/>
+<text x="42.00" y="442" font-size="18" fill="#112d45" font-weight="700" text-anchor="start">ρ ≥ 0</text>
+<path d="M165.00 436 L406.10 436" stroke="#007666" stroke-width="14"/>
+<text x="420.10" y="442" font-size="17" fill="#007666" font-weight="700" text-anchor="start">52,4 %</text>
+<text x="570.00" y="442" font-size="18" fill="#112d45" font-weight="700" text-anchor="end">70 / 70</text>
+<text x="644.00" y="444" font-size="17" fill="#007666" font-weight="700" text-anchor="start">ρ ≥ 0</text>
+<path d="M800.88 438 L1141.13 438" stroke="#007666" stroke-width="6"/>
+<path d="M800.88 430 L800.88 446" stroke="#007666" stroke-width="2"/>
+<path d="M1141.13 430 L1141.13 446" stroke="#007666" stroke-width="2"/>
+<path d="M40.00 510 L1160.00 510" stroke="#cbd8df" stroke-width="1"/>
+<text x="42.00" y="550" font-size="19" fill="#112d45" font-weight="700" text-anchor="start">Для ESO116-G012 условие на rρ даёт минимум 57,03 км/с при верхней границе измерения 54,46 км/с.</text>
+<text x="42.00" y="585" font-size="16" fill="#415f76" font-weight="400" text-anchor="start">Убывание допускает постоянные участки. Интервалы заданы как жёсткие границы. Совпадение означает пересечение.</text>
+</g>
+</svg>

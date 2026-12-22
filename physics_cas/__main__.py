@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "profile":
+        from .profile import main as profile_main
+
+        return profile_main(argv[1:])
     if argv and argv[0] == "resolve":
         from .resolve import main as resolve_main
 

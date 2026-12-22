@@ -55,6 +55,19 @@ scripts/resolve --replay
 
 [Study 033](../research/033-resolve.md) uses two synthetic particle orbits and two selected light probes to distinguish species-dependent coupling from a common metric. An unknown offset changes the optimal plan. A separate calculation with published lunar ranging, laboratory and Cassini estimates exposes an assumption needed to constrain post-Newtonian nonlinearity. The hard bands yield conditional results, with no evidence for an additional force.
 
+## Testing a field without fixing its formula
+
+~~~sh
+uv run --locked python -m physics_cas profile examples/profile/scalar.toml
+uv run --locked python -m physics_cas profile --isolate reports/profile/ngc.json --shape 2 --json build/two.json
+uv run --locked python -m physics_cas profile --audit build/two.json
+scripts/profile --replay
+~~~
+
+[Profile](profile.md) links independent local experiments from `resolve` to a continuous field with shared calibration parameters. It compares shape classes, projects held-out observations and checks joint feasibility. Use `--isolate` to extract an inclusion-minimal subset that forces the same optimal tolerance.
+
+[Study 034](../research/034-profile.md) tests a synthetic composition signal and, separately, mass profiles on [SPARC](https://astroweb.case.edu/SPARC/) rotation curves. Of 132 galaxies, 39 admit nonincreasing density but exclude nonincreasing radius times density under specified hard bounds. This conditional test does not identify a central core. [Lean](../examples/profile/ngc.lean) verifies a two-row lower bound for NGC 3109. Python verifies attaining profiles and the [survey](../reports/profile/summary.json).
+
 ## Discovering the parameter map
 
 ~~~sh
