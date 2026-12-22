@@ -25,6 +25,28 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_scaling_proofs(self):
+        from physics_cas.scaling_lean import LEMMAS
+        from research.scaling_checks import CASES
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"scaling/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        verify((EXAMPLES / "scaling/response.lean").read_text())
+
+    def test_scaling_reject_false_exclusion(self):
+        src = (EXAMPLES / "scaling/fields.lean").read_text()
+        bound = "(17/8 : ℝ) ≤ c ∧ c ≤ (13/12 : ℝ)"
+        self.assertIn(bound, src)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False|failed"):
+            verify(
+                src.replace(bound, "(1 : ℝ) ≤ c ∧ c ≤ (2 : ℝ)", 1), theorem=synthesis_lean.THEOREM
+            )
+
     def test_continuation_certificates(self):
         from research.continuation_checks import CASES, LEMMAS
 

@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "scaling":
+        from .scaling import main as scaling_main
+
+        return scaling_main(argv[1:])
     if argv and argv[0] == "exchange":
         from .exchange import main as exchange_main
 

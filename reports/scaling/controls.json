@@ -1,0 +1,188 @@
+{
+  "decimal_recount": 213,
+  "flat": {
+    "count": 18,
+    "fails": "283329/262144",
+    "law": {
+      "base": 0,
+      "cost": 4,
+      "dimension": [
+        1,
+        -2
+      ],
+      "formula": "gobs^2 * (1 - (gbar/gobs)) = C * gbar",
+      "k": 2,
+      "n": 1,
+      "powers": [
+        1
+      ],
+      "slopes": [
+        "1/2",
+        "1"
+      ]
+    },
+    "through": "566659/524288"
+  },
+  "variants": {
+    "larger": {
+      "fails": "69917/65536",
+      "leader": {
+        "base": 0,
+        "cost": 12,
+        "dimension": [
+          3,
+          -6
+        ],
+        "formula": "gobs^7 * (1 - (gbar/gobs)) = C * gbar^4",
+        "k": 7,
+        "n": 1,
+        "powers": [
+          4
+        ],
+        "slopes": [
+          "4/7",
+          "1"
+        ]
+      },
+      "next": {
+        "below": [
+          9,
+          9
+        ],
+        "deep": [
+          9,
+          9
+        ],
+        "high": [
+          9,
+          9
+        ],
+        "middle": [
+          9,
+          9
+        ]
+      },
+      "programs": 513,
+      "slopes": [
+        [
+          "3/5",
+          "1"
+        ],
+        [
+          "4/7",
+          "1"
+        ]
+      ],
+      "survive": 9,
+      "through": "559337/524288"
+    },
+    "omit_b01": {
+      "fails": "265651/262144",
+      "leader": {
+        "base": 0,
+        "cost": 10,
+        "dimension": [
+          2,
+          -4
+        ],
+        "formula": "gobs^5 * (1 - (gbar/gobs)^2) = C * gbar^3",
+        "k": 5,
+        "n": 2,
+        "powers": [
+          3
+        ],
+        "slopes": [
+          "3/5",
+          "1"
+        ]
+      },
+      "next": {
+        "below": [
+          10,
+          10
+        ],
+        "deep": [
+          6,
+          6
+        ],
+        "high": [
+          12,
+          12
+        ],
+        "middle": [
+          12,
+          12
+        ]
+      },
+      "programs": 213,
+      "slopes": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "2/3",
+          "1"
+        ],
+        [
+          "3/5",
+          "1"
+        ]
+      ],
+      "survive": 12,
+      "through": "531303/524288"
+    },
+    "wider": {
+      "fails": "563081/524288",
+      "leader": {
+        "base": 0,
+        "cost": 14,
+        "dimension": [
+          2,
+          -4
+        ],
+        "formula": "gobs^5 * (1 - (gbar/gobs)^6) = C * gbar^3",
+        "k": 5,
+        "n": 6,
+        "powers": [
+          3
+        ],
+        "slopes": [
+          "3/5",
+          "1"
+        ]
+      },
+      "next": {
+        "below": [
+          9,
+          9
+        ],
+        "deep": [
+          6,
+          6
+        ],
+        "high": [
+          9,
+          9
+        ],
+        "middle": [
+          9,
+          9
+        ]
+      },
+      "programs": 213,
+      "slopes": [
+        [
+          "1/2",
+          "1"
+        ],
+        [
+          "3/5",
+          "1"
+        ]
+      ],
+      "survive": 9,
+      "through": "281541/262144"
+    }
+  }
+}

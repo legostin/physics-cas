@@ -1,0 +1,50 @@
+{
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [
+    "gbar",
+    "gobs"
+  ],
+  "initial_residuals": {},
+  "input": {
+    "degree": 0,
+    "extra": [
+      "gobs**5/gbar**3",
+      "gobs**3/gbar"
+    ],
+    "kind": "flow",
+    "nonzero": [
+      "gbar",
+      "gobs"
+    ],
+    "rates": [
+      "gbar*(-3*gbar**2 + 5*gobs**2)",
+      "gobs*(-gbar**2 + 3*gobs**2)"
+    ],
+    "variables": [
+      "gbar",
+      "gobs"
+    ]
+  },
+  "nonzero": [
+    "gbar",
+    "gobs"
+  ],
+  "rates": {
+    "gbar": "gbar*(-3*gbar**2 + 5*gobs**2)",
+    "gobs": "gobs*(-gbar**2 + 3*gobs**2)"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 2,
+    "functional_rank": 1,
+    "independent": [
+      1
+    ],
+    "invariants": [
+      "gobs**3/gbar - gobs**5/gbar**3"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

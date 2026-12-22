@@ -1,0 +1,6 @@
+kind = "flow"
+variables = ["gbar", "gobs"]
+rates = ["gbar*(-3*gbar**2 + 5*gobs**2)", "gobs*(-gbar**2 + 3*gobs**2)"]
+degree = 0
+extra = ["gobs**5/gbar**3", "gobs**3/gbar"]
+nonzero = ["gbar", "gobs"]

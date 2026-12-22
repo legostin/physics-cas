@@ -4,6 +4,17 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Discovering laws from measurement tables
+
+~~~sh
+uv run --locked python -m physics_cas scaling examples/scaling/orbits.toml
+uv run --locked python -m physics_cas scaling examples/scaling/galaxies.toml --sample research/data/sparc_bounds.txt
+uv run --locked python -m physics_cas scaling --audit reports/scaling/galaxies.json
+scripts/scaling --replay
+~~~
+
+[Scaling](scaling.md) enumerates implicit power laws from variable dimensions and complexity limits. It intersects exact coefficient intervals, selects withheld measurements by their worst-case ambiguity and exports tangent flows to `lab`. In [study 029](../research/029-scaling.md) five of 213 candidates fit the 14 SPARC bins under the stated tolerance. The preferred low-acceleration slope changes with the search space. Separate counts on individual observations illustrate the cost of requiring one coefficient to fit both representations. The two tables share a source. These counts have no likelihood interpretation.
+
 ## Testing finite-range forces
 
 ~~~sh
