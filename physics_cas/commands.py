@@ -1,0 +1,96 @@
+"""Shared CLI catalogue and batch reproducibility checks for versioned reports."""
+
+import argparse
+import json
+import sys
+from importlib import import_module
+from pathlib import Path
+
+COMMANDS = {
+    "lab": "Потоки, метрики, параметры и законы сохранения",
+    "synth": "Синтез моделей из наблюдений",
+    "field": "Полевые уравнения и локальные токи",
+    "curved": "Совместные решения для метрики и полей",
+    "compare": "Выбор измерений для сравнения решений curved",
+    "frames": "Замены полей и конформные преобразования",
+    "radial": "Восстановление действия по метрике",
+    "measure": "Планирование измерений с общей калибровкой",
+    "exchange": "Связи между линейными откликами",
+    "scaling": "Степенные законы и размерности",
+    "universal": "Перенос закона между системами",
+    "bridge": "Поиск общего закона в разных переменных",
+    "repair": "Минимальные поправки к уравнению",
+    "resolve": "Граница различимости эффекта",
+    "profile": "Сравнение профилей по интервальным измерениям",
+    "transport": "Общая динамика измерительных каналов",
+    "feedback": "Направления связи между полями",
+    "passive": "Динамика по записям свободного движения",
+    "drive": "Поиск скрытых полей при неизвестной форме силы",
+}
+# The first release of the synthesis report predates the short CLI spelling.
+FORMATS = {f"physics-cas/{'synthesis' if name == 'synth' else name}/1": name for name in COMMANDS}
+
+
+def help_text():
+    descriptions = COMMANDS | {"replay": "Повторный расчёт одного или нескольких отчётов JSON"}
+    return "\n".join(
+        [
+            "Режимы работы",
+            *(f"  {k:12} {v}" for k, v in descriptions.items()),
+            "",
+            "Справка по режиму    python -m physics_cas drive --help",
+        ]
+    )
+
+
+def engine(name):
+    if name not in COMMANDS:
+        raise ValueError("Неизвестный режим")
+    return import_module("." + name, __package__)
+
+
+def replay_one(path):
+    """Dispatch only known schema versions. Summary tables are not solver reports."""
+    row = {"path": str(path), "ok": False}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        schema = data.get("format") if isinstance(data, dict) else None
+        if not isinstance(schema, str) or schema not in FORMATS:
+            raise ValueError("Нужен отчёт с поддерживаемым полем format")
+        name = FORMATS[schema]
+        row.update(command=name, format=schema)
+        engine(name).replay(path)
+        row["ok"] = True
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        LookupError,
+        ArithmeticError,
+        RuntimeError,
+        AttributeError,
+    ) as exc:
+        row["error"] = str(exc) or type(exc).__name__
+    return row
+
+
+def replay_many(argv):
+    parser = argparse.ArgumentParser(
+        prog="physics_cas replay",
+        description="Пересчитать отчёты по полю format и сверить с сохранёнными результатами",
+    )
+    parser.add_argument("reports", type=Path, nargs="+", metavar="FILE.json")
+    parser.add_argument("--json", action="store_true", help="Вывести массив результатов в JSON")
+    args = parser.parse_args(argv)
+    rows = []
+    for path in args.reports:
+        r = replay_one(path)
+        rows.append(r)
+        if not args.json:
+            if r["ok"]:
+                print("REPRODUCED", r["command"], path, flush=True)
+            else:
+                print("FAILED", path, "•", r["error"], file=sys.stderr)
+    if args.json:
+        print(json.dumps(rows, ensure_ascii=False, indent=2))
+    return int(not all(r["ok"] for r in rows))

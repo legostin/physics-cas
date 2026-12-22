@@ -68,6 +68,26 @@ scripts/profile --replay
 
 [Study 034](../research/034-profile.md) tests a synthetic composition signal and, separately, mass profiles on [SPARC](https://astroweb.case.edu/SPARC/) rotation curves. Of 132 galaxies, 39 admit nonincreasing density but exclude nonincreasing radius times density under specified hard bounds. This conditional test does not identify a central core. [Lean](../examples/profile/ngc.lean) verifies a two-row lower bound for NGC 3109. Python verifies attaining profiles and the [survey](../reports/profile/summary.json).
 
+## Replaying reports across studies
+
+~~~sh
+uv run --locked python -m physics_cas replay --json reports/feedback/exact.json reports/passive/opened.json reports/drive/training.json
+~~~
+
+The batch command selects the solver by the versioned `format` field and reruns it from the inputs in each report. It returns a nonzero exit code if any report fails. Use the study scripts to check raw inputs and aggregate tables, and the individual solver commands for Lean.
+
+## Controlled excitation with an unknown waveform
+
+~~~sh
+uv run --locked python -m physics_cas drive examples/drive/training.toml --json build/training.json
+uv run --locked python -m physics_cas drive --replay build/training.json --design examples/drive/options.toml --export build/plan.toml
+uv run --locked python -m physics_cas drive build/plan.toml --json build/plan.json
+uv run --locked python -m physics_cas drive --resume build/plan.json --read examples/drive/readings.toml
+scripts/drive --replay
+~~~
+
+[Drive](drive.md) reconstructs reciprocal discrete systems excited by a shared scalar pulse. [Study 038](../research/038-drive.md) recovers two hidden-field models that can match every output sample for different finite pulses. A new excitation plus one measurement of the pulse [separates the candidates](../reports/drive/comparison.svg). [Lean](../examples/drive/noisy.lean) verifies an error floor for the compiled test of closed visible dynamics. The studies use synthetic data and calibrated input directions.
+
 ## Passive inference from time series
 
 ~~~sh

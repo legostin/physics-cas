@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_drive_proofs(self):
+        from physics_cas.drive_lean import LEMMAS
+        from research.drive_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"drive/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_drive_reject_false_floor(self):
+        from physics_cas.drive_lean import LEMMAS
+
+        src = (EXAMPLES / "drive/training.lean").read_text()
+        floor = "(528641262/72752425709 : ℝ) ≤ e"
+        self.assertIn(floor, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(floor, "(1 : ℝ) ≤ e", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_passive_proofs(self):
         from physics_cas.passive_lean import LEMMAS
         from research.passive_checks import LEAN

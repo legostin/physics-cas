@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Какой опыт различит три класса отклика?</title>
+<desc id="desc">Для шести направлений показана граница ошибки с измерением второго отсчёта силы. Максимум 0,1935. Без контрольного отсчёта две модели описывают новые данные точно.</desc>
+<rect width="1200" height="790" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43.00" font-size="16" fill="#006c62" font-weight="700" text-anchor="start">PHYSICS CAS    /    038     •     СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="44.00" y="91.00" font-size="35" fill="#102e45" font-weight="700" text-anchor="start">Какой опыт различит три класса отклика?</text>
+<text x="44.00" y="127.00" font-size="21" fill="#4b6475" font-weight="400" text-anchor="start">Гарантия действует при ошибке каждого отсчёта строго ниже показанного порога.</text>
+<text x="44.00" y="185.00" font-size="18" fill="#102e45" font-weight="700" text-anchor="start">Направление силы</text>
+<text x="300.00" y="185.00" font-size="18" fill="#102e45" font-weight="700" text-anchor="start">При измерении второго отсчёта импульса</text>
+<rect x="300.00" y="201.00" width="1.00" height="276.00" fill="#cfdae0"/>
+<text x="300.00" y="505.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0</text>
+<rect x="486.00" y="201.00" width="1.00" height="276.00" fill="#cfdae0"/>
+<text x="486.00" y="505.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0,05</text>
+<rect x="672.00" y="201.00" width="1.00" height="276.00" fill="#cfdae0"/>
+<text x="672.00" y="505.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0,10</text>
+<rect x="858.00" y="201.00" width="1.00" height="276.00" fill="#cfdae0"/>
+<text x="858.00" y="505.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0,15</text>
+<rect x="1044.00" y="201.00" width="1.00" height="276.00" fill="#cfdae0"/>
+<text x="1044.00" y="505.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0,20</text>
+<text x="44.00" y="231.00" font-size="21" fill="#102e45" font-weight="700" text-anchor="start">(4/5,  −3/5)</text>
+<rect x="300.00" y="213.00" width="719.82" height="24.00" fill="#006c62"/>
+<text x="1033.82" y="231.00" font-size="19" fill="#006c62" font-weight="700" text-anchor="start">0,1935</text>
+<text x="44.00" y="276.00" font-size="21" fill="#102e45" font-weight="400" text-anchor="start">(0,  1)</text>
+<rect x="300.00" y="258.00" width="697.50" height="24.00" fill="#557890"/>
+<text x="1011.50" y="276.00" font-size="19" fill="#557890" font-weight="700" text-anchor="start">0,1875</text>
+<text x="44.00" y="321.00" font-size="21" fill="#102e45" font-weight="400" text-anchor="start">(1,  0)</text>
+<rect x="300.00" y="303.00" width="697.50" height="24.00" fill="#557890"/>
+<text x="1011.50" y="321.00" font-size="19" fill="#557890" font-weight="700" text-anchor="start">0,1875</text>
+<text x="44.00" y="366.00" font-size="21" fill="#102e45" font-weight="400" text-anchor="start">(3/5,  4/5)</text>
+<rect x="300.00" y="348.00" width="605.31" height="24.00" fill="#557890"/>
+<text x="919.31" y="366.00" font-size="19" fill="#557890" font-weight="700" text-anchor="start">0,1627</text>
+<text x="44.00" y="411.00" font-size="21" fill="#102e45" font-weight="400" text-anchor="start">(3/5,  −4/5)</text>
+<rect x="300.00" y="393.00" width="451.32" height="24.00" fill="#557890"/>
+<text x="765.32" y="411.00" font-size="19" fill="#557890" font-weight="700" text-anchor="start">0,1213</text>
+<text x="44.00" y="456.00" font-size="21" fill="#102e45" font-weight="400" text-anchor="start">(4/5,  3/5)</text>
+<rect x="300.00" y="438.00" width="367.11" height="24.00" fill="#557890"/>
+<text x="681.11" y="456.00" font-size="19" fill="#557890" font-weight="700" text-anchor="start">0,0987</text>
+<text x="44.00" y="552.00" font-size="20" fill="#aa4219" font-weight="400" text-anchor="start">У остальных 33 планов порог равен нулю. Две модели могут дать одинаковые показания.</text>
+<rect x="0.00" y="582.00" width="1200.00" height="208.00" fill="#102e45"/>
+<text x="44.00" y="626.00" font-size="25" fill="white" font-weight="700" text-anchor="start">После нового запуска</text>
+<text x="44.00" y="660.00" font-size="18" fill="#c4d9e4" font-weight="400" text-anchor="start">Минимальная ошибка</text>
+<text x="44.00" y="688.00" font-size="18" fill="#c4d9e4" font-weight="400" text-anchor="start">для каждой гипотезы</text>
+<text x="44.00" y="742.00" font-size="19" fill="#a4f0d6" font-weight="700" text-anchor="start">Допуск 0,0005</text>
+<text x="795.00" y="625.00" font-size="18" fill="#c4d9e4" font-weight="700" text-anchor="end">Без контроля</text>
+<text x="1117.00" y="625.00" font-size="18" fill="#c4d9e4" font-weight="700" text-anchor="end">С контролем</text>
+<text x="386.00" y="665.00" font-size="19" fill="white" font-weight="400" text-anchor="start">Прямая связь / смесь</text>
+<text x="795.00" y="665.00" font-size="21" fill="white" font-weight="700" text-anchor="end">0,4525</text>
+<text x="1117.00" y="665.00" font-size="21" fill="white" font-weight="700" text-anchor="end">0,4525</text>
+<text x="386.00" y="704.00" font-size="19" fill="white" font-weight="400" text-anchor="start">Посредник 1</text>
+<text x="795.00" y="704.00" font-size="21" fill="#a4f0d6" font-weight="700" text-anchor="end">0</text>
+<text x="1117.00" y="704.00" font-size="21" fill="white" font-weight="700" text-anchor="end">0,5222</text>
+<text x="386.00" y="743.00" font-size="19" fill="white" font-weight="400" text-anchor="start">Посредник 2</text>
+<text x="795.00" y="743.00" font-size="21" fill="#a4f0d6" font-weight="700" text-anchor="end">0</text>
+<text x="1117.00" y="743.00" font-size="21" fill="#a4f0d6" font-weight="700" text-anchor="end">0</text>
+</g></svg>

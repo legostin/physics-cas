@@ -8,6 +8,7 @@ from pathlib import Path
 
 import sympy as sp
 
+from . import commands
 from .discover import discover, momentum_map
 from .family import analyze, independent_indices, parameter_shifts
 from .lean import POISSON_THEOREM, generate, verify
@@ -210,81 +211,14 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    if argv and argv[0] == "passive":
-        from .passive import main as passive_main
-
-        return passive_main(argv[1:])
-    if argv and argv[0] == "feedback":
-        from .feedback import main as feedback_main
-
-        return feedback_main(argv[1:])
-    if argv and argv[0] == "transport":
-        from .transport import main as transport_main
-
-        return transport_main(argv[1:])
-    if argv and argv[0] == "profile":
-        from .profile import main as profile_main
-
-        return profile_main(argv[1:])
-    if argv and argv[0] == "resolve":
-        from .resolve import main as resolve_main
-
-        return resolve_main(argv[1:])
-    if argv and argv[0] == "repair":
-        from .repair import main as repair_main
-
-        return repair_main(argv[1:])
-    if argv and argv[0] == "bridge":
-        from .bridge import main as bridge_main
-
-        return bridge_main(argv[1:])
-    if argv and argv[0] == "universal":
-        from .universal import main as universal_main
-
-        return universal_main(argv[1:])
-    if argv and argv[0] == "scaling":
-        from .scaling import main as scaling_main
-
-        return scaling_main(argv[1:])
-    if argv and argv[0] == "exchange":
-        from .exchange import main as exchange_main
-
-        return exchange_main(argv[1:])
-    if argv and argv[0] == "measure":
-        from .measure import main as measure_main
-
-        return measure_main(argv[1:])
-    if argv and argv[0] == "radial":
-        from .radial import main as radial_main
-
-        return radial_main(argv[1:])
-    if argv and argv[0] == "frames":
-        from .frames import main as frames_main
-
-        return frames_main(argv[1:])
-    if argv and argv[0] == "compare":
-        from .compare import main as compare_main
-
-        return compare_main(argv[1:])
-    if argv and argv[0] == "curved":
-        from .curved import main as curved_main
-
-        return curved_main(argv[1:])
-    if argv and argv[0] == "field":
-        from .field import main as field_main
-
-        return field_main(argv[1:])
-    if argv and argv[0] == "synth":
-        from .synth import main as synth_main
-
-        return synth_main(argv[1:])
-    if argv and argv[0] == "lab":
-        from .lab import main as lab_main
-
-        return lab_main(argv[1:])
+    if argv and argv[0] == "replay":
+        return commands.replay_many(argv[1:])
+    if argv and argv[0] in commands.COMMANDS:
+        return commands.engine(argv[0]).main(argv[1:])
     parser = argparse.ArgumentParser(
         description="Поиск первых интегралов на прямой и на плоскости",
-        epilog="Для моделей, синтеза, полей и сравнения теорий вызовите python -m physics_cas с командой lab, synth, field, curved, compare, frames, radial, measure или exchange и флагом --help",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=commands.help_text(),
     )
     parser.add_argument("model", type=Path, help="Модель в TOML")
     parser.add_argument(
