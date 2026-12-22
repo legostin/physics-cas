@@ -5,6 +5,37 @@ from .synthesis_lean import Proof, _linear, _real
 
 
 class ExchangeProof(Proof):
+    def shift(self, rows, charges, direction, offset):
+        def inner(v):
+            return " + ".join(f"{_real(x)} * {_real(y)}" for x, y in zip(v, direction, strict=True))
+
+        checks = [f"{_real(offset)} + ({inner(q)}) = 0" for q in charges.values()]
+        checks.extend(f"{inner(r)} = 0" for r in rows)
+        self.claim(" ∧\n  ".join(checks), "norm_num")
+
+    def modes(self, charges, points, modes, groups):
+        """Check reconstructed positive weights and both sets of observations."""
+
+        def inner(a, b):
+            return (
+                "("
+                + " + ".join(f"{_real(x)} * {_real(y)}" for x, y in zip(a, b, strict=True))
+                + ")"
+            )
+
+        checks = [f"0 < {_real(m.denominator)}" for m in modes]
+        for s, rows in groups.items():
+            for j, p in enumerate(points[s]):
+                terms = [
+                    f"{_real(m.axis[j])} * ({_real(m.universal)} + {inner(m.axis, charges[s])}) / {_real(m.denominator)}"
+                    for m in modes
+                ]
+                checks.append(f"{' + '.join(terms) or '0'} = {_real(p)}")
+            for r in rows:
+                y = inner(r.band.row, points[s])
+                checks.extend([f"{_real(r.band.lo)} ≤ {y}", f"{y} ≤ {_real(r.band.hi)}"])
+        self.claim(" ∧\n  ".join(checks), "norm_num")
+
     def shared_witness(self, groups, direction, strengths):
         args = [f"a{j}" for j in range(len(groups))] + [f"z{j}" for j in range(len(direction))]
         values = ", ".join(map(_real, [*(strengths[s] for s in groups), *direction]))

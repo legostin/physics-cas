@@ -4,6 +4,15 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Reconstructing scalar couplings from composition
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/matter/alloys.toml
+scripts/matter --replay
+~~~
+
+[Study 016](../research/016-matter.md) fits a shared law for the charges of two sources and their test bodies. The [solver](matter.md) constructs a minimum set of positive scalar modes and identifies future readings that would rule out a single mode even with bounded measurement errors. [Lean](../examples/matter/Bounds.lean) checks strict upper bounds for one and any finite number of modes in the specified two-channel model. Zero response remains compatible with the experimental bands. The two-mode example uses synthetic data.
+
 ## Testing one response direction across sources
 
 ~~~sh

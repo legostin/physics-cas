@@ -214,6 +214,18 @@ class Region:
                     raise ArithmeticError("Неверное свободное направление")
                 return Unbounded(ray)
 
+        edges = self.finite_edges(direction)
+        if set(edges) != {-1, 1}:
+            if len(self.rows) > 2 * len(self.bands):
+                raise Unresolved("Неограниченная проекция без свободной прямой")
+            raise ArithmeticError("Не удалось получить конечные границы")
+        return Interval(edges[-1], edges[1])
+
+    def finite_edges(self, direction):
+        """All finite endpoints on a closed polyhedron, keyed by -1 and +1."""
+        direction = tuple(map(rational, direction))
+        if self.point is None or len(direction) != self.size:
+            raise ValueError("Нужны непустая область и направление подходящей размерности")
         # Introduce t = direction · x. Only original rows contribute to the dual.
         rows = [Halfspace(h.row + (ZERO,), h.rhs, h.weights) for h in self.rows]
         link = Halfspace(direction + (-ONE,), ZERO, (ZERO,) * len(rows))
@@ -228,11 +240,7 @@ class Region:
             if dot(direction, point) != value:
                 raise ArithmeticError("Точка не достигает границы")
             edges[sign] = Endpoint(value, point, h.weights)
-        if set(edges) != {-1, 1}:
-            if len(self.rows) > 2 * len(self.bands):
-                raise Unresolved("Неограниченная проекция без свободной прямой")
-            raise ArithmeticError("Не удалось получить конечные границы")
-        return Interval(edges[-1], edges[1])
+        return edges
 
 
 def variable_error_bounds(region, objective):

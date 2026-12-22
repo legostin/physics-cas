@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_matter_certificates(self):
+        for name in ("solar", "design", "alloys", "four", "two", "impossible"):
+            with self.subTest(model=name):
+                source = (EXAMPLES / f"matter/{name}.lean").read_text()
+                verify(source, theorem=synthesis_lean.THEOREM)
+        verify(
+            (EXAMPLES / "matter/Bounds.lean").read_text(),
+            theorem="Matter.many",
+            also=("Matter.single", "Matter.contrast", "Matter.invariant"),
+        )
+
+    def test_matter_reject_charge_sign(self):
+        source = (EXAMPLES / "matter/Bounds.lean").read_text()
+        wrong = source.replace("b - a = -89/2500*x", "b - a = 89/2500*x", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Matter.single")
+
+    def test_matter_reject_tightened_limit(self):
+        source = (EXAMPLES / "matter/solar.lean").read_text()
+        wrong = source.replace("(186900000/706711 : ℝ)", "(186899999/706711 : ℝ)", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
     def test_exchange_certificates(self):
         for name in ("solar", "crossed", "extended"):
             with self.subTest(model=name):

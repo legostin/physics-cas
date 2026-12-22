@@ -10,12 +10,14 @@ from pathlib import Path
 
 import sympy as sp
 
+from . import falsify, matter
 from .bands import ZERO, Band, Region, Unbounded, dot, scale
 from .curvature import phi
 from .exchange_lean import ExchangeProof
 from .expressions import Expressions, symbols
 from .frames import read_theory
 from .lab import encode, write_file
+from .materials import compile_materials, pair
 from .responses import (
     Reading,
     bilinear_range,
@@ -53,25 +55,27 @@ def _bounds(values):
     return a, b
 
 
-def _reading(name, item, channels, forecast=False):
+def _reading(name, item, channels, forecast=False, materials=None):
     if not isinstance(item, dict):
         raise TypeError("Для каждого опыта нужна таблица")
     meta = {"source", "omit" if forecast else "band"}
     kinds = set(item) - meta
-    if len(kinds) != 1 or not kinds <= {"fall", "clock", "response"}:
-        raise ValueError("Укажите ровно один вектор fall, clock или response")
+    if len(kinds) != 1 or not kinds <= {"fall", "clock", "response", "pair"}:
+        raise ValueError("Укажите ровно один вектор fall, clock, pair или response")
     kind = kinds.pop()
     row = item[kind]
     source = item.get("source")
     symbols([name])
     symbols([source])
+    bounds = (ZERO, ZERO) if forecast else _bounds(item.get("band"))
+    if kind == "pair":
+        return Reading(name, source, Band(pair(row, materials or {}), *bounds))
     if not isinstance(row, dict) or not row or set(row) - set(channels):
         raise ValueError("Проверьте каналы чувствительности")
     # U = +GM/(rc²). Input fall sensitivities are ΔQ, clock sensitivities are
     # ∂ ln(f1/f2) / ∂ ln X. Output units are 10^15 η and 10^12 d ln(f1/f2)/dU.
     factor = {"fall": 1000, "clock": -1, "response": 1}[kind]
     coefficients = Expressions(()).vector([row.get(c, "0") for c in channels])
-    bounds = (ZERO, ZERO) if forecast else _bounds(item.get("band"))
     return Reading(name, source, Band(scale(coefficients, factor), *bounds))
 
 
@@ -204,14 +208,18 @@ def experiment(data):
         "forecasts",
         "ratios",
         "models",
+        "composition",
+        "design",
+        "materials",
     }:
         raise ValueError("Проверьте поля эксперимента exchange")
     channels = data.get("channels")
     if not 1 <= len(symbols(channels)) <= 8:
         raise ValueError("Ожидается от одного до восьми каналов")
     n = len(channels)
+    materials = compile_materials(data["materials"], channels) if "materials" in data else {}
     readings = [
-        _reading(name, item, channels)
+        _reading(name, item, channels, materials=materials)
         for name, item in _table(data.get("observations"), "observations", 32)
     ]
     if not readings:
@@ -231,6 +239,16 @@ def experiment(data):
         "forecasts": {},
         "models": {},
     }
+    charges = None
+    if materials:
+        report["materials"] = {k: vector(v) for k, v in materials.items()}
+    if "composition" in data:
+        if "ratios" in data or "models" in data:
+            raise ValueError("Проверяйте закон состава отдельно от заданных отношений или масс")
+        charges = matter.sources(data["composition"], channels, groups, materials)
+        report["source_charges"] = {k: vector(v) for k, v in charges.items()}
+        report["composition"] = matter.analyze(charges, groups, proof)
+        report["invisible_shifts"] = matter.invisible(charges, groups, proof)
     ratios = None
     if "ratios" in data:
         ratios = {s: _bounds(v) for s, v in _table(data["ratios"], "ratios", 12)}
@@ -246,8 +264,9 @@ def experiment(data):
         if region.point is not None:
             decode(n, groups, ratios, ref, region.point)
 
+    candidates = {}
     for name, item in _table(data.get("forecasts", {}), "forecasts", 16):
-        request = _reading(name, item, channels, True)
+        request = _reading(name, item, channels, True, materials)
         omit = item.get("omit", [])
         if (
             not isinstance(omit, list)
@@ -256,11 +275,15 @@ def experiment(data):
         ):
             raise ValueError("В omit перечислите исключаемые наблюдения")
         target, row = request.source, request.band.row
+        if not omit and name not in data["observations"]:
+            candidates[name] = request
         if target not in groups:
             raise ValueError("Источник прогноза отсутствует в observations")
         training = {s: [r for r in rs if r.name not in omit] for s, rs in groups.items()}
         local = Region(n, [r.band for r in training[target]])
         record = {"row": vector(row), "local": _forecast(local, row, proof)}
+        if charges:
+            record["composition"] = matter.analyze(charges, training, proof, request)
         if ratios:
             region = linked(n, training, ratios, target)
             record["linked"] = _forecast(
@@ -270,6 +293,10 @@ def experiment(data):
                 partial(decode, n, training, ratios, target),
             )
         report["forecasts"][name] = record
+    if "design" in data:
+        report["design"] = falsify.plan(
+            data["design"], report["forecasts"], candidates, groups, charges, proof
+        )
     for name, spec in _table(data.get("models", {}), "models", 12):
         report["models"][name] = _action(spec, channels, groups, ratios, proof)
     return Run(report, proof)
@@ -285,6 +312,20 @@ def replay(path):
     return run
 
 
+def _union(segments):
+    parts = []
+    for segment in segments:
+        a, b = segment["lower"], segment["upper"]
+        parts.append(
+            ("[" if a["included"] else "(")
+            + (a["value"] or "−∞")
+            + ", "
+            + (b["value"] or "+∞")
+            + ("]" if b["included"] else ")")
+        )
+    return " ∪ ".join(parts) or "несовместимо"
+
+
 def summary(report):
     for source, item in report["independent"].items():
         print(source, "· совместимость", item["feasible"])
@@ -297,12 +338,35 @@ def summary(report):
         print(" ", expr, "= 0 · остаток в", law["residual"])
     if "linked" in report:
         print("С заданными отношениями зарядов ·", report["linked"]["feasible"])
+    if "composition" in report:
+        count = report["composition"]["minimum"]
+        print("Общий закон состава · минимум полей", count if count is not None else "нет решения")
+        for shift in report["invisible_shifts"]:
+            print(
+                "Невидимый сдвиг связей ·",
+                shift["axis"],
+                "· универсальный член",
+                shift["universal"],
+            )
     for name, cases in report["forecasts"].items():
         for scope in ("local", "linked"):
             if scope in cases:
                 bounds = cases[scope].get("bounds")
                 label = "вся прямая" if bounds == [None, None] else bounds or "несовместимо"
                 print(name, "·", scope, "·", label)
+        if "composition" in cases:
+            for mode in ("single", "any"):
+                print(name, "·", mode, "·", _union(cases["composition"][mode]))
+    if "design" in report:
+        print(
+            "Проверка гипотезы одного поля ·", report["design"]["winners"] or "нет подходящей пробы"
+        )
+        for name, result in report["design"]["probes"].items():
+            print(
+                name,
+                "· различающие показания",
+                _union(result["readouts"]) if result["readouts"] else "нет",
+            )
     for name, model in report["models"].items():
         print(name, "· вне полос", model["outside_bands"] or "нет")
         if model["outside_ratios"]:

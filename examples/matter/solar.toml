@@ -1,0 +1,17 @@
+# Sources and scale conventions are in research/015-exchange.md.
+channels = ["q", "alpha"]
+
+[observations]
+ti_pt = {source="Earth", fall={q="-330/10^5", alpha="-190/10^5"}, band=["-91/10","61/10"]}
+be_ti = {source="Earth", fall={q="-712/10^5", alpha="-1546/10^6"}, band=["-330","390"]}
+be_al = {source="Sun", fall={q="-513/10^5", alpha="-986/10^6"}, band=["-210","210"]}
+k_alpha = {source="Sun", clock={alpha="1"}, band=["-8000","36000"]}
+k_q = {source="Sun", clock={q="1"}, band=["-6700000","2500000"]}
+
+# Effective composition sensitivities, Bernus et al., Table II.
+[composition]
+Earth = {q="-120/10000", alpha="211/100000"}
+Sun = {q="-476/10000", alpha="778/1000000"}
+
+[forecasts]
+optical = {source="Sun", clock={alpha="1"}, omit=["k_alpha","k_q"]}

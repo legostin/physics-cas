@@ -1,0 +1,44 @@
+# A composition sensitivity study, not measured isotopic fractions.
+channels = ["q","alpha"]
+
+[materials]
+H = {A="1", Z="1"}
+He = {A="4", Z="2"}
+O = {A="16", Z="8"}
+Si = {A="281/10", Z="14"}
+Fe = {A="56", Z="26"}
+Mg = {A="243/10", Z="12"}
+Be = {A="9", Z="4"}
+Al = {A="27", Z="13"}
+V = {A="509/10", Z="23"}
+Ti = {A="479/10", Z="22"}
+Rh = {A="1029/10", Z="45"}
+Pt = {A="1951/10", Z="78"}
+SiO2 = {mix={Si="281/10", O="32"}}
+TA6V = {mix={Ti="90",Al="6",V="4"}}
+PtRh = {mix={Pt="90",Rh="10"}}
+rock = {mix={SiO2="45",Fe="32",Mg="14"}}
+gas = {mix={H="74",He="25"}}
+
+[composition]
+Earth = "rock"
+Sun = "gas"
+
+[observations]
+ti_pt = {source="Earth", pair=["TA6V","PtRh"], band=["-91/10","61/10"]}
+be_ti = {source="Earth", pair=["Be","Ti"], band=["-330","390"]}
+be_al = {source="Sun", pair=["Be","Al"], band=["-210","210"]}
+k_alpha = {source="Sun", clock={alpha="1"}, band=["-8000","36000"]}
+k_q = {source="Sun", clock={q="1"}, band=["-6700000","2500000"]}
+
+[forecasts]
+solar_optical = {source="Sun", clock={alpha="1"}}
+solar_ti_pt = {source="Sun", pair=["TA6V","PtRh"]}
+earth_be_ti = {source="Earth", pair=["Be","Ti"]}
+earth_be_al = {source="Earth", pair=["Be","Al"]}
+
+[design]
+solar_optical = {error="50", window=["-1200","1200"]}
+solar_ti_pt = {error="50", window=["-1200","1200"]}
+earth_be_ti = {error="10", window=["-1200","1200"]}
+earth_be_al = {error="10", window=["-1200","1200"]}

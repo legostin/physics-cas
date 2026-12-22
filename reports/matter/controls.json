@@ -1,0 +1,68 @@
+{
+  "earth_be_ti_error_11": [
+    "solar_ti_pt"
+  ],
+  "four_without_clocks": {
+    "earth_be_al": {
+      "critical_scale": "15550370285704507153201561701981223/351658744744625422644036429652764",
+      "error": "10",
+      "gap": "77751851428522535766007808509906115/87914686186156355661009107413191",
+      "readouts": [
+        {
+          "lower": {
+            "included": true,
+            "value": "-1210"
+          },
+          "upper": {
+            "included": true,
+            "value": "-28624918856726654583813211460054995/87914686186156355661009107413191"
+          }
+        }
+      ],
+      "robust_true": [
+        {
+          "lower": {
+            "included": true,
+            "value": "-1200"
+          },
+          "upper": {
+            "included": true,
+            "value": "-29504065718588218140423302534186905/87914686186156355661009107413191"
+          }
+        }
+      ]
+    },
+    "earth_be_ti": {
+      "critical_scale": "0",
+      "error": "10",
+      "gap": "0",
+      "readouts": [],
+      "robust_true": []
+    },
+    "solar_optical": {
+      "critical_scale": "0",
+      "error": "50",
+      "gap": "0",
+      "readouts": [],
+      "robust_true": []
+    },
+    "solar_ti_pt": {
+      "critical_scale": "0",
+      "error": "50",
+      "gap": "0",
+      "readouts": [],
+      "robust_true": []
+    }
+  },
+  "limits": {
+    "many": "21435778721460/29774441141",
+    "min_earth": "-1321783121/526637500",
+    "one": "186900000/706711"
+  },
+  "minimum_for_synthetic_bands": {
+    "0": 0,
+    "200": 1,
+    "450": 2,
+    "800": null
+  }
+}
