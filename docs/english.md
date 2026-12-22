@@ -19,7 +19,11 @@ scripts/transfer --replay
 uv run --locked python -m physics_cas exchange examples/portals/blind.toml
 uv run --locked python -m physics_cas exchange --audit-portals reports/portals/chen.json
 scripts/portals --replay
+uv run --locked python -m physics_cas exchange examples/structure/nonlocal.toml
+scripts/structure --replay
 ~~~
+
+The [structure solver](structure.md) infers signed static modes, masses and coupling directions from symmetric response matrices. In [study 025](../research/025-structure.md), six synthetic samples admit an exact six-pole fit. At a withheld momentum every local fit with at most six distinct nonnegative squared masses and no contact term predicts a negative response, even with 1% training tolerances. A single pole with an exponential factor predicts the positive value exactly. This is a test of model discrimination on known inputs. The static data alone cannot identify particle spin or establish a unified theory.
 
 The [shared coupling solver](portals.md) fits the same matter operators across instruments while allowing different gains and backgrounds. [Study 024](../research/024-portals.md) recovers hidden coupling ratios on synthetic data. For a specified scalar pressure drop and two published experiments, a quartic background can absorb a large signal. Restricting the change in that background excludes the tested action family. [Lean](../examples/portals/cap.lean) checks the resulting rational contradictions. A separate certificate checker verifies the search tree without running the optimizer.
 

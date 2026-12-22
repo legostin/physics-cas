@@ -18,6 +18,7 @@ scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.
   Mathlib.Analysis.Complex.ExponentialBounds Mathlib.Analysis.Calculus.LocalExtr.Rolle \
   Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Real.Pi.Bounds \
   Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination Mathlib.Algebra.BigOperators.Group.Finset.Basic \
+  Mathlib.LinearAlgebra.Dimension.Constructions Mathlib.LinearAlgebra.Dimension.StrongRankCondition \
   Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
   Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
-scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals
+scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals PhysicsCAS.Structure

@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "structure" in data:
+        from .structure import solve
+
+        return solve(data)
     if isinstance(data, dict) and "portals" in data:
         from .portals import solve
 
@@ -373,6 +377,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "structure" in report:
+        from .structure import summary as structure_summary
+
+        return structure_summary(report)
     if "portals" in report:
         from .portals import summary as portals_summary
 

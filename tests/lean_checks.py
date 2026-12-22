@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_structure_certificates(self):
+        from research.structure_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"structure/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_structure_reject_false_forecasts(self):
+        src = (EXAMPLES / "structure/nonlocal.lean").read_text()
+        for bound in ("-3864969/3355443200", "243/132382720"):
+            with self.subTest(bound=bound):
+                self.assertIn(bound, src)
+                with self.assertRaisesRegex(
+                    RuntimeError,
+                    "⊢ [0-9]+ / [0-9]+ ≤ 0|type mismatch|linear_combination|Type mismatch",
+                ):
+                    verify(
+                        src.replace(bound, "-1" if bound.startswith("-") else "1", 1),
+                        theorem=synthesis_lean.THEOREM,
+                    )
+
     def test_portal_certificates(self):
         from research.portals_checks import CASES, LEMMAS
 
