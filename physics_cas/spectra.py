@@ -31,6 +31,23 @@ def solve(data):
         design = yukawa.design(spec["design"], M, proof)
         output["spectra"].append({"vector_mass": str(M), "design": design})
         return Run(output, proof)
+    base, vac, models = compile_action(data)
+    proof.blocks, proof.claims = base.proof.blocks, base.proof.claims
+    bodies = base.report.get("bodies", {})
+    output.update(currents=base.report["currents"], channels=data["channels"], bodies=bodies)
+    for item, q, M in models:
+        radii = ()
+        if "design" in spec:
+            item["design"] = yukawa.design(spec["design"], M, proof)
+            radii = Expressions(()).vector(spec["design"]["radii"])
+        item["action"] = spectral_action.analyze(vac, q, M, bodies, radii, proof)
+        output["spectra"].append(item)
+    return Run(output, proof)
+
+
+def compile_action(data):
+    """Classify observable current branches before choosing an inverse problem."""
+    spec = data["spectra"]
     if (
         set(data) - {"spectra", "currents", "channels", "composition", "materials"}
         or "currents" not in data
@@ -39,11 +56,8 @@ def solve(data):
             "Для действия нужны currents и channels, допускаются composition и materials"
         )
     base = currents.solve({k: v for k, v in data.items() if k != "spectra"})
-    proof.blocks, proof.claims = base.proof.blocks, base.proof.claims
     channels = data["channels"]
     current = base.report["currents"]
-    bodies = base.report.get("bodies", {})
-    output.update(currents=current, channels=channels, bodies=bodies)
     vac = spectral_action.linearize(spec, channels)
     g = Expressions(()).parse(spec.get("coupling"))
     if g <= 0:
@@ -65,6 +79,7 @@ def solve(data):
         if qh == 0:
             raise ValueError("Для нарушения симметрии нужен заряженный скаляр")
         groups.setdefault((branch["image"], qh), []).append(index)
+    models = []
     for (image, qh), branches in groups.items():
         axis = base.report["images"][image]["vector_map"][0]
         q = g * sp.Matrix(list(map(sp.Rational, axis)))
@@ -75,13 +90,8 @@ def solve(data):
             "vector_mass": str(M),
             "vector_couplings": vector(q),
         }
-        radii = ()
-        if "design" in spec:
-            item["design"] = yukawa.design(spec["design"], M, proof)
-            radii = Expressions(()).vector(spec["design"]["radii"])
-        item["action"] = spectral_action.analyze(vac, q, M, bodies, radii, proof)
-        output["spectra"].append(item)
-    return Run(output, proof)
+        models.append((item, q, M))
+    return base, vac, models
 
 
 def summary(report):

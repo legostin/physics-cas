@@ -46,7 +46,11 @@ def response(device, length, gap, channel, *, force, flat=False):
         terms = []
         for i, (h, density, body) in enumerate(device[key]):
             end = z + val(h)
-            weight = val(density) * (val(n[body]) / 3 if channel == "vector" else 1)
+            count = val(n[body])
+            charge = (
+                channel(count) if callable(channel) else count / 3 if channel == "vector" else 1
+            )
+            weight = val(density) * charge
             if key == "sphere" and not flat:
                 diff = shell(z) - shell(end)
             else:

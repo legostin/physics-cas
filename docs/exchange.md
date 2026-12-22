@@ -20,6 +20,8 @@
 
 Чтобы проверить этот спектр во второй установке, добавьте [таблицу transfer](transfer.md). Она связывает массы и заряды из действия с геометрией двух приборов и ищет комбинации показаний, свободные от выбранных мешающих сигналов.
 
+Для одновременного поиска коэффициентов действия, калибровок и фона нескольких приборов используйте [таблицу portals](portals.md). Команда `exchange --audit-portals` проверяет сохранённые границы, полноту дерева разбиений и подстановку решений без повторного поиска.
+
 ~~~sh
 uv run --locked python -m physics_cas exchange examples/exchange/solar.toml --json build/solar.json
 uv run --locked python -m physics_cas exchange --replay build/solar.json

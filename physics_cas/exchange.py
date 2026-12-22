@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "portals" in data:
+        from .portals import solve
+
+        return solve(data)
     if isinstance(data, dict) and "transfer" in data:
         from .transfer import solve
 
@@ -369,6 +373,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "portals" in report:
+        from .portals import summary as portals_summary
+
+        return portals_summary(report)
     if "transfer" in report:
         from .transfer import summary as transfer_summary
 
@@ -474,10 +482,18 @@ def main(argv):
     src = parser.add_mutually_exclusive_group(required=True)
     src.add_argument("model", nargs="?", type=Path, help="Эксперимент TOML")
     src.add_argument("--replay", type=Path, metavar="FILE.json")
+    src.add_argument(
+        "--audit-portals",
+        type=Path,
+        metavar="FILE.json",
+        help="Проверить сертификаты portals без оптимизатора",
+    )
     parser.add_argument("--json", type=Path, metavar="FILE.json")
     parser.add_argument("--emit", type=Path, metavar="FILE.lean")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args(argv)
+    if args.audit_portals and (args.json or args.emit or args.verify):
+        parser.error("Для вывода файлов и Lean используйте --replay")
     if args.replay and args.json:
         parser.error("При воспроизведении отчёт сохранять нельзя")
     for dest, suffix in ((args.json, ".json"), (args.emit, ".lean")):
@@ -486,6 +502,12 @@ def main(argv):
         ):
             parser.error("Проверьте выходной файл " + suffix)
     try:
+        if args.audit_portals:
+            from .portal_audit import audit
+
+            summary(audit(args.audit_portals))
+            print("CERTIFICATES_CHECKED")
+            return 0
         if args.replay:
             run = replay(args.replay)
             print("REPRODUCED")

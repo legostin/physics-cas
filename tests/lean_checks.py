@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_portal_certificates(self):
+        from research.portals_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"portals/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_portal_reject_tampered_bands(self):
+        for name, replacement in (("cubic", "0"), ("chen", "41")):
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"portals/{name}.lean").read_text()
+                self.assertIn("(40 : ℝ)", src)
+                with self.assertRaisesRegex(
+                    RuntimeError, "unsolved goals|⊢ False|linear_combination|⊢ z9"
+                ):
+                    verify(
+                        src.replace("(40 : ℝ)", f"({replacement} : ℝ)"),
+                        theorem=synthesis_lean.THEOREM,
+                    )
+
     def test_transfer_certificate(self):
         from research.transfer_checks import LEMMAS
 

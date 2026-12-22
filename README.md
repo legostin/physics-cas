@@ -54,6 +54,9 @@
 [Режим transfer](docs/transfer.md) переносит модель в другую установку,
 пересчитывает силу для новых материалов и проверяет предсказания без
 повторной подгонки связей.
+[Режим portals](docs/portals.md) ищет единый набор связей в действии по
+показаниям нескольких установок. Он учитывает смешивание полей,
+неизвестное усиление и дрейф каждого прибора.
 
 Для механики на прямой и плоскости с контролем размерностей задайте
 силу и максимальную степень полинома. Программа ищет базис
@@ -102,6 +105,9 @@ uv run --locked python -m physics_cas exchange examples/mixtures/finite.toml
 scripts/mixtures --replay
 uv run --locked python -m physics_cas exchange examples/transfer/chen.toml
 scripts/transfer --replay
+uv run --locked python -m physics_cas exchange examples/portals/blind.toml
+uv run --locked python -m physics_cas exchange --audit-portals reports/portals/chen.json
+scripts/portals --replay
 ~~~
 
 В [исследовании 020](research/020-spectra.md) система подбирает действие,
@@ -128,6 +134,13 @@ scripts/transfer --replay
 на которых можно устранить два скалярных вклада и общий сдвиг.
 [Lean проверяет](examples/transfer/chen.lean) необходимое условие
 совместимости двух опытов при заданных допусках и нейтронной векторной связи.
+
+В [исследовании 024](research/024-portals.md) программа восстанавливает
+связи $2:-3:1$ на синтетических данных. Для двух опубликованных опытов
+она проверяет, можно ли согласовать с измерениями заданный скрытый сигнал.
+Найденный пример требует огромной компенсации фоном. При ограничении
+на изменение этого фона [Lean проверяет противоречие](examples/portals/cap.lean)
+для выбранного семейства взаимодействий после компиляции условий.
 
 ## Как перейти от частиц к свободному падению
 

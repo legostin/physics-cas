@@ -16,7 +16,12 @@ uv run --locked python -m physics_cas exchange examples/mixtures/finite.toml
 scripts/mixtures --replay
 uv run --locked python -m physics_cas exchange examples/transfer/chen.toml
 scripts/transfer --replay
+uv run --locked python -m physics_cas exchange examples/portals/blind.toml
+uv run --locked python -m physics_cas exchange --audit-portals reports/portals/chen.json
+scripts/portals --replay
 ~~~
+
+The [shared coupling solver](portals.md) fits the same matter operators across instruments while allowing different gains and backgrounds. [Study 024](../research/024-portals.md) recovers hidden coupling ratios on synthetic data. For a specified scalar pressure drop and two published experiments, a quartic background can absorb a large signal. Restricting the change in that background excludes the tested action family. [Lean](../examples/portals/cap.lean) checks the resulting rational contradictions. A separate certificate checker verifies the search tree without running the optimizer.
 
 The [transfer solver](transfer.md) calibrates a finite-range force on pressure measurements, then predicts the differential force over two other material stacks with the same couplings. [Study 023](../research/023-transfer.md) selects four gaps to eliminate two scalar amplitudes and an unknown offset. [Lean](../examples/transfer/chen.lean) checks a conditional upper limit on the magnitude of the second instrument's gain for a neutron-coupled vector. The test uses explicit simultaneous tolerances and makes no joint confidence claim.
 
