@@ -1,0 +1,54 @@
+{
+  "forcing": {
+    "blue": {
+      "axion": "-10/3",
+      "gravity": "-30/11"
+    },
+    "cal": {
+      "axion": "-1/2",
+      "gravity": "-1/2"
+    },
+    "cold": {
+      "axion": "11/9",
+      "gravity": "33/25"
+    },
+    "cone": {
+      "axion": "-1/8",
+      "gravity": "-1/8"
+    },
+    "dark": {
+      "axion": "-191/1132",
+      "gravity": "-191/1144"
+    },
+    "near": {
+      "axion": "12",
+      "gravity": "36"
+    },
+    "red": {
+      "axion": "530/89",
+      "gravity": "530/59"
+    },
+    "warm": {
+      "axion": "-31/21",
+      "gravity": "-31/23"
+    }
+  },
+  "single_point_aliases": {
+    "blue": {
+      "g_squared": "2/47",
+      "m_squared": "1/47"
+    },
+    "cold": {
+      "g_squared": "8/95",
+      "m_squared": "4/95"
+    },
+    "red": {
+      "g_squared": "10/107",
+      "m_squared": "5/107"
+    },
+    "warm": {
+      "g_squared": "8/159",
+      "m_squared": "4/159"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# The channel contract contains no equations or hidden test values.
+[[steps]]
+name = "gravity"
+run = "waves"
+file = "../waves/fit.toml"
+
+[[steps]]
+name = "axion"
+run = "lab"
+file = "../response/axion.toml"
+
+[[steps]]
+name = "hidden"
+run = "lab"
+file = "../response/hidden.toml"
+
+[[steps]]
+name = "plan"
+join = ["gravity", "axion", "hidden"]
+file = "../response/channels.toml"
+[steps.expect]
+"plan.selected" = ["blue", "red"]
+"structure.gravity|hidden.global.status" = "identity"
+"structure.axion|gravity.lines.cone.0.status" = "witness"
+"extension.axion|gravity.nonnegative" = ["m"]
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../response/read.toml"
+[steps.expect]
+"validation.gravity.status" = "witness"
+"validation.hidden.status" = "witness"
+"validation.axion.status" = "excluded"
+
+[[steps]]
+name = "reverse"
+observe = "plan"
+file = "../response/other.toml"
+[steps.expect]
+"validation.gravity.status" = "excluded"
+"validation.hidden.status" = "excluded"
+"validation.axion.status" = "witness"

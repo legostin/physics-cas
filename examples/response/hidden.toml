@@ -1,0 +1,4 @@
+kind = "lagrangian"
+lagrangian = "(vA^2+vh^2+vd^2-k^2*A^2-(k^2+1/32)*h^2-7*d^2)/2-k*A*h/4"
+parameters = ["k"]
+variables = ["A", "h", "d"]

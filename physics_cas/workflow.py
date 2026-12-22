@@ -11,8 +11,19 @@ from .bridge_models import num
 from .expressions import symbols
 
 FORMAT = "physics-cas/workflow/1"
-ROOTS = ("lab", "waves", "feedback", "enclose", "drive", "passive", "repair", "scaling", "bridge")
-OPS = {"run", "observe", "export"}
+ROOTS = (
+    "lab",
+    "response",
+    "waves",
+    "feedback",
+    "enclose",
+    "drive",
+    "passive",
+    "repair",
+    "scaling",
+    "bridge",
+)
+OPS = {"join", "run", "observe", "export"}
 
 
 def require(ok, msg="Проверьте шаг сценария"):
@@ -22,9 +33,24 @@ def require(ok, msg="Проверьте шаг сценария"):
 
 def submit(step, reports):
     ops = OPS.intersection(step)
-    require(len(ops) == 1, "Нужна одна операция run, observe или export")
+    require(len(ops) == 1, "Нужна одна операция run, observe, export или join")
     op = next(iter(ops))
     source = step[op]
+    if op == "join":
+        require(set(step) <= {"name", "join", "data", "expect"} and isinstance(source, list))
+        symbols(source)
+        data = step["data"]
+        require(set(data["models"]) == set(source), "Укажите условия для каждой модели")
+        merged = {}
+        for key in source:
+            r = reports[key]
+            kind = commands.FORMATS[r["format"]]
+            spec = data["models"][key]
+            require(kind in ("waves", "feedback", "lab") and not {"model", "engine"} & set(spec))
+            if kind == "lab":
+                require(r["status"] == "SYMBOLIC")
+            merged[key] = dict(spec, model=r["input"], engine=kind)
+        return commands.engine("response").study(data | {"models": merged})
     require(isinstance(source, str))
     attrs = {k: v for k, v in step.items() if k not in ("name", op, "expect")}
     data = attrs.get("data")
@@ -38,7 +64,7 @@ def submit(step, reports):
     api = commands.engine(kind)
     if op == "observe":
         require(set(attrs) == {"data"} and isinstance(data, dict) and data)
-        if kind in ("waves", "enclose"):
+        if kind in ("waves", "response", "enclose"):
             return api.observe(parent, data)
         if kind == "drive":
             require(set(data) == {"data"})

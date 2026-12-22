@@ -1,0 +1,4 @@
+kind = "lagrangian"
+lagrangian = "(vA^2+va^2-q*A^2-(q+m)*a^2)/2+g*a*vA"
+parameters = ["q", "g", "m"]
+variables = ["A", "a"]

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Одна связь для двух частот</title>
+<desc id="desc">На каждой частоте можно воспроизвести сигнал. Два значения вместе лежат вне кривой при одной общей связи.</desc>
+<rect width="1200" height="790" fill="#f8fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="45" font-size="17" font-weight="700" text-anchor="start" fill="#00746a">PHYSICS CAS     /     041     ·     СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="50" y="98" font-size="41" font-weight="700" text-anchor="start" fill="#132e44">Почему одного измерения недостаточно</text>
+<text x="52" y="138" font-size="21" font-weight="400" text-anchor="start" fill="#465f73">Каждая точка на кривой даёт два отклика при одном значении связи C и массе в квадрате C/2.</text>
+<text x="97" y="186" font-size="18" font-weight="400" text-anchor="start" fill="#465f73">Отклик при z = 1,5</text>
+<path d="M100.0 205 L100.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="100.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">4</text>
+<path d="M218.0 205 L218.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="218.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">5</text>
+<path d="M336.0 205 L336.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="336.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">6</text>
+<path d="M454.0 205 L454.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="454.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">7</text>
+<path d="M572.0 205 L572.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="572.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">8</text>
+<path d="M690.0 205 L690.0 653" stroke="#ced9df" stroke-width="1" />
+<text x="690.0" y="680" font-size="18" font-weight="400" text-anchor="middle" fill="#465f73">9</text>
+<path d="M100 205.0 L738 205.0" stroke="#ced9df" stroke-width="1" />
+<text x="78" y="205.0" font-size="18" font-weight="400" text-anchor="end" fill="#465f73">−2</text>
+<path d="M100 333.0 L738 333.0" stroke="#ced9df" stroke-width="1" />
+<text x="78" y="333.0" font-size="18" font-weight="400" text-anchor="end" fill="#465f73">−3</text>
+<path d="M100 461.0 L738 461.0" stroke="#ced9df" stroke-width="1" />
+<text x="78" y="461.0" font-size="18" font-weight="400" text-anchor="end" fill="#465f73">−4</text>
+<path d="M100 589.0 L738 589.0" stroke="#ced9df" stroke-width="1" />
+<text x="78" y="589.0" font-size="18" font-weight="400" text-anchor="end" fill="#465f73">−5</text>
+<text x="735" y="707" font-size="18" font-weight="400" text-anchor="end" fill="#465f73">Отклик при z = 0,7</text>
+<polyline points="139.5,266.44 141.13,267.32 142.77,268.2 144.41,269.09 146.06,269.98 147.72,270.88 149.4,271.78 151.08,272.69 152.76,273.61 154.46,274.53 156.17,275.46 157.88,276.39 159.61,277.33 161.34,278.28 163.09,279.23 164.84,280.19 166.61,281.15 168.38,282.12 170.16,283.1 171.95,284.09 173.76,285.08 175.57,286.07 177.39,287.08 179.23,288.09 181.07,289.1 182.92,290.13 184.79,291.16 186.66,292.2 188.55,293.24 190.44,294.29 192.35,295.35 194.27,296.42 196.19,297.49 198.13,298.58 200.08,299.66 202.05,300.76 204.02,301.86 206.0,302.98 208.0,304.1 210.01,305.22 212.03,306.36 214.06,307.5 216.1,308.66 218.16,309.82 220.23,310.99 222.31,312.16 224.4,313.35 226.5,314.54 228.62,315.75 230.75,316.96 232.9,318.18 235.05,319.41 237.22,320.65 239.4,321.9 241.6,323.15 243.81,324.42 246.03,325.7 248.27,326.98 250.52,328.28 252.78,329.59 255.06,330.9 257.36,332.23 259.66,333.56 261.98,334.91 264.32,336.27 266.67,337.64 269.04,339.01 271.42,340.4 273.82,341.8 276.23,343.21 278.65,344.64 281.1,346.07 283.56,347.52 286.03,348.97 288.52,350.44 291.03,351.92 293.55,353.41 296.09,354.92 298.65,356.44 301.22,357.97 303.81,359.51 306.42,361.06 309.04,362.63 311.69,364.21 314.35,365.81 317.03,367.42 319.72,369.04 322.44,370.67 325.17,372.32 327.93,373.99 330.7,375.67 333.49,377.36 336.3,379.07 339.13,380.79 341.97,382.53 344.84,384.28 347.73,386.05 350.64,387.83 353.57,389.63 356.52,391.45 359.49,393.28 362.49,395.13 365.5,397.0 368.54,398.88 371.59,400.78 374.67,402.7 377.78,404.64 380.9,406.59 384.05,408.57 387.22,410.56 390.41,412.57 393.63,414.6 396.87,416.65 400.14,418.71 403.43,420.8 406.74,422.91 410.08,425.04 413.45,427.19 416.84,429.36 420.26,431.55 423.7,433.77 427.17,436.0 430.66,438.26 434.19,440.54 437.74,442.85 441.32,445.17 444.92,447.53 448.56,449.9 452.22,452.3 455.91,454.73 459.64,457.18 463.39,459.66 467.17,462.16 470.98,464.69 474.82,467.24 478.7,469.83 482.6,472.44 486.54,475.08 490.51,477.75 494.51,480.45 498.55,483.17 502.62,485.93 506.72,488.72 510.86,491.54 515.03,494.39 519.24,497.28 523.49,500.19 527.77,503.14 532.08,506.13 536.44,509.15 540.83,512.2 545.26,515.29 549.73,518.42 554.24,521.58 558.78,524.78 563.37,528.02 568.0,531.3 572.67,534.62 577.38,537.98 582.13,541.38 586.93,544.82 591.77,548.31 596.66,551.84 601.59,555.41 606.56,559.03 611.58,562.7 616.65,566.41 621.76,570.17 626.93,573.98 632.14,577.84 637.4,581.75 642.71,585.72 648.07,589.73 653.48,593.8 658.95,597.93 664.47,602.11 670.04,606.35 675.66,610.65 681.35,615.01 687.08,619.43 692.88,623.91" stroke="#00746a" stroke-width="4" fill="none"/>
+<path d="M197.27 298.09 L688.0 298.09" stroke="#a9401b" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M688.0 620.14 L688.0 298.09" stroke="#a9401b" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="197.27" cy="298.09" r="7" stroke="#00746a" stroke-width="4" fill="white"/>
+<circle cx="688.0" cy="620.14" r="7" stroke="#00746a" stroke-width="4" fill="white"/>
+<circle cx="688.0" cy="298.09" r="7" stroke="#a9401b" stroke-width="4" fill="white"/>
+<text x="201.27" y="278.09" font-size="20" font-weight="700" text-anchor="start" fill="#00746a">C = 2/47</text>
+<text x="666.0" y="632.14" font-size="20" font-weight="700" text-anchor="end" fill="#00746a">C = 10/107</text>
+<text x="683.0" y="276.09" font-size="21" font-weight="700" text-anchor="end" fill="#a9401b">Пара G</text>
+<path d="M779 192 L779 675" stroke="#ced9df" stroke-width="1" />
+<text x="814" y="225" font-size="24" font-weight="700" text-anchor="start" fill="#a9401b">Модель G</text>
+<text x="814" y="264" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">Гравитационная волна</text>
+<text x="814" y="292" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">и электромагнитное поле</text>
+<text x="814" y="332" font-size="26" font-weight="700" text-anchor="start" fill="#a9401b">(530/59, −30/11)</text>
+<text x="814" y="415" font-size="24" font-weight="700" text-anchor="start" fill="#00746a">Модель A</text>
+<text x="814" y="454" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">Аксион и фотон</text>
+<text x="814" y="494" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">По отдельности оба</text>
+<text x="814" y="522" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">показания достижимы.</text>
+<text x="814" y="569" font-size="20" font-weight="400" text-anchor="start" fill="#132e44">Для совпадения нужны</text>
+<text x="814" y="597" font-size="20" font-weight="700" text-anchor="start" fill="#00746a">две разные связи.</text>
+<path d="M52 726 L1148 726" stroke="#ced9df" stroke-width="1" />
+<text x="52" y="760" font-size="19" font-weight="400" text-anchor="start" fill="#465f73">Показан срез при точной калибровке. Совместимость с погрешностями проверяется отдельно.</text>
+</g></svg>

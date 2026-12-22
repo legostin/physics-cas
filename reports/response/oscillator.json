@@ -1,0 +1,593 @@
+{
+  "extension": {},
+  "forecasts": {
+    "feedback": {
+      "low": {
+        "readings": [
+          "59/500",
+          "69/500"
+        ],
+        "response": {
+          "range": [
+            "16/125",
+            "16/125"
+          ]
+        }
+      },
+      "zero": {
+        "readings": [
+          "1363/23700",
+          "1837/23700"
+        ],
+        "response": {
+          "range": [
+            "16/237",
+            "16/237"
+          ]
+        }
+      }
+    },
+    "simple": {
+      "low": {
+        "readings": [
+          "59/500",
+          "69/500"
+        ],
+        "response": {
+          "range": [
+            "16/125",
+            "16/125"
+          ]
+        }
+      },
+      "zero": {
+        "readings": [
+          "1363/23700",
+          "1837/23700"
+        ],
+        "response": {
+          "range": [
+            "16/237",
+            "16/237"
+          ]
+        }
+      }
+    }
+  },
+  "format": "physics-cas/response/1",
+  "input": {
+    "budget": 1,
+    "models": {
+      "feedback": {
+        "engine": "feedback",
+        "model": {
+          "budget": 0,
+          "data": [
+            [
+              "sourceE",
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "-3",
+              "0"
+            ],
+            [
+              "initialE",
+              [
+                "3",
+                "1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "711/16",
+              "0"
+            ],
+            [
+              "sourceG",
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "-1",
+              "0"
+            ],
+            [
+              "initialG",
+              [
+                "3",
+                "1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "237/16",
+              "0"
+            ],
+            [
+              "crossE",
+              [
+                "-1",
+                "3"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "-117/16",
+              "0"
+            ],
+            [
+              "crossG",
+              [
+                "-1",
+                "3"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "351/16",
+              "0"
+            ]
+          ],
+          "fields": [
+            "E",
+            "G"
+          ],
+          "forecasts": [
+            [
+              "common",
+              "1/2",
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "1"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            [
+              "toG",
+              "1/4",
+              [
+                "1",
+                "0"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ]
+            ],
+            [
+              "toE",
+              "1/4",
+              [
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "0"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ]
+            ]
+          ],
+          "inputs": [
+            "drive"
+          ],
+          "limit": "20",
+          "probes": [
+            [
+              "sameE",
+              [
+                "3",
+                "1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "0",
+              1
+            ],
+            [
+              "sameG",
+              [
+                "3",
+                "1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "0",
+              1
+            ],
+            [
+              "tiltE",
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "0",
+              1
+            ],
+            [
+              "tiltG",
+              [
+                "3",
+                "-1"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "0",
+              1
+            ],
+            [
+              "flipE",
+              [
+                "1",
+                "3"
+              ],
+              [
+                "0"
+              ],
+              [
+                "1",
+                "0"
+              ],
+              "0",
+              1
+            ],
+            [
+              "flipG",
+              [
+                "1",
+                "3"
+              ],
+              [
+                "0"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              "0",
+              1
+            ]
+          ]
+        },
+        "readout": [
+          "1/3",
+          "0"
+        ],
+        "source": [
+          "3",
+          "1"
+        ],
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "simple": {
+        "engine": "lab",
+        "model": {
+          "kind": "lagrangian",
+          "lagrangian": "(vu^2-237*u^2/4)/2",
+          "parameters": [],
+          "variables": [
+            "u"
+          ]
+        },
+        "readout": [
+          "1"
+        ],
+        "scales": [
+          "1",
+          "2",
+          "1",
+          "4"
+        ],
+        "source": [
+          "1"
+        ],
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "points": {
+      "low": [
+        "0",
+        "7",
+        "1/100",
+        1
+      ],
+      "zero": [
+        "0",
+        "0",
+        "1/100",
+        1
+      ]
+    }
+  },
+  "models": {
+    "feedback": {
+      "cancelled": "(16*z - 117)/16",
+      "determinant": "(16*z - 237)*(16*z - 117)/256",
+      "engine": "feedback",
+      "fields": 2,
+      "guards": [],
+      "mass": "1",
+      "numerator": "-(16*z - 117)/16",
+      "order": 1,
+      "parameters": [],
+      "response": "-16/(16*z - 237)",
+      "scope": "outer",
+      "signals": {
+        "low": {
+          "bottom": "625/256",
+          "envelope": "0",
+          "error": "1/100",
+          "top": "5/16"
+        },
+        "zero": {
+          "bottom": "27729/256",
+          "envelope": "0",
+          "error": "1/100",
+          "top": "117/16"
+        }
+      },
+      "squared": []
+    },
+    "simple": {
+      "cancelled": "1",
+      "determinant": "-(16*z - 237)/4",
+      "engine": "lab",
+      "fields": 1,
+      "guards": [],
+      "mass": "4",
+      "numerator": "4",
+      "order": 1,
+      "parameters": [],
+      "response": "-16/(16*z - 237)",
+      "scope": "action",
+      "signals": {
+        "low": {
+          "bottom": "125/4",
+          "envelope": "0",
+          "error": "1/100",
+          "top": "4"
+        },
+        "zero": {
+          "bottom": "237/4",
+          "envelope": "0",
+          "error": "1/100",
+          "top": "4"
+        }
+      },
+      "squared": []
+    }
+  },
+  "plan": {
+    "active": [
+      "feedback",
+      "simple"
+    ],
+    "choice": 0,
+    "selected": [],
+    "separated": [],
+    "trials": [
+      {
+        "cost": 0,
+        "pairs": {
+          "feedback|simple": {
+            "common": {},
+            "fit": {
+              "dual": {},
+              "point": [],
+              "scale": "0"
+            },
+            "point": [
+              [],
+              []
+            ],
+            "rows": 0,
+            "status": "overlap"
+          }
+        },
+        "points": [],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "feedback|simple": {
+            "common": {
+              "low": "16/125"
+            },
+            "fit": {
+              "dual": {},
+              "point": [],
+              "scale": "0"
+            },
+            "point": [
+              [],
+              []
+            ],
+            "rows": 0,
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "low"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "feedback|simple": {
+            "common": {
+              "zero": "16/237"
+            },
+            "fit": {
+              "dual": {},
+              "point": [],
+              "scale": "0"
+            },
+            "point": [
+              [],
+              []
+            ],
+            "rows": 0,
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "zero"
+        ],
+        "separated": []
+      }
+    ]
+  },
+  "poles": {},
+  "structure": {
+    "feedback|simple": {
+      "cross": "0",
+      "discovered": [],
+      "global": {
+        "equations": [],
+        "fit": {
+          "dual": {},
+          "point": [],
+          "scale": "0"
+        },
+        "point": [
+          [],
+          []
+        ],
+        "projections": [],
+        "rows": 0,
+        "status": "identity"
+      },
+      "lines": {},
+      "variables": []
+    }
+  },
+  "training": {
+    "feedback": {
+      "fit": {
+        "dual": {},
+        "point": [],
+        "scale": "0"
+      },
+      "projections": [],
+      "ranges": {},
+      "rows": 0,
+      "status": "witness"
+    },
+    "simple": {
+      "fit": {
+        "dual": {},
+        "point": [],
+        "scale": "0"
+      },
+      "projections": [],
+      "ranges": {},
+      "rows": 0,
+      "status": "witness"
+    }
+  }
+}

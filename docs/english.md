@@ -97,9 +97,19 @@ scripts/workflow --replay
 scripts/waves --replay
 ~~~
 
-[Workflow](workflow.md) connects nine engines through named steps. Each step runs a solver, opens observations or transfers a model. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+[Workflow](workflow.md) connects ten engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
+## When do two models give the same signal?
+
+[Response](response.md) compares scalar forced responses from `lab` actions, `waves` operators and `feedback` matrices. The [joined workflow](../examples/workflow/response.toml) fixes a common channel, searches for identities and chooses probes that require a single set of nuisance parameters. In [study 041](../research/041-response.md) every individual probe permits both mechanisms. A [joint test at two frequencies](../reports/response/comparison.svg) separates them even after lifting the alternative's upper parameter bounds. The result concerns a synthetic signed response under ideal forcing.
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/response.toml --through plan --json build/plan.json
+uv run --locked python -m physics_cas workflow examples/workflow/response.toml --resume build/plan.json --json build/comparison.json
+scripts/response --replay
+~~~
 
 ## Controlled excitation with an unknown waveform
 
