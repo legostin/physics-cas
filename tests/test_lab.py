@@ -7,6 +7,7 @@ import tomllib
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 import sympy as sp
 
@@ -29,6 +30,16 @@ def scalar(rate, **options):
 
 
 class SearchTests(unittest.TestCase):
+    def test_large_radial_rendering_avoids_polynomial_factorization(self):
+        x, y, z, vx, vy, vz, g, mu, r = sp.symbols("x y z vx vy vz g mu r")
+        radius2 = x**2 + y**2 + z**2
+        state = State((x, y, z, vx, vy, vz), radius2)
+        rate = (g * (vy * z - vz * y) - mu * x) / sp.sqrt(radius2) ** 3
+        with mock.patch("physics_cas.identities.sp.factor", side_effect=AssertionError):
+            named = state.compact(rate)
+        self.assertEqual(named, (g * (vy * z - vz * y) - mu * x) / r**3)
+        self.assertEqual(named.subs(r, sp.sqrt(radius2)), rate)
+
     def test_language(self):
         x, y = sp.symbols("x y")
         env = Expressions((x, y), (x, y))

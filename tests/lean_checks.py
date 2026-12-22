@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_spectra_certificates(self):
+        from research.spectra_checks import CASES, LEMMAS
+
+        root = EXAMPLES / "spectra"
+        for name in CASES:
+            with self.subTest(model=name):
+                verify((root / f"{name}.lean").read_text(), theorem=synthesis_lean.THEOREM)
+        verify((root / "Three.lean").read_text(), theorem="Spectra.fifty_six", also=LEMMAS)
+        verify(
+            (root / "Inverse.lean").read_text(), theorem="Portal.classify", also=("Portal.regular",)
+        )
+
+    def test_spectra_reject_stronger_bound(self):
+        source = (EXAMPLES / "spectra/Three.lean").read_text()
+        wrong = source.replace("≤ 56 * err", "≤ 20 * err", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Spectra.fifty_six")
+
+    def test_spectra_reject_wrong_portal(self):
+        source = (EXAMPLES / "spectra/Inverse.lean").read_text()
+        wrong = source.replace("a = 43/16", "a = 42/16", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Portal.classify")
+
     def test_currents_certificates(self):
         from research.currents_checks import CASES, LEMMAS
 

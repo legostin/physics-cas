@@ -67,7 +67,20 @@ class State:
                 return value
             return self._radical(value, sp.Symbol("r"))
 
-        return min((rename(expr), rename(sp.factor(expr))), key=sp.count_ops)
+        named = rename(expr)
+        # Expanding a radical in many variables can trigger a very expensive
+        # multivariate factorization just to choose a display form. The named
+        # expression is already an exact representative on the radial locus.
+        if self.radius2 is not None and len(sp.sympify(expr).free_symbols) >= 6:
+            # An expanded Cartesian denominator can still hide a power of r.
+            # Factor that small polynomial alone, extracting only common
+            # content from the numerator.
+            num, den = sp.fraction(named)
+            if den.is_Add and den.free_symbols <= self.radius2.free_symbols:
+                reduced = rename(sp.factor_terms(num) / sp.factor(den))
+                return min((named, reduced), key=sp.count_ops)
+            return named
+        return min((named, rename(sp.factor(expr))), key=sp.count_ops)
 
     def polynomial(self, expr, unknowns=()):
         """Clear denominators on the regular locus, then reduce by r² - sum(x_i²)."""

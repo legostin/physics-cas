@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "spectra" in data:
+        from .spectra import solve
+
+        return solve(data)
     if isinstance(data, dict) and "currents" in data:
         from .currents import solve
 
@@ -353,6 +357,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "spectra" in report:
+        from .spectra import summary as spectral_summary
+
+        return spectral_summary(report)
     if "currents" in report:
         from .currents import summary as current_summary
 

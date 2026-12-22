@@ -270,7 +270,12 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
     target = next(
         (
             name
-            for name in ("PhysicsCAS.Frames", "PhysicsCAS.Lab", "PhysicsCAS.Measure")
+            for name in (
+                "PhysicsCAS.Frames",
+                "PhysicsCAS.Lab",
+                "PhysicsCAS.Measure",
+                "PhysicsCAS.Spectra",
+            )
             if f"import {name}" in source
         ),
         "PhysicsCAS",

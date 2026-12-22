@@ -1,0 +1,40 @@
+# X-neutral Higgs. All charged-fermion Yukawa couplings are allowed.
+# Hypercharge y = 6 Y. Right-handed fields are written as particles.
+channels = ["p","n"]
+[currents]
+vertices = ["u-Q", "d-Q", "e-L"]
+vector = {p="2*u+d+e", n="u+2*d"}
+operators = {diracA="a-L", diracB="b-L", majoranaA="2*a", majoranaB="2*b"}
+insertions = {chi="3*(u+2*d)"}
+degree = 3
+
+[currents.fermions]
+Q = {hand="L",color=3,weak=2,y=1,copies=3}
+u = {hand="R",color=3,y=4,copies=3}
+d = {hand="R",color=3,y=-2,copies=3}
+L = {hand="L",weak=2,y=-3,copies=3}
+e = {hand="R",y=-6,copies=3}
+a = {hand="R",y=0,copies=2}
+b = {hand="R",y=0}
+
+# Dimensionless benchmark. The radius of the charged complex scalar chi
+# has a canonical kinetic term. s is a neutral scalar.
+[spectra]
+fields = ["chi","s"]
+vacuum = ["1","0"]
+coupling = "1/3"
+potential = "a*(chi^2-1)^2/8 + b*(chi^2-1)*s/2 + 2*s^2"
+mass = "1 + (y*n+k*p)*(chi^2-1)/2 + n*s/5"
+solve = ["a","b","y","k"]
+
+[composition]
+H = {p="1000000/1007825",n="0"}
+D = {p="1000000/2014102",n="1000000/2014102"}
+Ti = {p="45961/100000",n="54147/100000"}
+
+# Prospective absolute errors in acceleration relative to a known
+# inverse-square background. No experimental data are fitted here.
+[spectra.design]
+radii = ["1","3/2","2","3","4","5","6"]
+errors = ["1/10^6","1/10^6","1/10^6","1/10^6","1/10^6","1/10^6","1/10^6"]
+window = ["1/2","3/2"]

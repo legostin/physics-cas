@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Testing finite-range forces
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/spectra/portal.toml
+uv run --locked python -m physics_cas exchange examples/spectra/radii.toml
+scripts/spectra --replay
+~~~
+
+The [spectrum solver](spectra.md) searches a parameterized action for exact cancellation, computes masses and residues, and ranks triples of radii under specified errors. [Study 020](../research/020-spectra.md) treats static point sources of identical composition. For a fixed background and one vector mass, exact cancellation by any finite positive scalar mixture at three distinct separations forces cancellation at every separation. [Lean](../PhysicsCAS/Spectra.lean) checks this result and the four-radius variant with an unknown common offset. The [numerical example](../examples/spectra/Three.lean) uses hypothetical tolerances.
+
 ## From particle charges to free fall
 
 ~~~sh

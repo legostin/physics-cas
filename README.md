@@ -42,6 +42,9 @@
 [Режим currents](docs/currents.md) выводит допустимые заряды частиц,
 сравнивает их проявления в веществе и вычисляет интервалы параметров,
 при которых дополнительные силы согласуются с измерениями.
+[Режим spectra](docs/spectra.md) выводит массы полей и дальности сил из
+действия, подбирает параметры точной компенсации и выбирает расстояния
+для её проверки.
 
 Для механики на прямой и плоскости с контролем размерностей задайте
 силу и максимальную степень полинома. Программа ищет базис
@@ -77,6 +80,21 @@ uv run --locked python -m physics_cas examples/central.toml --momenta
 uv run --locked python -m physics_cas examples/duffing.toml
 uv run --locked python -m physics_cas examples/drag.toml
 ~~~
+
+## Как различить силы по расстоянию
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/spectra/portal.toml
+uv run --locked python -m physics_cas exchange examples/spectra/radii.toml
+scripts/spectra --replay
+~~~
+
+В [исследовании 020](research/020-spectra.md) система подбирает действие,
+при котором скалярное притяжение и векторное отталкивание компенсируются.
+Для двух точечных тел одинакового состава [Lean проверяет](PhysicsCAS/Spectra.lean),
+почему при известном фоне и одной векторной массе точного совпадения
+на трёх расстояниях достаточно для совпадения на всех. [Руководство](docs/spectra.md)
+показывает, как учитывать погрешности и общую калибровку.
 
 ## Как перейти от частиц к свободному падению
 
