@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "mixtures" in data:
+        from .mixtures import solve
+
+        return solve(data)
     if isinstance(data, dict) and "layered" in data:
         from .layered import solve
 
@@ -361,6 +365,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "mixtures" in report:
+        from .mixtures import summary as mixture_summary
+
+        return mixture_summary(report)
     if "layered" in report:
         from .layered import summary as layered_summary
 

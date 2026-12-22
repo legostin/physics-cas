@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_mixtures_certificates(self):
+        from research.mixtures_checks import FORMAL, LEMMAS
+
+        for name in FORMAL:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"mixtures/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_mixtures_reject_stronger_threshold(self):
+        src = (EXAMPLES / "mixtures/finite.lean").read_text()
+        self.assertEqual(src.count("1187441/100000"), 2)
+        wrong = src.replace("1187441/100000", "12")
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
+    def test_mixtures_reject_smaller_witness(self):
+        src = (EXAMPLES / "mixtures/finite.lean").read_text()
+        self.assertEqual(src.count("593721/50000"), 1)
+        wrong = src.replace("593721/50000", "11")
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
     def test_layered_certificates(self):
         from research.layered_checks import CASES, LEMMAS
 

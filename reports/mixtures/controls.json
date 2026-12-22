@@ -1,0 +1,145 @@
+{
+  "decca": {
+    "0": {
+      "dual": "31.5560000063112",
+      "model": "31.555999997845",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "1": {
+      "dual": "32.5356226981635",
+      "model": "32.5356226895014",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "10": {
+      "dual": "41.3522269248341",
+      "model": "41.3522269144087",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "100": {
+      "dual": "95.2743451910327",
+      "model": "95.274345159842",
+      "pieces": 74,
+      "rounds": 7,
+      "status": "BRACKETED"
+    },
+    "11": {
+      "dual": "42.3318496166864",
+      "model": "42.331849606065",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "12": {
+      "dual": "43.3114723085387",
+      "model": "43.3114722977214",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "free": {
+      "dual": "95.6842607008793",
+      "model": "95.6842606825154",
+      "pieces": 41,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "threshold": [
+      "8.619645159222173",
+      "8.619645169589313"
+    ]
+  },
+  "finite": {
+    "0": {
+      "dual": "25.5466940469891",
+      "model": "25.5466940412788",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "1": {
+      "dual": "27.3777547092601",
+      "model": "27.3777547032688",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "10": {
+      "dual": "37.969662567133",
+      "model": "37.9696625568922",
+      "pieces": 8,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "100": {
+      "dual": "83.2466055713568",
+      "model": "83.2466055414466",
+      "pieces": 67,
+      "rounds": 5,
+      "status": "BRACKETED"
+    },
+    "11": {
+      "dual": "39.057608864405",
+      "model": "39.0576088539536",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "12": {
+      "dual": "40.1353469710642",
+      "model": "40.1353469604071",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "attained": "11.8744157213064307979087",
+    "free": {
+      "dual": "83.9490338067966",
+      "model": "83.949033789696",
+      "pieces": 33,
+      "rounds": 1,
+      "status": "BRACKETED"
+    },
+    "threshold": [
+      "11.87441571358763",
+      "11.87441572345219"
+    ]
+  },
+  "relaxation": {
+    "0": {
+      "dual": "-0.220847503190042",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "REJECTED"
+    },
+    "1": {
+      "dual": "0.390435053079002",
+      "model": "0.390435053000715",
+      "pieces": 4,
+      "rounds": 2,
+      "status": "BRACKETED"
+    },
+    "1/2": {
+      "dual": "-0.0709748486469278",
+      "pieces": 4,
+      "rounds": 1,
+      "status": "REJECTED"
+    },
+    "2": {
+      "dual": "0.879049427354855",
+      "model": "0.879049427094199",
+      "pieces": 186,
+      "rounds": 6,
+      "status": "BRACKETED"
+    },
+    "threshold": [
+      "0.8586122840124395",
+      "1.0"
+    ]
+  }
+}

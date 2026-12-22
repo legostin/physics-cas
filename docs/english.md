@@ -12,7 +12,11 @@ uv run --locked python -m physics_cas exchange examples/spectra/radii.toml
 scripts/spectra --replay
 uv run --locked python -m physics_cas exchange examples/layered/decca.toml
 scripts/layered --replay
+uv run --locked python -m physics_cas exchange examples/mixtures/finite.toml
+scripts/mixtures --replay
 ~~~
+
+The [mixture solver](mixtures.md) constructs explicit spectra from all samples and checks inequalities over continuous ranges of decay rates. [Study 022](../research/022-mixtures.md) finds how much repulsion could hide a prescribed attractive signal under the same pressure tolerances as study 021. [Lean checks](../examples/mixtures/finite.lean) a necessary lower bound and a two-mode example that satisfies every measurement band. A [synthetic relaxation example](../examples/mixtures/relaxation.toml) includes shared calibration drift.
 
 The [layered solver](layered.md) selects four separations and bounds the change in attractive pressure outside a range window. It allows a free common offset and a single compensating exponential with fixed range. [Study 021](../research/021-layered.md) uses [published measurements](https://arxiv.org/pdf/0706.3283#page=4) for a coated sphere and plate. The [Lean certificate](../examples/layered/decca.lean) proves the numerical bound conditional on simultaneous tolerances. The example makes no joint confidence claim.
 
