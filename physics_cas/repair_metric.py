@@ -8,7 +8,8 @@ from .expressions import symbols
 from .repair_models import check, read
 
 
-def reconstruct(result, coordinates):
+def family(result, coordinates, model, coefficients):
+    """The same polynomial test accepts either exact or symbolic coefficients."""
     p = read(result["input"])
     check(
         len(coordinates) == 2 and len(set(coordinates)) == 2 and set(coordinates) <= set(p.names),
@@ -18,12 +19,6 @@ def reconstruct(result, coordinates):
         not any(g["offset"] for g in result["input"]["series"]),
         "Для восстановления метрики нужен абсолютный отклик",
     )
-    check(len(result["models"]) == 1, "Для метрики требуется одна минимальная формула")
-    model = result["models"][0]
-    check(
-        all(l == h for l, h in (v["range"] for v in model["coefficients"])),
-        "Данные не определяют коэффициенты точно",
-    )
     ix, ib = map(p.names.index, coordinates)
     check(
         p.units[ix] == p.target and any(p.target) and p.units[ib] == tuple(2 * x for x in p.target),
@@ -32,19 +27,30 @@ def reconstruct(result, coordinates):
     xs = symbols(list(p.names))
     u, b = xs[ix], xs[ib]
     y = sp.S.Zero
-    terms = [
-        (sp.Rational(c), p.terms[i])
-        for i, c in zip(model["ids"], model["training"]["point"], strict=True)
-    ]
+    terms = [(c, p.terms[i]) for i, c in zip(model["ids"], coefficients, strict=True)]
     for c, t in [*p.base, *terms]:
         check(min(t.powers) >= 0, "Нужен полиномиальный отклик")
-        y += sp.Rational(c) * t.value(xs)
+        y += c * t.value(xs)
     y = sp.expand(y)
     slope = sp.diff(y, b).subs(b, 0)
     # Polynomial antiderivative with f(0)=1. Higher powers of b will
     # survive in the defect and cannot disappear via an arbitrary fit.
     f = 1 - 2 * sum(c * u ** (k + 1) / (k + 1) for (k,), c in sp.Poly(slope, u).terms())
     residual = sp.expand(y - u + sp.diff((u**2 + b) * f, u) / 2)
+    return xs, y, f, residual
+
+
+def reconstruct(result, coordinates):
+    check(len(result["models"]) == 1, "Для метрики требуется одна минимальная формула")
+    model = result["models"][0]
+    check(
+        all(l == h for l, h in (v["range"] for v in model["coefficients"])),
+        "Данные не определяют коэффициенты точно",
+    )
+    _, y, f, residual = family(
+        result, coordinates, model, list(map(sp.Rational, model["training"]["point"]))
+    )
+    u = sp.Symbol(coordinates[0])
     return {
         "coordinates": list(coordinates),
         "response": str(y),

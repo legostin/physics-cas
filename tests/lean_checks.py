@@ -25,6 +25,25 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_resolve_proofs(self):
+        from physics_cas.resolve_lean import LEMMAS
+        from research.resolve_checks import CASES
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"resolve/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_resolve_reject_false_limit(self):
+        src = (EXAMPLES / "resolve/lunar.lean").read_text()
+        limit = "≤ (4389/17800 : ℝ)"
+        self.assertIn(limit, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(limit, "≤ (4388/17800 : ℝ)", 1), theorem=synthesis_lean.THEOREM)
+
     def test_repair_proofs(self):
         from physics_cas.repair_lean import LEMMAS
         from research.repair_checks import CASES

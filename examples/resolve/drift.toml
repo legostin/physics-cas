@@ -1,0 +1,36 @@
+# Derived by research/resolve_inputs.py. See research/033-resolve.md.
+parameters = ["H", "K", "CA", "CB", "Z"]
+anchors = ["boundH", "boundK", "boundCA", "boundCB"]
+nuisance = ["H", "K", "Z"]
+variables = ["e", "b"]
+data = [
+  ["boundH", "H", ["0", "0"], "1", "1/2"],
+  ["boundK", "K", ["0", "0"], "1", "1/2"],
+  ["boundCA", "CA", ["0", "0"], "1", "1/2"],
+  ["boundCB", "CB", ["0", "0"], "1", "1/2"],
+  ["a", "A", ["0.12", "0.08"], "0.0432", "0.00002"],
+  ["b", "B", ["0.17", "0.09"], "0.08608", "0.00002"],
+]
+probes = [
+  ["low", "light", ["0.12", "0"], "0.00005", 1],
+  ["mid", "light", ["0.16", "0"], "0.00005", 1],
+  ["high", "light", ["0.22", "0"], "0.00005", 1],
+  ["wide", "light", ["0.30", "0"], "0.00005", 1],
+  ["noisy", "light", ["0.36", "0"], "0.0003", 1],
+  ["precise", "light", ["0.18", "0"], "0.000001", 2],
+  ["calibration", "zero", ["0", "0"], "0.00005", 1],
+]
+budget = 3
+
+[channels]
+H = "H"
+K = "K"
+CA = "CA"
+CB = "CB"
+light = "e*K-(1/5)^2*H+Z"
+A = "e*K-(1/5)^2*H-b*CA"
+B = "e*K-(1/5)^2*H-b*CB"
+zero = "Z"
+
+[effects]
+composition = ["CB-CA", "CA"]

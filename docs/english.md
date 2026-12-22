@@ -42,6 +42,19 @@ scripts/repair --replay
 
 In [study 032](../research/032-repair.md), synthetic massive orbits recover the Reissner–Nordström metric within a one-function ansatz. A modified dataset predicts its own light rays equally well but fails the metric test. Lean verifies the compatibility criterion and the integral of the recovered flow. On measured hydrogen doublets six candidates survive. Deuterium 8D selects one under the chosen hard bounds. Allowing a continuous angular shift admits three integer mass exponents. This sensitivity limits the physical interpretation.
 
+## Designing a null test
+
+~~~sh
+uv run --locked python -m physics_cas resolve examples/resolve/shell.toml --json build/shell.json
+uv run --locked python -m physics_cas resolve --resume build/shell.json --read low=0.0944 --read wide=0.2744
+uv run --locked python -m physics_cas resolve --audit reports/resolve/drift.json
+scripts/resolve --replay
+~~~
+
+[Resolve](resolve.md) eliminates shared nuisance parameters and bounds ratios of affine observables. It chooses a set of instruments within a budget, minimizing the largest effect that could still produce the same readings as a zero-effect model. A pair of feasible worlds certifies the detection limit. The solver can also import a support from `repair` and check all metric constraints simultaneously with uncertain coefficients.
+
+[Study 033](../research/033-resolve.md) uses two synthetic particle orbits and two selected light probes to distinguish species-dependent coupling from a common metric. An unknown offset changes the optimal plan. A separate calculation with published lunar ranging, laboratory and Cassini estimates exposes an assumption needed to constrain post-Newtonian nonlinearity. The hard bands yield conditional results, with no evidence for an additional force.
+
 ## Discovering the parameter map
 
 ~~~sh

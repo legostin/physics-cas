@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "resolve":
+        from .resolve import main as resolve_main
+
+        return resolve_main(argv[1:])
     if argv and argv[0] == "repair":
         from .repair import main as repair_main
 

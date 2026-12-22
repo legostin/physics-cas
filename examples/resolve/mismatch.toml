@@ -1,0 +1,28 @@
+# Derived by research/resolve_inputs.py. See research/033-resolve.md.
+parameters = ["B", "G", "W", "X"]
+nuisance = ["W", "X"]
+data = [
+  ["llr", "moon", [], "-0.21", "0.24"],
+  ["uw", "composition", [], "1", "1.4"],
+  ["cassini", "delay", [], "0.21", "0.23"],
+]
+budget = 2
+probes = [
+  ["range", "moon", [], "0.024", 1],
+  ["balance", "composition", [], "0.14", 1],
+  ["radio", "delay", [], "0.023", 1],
+  ["long", "moon", [], "0.0024", 2],
+  ["torsion", "composition", [], "0.014", 2],
+  ["link", "delay", [], "0.0023", 2],
+]
+
+[channels]
+moon = "W-445/1000*(4*B-G)+X"
+composition = "W"
+delay = "G"
+offset = "X"
+
+[effects]
+nonlinearity = "B"
+nordtvedt = "4*B-G"
+material = "W"

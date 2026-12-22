@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img" aria-labelledby="title desc">
+<title id="title">Различимость составов по совместным наблюдениям света</title>
+<desc id="desc">По отдельности все шесть измерений допускают ноль. При паре low и wide эффект положителен. С неизвестным смещением нужна калибровка.</desc>
+<rect width="1200" height="615" fill="#f7f9fb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40.00" y="37" font-size="15" fill="#006858" font-weight="700" text-anchor="start">PHYSICS CAS     /     033     •     МОДЕЛЬНЫЕ ДАННЫЕ</text>
+<text x="40.00" y="82" font-size="33" fill="#152d43" font-weight="700" text-anchor="start">Можно ли объяснить обе орбиты одной геометрией?</text>
+<path d="M40.00 106 L1160.00 106" stroke="#d2dee6" stroke-width="1"/>
+<path d="M600.00 131 L600.00 512" stroke="#d2dee6" stroke-width="1"/>
+<text x="40.00" y="151" font-size="23" fill="#152d43" font-weight="700" text-anchor="start">Добавляем один луч</text>
+<text x="40.00" y="180" font-size="18" fill="#425c71" font-weight="400" text-anchor="start">Все шесть интервалов содержат ноль</text>
+<path d="M177.00 205 L177.00 463" stroke="#152d43" stroke-width="2"/>
+<text x="177.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">0 %</text>
+<path d="M242.00 205 L242.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="242.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">5 %</text>
+<path d="M307.00 205 L307.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="307.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">10 %</text>
+<path d="M372.00 205 L372.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="372.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">15 %</text>
+<path d="M437.00 205 L437.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="437.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">20 %</text>
+<path d="M502.00 205 L502.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="502.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">25 %</text>
+<path d="M567.00 205 L567.00 463" stroke="#d2dee6" stroke-width="1"/>
+<text x="567.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">30 %</text>
+<text x="41.00" y="227" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">low</text>
+<path d="M139.28 222 L517.84 222" stroke="#425c71" stroke-width="6"/>
+<path d="M139.28 213 L139.28 231" stroke="#425c71" stroke-width="3"/>
+<path d="M517.84 213 L517.84 231" stroke="#425c71" stroke-width="3"/>
+<text x="41.00" y="271" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">mid</text>
+<path d="M149.34 266 L518.61 266" stroke="#425c71" stroke-width="6"/>
+<path d="M149.34 257 L149.34 275" stroke="#425c71" stroke-width="3"/>
+<path d="M518.61 257 L518.61 275" stroke="#425c71" stroke-width="3"/>
+<text x="41.00" y="315" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">high</text>
+<path d="M157.19 310 L401.61 310" stroke="#425c71" stroke-width="6"/>
+<path d="M157.19 301 L157.19 319" stroke="#425c71" stroke-width="3"/>
+<path d="M401.61 301 L401.61 319" stroke="#425c71" stroke-width="3"/>
+<text x="41.00" y="359" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">wide</text>
+<path d="M162.56 354 L329.52 354" stroke="#425c71" stroke-width="6"/>
+<path d="M162.56 345 L162.56 363" stroke="#425c71" stroke-width="3"/>
+<path d="M329.52 345 L329.52 363" stroke="#425c71" stroke-width="3"/>
+<text x="41.00" y="403" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">noisy</text>
+<path d="M164.44 398 L308.49 398" stroke="#425c71" stroke-width="6"/>
+<path d="M164.44 389 L164.44 407" stroke="#425c71" stroke-width="3"/>
+<path d="M308.49 389 L308.49 407" stroke="#425c71" stroke-width="3"/>
+<text x="41.00" y="447" font-size="17" fill="#152d43" font-weight="400" text-anchor="start">precise</text>
+<path d="M152.80 442 L508.57 442" stroke="#425c71" stroke-width="6"/>
+<path d="M152.80 433 L152.80 451" stroke="#425c71" stroke-width="3"/>
+<path d="M508.57 433 L508.57 451" stroke="#425c71" stroke-width="3"/>
+<text x="637.00" y="151" font-size="23" fill="#152d43" font-weight="700" text-anchor="start">Добавляем два луча</text>
+<text x="637.00" y="180" font-size="18" fill="#425c71" font-weight="400" text-anchor="start">Пара low и wide при разной калибровке</text>
+<path d="M695.00 206 L695.00 465" stroke="#152d43" stroke-width="2"/>
+<text x="695.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">0 %</text>
+<path d="M780.00 206 L780.00 465" stroke="#d2dee6" stroke-width="1"/>
+<text x="780.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">1 %</text>
+<path d="M865.00 206 L865.00 465" stroke="#d2dee6" stroke-width="1"/>
+<text x="865.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">2 %</text>
+<path d="M950.00 206 L950.00 465" stroke="#d2dee6" stroke-width="1"/>
+<text x="950.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">3 %</text>
+<path d="M1035.00 206 L1035.00 465" stroke="#d2dee6" stroke-width="1"/>
+<text x="1035.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">4 %</text>
+<path d="M1120.00 206 L1120.00 465" stroke="#d2dee6" stroke-width="1"/>
+<text x="1120.00" y="489" font-size="15" fill="#425c71" font-weight="400" text-anchor="middle">5 %</text>
+<path d="M789.83 252 L812.70 252" stroke="#006858" stroke-width="6"/>
+<path d="M789.83 243 L789.83 261" stroke="#006858" stroke-width="3"/>
+<path d="M812.70 243 L812.70 261" stroke="#006858" stroke-width="3"/>
+<path d="M717.91 273 l6 -11 6 11 Z" fill="#b05218"/>
+<rect x="633" y="203" width="525" height="33" fill="#f7f9fb"/>
+<text x="637.00" y="226" font-size="17" fill="#152d43" font-weight="700" text-anchor="start">Без сдвига</text>
+<text x="1155.00" y="226" font-size="17" fill="#006858" font-weight="700" text-anchor="end">1,12 … 1,38 %</text>
+<path d="M689.42 341 L1108.25 341" stroke="#425c71" stroke-width="6"/>
+<path d="M689.42 332 L689.42 350" stroke="#425c71" stroke-width="3"/>
+<path d="M1108.25 332 L1108.25 350" stroke="#425c71" stroke-width="3"/>
+<path d="M1113.57 362 l6 -11 6 11 Z" fill="#b05218"/>
+<rect x="633" y="292" width="525" height="33" fill="#f7f9fb"/>
+<text x="637.00" y="315" font-size="17" fill="#152d43" font-weight="700" text-anchor="start">С неизвестным сдвигом</text>
+<text x="1155.00" y="315" font-size="17" fill="#425c71" font-weight="700" text-anchor="end">−0,07 … 4,86 %</text>
+<path d="M788.81 430 L813.74 430" stroke="#006858" stroke-width="6"/>
+<path d="M788.81 421 L788.81 439" stroke="#006858" stroke-width="3"/>
+<path d="M813.74 421 L813.74 439" stroke="#006858" stroke-width="3"/>
+<path d="M720.27 451 l6 -11 6 11 Z" fill="#b05218"/>
+<rect x="633" y="381" width="525" height="33" fill="#f7f9fb"/>
+<text x="637.00" y="404" font-size="17" fill="#152d43" font-weight="700" text-anchor="start">После калибровки</text>
+<text x="1155.00" y="404" font-size="17" fill="#006858" font-weight="700" text-anchor="end">1,10 … 1,40 %</text>
+<path d="M40.00 522 L1160.00 522" stroke="#d2dee6" stroke-width="1"/>
+<text x="40.00" y="554" font-size="18" fill="#152d43" font-weight="700" text-anchor="start">Полосы показывают допустимые значения Δ = (Cᴮ − Cᴬ) / Cᴬ после измерений. Шкалы различаются.</text>
+<text x="40.00" y="586" font-size="16" fill="#425c71" font-weight="400" text-anchor="start">Треугольники справа показывают максимальный скрытый модуль до измерений. В модели задано Δ = 1,25 %.</text>
+</g>
+</svg>
