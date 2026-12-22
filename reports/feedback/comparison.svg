@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img" aria-labelledby="title desc">
+<title id="title">Какие связи допускают измерения?</title>
+<desc id="desc">Синтетическая проверка. При общем источнике возможны все четыре схемы. После измерения E остаются две, после измерения G только двусторонняя.</desc>
+<rect width="1200" height="615" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="40" font-size="15" fill="#006c62" font-weight="700" text-anchor="start">PHYSICS CAS    /    036     +     СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="39" y="88" font-size="37" fill="#102e45" font-weight="700" text-anchor="start">Как две пробы выявили взаимное влияние полей</text>
+<text x="41" y="124" font-size="19" fill="#496174" font-weight="400" text-anchor="start">Первый опыт возбуждает одну общую моду. Затем меняем начальное состояние и измеряем E и G по очереди.</text>
+<path d="M40 147 L1160 147" stroke="#cbd9e0" stroke-width="1"/>
+<text x="41" y="188" font-size="19" fill="#496174" font-weight="400" text-anchor="start">Возможные схемы</text>
+<text x="41" y="240" font-size="21" fill="#102e45" font-weight="700" text-anchor="start">Без связи</text>
+<text x="41" y="289" font-size="21" fill="#102e45" font-weight="700" text-anchor="start">E → G</text>
+<text x="41" y="338" font-size="21" fill="#102e45" font-weight="700" text-anchor="start">G → E</text>
+<text x="41" y="387" font-size="21" fill="#102e45" font-weight="700" text-anchor="start">E ⇄ G</text>
+<text x="435" y="188" font-size="21" fill="#102e45" font-weight="700" text-anchor="middle">Общий источник</text>
+<rect x="313" y="214" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="435" y="239" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<rect x="313" y="263" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="435" y="288" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<rect x="313" y="312" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="435" y="337" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<rect x="313" y="361" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="435" y="386" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<text x="435" y="440" font-size="21" fill="#006c62" font-weight="700" text-anchor="middle">4 из 4</text>
+<text x="713" y="188" font-size="21" fill="#102e45" font-weight="700" text-anchor="middle">+ показание E</text>
+<text x="713" y="239" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">исключена</text>
+<text x="713" y="288" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">исключена</text>
+<rect x="591" y="312" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="713" y="337" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<rect x="591" y="361" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="713" y="386" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<text x="713" y="440" font-size="21" fill="#006c62" font-weight="700" text-anchor="middle">2 из 4</text>
+<text x="991" y="188" font-size="21" fill="#102e45" font-weight="700" text-anchor="middle">+ показание G</text>
+<text x="991" y="239" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">исключена</text>
+<text x="991" y="288" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">исключена</text>
+<text x="991" y="337" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">исключена</text>
+<rect x="869" y="361" width="244" height="38" rx="5" fill="#d6efe8"/>
+<text x="991" y="386" font-size="18" fill="#006c62" font-weight="700" text-anchor="middle">допустима</text>
+<text x="991" y="440" font-size="21" fill="#006c62" font-weight="700" text-anchor="middle">1 из 4</text>
+<path d="M40 461 L1160 461" stroke="#cbd9e0" stroke-width="1"/>
+<text x="41" y="501" font-size="23" fill="#102e45" font-weight="700" text-anchor="start">Отклик G при единичном смещении E из покоя</text>
+<text x="41" y="540" font-size="19" fill="#006c62" font-weight="700" text-anchor="start">Прямая связь</text>
+<text x="41" y="574" font-size="18" fill="#102e45" font-weight="400" text-anchor="start">Первая ненулевая производная порядка 2  ·  от −2,251 до −2,249</text>
+<text x="601" y="540" font-size="19" fill="#9c3d21" font-weight="700" text-anchor="start">Через посредника Z</text>
+<text x="601" y="574" font-size="18" fill="#102e45" font-weight="400" text-anchor="start">Первая ненулевая производная порядка 4  ·  1</text>
+</g></svg>

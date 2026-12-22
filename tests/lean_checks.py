@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_feedback_proofs(self):
+        from physics_cas.feedback_lean import LEMMAS
+        from research.feedback_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"feedback/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        verify((EXAMPLES / "feedback/free.lean").read_text())
+
+    def test_feedback_reject_false_limit(self):
+        from physics_cas.feedback_lean import LEMMAS
+
+        src = (EXAMPLES / "feedback/echo.lean").read_text()
+        lower = "(570130963347428567334637609/123639867921383833600000000 : ℝ) ≤ b*c"
+        self.assertIn(lower, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(lower, "(6 : ℝ) ≤ b*c", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_transport_proofs(self):
         from physics_cas.transport_lean import LEMMAS
         from research.transport_checks import LEAN

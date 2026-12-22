@@ -1,0 +1,6 @@
+# Synthetic two-channel axial benchmark.
+# Rebuild with python -m research.feedback_inputs --write.
+kind = "echo"
+diagonal = ["129/16", "1/10000"]
+fourth = ["43335/512", "1/100"]
+spatial = {operator=["2025/1024", "495/128"], third="80", fourth="165", samples=[["1/128", "?", "?", "1/10000"], ["1/64", "?", "?", "1/10000"], ["1/32", "?", "?", "1/10000"], ["1/16", "?", "?", "1/10000"], ["1/12", "?", "?", "1/10000"], ["1/8", "?", "?", "1/10000"]]}

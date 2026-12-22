@@ -68,6 +68,18 @@ scripts/profile --replay
 
 [Study 034](../research/034-profile.md) tests a synthetic composition signal and, separately, mass profiles on [SPARC](https://astroweb.case.edu/SPARC/) rotation curves. Of 132 galaxies, 39 admit nonincreasing density but exclude nonincreasing radius times density under specified hard bounds. This conditional test does not identify a central core. [Lean](../examples/profile/ngc.lean) verifies a two-row lower bound for NGC 3109. Python verifies attaining profiles and the [survey](../reports/profile/summary.json).
 
+## Directed couplings from calibrated experiments
+
+~~~sh
+uv run --locked python -m physics_cas feedback examples/feedback/source.toml --json build/start.json
+uv run --locked python -m physics_cas feedback --resume build/start.json --read crossE=-117/16 --read crossG=351/16
+uv run --locked python -m physics_cas feedback --replay reports/feedback/exact.json --export build/free.toml
+uv run --locked python -m physics_cas lab build/free.toml
+scripts/feedback --replay
+~~~
+
+[Feedback](feedback.md) enumerates compatible directed graphs for two or three fields, selects a measurement plan under a budget, and bounds future motion. A separate single-channel test accounts for spatial derivatives in the fourth time derivative of a wave. [Study 036](../research/036-feedback.md) uses synthetic data from a chosen representation of charged black hole perturbations. Four graphs share an entire trajectory under common excitation. Two calibrated readings in a different direction [leave one graph](../reports/feedback/comparison.svg). This conclusion depends on the preparation and readout basis. A third field can mediate a response even when the direct coupling vanishes.
+
 ## One trajectory for several instruments
 
 ~~~sh
