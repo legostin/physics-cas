@@ -1,0 +1,4 @@
+data = {"split" = ["difference", "beam.Nxy/beam.Nxz", ["-1/20000000000000000000000", "29/100000000000000000000000"], ["999/1000", "1001/1000"]]}
+drivers = {"common" = {"ex" = 1, "mx" = -1, "ey" = 1, "my" = -1, "ez" = 1, "mz" = -1}, "electric" = {"ey" = 2}}
+queries = {"ratio" = "beam.Nxy/beam.Nxz"}
+states = ["beam"]

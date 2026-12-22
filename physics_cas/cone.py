@@ -20,7 +20,16 @@ def maximize(columns, bounds, rewards, *, pivots=4096):
     An infeasible master returns Farkas prices. They apply to these columns
     only, until an independent pricing oracle certifies the rest of the cone.
     """
-    b = tuple(map(Q, bounds))
+    return solve(columns, tuple(map(Q, bounds)), rewards, pivots=pivots)
+
+
+def solve(columns, b, rewards, *, pivots=4096):
+    """Rational tableaux with right sides in an ordered rational vector space.
+
+    Only the last column and primal values may be non-rational. They are
+    scaled by rationals and compared to one another or to zero, never divided
+    by each other. This also permits exact formal logarithms of positive data.
+    """
     c = tuple(map(Q, rewards))
     cols = [tuple(map(Q, v)) for v in columns]
     m, n = len(b), len(c)

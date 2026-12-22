@@ -1,0 +1,4 @@
+axis = "x"
+branch = 3
+model = "law0"
+state = "cell"

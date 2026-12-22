@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/optics
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/optics [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.optics_checks "$out" --verify
+else
+    uv run --locked python -m research.optics_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in plan common electric magnetic noisy blind pvlas injection fields controls; do
+    record reports/optics "$name.json"
+done
+for name in common blind injection fields rival; do
+    record examples/optics "$name.lean"
+done
+record reports/workflow optics.json
+uv run --locked python -m research.optics_figure "$out"
+record reports/optics comparison.svg
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Три объяснения и одна пара измерений</title>
+<desc id="desc">Возможные отношения двух задержек образуют непересекающиеся отрезки. Контрольные отношения 0,8, 1,152 и две трети попадают в разные строки.</desc>
+<rect width="1200" height="790" fill="#f8fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="53" y="48" font-size="17" font-weight="700" text-anchor="start" fill="#007065">PHYSICS CAS     /     044     ·     СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="50" y="108" font-size="43" font-weight="700" text-anchor="start" fill="#122e45">Две задержки различают три модели</text>
+<text x="53" y="155" font-size="20" font-weight="400" text-anchor="start" fill="#425d72">По отдельности каждая задержка может быть любой. Их отношение ограничено измерениями отражения.</text>
+<path d="M53 185 L1147 185" stroke="#c9d4de" stroke-width="1"/>
+<text x="53" y="235" font-size="25" font-weight="700" text-anchor="start" fill="#122e45">Допустимые отношения  Nzy / Nxs</text>
+<text x="1147" y="234" font-size="18" font-weight="400" text-anchor="end" fill="#425d72">●   Контрольные показания</text>
+<path d="M198.0 268 L198.0 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="198.0" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">0,5</text>
+<path d="M320.57 268 L320.57 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="320.57" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">0,6</text>
+<path d="M424.21 268 L424.21 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="424.21" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">0,7</text>
+<path d="M513.98 268 L513.98 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="513.98" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">0,8</text>
+<path d="M593.17 268 L593.17 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="593.17" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">0,9</text>
+<path d="M664.0 268 L664.0 566" stroke="#122e45" stroke-width="1"/>
+<text x="664.0" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">1</text>
+<path d="M786.57 268 L786.57 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="786.57" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">1,2</text>
+<path d="M890.21 268 L890.21 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="890.21" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">1,4</text>
+<path d="M979.98 268 L979.98 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="979.98" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">1,6</text>
+<path d="M1059.17 268 L1059.17 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="1059.17" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">1,8</text>
+<path d="M1130.0 268 L1130.0 566" stroke="#c9d4de" stroke-width="1"/>
+<text x="1130.0" y="598" font-size="17" font-weight="400" text-anchor="middle" fill="#425d72">2</text>
+<text x="53" y="337" font-size="18" font-weight="700" text-anchor="start" fill="#007065">Общий</text>
+<path d="M198 331 L1130 331" stroke="#c9d4de" stroke-width="1"/>
+<path d="M699.62 331 L728.39 331" stroke="#007065" stroke-width="16"/>
+<path d="M863.05 331 L891.83 331" stroke="#007065" stroke-width="16"/>
+<path d="M336.16 331 L364.93 331" stroke="#007065" stroke-width="16"/>
+<path d="M499.59 331 L528.37 331" stroke="#007065" stroke-width="16"/>
+<path d="M799.63 331 L828.41 331" stroke="#007065" stroke-width="16"/>
+<path d="M963.07 331 L991.84 331" stroke="#007065" stroke-width="16"/>
+<path d="M436.17 331 L464.95 331" stroke="#007065" stroke-width="16"/>
+<path d="M599.61 331 L628.38 331" stroke="#007065" stroke-width="16"/>
+<circle cx="513.98" cy="331" r="7" stroke="#007065" stroke-width="4" fill="white"/>
+<text x="513.98" y="308" font-size="20" font-weight="700" text-anchor="middle" fill="#007065">0,8</text>
+<text x="53" y="433" font-size="18" font-weight="700" text-anchor="start" fill="#af451c">Электрический</text>
+<path d="M198 427 L1130 427" stroke="#c9d4de" stroke-width="1"/>
+<path d="M254.17 427 L283.49 427" stroke="#af451c" stroke-width="16"/>
+<path d="M744.47 427 L773.79 427" stroke="#af451c" stroke-width="16"/>
+<path d="M554.21 427 L583.53 427" stroke="#af451c" stroke-width="16"/>
+<path d="M1044.51 427 L1073.83 427" stroke="#af451c" stroke-width="16"/>
+<circle cx="759.13" cy="427" r="7" stroke="#af451c" stroke-width="4" fill="white"/>
+<text x="759.13" y="404" font-size="20" font-weight="700" text-anchor="middle" fill="#af451c">1,152</text>
+<text x="53" y="529" font-size="18" font-weight="700" text-anchor="start" fill="#3956a0">Магнитный</text>
+<path d="M198 523 L1130 523" stroke="#c9d4de" stroke-width="1"/>
+<path d="M922.34 523 L950.84 523" stroke="#3956a0" stroke-width="16"/>
+<path d="M377.16 523 L405.66 523" stroke="#3956a0" stroke-width="16"/>
+<circle cx="391.41" cy="523" r="7" stroke="#3956a0" stroke-width="4" fill="white"/>
+<text x="391.41" y="500" font-size="20" font-weight="700" text-anchor="middle" fill="#3956a0">⅔</text>
+<text x="666" y="639" font-size="18" font-weight="400" text-anchor="middle" fill="#425d72">Отношение времени прохождения на единицу длины, логарифмическая шкала</text>
+<path d="M53 670 L1147 670" stroke="#c9d4de" stroke-width="1"/>
+<text x="53" y="717" font-size="20" font-weight="400" text-anchor="start" fill="#122e45">В расчёт включены восемь вариантов знаков отражения и ошибка каждой пробы в пределах множителя 1,01.</text>
+<text x="53" y="757" font-size="20" font-weight="400" text-anchor="start" fill="#122e45">При множителе около 1,014600 два диапазона впервые соприкасаются. Гарантия различимости исчезает.</text>
+</g></svg>

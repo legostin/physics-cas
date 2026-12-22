@@ -97,9 +97,21 @@ scripts/workflow --replay
 scripts/waves --replay
 ~~~
 
-[Workflow](workflow.md) connects thirteen engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+[Workflow](workflow.md) connects fourteen engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
+## Do several fields see the same geometry?
+
+~~~sh
+uv run --locked python -m physics_cas optics examples/optics/blind.toml --json build/law.json
+uv run --locked python -m physics_cas workflow examples/workflow/optics.toml --json build/experiment.json
+scripts/optics --replay
+~~~
+
+[Optics](optics.md) infers positive constitutive coefficients using local reflections and propagation times with interval errors. It tests a static diagonal metric shared by a scalar and two electromagnetic polarizations. In [study 044](../research/044-optics.md) a blind search recovers a common factor multiplying the Maxwell density. [Lean](../PhysicsCAS/Optics.lean) gives a sufficient separation criterion for integer exponents. For these synthetic intervals the direction is unique through maximum absolute exponent 90 and a [second realization](../examples/optics/rival.lean) works at 91. The unrestricted positive diagonal response also fits.
+
+A [joint test](../reports/optics/comparison.svg) discriminates three nominated mechanisms using two delays that are uninformative individually. A separate [PVLAS check](../reports/optics/pvlas.json) uses the published birefringence estimate and a hypothetical reference-index interval. Zero splitting remains compatible with the quoted uncertainty.
 
 ## Inferring layers from reflected and transmitted power
 

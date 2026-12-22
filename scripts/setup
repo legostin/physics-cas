@@ -14,11 +14,11 @@ scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.
   Mathlib.Analysis.Calculus.FDeriv.Symmetric Mathlib.Analysis.Calculus.Deriv.Comp \
   Mathlib.Analysis.Complex.Basic Mathlib.Topology.Separation.Connected \
   Mathlib.Analysis.Calculus.Deriv.Inv Mathlib.Analysis.Calculus.Deriv.Pow \
-  Mathlib.Analysis.SpecialFunctions.ExpDeriv Mathlib.Analysis.Calculus.Deriv.MeanValue \
+  Mathlib.Analysis.SpecialFunctions.Log.Basic Mathlib.Analysis.SpecialFunctions.ExpDeriv Mathlib.Analysis.Calculus.Deriv.MeanValue \
   Mathlib.Analysis.Complex.ExponentialBounds Mathlib.Analysis.Calculus.LocalExtr.Rolle \
   Mathlib.Analysis.Calculus.Deriv.Mul Mathlib.Analysis.Real.Pi.Bounds \
   Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination Mathlib.Algebra.BigOperators.Group.Finset.Basic \
   Mathlib.LinearAlgebra.Dimension.Constructions Mathlib.LinearAlgebra.Dimension.StrongRankCondition \
   Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
   Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
-scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals PhysicsCAS.Structure PhysicsCAS.Probes PhysicsCAS.Relations PhysicsCAS.Continuation PhysicsCAS.Scaling PhysicsCAS.Universal PhysicsCAS.Bridge PhysicsCAS.Repair PhysicsCAS.Resolve PhysicsCAS.Profile PhysicsCAS.Transport PhysicsCAS.Feedback PhysicsCAS.Passive PhysicsCAS.Drive PhysicsCAS.Enclose PhysicsCAS.Waves PhysicsCAS.Response PhysicsCAS.Power PhysicsCAS.Scatter
+scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals PhysicsCAS.Structure PhysicsCAS.Probes PhysicsCAS.Relations PhysicsCAS.Continuation PhysicsCAS.Scaling PhysicsCAS.Universal PhysicsCAS.Bridge PhysicsCAS.Repair PhysicsCAS.Resolve PhysicsCAS.Profile PhysicsCAS.Transport PhysicsCAS.Feedback PhysicsCAS.Passive PhysicsCAS.Drive PhysicsCAS.Enclose PhysicsCAS.Waves PhysicsCAS.Response PhysicsCAS.Power PhysicsCAS.Scatter PhysicsCAS.Optics

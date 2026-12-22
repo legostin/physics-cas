@@ -1,0 +1,50 @@
+# One plan, three independently simulated outcomes. Then blind discovery.
+[[steps]]
+name = "plan"
+run = "optics"
+file = "../optics/plan.toml"
+[steps.expect]
+"training.models.metric.status" = "excluded"
+"plan.selected" = ["nxs", "nzy"]
+"plan.separated" = 3
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../optics/read_common.toml"
+[steps.expect]
+"validation.minimal" = ["common"]
+
+[[steps]]
+name = "electric"
+observe = "plan"
+file = "../optics/read_electric.toml"
+[steps.expect]
+"validation.minimal" = ["electric"]
+
+[[steps]]
+name = "magnetic"
+observe = "plan"
+file = "../optics/read_magnetic.toml"
+[steps.expect]
+"validation.minimal" = ["magnetic"]
+
+[[steps]]
+name = "blind"
+run = "optics"
+file = "../optics/blind.toml"
+[steps.expect]
+"discovery.directions" = 7448
+"discovery.rigidity.through" = 90
+"discovery.rigidity.rival.exponents.mz" = -90
+"training.models.law0.status" = "compatible"
+
+[[steps]]
+name = "fields"
+export = "blind"
+file = "../optics/fields.toml"
+[steps.expect]
+status = "SYMBOLIC"
+"equations.u" = "-15*u_t_t/8 + 6*u_x_x/5"
+"equations.A" = "-A_t_t + 16*A_x_x/25"
+"equations.B" = "-9*B_t_t/4 + 36*B_x_x/25"

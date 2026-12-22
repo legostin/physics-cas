@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_optics_proofs(self):
+        from physics_cas.optics_lean import LEMMAS
+        from research.optics_checks import LEAN
+
+        for name in (*LEAN, "rival"):
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"optics/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        verify((EXAMPLES / "optics/fields.lean").read_text(), theorem=field_lean.THEOREM)
+
+    def test_optics_reject_rival_outside_error(self):
+        from physics_cas.optics_lean import LEMMAS
+
+        src = (EXAMPLES / "optics/rival.lean").read_text()
+        self.assertIn("(501/500 : ℚ)^1", src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace("(501/500 : ℚ)^1", "(502/500 : ℚ)^1", 2),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_scatter_proofs(self):
         from physics_cas.scatter_lean import LEMMAS
         from research.scatter_checks import FIELDS, LEAN
