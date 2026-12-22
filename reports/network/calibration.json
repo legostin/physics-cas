@@ -1,0 +1,644 @@
+{
+  "channels": [
+    "x"
+  ],
+  "forecasts": {
+    "check_a": {
+      "affine_rank": 1,
+      "calibration": "x",
+      "example": {
+        "modes": [
+          {
+            "axis": [
+              "1/2"
+            ],
+            "denominator": "1",
+            "universal": "1"
+          }
+        ],
+        "nominal": {
+          "A": [
+            "1"
+          ],
+          "B": [
+            "2"
+          ]
+        },
+        "observations": {
+          "a": "1",
+          "b": "2",
+          "kb": "-1"
+        },
+        "prediction": "-1/2",
+        "scales": {
+          "x": "2"
+        }
+      },
+      "intervals": [
+        {
+          "lower": {
+            "included": true,
+            "value": "-1/2"
+          },
+          "upper": {
+            "included": true,
+            "value": "-1/2"
+          }
+        }
+      ],
+      "mapping": {},
+      "objective": [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "row": [
+        "-1"
+      ],
+      "source_order": [
+        "A",
+        "B"
+      ],
+      "split": [
+        "-1",
+        "1"
+      ],
+      "status": "EXACT",
+      "trace": [
+        {
+          "linear": {
+            "contradiction": {
+              "0": "1",
+              "11": "2",
+              "14": "1",
+              "2": "2"
+            }
+          }
+        },
+        {
+          "linear": {
+            "point": [
+              "1/2",
+              "1",
+              "1/2",
+              "1",
+              "1/2"
+            ]
+          },
+          "model": {
+            "modes": [
+              {
+                "axis": [
+                  "1/2"
+                ],
+                "denominator": "1",
+                "universal": "1"
+              }
+            ],
+            "nominal": {
+              "A": [
+                "1"
+              ],
+              "B": [
+                "2"
+              ]
+            },
+            "observations": {
+              "a": "1",
+              "b": "2",
+              "kb": "-1"
+            },
+            "prediction": "-1/2",
+            "scales": {
+              "x": "2"
+            }
+          },
+          "projection": {
+            "certificates": {
+              "lower": {
+                "closure": [
+                  "1/2",
+                  "1",
+                  "1/2",
+                  "1",
+                  "0"
+                ],
+                "face": {
+                  "point": [
+                    "1/2",
+                    "1",
+                    "1/2",
+                    "1",
+                    "1/2"
+                  ]
+                },
+                "model": {
+                  "modes": [
+                    {
+                      "axis": [
+                        "1/2"
+                      ],
+                      "denominator": "1",
+                      "universal": "1"
+                    }
+                  ],
+                  "nominal": {
+                    "A": [
+                      "1"
+                    ],
+                    "B": [
+                      "2"
+                    ]
+                  },
+                  "observations": {
+                    "a": "1",
+                    "b": "2",
+                    "kb": "-1"
+                  },
+                  "prediction": "-1/2",
+                  "scales": {
+                    "x": "2"
+                  }
+                },
+                "weights": {
+                  "1": "1/2",
+                  "3": "1",
+                  "4": "1/2",
+                  "6": "1/2"
+                }
+              },
+              "upper": {
+                "closure": [
+                  "1/2",
+                  "1",
+                  "1/2",
+                  "1",
+                  "0"
+                ],
+                "face": {
+                  "point": [
+                    "1/2",
+                    "1",
+                    "1/2",
+                    "1",
+                    "1/2"
+                  ]
+                },
+                "model": {
+                  "modes": [
+                    {
+                      "axis": [
+                        "1/2"
+                      ],
+                      "denominator": "1",
+                      "universal": "1"
+                    }
+                  ],
+                  "nominal": {
+                    "A": [
+                      "1"
+                    ],
+                    "B": [
+                      "2"
+                    ]
+                  },
+                  "observations": {
+                    "a": "1",
+                    "b": "2",
+                    "kb": "-1"
+                  },
+                  "prediction": "-1/2",
+                  "scales": {
+                    "x": "2"
+                  }
+                },
+                "weights": {
+                  "0": "1/2",
+                  "10": "1/2",
+                  "2": "1"
+                }
+              }
+            },
+            "range": {
+              "lower": {
+                "included": true,
+                "value": "-1/2"
+              },
+              "upper": {
+                "included": true,
+                "value": "-1/2"
+              }
+            }
+          }
+        }
+      ],
+      "weights": {
+        "A": "1"
+      }
+    },
+    "check_b": {
+      "affine_rank": 1,
+      "calibration": "x",
+      "example": {
+        "modes": [
+          {
+            "axis": [
+              "1"
+            ],
+            "denominator": "1",
+            "universal": "1"
+          }
+        ],
+        "nominal": {
+          "A": [
+            "1"
+          ],
+          "B": [
+            "2"
+          ]
+        },
+        "observations": {
+          "a": "1",
+          "b": "2",
+          "ka": "-1"
+        },
+        "prediction": "-2",
+        "scales": {
+          "x": "1"
+        }
+      },
+      "intervals": [
+        {
+          "lower": {
+            "included": true,
+            "value": "-2"
+          },
+          "upper": {
+            "included": true,
+            "value": "-2"
+          }
+        }
+      ],
+      "mapping": {},
+      "objective": [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "row": [
+        "-1"
+      ],
+      "source_order": [
+        "A",
+        "B"
+      ],
+      "split": [
+        "-1",
+        "1"
+      ],
+      "status": "EXACT",
+      "trace": [
+        {
+          "linear": {
+            "contradiction": {
+              "0": "1",
+              "11": "1",
+              "7": "1"
+            }
+          }
+        },
+        {
+          "linear": {
+            "point": [
+              "1",
+              "2",
+              "1",
+              "1",
+              "1"
+            ]
+          },
+          "model": {
+            "modes": [
+              {
+                "axis": [
+                  "1"
+                ],
+                "denominator": "1",
+                "universal": "1"
+              }
+            ],
+            "nominal": {
+              "A": [
+                "1"
+              ],
+              "B": [
+                "2"
+              ]
+            },
+            "observations": {
+              "a": "1",
+              "b": "2",
+              "ka": "-1"
+            },
+            "prediction": "-2",
+            "scales": {
+              "x": "1"
+            }
+          },
+          "projection": {
+            "certificates": {
+              "lower": {
+                "closure": [
+                  "1",
+                  "2",
+                  "1",
+                  "1",
+                  "0"
+                ],
+                "face": {
+                  "point": [
+                    "1",
+                    "2",
+                    "1",
+                    "1",
+                    "1"
+                  ]
+                },
+                "model": {
+                  "modes": [
+                    {
+                      "axis": [
+                        "1"
+                      ],
+                      "denominator": "1",
+                      "universal": "1"
+                    }
+                  ],
+                  "nominal": {
+                    "A": [
+                      "1"
+                    ],
+                    "B": [
+                      "2"
+                    ]
+                  },
+                  "observations": {
+                    "a": "1",
+                    "b": "2",
+                    "ka": "-1"
+                  },
+                  "prediction": "-2",
+                  "scales": {
+                    "x": "1"
+                  }
+                },
+                "weights": {
+                  "1": "2",
+                  "11": "2",
+                  "5": "1"
+                }
+              },
+              "upper": {
+                "closure": [
+                  "1",
+                  "2",
+                  "1",
+                  "1",
+                  "0"
+                ],
+                "face": {
+                  "point": [
+                    "1",
+                    "2",
+                    "1",
+                    "1",
+                    "1"
+                  ]
+                },
+                "model": {
+                  "modes": [
+                    {
+                      "axis": [
+                        "1"
+                      ],
+                      "denominator": "1",
+                      "universal": "1"
+                    }
+                  ],
+                  "nominal": {
+                    "A": [
+                      "1"
+                    ],
+                    "B": [
+                      "2"
+                    ]
+                  },
+                  "observations": {
+                    "a": "1",
+                    "b": "2",
+                    "ka": "-1"
+                  },
+                  "prediction": "-2",
+                  "scales": {
+                    "x": "1"
+                  }
+                },
+                "weights": {
+                  "0": "2",
+                  "3": "2",
+                  "4": "1",
+                  "7": "2"
+                }
+              }
+            },
+            "range": {
+              "lower": {
+                "included": true,
+                "value": "-2"
+              },
+              "upper": {
+                "included": true,
+                "value": "-2"
+              }
+            }
+          }
+        }
+      ],
+      "weights": {
+        "B": "1"
+      }
+    }
+  },
+  "format": "physics-cas/exchange/1",
+  "input": {
+    "channels": [
+      "x"
+    ],
+    "composition": {
+      "A": {
+        "x": "0"
+      },
+      "B": {
+        "x": "1"
+      }
+    },
+    "forecasts": {
+      "check_a": {
+        "clock": {
+          "x": "1"
+        },
+        "omit": [
+          "ka"
+        ],
+        "source": "A"
+      },
+      "check_b": {
+        "clock": {
+          "x": "1"
+        },
+        "omit": [
+          "kb"
+        ],
+        "source": "B"
+      }
+    },
+    "network": {
+      "scales": {
+        "x": [
+          "1",
+          "2"
+        ]
+      }
+    },
+    "observations": {
+      "a": {
+        "band": [
+          "1",
+          "1"
+        ],
+        "response": {
+          "x": "1"
+        },
+        "source": "A"
+      },
+      "b": {
+        "band": [
+          "2",
+          "2"
+        ],
+        "response": {
+          "x": "1"
+        },
+        "source": "B"
+      },
+      "ka": {
+        "band": [
+          "-1",
+          "-1"
+        ],
+        "clock": {
+          "x": "1"
+        },
+        "source": "A"
+      },
+      "kb": {
+        "band": [
+          "-1",
+          "-1"
+        ],
+        "clock": {
+          "x": "1"
+        },
+        "source": "B"
+      }
+    }
+  },
+  "links": [],
+  "network": {
+    "affine_rank": 1,
+    "source_order": [
+      "A",
+      "B"
+    ],
+    "split": [
+      "-1",
+      "1"
+    ],
+    "status": "INCOMPATIBLE",
+    "trace": [
+      {
+        "linear": {
+          "contradiction": {
+            "0": "1",
+            "13": "1",
+            "2": "1"
+          }
+        }
+      },
+      {
+        "linear": {
+          "contradiction": {
+            "0": "1",
+            "3": "1",
+            "4": "1",
+            "7": "1",
+            "8": "1"
+          }
+        }
+      }
+    ]
+  },
+  "rows": {
+    "a": {
+      "calibration": null,
+      "row": [
+        "1"
+      ],
+      "weights": {
+        "A": "1"
+      }
+    },
+    "b": {
+      "calibration": null,
+      "row": [
+        "1"
+      ],
+      "weights": {
+        "B": "1"
+      }
+    },
+    "ka": {
+      "calibration": "x",
+      "row": [
+        "-1"
+      ],
+      "weights": {
+        "A": "1"
+      }
+    },
+    "kb": {
+      "calibration": "x",
+      "row": [
+        "-1"
+      ],
+      "weights": {
+        "B": "1"
+      }
+    }
+  },
+  "source_charges": {
+    "A": [
+      "0"
+    ],
+    "B": [
+      "1"
+    ]
+  },
+  "source_order": [
+    "A",
+    "B"
+  ],
+  "sympy": "1.14.0"
+}

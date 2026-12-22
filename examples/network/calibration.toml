@@ -1,0 +1,15 @@
+# Synthetic. Two clocks would require incompatible values of one calibration.
+channels = ["x"]
+[network.scales]
+x = ["1","2"]
+[composition]
+A = {x="0"}
+B = {x="1"}
+[observations]
+a = {source="A", response={x="1"}, band=["1","1"]}
+b = {source="B", response={x="1"}, band=["2","2"]}
+ka = {source="A", clock={x="1"}, band=["-1","-1"]}
+kb = {source="B", clock={x="1"}, band=["-1","-1"]}
+[forecasts]
+check_a = {source="A", clock={x="1"}, omit=["ka"]}
+check_b = {source="B", clock={x="1"}, omit=["kb"]}

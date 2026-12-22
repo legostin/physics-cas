@@ -1,0 +1,14 @@
+# Synthetic. Every pair admits a positive model, all three together do not.
+channels = ["x","y"]
+[network]
+[composition]
+A = {x="0", y="0"}
+B = {x="1", y="0"}
+C = {x="0", y="1"}
+[observations]
+ax = {source="A", response={x="1"}, band=["0","0"]}
+ay = {source="A", response={y="1"}, band=["0","0"]}
+bx = {source="B", response={x="1"}, band=["1","1"]}
+by = {source="B", response={y="1"}, band=["-2","-2"]}
+cx = {source="C", response={x="1"}, band=["-2","-2"]}
+cy = {source="C", response={y="1"}, band=["1","1"]}

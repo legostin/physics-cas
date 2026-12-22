@@ -1,0 +1,18 @@
+# Synthetic mixed-source measurements. Three independent scalar modes.
+channels = ["x","y","z"]
+[network]
+[composition]
+A = {x="0",y="0",z="0"}
+B = {x="1",y="0",z="0"}
+C = {x="0",y="1",z="0"}
+[observations]
+ax = {source="A", response={x="1"}, band=["0","0"]}
+ay = {source="A", response={y="1"}, band=["0","0"]}
+az = {source="A", response={z="1"}, band=["1","1"]}
+bax = {source={B="1",A="-1"}, response={x="1"}, band=["1","1"]}
+bay = {source={B="1",A="-1"}, response={y="1"}, band=["0","0"]}
+baz = {source={B="1",A="-1"}, response={z="1"}, band=["0","0"]}
+cay = {source={C="1",A="-1"}, response={y="1"}, band=["1","1"]}
+caz = {source={C="1",A="-1"}, response={z="1"}, band=["0","0"]}
+[forecasts]
+cax = {source={C="1",A="-1"}, response={x="1"}}

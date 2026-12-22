@@ -1,0 +1,22 @@
+# Conditional composition-only scenario. See research/017-network.md.
+channels = ["q", "alpha"]
+
+[network.scales]
+alpha = ["9/10", "11/10"]  # common sensitivity factor, illustrative
+
+[composition]
+Earth = {q="-120/10000", alpha="211/100000"}
+Sun = {q="-476/10000", alpha="778/1000000"}
+Moon = {q="-127/10000", alpha="193/100000"}
+
+[observations]
+ti_pt = {source="Earth", fall={q="-330/10^5", alpha="-190/10^5"}, band=["-91/10","61/10"]}
+be_ti = {source="Earth", fall={q="-712/10^5", alpha="-1546/10^6"}, band=["-330","390"]}
+be_al = {source="Sun", fall={q="-513/10^5", alpha="-986/10^6"}, band=["-210","210"]}
+llr = {source="Sun", contrast=["Earth","Moon"], band=["-340","180"]}
+
+# Two proposed differences in Eotvos parameters, neither supplied as data.
+[forecasts]
+L = {source={Moon="1", Earth="-1"}, fall={q="-330/10^5", alpha="-190/10^5"}}
+B = {source={Moon="1", Earth="-1"}, fall={q="-513/10^5", alpha="-986/10^6"}}
+optical = {source="Sun", clock={alpha="1"}}

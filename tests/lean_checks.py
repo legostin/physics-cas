@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_network_certificates(self):
+        from research.network_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(model=name):
+                source = (EXAMPLES / f"network/{name}.lean").read_text()
+                verify(source, theorem=synthesis_lean.THEOREM)
+        verify(
+            (EXAMPLES / "network/Reciprocity.lean").read_text(),
+            theorem="Network.bounds",
+            also=LEMMAS,
+        )
+
+    def test_network_reject_false_reciprocal(self):
+        source = (EXAMPLES / "network/Reciprocity.lean").read_text()
+        wrong = source.replace("158111/16233 *", "158110/16233 *", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Network.lunar")
+
+    def test_network_reject_tighter_bound(self):
+        source = (EXAMPLES / "network/Reciprocity.lean").read_text()
+        wrong = source.replace("-90248617/421310", "-90248616/421310", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Network.bounds")
+
     def test_matter_certificates(self):
         for name in ("solar", "design", "alloys", "four", "two", "impossible"):
             with self.subTest(model=name):

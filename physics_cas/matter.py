@@ -38,6 +38,10 @@ def invisible(charges, groups, proof):
 def sources(raw, channels, groups, materials):
     if len(groups) != 2 or not isinstance(raw, dict) or set(raw) != set(groups):
         raise ValueError("Для composition нужны составы ровно двух наблюдаемых источников")
+    return read_charges(raw, channels, groups, materials)
+
+
+def read_charges(raw, channels, groups, materials):
     charges = {}
     for s in groups:
         if isinstance(raw[s], str) and raw[s] in materials:

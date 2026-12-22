@@ -4,6 +4,15 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Predicting combinations of readings at a new source
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/network/lunar.toml
+scripts/network --replay
+~~~
+
+[Study 017](../research/017-network.md) uses the [multi-source solver](network.md) to test a common set of scalar couplings, including signed source mixtures and shared sensitivity factors. Two proposed lunar versus terrestrial free-fall readings are individually unbounded above. The program finds a bounded combination through reciprocity. Its lower bound assumes no extra self-gravity contribution to the lunar ranging signal. Zero new force still fits the data. [Lean](../examples/network/Reciprocity.lean) checks the reciprocal identity and the conditional bounds. The [synthetic controls](../reports/network/controls.json) show how fitting every source pair can miss a global contradiction.
+
 ## Reconstructing scalar couplings from composition
 
 ~~~sh

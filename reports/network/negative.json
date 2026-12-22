@@ -1,0 +1,234 @@
+{
+  "channels": [
+    "x",
+    "y"
+  ],
+  "forecasts": {},
+  "format": "physics-cas/exchange/1",
+  "input": {
+    "channels": [
+      "x",
+      "y"
+    ],
+    "composition": {
+      "A": {
+        "x": "0",
+        "y": "0"
+      },
+      "B": {
+        "x": "1",
+        "y": "0"
+      },
+      "C": {
+        "x": "0",
+        "y": "1"
+      }
+    },
+    "network": {},
+    "observations": {
+      "ax": {
+        "band": [
+          "0",
+          "0"
+        ],
+        "response": {
+          "x": "1"
+        },
+        "source": "A"
+      },
+      "ay": {
+        "band": [
+          "0",
+          "0"
+        ],
+        "response": {
+          "y": "1"
+        },
+        "source": "A"
+      },
+      "bx": {
+        "band": [
+          "1",
+          "1"
+        ],
+        "response": {
+          "x": "1"
+        },
+        "source": "B"
+      },
+      "by": {
+        "band": [
+          "-2",
+          "-2"
+        ],
+        "response": {
+          "y": "1"
+        },
+        "source": "B"
+      },
+      "cx": {
+        "band": [
+          "-2",
+          "-2"
+        ],
+        "response": {
+          "x": "1"
+        },
+        "source": "C"
+      },
+      "cy": {
+        "band": [
+          "1",
+          "1"
+        ],
+        "response": {
+          "y": "1"
+        },
+        "source": "C"
+      }
+    }
+  },
+  "links": [],
+  "network": {
+    "affine_rank": 2,
+    "source_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "status": "INCOMPATIBLE",
+    "trace": [
+      {
+        "linear": {
+          "point": [
+            "0",
+            "0",
+            "1",
+            "-2",
+            "-2",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        "violation": "negative",
+        "weights": [
+          "-2",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "linear": {
+          "contradiction": {
+            "0": "1",
+            "11": "1/2",
+            "13": "1/2",
+            "16": "1/2",
+            "18": "1/2",
+            "20": "1",
+            "7": "1/2",
+            "9": "1/2"
+          }
+        }
+      },
+      {
+        "linear": {
+          "contradiction": {
+            "0": "1",
+            "11": "1/2",
+            "13": "1/2",
+            "16": "1/2",
+            "18": "1/2",
+            "2": "1",
+            "4": "1",
+            "7": "1/2",
+            "9": "1/2"
+          }
+        }
+      }
+    ]
+  },
+  "rows": {
+    "ax": {
+      "calibration": null,
+      "row": [
+        "1",
+        "0"
+      ],
+      "weights": {
+        "A": "1"
+      }
+    },
+    "ay": {
+      "calibration": null,
+      "row": [
+        "0",
+        "1"
+      ],
+      "weights": {
+        "A": "1"
+      }
+    },
+    "bx": {
+      "calibration": null,
+      "row": [
+        "1",
+        "0"
+      ],
+      "weights": {
+        "B": "1"
+      }
+    },
+    "by": {
+      "calibration": null,
+      "row": [
+        "0",
+        "1"
+      ],
+      "weights": {
+        "B": "1"
+      }
+    },
+    "cx": {
+      "calibration": null,
+      "row": [
+        "1",
+        "0"
+      ],
+      "weights": {
+        "C": "1"
+      }
+    },
+    "cy": {
+      "calibration": null,
+      "row": [
+        "0",
+        "1"
+      ],
+      "weights": {
+        "C": "1"
+      }
+    }
+  },
+  "source_charges": {
+    "A": [
+      "0",
+      "0"
+    ],
+    "B": [
+      "1",
+      "0"
+    ],
+    "C": [
+      "0",
+      "1"
+    ]
+  },
+  "source_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "sympy": "1.14.0"
+}

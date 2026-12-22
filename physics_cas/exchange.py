@@ -39,6 +39,8 @@ class Run:
     proof: ExchangeProof
 
     def certificate(self):
+        if not self.proof.claims:
+            raise ValueError("Нет завершённых вычислений для сертификата")
         return self.proof.finish()
 
 
@@ -202,6 +204,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "network" in data:
+        from .network import solve
+
+        return solve(data)
     if not isinstance(data, dict) or set(data) - {
         "channels",
         "observations",
@@ -327,6 +333,33 @@ def _union(segments):
 
 
 def summary(report):
+    if "network" in report:
+        print(
+            "Общая модель ·",
+            report["network"]["status"],
+            "· источников",
+            len(report["source_order"]),
+        )
+        if "example" in report["network"]:
+            print("Полей в примере ·", len(report["network"]["example"]["modes"]))
+        for name, item in report["forecasts"].items():
+            print(
+                name,
+                "·",
+                item["status"],
+                "·",
+                _union(item["intervals"]) if "intervals" in item else item.get("rays", ""),
+            )
+        for item in report["links"]:
+            expr = " + ".join(f"({v})·{k}" for k, v in item["coefficients"].items())
+            print(
+                "Связь ·",
+                expr,
+                "·",
+                item["status"],
+                _union(item["intervals"]) if "intervals" in item else "",
+            )
+        return
     for source, item in report["independent"].items():
         print(source, "· совместимость", item["feasible"])
         for law in item["relations"]:

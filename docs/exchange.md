@@ -6,6 +6,8 @@
 
 Для двух источников с известными составами используйте [режим composition](matter.md). Он восстанавливает коэффициенты взаимодействия, проверяет минимальное число полей и подбирает пробы для опровержения однополевой модели.
 
+Для произвольного числа полей и нескольких источников добавьте [таблицу network](network.md). В этом режиме доступны общая калибровка, взвешенные суммы откликов и автоматический поиск связей между предложенными пробами.
+
 ~~~sh
 uv run --locked python -m physics_cas exchange examples/exchange/solar.toml --json build/solar.json
 uv run --locked python -m physics_cas exchange --replay build/solar.json
