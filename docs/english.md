@@ -21,7 +21,11 @@ uv run --locked python -m physics_cas exchange --audit-portals reports/portals/c
 scripts/portals --replay
 uv run --locked python -m physics_cas exchange examples/structure/nonlocal.toml
 scripts/structure --replay
+uv run --locked python -m physics_cas exchange examples/probes/pion.toml
+scripts/probes --replay
 ~~~
+
+The [partial response solver](probes.md) infers shared poles from individual bilinear observations with bounded calibration errors. [Study 026](../research/026-probes.md) tests a differential relation between the electromagnetic and gravitational form factors of the pion. One candidate fits five published JLab bands and predicts the sixth within its band. A charge-radius test then excludes those fixed coefficients for positive mixtures in the stated mass range. The refit uses all data. The gravitational input is a normalized lattice parametrization with a different pion mass. The comparison gives a conditional consistency test.
 
 The [structure solver](structure.md) infers signed static modes, masses and coupling directions from symmetric response matrices. In [study 025](../research/025-structure.md), six synthetic samples admit an exact six-pole fit. At a withheld momentum every local fit with at most six distinct nonnegative squared masses and no contact term predicts a negative response, even with 1% training tolerances. A single pole with an exponential factor predicts the positive value exactly. This is a test of model discrimination on known inputs. The static data alone cannot identify particle spin or establish a unified theory.
 

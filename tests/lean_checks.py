@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_probe_certificates(self):
+        from research.probes_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"probes/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_probe_reject_false_radius_and_prediction(self):
+        import json
+
+        src = (EXAMPLES / "probes/pion.lean").read_text()
+        link = json.loads((EXAMPLES.parent / "reports/probes/pion.json").read_text())["probes"][
+            "link"
+        ]
+        for value in (link["slope"]["chord"]["upper"], link["second"]["holdout"][0]["prediction"]):
+            with self.subTest(value=value):
+                self.assertIn(value, src)
+                with self.assertRaisesRegex(
+                    RuntimeError, "unsolved goals|⊢ False|linear_combination|⊢ [0-9]+ / [0-9]+ ≤ 0"
+                ):
+                    verify(src.replace(value, "0", 1), theorem=synthesis_lean.THEOREM)
+
     def test_structure_certificates(self):
         from research.structure_checks import CASES, LEMMAS
 

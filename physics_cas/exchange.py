@@ -216,6 +216,11 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    # Mediator designs also have a [probes] table of candidate experiments.
+    if isinstance(data, dict) and set(data) == {"channels", "probes"}:
+        from .probes import solve
+
+        return solve(data)
     if isinstance(data, dict) and "structure" in data:
         from .structure import solve
 
@@ -377,6 +382,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "probes" in report and "mediators" not in report:
+        from .probes import summary as probes_summary
+
+        return probes_summary(report)
     if "structure" in report:
         from .structure import summary as structure_summary
 

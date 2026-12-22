@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="540" viewBox="0 0 1140 540" role="img">
+<title>Проверка формулы со второй производной</title>
+<desc>Прогноз попадает в полосу Jefferson Lab. Верхняя граница квадрата радиуса ниже полосы NA7. Повторная подгонка использует оба результата.</desc>
+<rect width="1140" height="540" fill="#f5f8fb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="48" text-anchor="start" font-size="30" font-weight="700" fill="#132d48">Одна формула, две проверки</text>
+<text x="36" y="80" text-anchor="start" font-size="19" font-weight="400" fill="#132d48">Точка при 2,45 ГэВ² и радиус не участвовали в выборе первой пары коэффициентов.</text>
+<rect x="24" y="109" width="536" height="350" rx="14" fill="white"/>
+<text x="52" y="149" text-anchor="start" font-size="22" font-weight="700" fill="#132d48">F при Q² = 2,45 ГэВ²</text>
+<text x="53" y="184" text-anchor="start" font-size="17" font-weight="700" fill="#185a9d">Jefferson Lab</text>
+<text x="530" y="184" text-anchor="end" font-size="17" font-weight="700" fill="#185a9d">0,1547 – 0,1835</text>
+<rect x="150.85" y="202" width="263.81" height="195" fill="#dcecfb"/>
+<path d="M150.85 202 L414.66 202" fill="none" stroke="#185a9d" stroke-width="4"/>
+<text x="53" y="250" text-anchor="start" font-size="17" font-weight="700" fill="#b33b26">Прогноз</text>
+<text x="530" y="250" text-anchor="end" font-size="17" font-weight="700" fill="#b33b26">0,16569</text>
+<path d="M62 267 L520 267" fill="none" stroke="#afbecb" stroke-width="1"/>
+<circle cx="251.56" cy="267" r="7" fill="#b33b26" stroke="white" stroke-width="2"/>
+<text x="53" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#007266">Повторный подбор</text>
+<text x="530" y="357" text-anchor="end" font-size="17" font-weight="700" fill="#007266">0,17382</text>
+<path d="M62 374 L520 374" fill="none" stroke="#afbecb" stroke-width="1"/>
+<circle cx="325.97" cy="374" r="7" fill="#007266" stroke="white" stroke-width="2"/>
+<path d="M62.0 400 L62.0 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="62.0" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,145</text>
+<path d="M153.6 400 L153.6 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="153.6" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,155</text>
+<path d="M245.2 400 L245.2 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="245.2" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,165</text>
+<path d="M336.8 400 L336.8 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="336.8" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,175</text>
+<path d="M428.4 400 L428.4 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="428.4" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,185</text>
+<path d="M520.0 400 L520.0 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="520.0" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,195</text>
+<rect x="580" y="109" width="536" height="350" rx="14" fill="white"/>
+<text x="608" y="149" text-anchor="start" font-size="22" font-weight="700" fill="#132d48">Средний квадрат радиуса, фм²</text>
+<text x="609" y="184" text-anchor="start" font-size="17" font-weight="700" fill="#185a9d">NA7</text>
+<text x="1086" y="184" text-anchor="end" font-size="17" font-weight="700" fill="#185a9d">0,4310 – 0,4470</text>
+<rect x="856.16" y="202" width="146.56" height="195" fill="#dcecfb"/>
+<path d="M856.16 202 L1002.72 202" fill="none" stroke="#185a9d" stroke-width="4"/>
+<text x="609" y="250" text-anchor="start" font-size="17" font-weight="700" fill="#b33b26">Прогноз</text>
+<text x="1086" y="250" text-anchor="end" font-size="17" font-weight="700" fill="#b33b26">0,41537</text>
+<path d="M618 267 L1076 267" fill="none" stroke="#afbecb" stroke-width="1"/>
+<circle cx="713.0" cy="267" r="7" fill="#b33b26" stroke="white" stroke-width="2"/>
+<text x="609" y="357" text-anchor="start" font-size="17" font-weight="700" fill="#007266">Повторный подбор</text>
+<text x="1086" y="357" text-anchor="end" font-size="17" font-weight="700" fill="#007266">0,43191</text>
+<path d="M618 374 L1076 374" fill="none" stroke="#afbecb" stroke-width="1"/>
+<circle cx="864.47" cy="374" r="7" fill="#007266" stroke="white" stroke-width="2"/>
+<path d="M618 298 L778.13 298" fill="none" stroke="#b33b26" stroke-width="2"/>
+<path d="M778.13 291 L778.13 305" fill="none" stroke="#b33b26" stroke-width="3"/>
+<text x="787.13" y="304" text-anchor="start" font-size="16" font-weight="700" fill="#b33b26">предел 0,42249</text>
+<path d="M618.0 400 L618.0 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="618.0" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,405</text>
+<path d="M709.6 400 L709.6 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="709.6" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,415</text>
+<path d="M801.2 400 L801.2 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="801.2" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,425</text>
+<path d="M892.8 400 L892.8 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="892.8" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,435</text>
+<path d="M984.4 400 L984.4 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="984.4" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,445</text>
+<path d="M1076.0 400 L1076.0 407" fill="none" stroke="#132d48" stroke-width="1"/>
+<text x="1076.0" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#132d48">0,455</text>
+<text x="36" y="491" text-anchor="start" font-size="17" font-weight="400" fill="#132d48">Голубая полоса показывает принятый допуск каждого опыта. Предел справа учитывает изменение</text>
+<text x="36" y="516" text-anchor="start" font-size="17" font-weight="400" fill="#132d48">масс при фиксированных коэффициентах. Повторный подбор использует все данные.</text>
+</g></svg>
