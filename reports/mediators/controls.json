@@ -1,0 +1,17 @@
+{
+  "independent_checks": {
+    "antimatter": 4,
+    "recover": 15,
+    "robust": 7,
+    "robust_no_alpha": 7,
+    "scalar": 1,
+    "sparse": 11,
+    "vector": 1,
+    "without_alpha": 7
+  },
+  "minima": {
+    "recover": 3,
+    "sparse": 2
+  },
+  "target": "1/10000"
+}

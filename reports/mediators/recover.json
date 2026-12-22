@@ -1,0 +1,973 @@
+{
+  "channels": [
+    "x",
+    "y"
+  ],
+  "compiled": {
+    "bounds": [
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "forms": {
+      "scalar": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-500000"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "500000"
+          ]
+        ],
+        [
+          [
+            "-1000000",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "1000000",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-500000"
+          ],
+          [
+            "-500000",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "500000"
+          ],
+          [
+            "500000",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1000000"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1000000"
+          ]
+        ]
+      ],
+      "vector": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-500000"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "500000"
+          ]
+        ],
+        [
+          [
+            "1000000",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "-1000000",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "500000"
+          ],
+          [
+            "500000",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-500000"
+          ],
+          [
+            "-500000",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1000000"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-1000000"
+          ]
+        ]
+      ]
+    },
+    "order": [
+      "odd",
+      "xx",
+      "xy",
+      "yy"
+    ]
+  },
+  "format": "physics-cas/exchange/1",
+  "input": {
+    "channels": [
+      "x",
+      "y"
+    ],
+    "composition": {
+      "O": {
+        "x": "0",
+        "y": "0"
+      },
+      "X": {
+        "x": "1",
+        "y": "0"
+      },
+      "Y": {
+        "x": "0",
+        "y": "1"
+      }
+    },
+    "conjugates": {
+      "barY": "Y"
+    },
+    "mediators": {
+      "sparse": true,
+      "strength": [
+        "0",
+        "4/10^6"
+      ]
+    },
+    "observations": {
+      "odd": {
+        "band": [
+          "2",
+          "2"
+        ],
+        "difference": [
+          "barY",
+          "O"
+        ],
+        "scale": "10^6",
+        "source": "Y"
+      },
+      "xx": {
+        "band": [
+          "1",
+          "1"
+        ],
+        "difference": [
+          "X",
+          "O"
+        ],
+        "scale": "10^6",
+        "source": "X"
+      },
+      "xy": {
+        "band": [
+          "-1",
+          "-1"
+        ],
+        "difference": [
+          "Y",
+          "O"
+        ],
+        "scale": "10^6",
+        "source": "X"
+      },
+      "yy": {
+        "band": [
+          "0",
+          "0"
+        ],
+        "difference": [
+          "Y",
+          "O"
+        ],
+        "scale": "10^6",
+        "source": "Y"
+      }
+    }
+  },
+  "mediators": {
+    "modes": [
+      {
+        "axis": [
+          "0",
+          "1"
+        ],
+        "sector": "vector",
+        "strength": "1/1000000"
+      },
+      {
+        "axis": [
+          "1",
+          "-1"
+        ],
+        "sector": "scalar",
+        "strength": "1/500000"
+      }
+    ],
+    "predictions": {
+      "odd": "2",
+      "xx": "1",
+      "xy": "-1",
+      "yy": "0"
+    },
+    "readings": [
+      "odd",
+      "xx",
+      "xy",
+      "yy"
+    ],
+    "status": "COMPATIBLE",
+    "support": {
+      "scalar": [
+        "x",
+        "y"
+      ],
+      "vector": [
+        "x",
+        "y"
+      ]
+    },
+    "trace": [
+      {
+        "added": {
+          "axis": [
+            "1",
+            "-1"
+          ],
+          "sector": "scalar"
+        },
+        "columns": 5,
+        "gap": "1"
+      },
+      {
+        "columns": 6,
+        "gap": "0"
+      }
+    ]
+  },
+  "sparse": {
+    "attempts": [
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "1"
+          },
+          "squares": {
+            "scalar": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 2,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "scalar": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 2,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "vector": [
+              "x"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "1"
+          },
+          "squares": {
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "vector": [
+            "x"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 2,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "vector": [
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "vector": [
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 2,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x",
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "2/3",
+            "7": "1/3"
+          },
+          "squares": {
+            "scalar": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x",
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "added": {
+              "axis": [
+                "1",
+                "-1"
+              ],
+              "sector": "scalar"
+            },
+            "columns": 3,
+            "gap": "1"
+          },
+          {
+            "columns": 4,
+            "gap": "2/3"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x"
+            ],
+            "vector": [
+              "x"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "1"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x"
+          ],
+          "vector": [
+            "x"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 3,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x"
+            ],
+            "vector": [
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "5": "1"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x"
+          ],
+          "vector": [
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 3,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "y"
+            ],
+            "vector": [
+              "x"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": [
+              {
+                "axis": [
+                  "1000000"
+                ],
+                "weight": "1/1000000"
+              }
+            ]
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "y"
+          ],
+          "vector": [
+            "x"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 3,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "y"
+            ],
+            "vector": [
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "y"
+          ],
+          "vector": [
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 3,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "vector": [
+              "x",
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "vector": [
+              {
+                "axis": [
+                  "1000000",
+                  "0"
+                ],
+                "weight": "1/1000000"
+              }
+            ]
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "vector": [
+            "x",
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 3,
+            "gap": "1"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x",
+              "y"
+            ],
+            "vector": [
+              "x"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "2/3",
+            "7": "1/3"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x",
+            "y"
+          ],
+          "vector": [
+            "x"
+          ]
+        },
+        "trace": [
+          {
+            "added": {
+              "axis": [
+                "1",
+                "-1"
+              ],
+              "sector": "scalar"
+            },
+            "columns": 4,
+            "gap": "1"
+          },
+          {
+            "columns": 5,
+            "gap": "2/3"
+          }
+        ]
+      },
+      {
+        "modes": [
+          {
+            "axis": [
+              "0",
+              "1"
+            ],
+            "sector": "vector",
+            "strength": "1/1000000"
+          },
+          {
+            "axis": [
+              "1",
+              "-1"
+            ],
+            "sector": "scalar",
+            "strength": "1/500000"
+          }
+        ],
+        "predictions": {
+          "odd": "2",
+          "xx": "1",
+          "xy": "-1",
+          "yy": "0"
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "COMPATIBLE",
+        "support": {
+          "scalar": [
+            "x",
+            "y"
+          ],
+          "vector": [
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "added": {
+              "axis": [
+                "1",
+                "-1"
+              ],
+              "sector": "scalar"
+            },
+            "columns": 4,
+            "gap": "1"
+          },
+          {
+            "columns": 5,
+            "gap": "0"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "x"
+            ],
+            "vector": [
+              "x",
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "0": "2/3",
+            "6": "1/3"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": []
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "x"
+          ],
+          "vector": [
+            "x",
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "added": {
+              "axis": [
+                "1",
+                "1"
+              ],
+              "sector": "vector"
+            },
+            "columns": 4,
+            "gap": "1"
+          },
+          {
+            "columns": 5,
+            "gap": "2/3"
+          }
+        ]
+      },
+      {
+        "dual": {
+          "channels": {
+            "scalar": [
+              "y"
+            ],
+            "vector": [
+              "x",
+              "y"
+            ]
+          },
+          "floor": "0",
+          "integer_weights": {},
+          "prices": {
+            "2": "1"
+          },
+          "squares": {
+            "scalar": [],
+            "vector": [
+              {
+                "axis": [
+                  "1000000",
+                  "0"
+                ],
+                "weight": "1/1000000"
+              }
+            ]
+          }
+        },
+        "readings": [
+          "odd",
+          "xx",
+          "xy",
+          "yy"
+        ],
+        "status": "EXCLUDED",
+        "support": {
+          "scalar": [
+            "y"
+          ],
+          "vector": [
+            "x",
+            "y"
+          ]
+        },
+        "trace": [
+          {
+            "columns": 4,
+            "gap": "1"
+          }
+        ]
+      }
+    ],
+    "complete": true,
+    "minimum": 3,
+    "models": [
+      11
+    ]
+  },
+  "sympy": "1.14.0"
+}

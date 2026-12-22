@@ -1,0 +1,29 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/mediators
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/mediators [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.mediators_checks "$out" --verify
+else
+    uv run --locked python -m research.mediators_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in antimatter scalar vector without_alpha sparse recover robust robust_no_alpha controls; do
+    record reports/mediators "$name.json"
+done
+for name in antimatter scalar vector without_alpha sparse recover robust robust_no_alpha; do
+    record examples/mediators "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

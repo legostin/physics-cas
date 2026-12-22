@@ -8,6 +8,8 @@
 
 Для произвольного числа полей и нескольких источников добавьте [таблицу network](network.md). В этом режиме доступны общая калибровка, взвешенные суммы откликов и автоматический поиск связей между предложенными пробами.
 
+Для поиска компенсирующих друг друга скалярных и векторных вкладов используйте [таблицу mediators](mediators.md). Она включает работу с сопряжёнными телами, отношениями ускорений и непрерывными диапазонами составов.
+
 ~~~sh
 uv run --locked python -m physics_cas exchange examples/exchange/solar.toml --json build/solar.json
 uv run --locked python -m physics_cas exchange --replay build/solar.json

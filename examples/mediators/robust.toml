@@ -1,0 +1,44 @@
+# Rounded charge ratios (Z/mu, N/mu). See research/018-mediators.md.
+channels = ["p","n"]
+[mediators]
+target = "1/10000"
+tolerance = "1/10"
+steps = 36
+sectors = ["scalar","vector"]
+
+# Scenario intervals, independent across sources.
+[source_ranges]
+Earth = ["E50","E48"]
+Sun = ["S85","S87"]
+
+[composition]
+E50 = {p="50/100",n="50/100"}
+E48 = {p="48/100",n="52/100"}
+S85 = {p="85/100",n="15/100"}
+S87 = {p="87/100",n="13/100"}
+Earth = {p="49/100",n="51/100"}
+Sun = {p="86/100",n="14/100"}
+Be = {p="44384/100000",n="55480/100000"}
+Ti = {p="45961/100000",n="54147/100000"}
+Al = {p="48181/100000",n="51887/100000"}
+TA6V = {p="46061/100000",n="54044/100000"}
+PtRh = {p="40358/100000",n="59668/100000"}
+H = {p="1000000/1007825",n="0"}
+D = {p="1000000/2014102",n="1000000/2014102"}
+
+[conjugates]
+antiH = "H"
+antiD = "D"
+
+[observations]
+microscope = {source="Earth",eta=["TA6V","PtRh"],scale="10^10*10^5",band=["-91/10","61/10"]}
+be_ti = {source="Earth",eta=["Be","Ti"],scale="10^10*10^5",band=["-330","390"]}
+be_al = {source="Sun",eta=["Be","Al"],scale="10^10*10^5",band=["-210","210"]}
+# Model the reference g as the acceleration of a test body of bulk Earth composition.
+alpha_g = {source="Earth",ratio=["antiH","Earth"],band=["17/100","133/100"]}
+
+# Hypothetical null outcomes, not observations or projected instrument performance.
+[probes]
+hydrogen_sun = {source="Sun",ratio=["antiH","H"],band=["999999/10^6","1000001/10^6"]}
+deuterium_earth = {source="Earth",ratio=["antiD","D"],band=["999999/10^6","1000001/10^6"]}
+deuterium_sun = {source="Sun",ratio=["antiD","D"],band=["999999/10^6","1000001/10^6"]}

@@ -1,0 +1,17 @@
+# Synthetic exact readings of excess acceleration. The couplings are withheld.
+channels = ["x","y"]
+[mediators]
+strength = ["0","4/10^6"]
+sparse = true
+
+[composition]
+O = {x="0",y="0"}
+X = {x="1",y="0"}
+Y = {x="0",y="1"}
+[conjugates]
+barY = "Y"
+[observations]
+xx = {source="X",difference=["X","O"],scale="10^6",band=["1","1"]}
+xy = {source="X",difference=["Y","O"],scale="10^6",band=["-1","-1"]}
+yy = {source="Y",difference=["Y","O"],scale="10^6",band=["0","0"]}
+odd = {source="Y",difference=["barY","O"],scale="10^6",band=["2","2"]}

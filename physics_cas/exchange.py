@@ -50,6 +50,18 @@ def _table(data, name, limit):
     return sorted(data.items())
 
 
+def _weights(source, charges):
+    if isinstance(source, str):
+        source = {source: "1"}
+    entries = _table(source, "source", len(charges))
+    if not entries or set(source) - set(charges):
+        raise ValueError("Укажите известные источники")
+    weights = {s: Expressions(()).parse(v) for s, v in entries}
+    if not all(weights.values()):
+        raise ValueError("Удалите нулевые веса источников")
+    return weights
+
+
 def _bounds(values):
     a, b = Expressions(()).vector(values, 2)
     if a > b:
@@ -204,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "mediators" in data:
+        from .mediators import solve
+
+        return solve(data)
     if isinstance(data, dict) and "network" in data:
         from .network import solve
 
@@ -333,6 +349,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "mediators" in report:
+        from .mediators import summary as mediation_summary
+
+        return mediation_summary(report)
     if "network" in report:
         print(
             "Общая модель ·",

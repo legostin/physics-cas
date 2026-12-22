@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Generating scalar and vector interactions
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/mediators/recover.toml
+uv run --locked python -m physics_cas exchange examples/mediators/robust.toml
+scripts/mediators --replay
+~~~
+
+The [interaction search](mediators.md) starts with individual charge channels. When a proposed bound fails, it constructs a new coupling direction and repeats the fit. [Study 018](../research/018-mediators.md) recovers two interactions from four synthetic observations and exhibits a cancellation missed by a selection of matter and antihydrogen measurements. A conditional bound holds across two composition intervals given two hypothetical outcomes. [Lean](../examples/mediators/Bound.lean) checks the algebra behind the bounds. The model is static and assumes freely adjustable charges.
+
 ## Predicting combinations of readings at a new source
 
 ~~~sh

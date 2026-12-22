@@ -7,9 +7,9 @@ import sympy as sp
 
 from . import gram
 from .bands import ONE, ZERO, Band, dot, scale, unit
-from .exchange import FORMAT, Run, _bounds, _reading, _table
+from .exchange import FORMAT, Run, _bounds, _reading, _table, _weights
 from .exchange_lean import ExchangeProof
-from .expressions import Expressions, symbols
+from .expressions import symbols
 from .identities import Unresolved
 from .materials import compile_materials
 from .matter import Mode, difference, read_charges
@@ -36,15 +36,7 @@ class Probe:
 def _probe(name, item, channels, materials, charges, scales, forecast=False):
     if not isinstance(item, dict):
         raise TypeError("Для опыта нужна таблица")
-    source = item.get("source")
-    if isinstance(source, str):
-        source = {source: "1"}
-    entries = _table(source, "source", len(charges))
-    if not entries or set(source) - set(charges):
-        raise ValueError("Укажите известные источники")
-    weights = {s: Expressions(()).parse(v) for s, v in entries}
-    if not all(weights.values()):
-        raise ValueError("Удалите нулевые веса источников")
+    weights = _weights(item.get("source"), charges)
     if "contrast" in item:
         symbols([name])
         if set(item) - {"source", "contrast", "omit" if forecast else "band"}:

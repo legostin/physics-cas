@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_mediators_certificates(self):
+        from research.mediators_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(model=name):
+                verify(
+                    (EXAMPLES / f"mediators/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                )
+        verify(
+            (EXAMPLES / "mediators/Bound.lean").read_text(), theorem="Mediators.blind", also=LEMMAS
+        )
+
+    def test_mediators_reject_sign(self):
+        source = (EXAMPLES / "mediators/Bound.lean").read_text()
+        wrong = source.replace("(d * (-q))", "(d * q)", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Mediators.parity")
+
+    def test_mediators_reject_false_upper_bound(self):
+        source = (EXAMPLES / "mediators/robust.lean").read_text()
+        wrong = source.replace("(20000366421/1000000000000000 : ℝ)", "(1/100000 : ℝ)", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
     def test_network_certificates(self):
         from research.network_checks import CASES, LEMMAS
 
