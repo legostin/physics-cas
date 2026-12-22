@@ -1,0 +1,88 @@
+# Freeze the design before reading alternative synthetic outcomes.
+[[steps]]
+name = "plan"
+run = "tube"
+file = "../tube/plan.toml"
+[steps.expect]
+status = "certified"
+"plan.selected" = "middle"
+"plan.trials.middle.outer.magnetic" = ["32/15", "32/15"]
+"plan.trials.middle.outer.electric" = ["15/32", "15/32"]
+
+[[steps]]
+name = "magnetic"
+observe = "plan"
+file = "../tube/magnetic.toml"
+[steps.expect]
+"validation.sectors.magnetic" = "witness"
+"validation.sectors.electric" = "excluded"
+
+[[steps]]
+name = "electric"
+observe = "plan"
+file = "../tube/electric.toml"
+[steps.expect]
+"validation.sectors.electric" = "witness"
+"validation.sectors.magnetic" = "excluded"
+
+[[steps]]
+name = "mixed"
+observe = "plan"
+file = "../tube/mixed.toml"
+[steps.expect]
+"validation.sectors.electric" = "excluded"
+"validation.sectors.magnetic" = "excluded"
+"validation.mixture.electric_fraction" = "11/336"
+
+[[steps]]
+name = "noisy"
+run = "tube"
+file = "../tube/noisy.toml"
+[steps.expect]
+"plan.trials.middle.status" = "separated"
+
+[[steps]]
+name = "noisyMixed"
+observe = "noisy"
+file = "../tube/mixed.toml"
+[steps.expect]
+"validation.mixture.status" = "witness"
+
+[[steps]]
+name = "cubic"
+run = "tube"
+file = "../tube/cubic.toml"
+[steps.expect]
+"fits.2.status" = "excluded"
+"fits.3.point" = ["1", "-1", "1/8"]
+
+[[steps]]
+name = "pole"
+run = "tube"
+file = "../tube/pole.toml"
+[steps.expect]
+status = "excluded"
+"signs.failed" = ["D"]
+
+[[steps]]
+name = "familyB"
+export = "magnetic"
+file = "../tube/export_magnetic.toml"
+[steps.expect]
+status = "SYMBOLIC"
+checked_components = 21
+
+[[steps]]
+name = "familyE"
+export = "electric"
+file = "../tube/export_electric.toml"
+[steps.expect]
+status = "SYMBOLIC"
+checked_components = 21
+
+[[steps]]
+name = "baseline"
+run = "curved"
+file = "../curved/melvin.toml"
+[steps.expect]
+status = "SYMBOLIC"

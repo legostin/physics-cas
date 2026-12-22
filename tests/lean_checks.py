@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_tube_proofs(self):
+        from physics_cas.tube_lean import LEMMAS
+        from research.tube_checks import FIELDS, LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"tube/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        for name in FIELDS:
+            with self.subTest(case=name):
+                verify((EXAMPLES / f"tube/{name}.lean").read_text(), theorem=curved_lean.THEOREM)
+
+    def test_tube_reject_wrong_mixture(self):
+        from physics_cas.tube_lean import LEMMAS
+
+        src = (EXAMPLES / "tube/mixed.lean").read_text()
+        self.assertIn("(11/336 : ℝ)", src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace("(11/336 : ℝ)", "(1/30 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_optics_proofs(self):
         from physics_cas.optics_lean import LEMMAS
         from research.optics_checks import LEAN

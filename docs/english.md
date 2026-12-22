@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Inferring a coupling from geometry and testing a new background
+
+~~~sh
+uv run --locked python -m physics_cas tube examples/tube/plan.toml --json build/plan.json
+uv run --locked python -m physics_cas tube --resume build/plan.json --read examples/tube/mixed.toml --json build/opened.json
+scripts/tube --replay
+~~~
+
+[Study 045](../research/045-tube.md) reconstructs scalar and electromagnetic couplings from synthetic cylindrical metric profiles. Two pure sectors give the same geometry. Their local optical responses differ. A [held-out reading](../reports/tube/comparison.svg) rejects both and admits a mixed background with an electric fraction of 11/336 in the squared axis amplitude. This fraction is fitted to the reading. The example also constructs a higher-degree rival that agrees at every training point.
+
+[Tube](tube.md) uses rational projections and Bernstein bounds. A [workflow](../examples/workflow/tube.toml) transfers the inferred pure sectors to the covariant solver. Lean verifies [algebraic identities](../examples/tube/reduction.lean) after differentiation and compilation. Input translation, tensor construction and interval propagation remain external.
+
 ## Do several fields see the same geometry?
 
 ~~~sh

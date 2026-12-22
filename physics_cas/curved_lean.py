@@ -26,19 +26,27 @@ def parts(system):
 
 
 def components(system, solution):
-    for label, terms in parts(system):
+    yield from clear(parts(system), solution, system.axes)
+
+
+def clear(rows, solution, axes):
+    for label, terms in rows:
         fractions = [sp.cancel(t).as_numer_denom() for t in terms if t != 0]
         if not fractions:
             continue
         denom = sp.factor(sp.lcm([d for _, d in fractions]))
         nums = tuple(sp.factor(n * sp.cancel(denom / d)) for n, d in fractions)
-        weights, remainder = solution.divide(sum(nums), system.axes)
+        weights, remainder = solution.divide(sum(nums), axes)
         if remainder != 0:
             raise ArithmeticError("Ненулевой остаток " + label)
         yield Component(label, denom, nums, tuple(map(sp.factor, weights)))
 
 
 def generate(run):
+    return identities(run.parts, run.solution.relations)
+
+
+def identities(checks, relations=()):
     used = set()
 
     def render(e):
@@ -55,15 +63,15 @@ def generate(run):
 
     claims = []
     proof = []
-    for i, c in enumerate(run.parts):
+    for i, c in enumerate(checks):
         value = " + ".join(map(render, c.numerators))
         claims.append(f"-- {c.label}, cleared denominator {c.denominator}\n    {value} = 0")
         cert = " + ".join(f"{render(v)} * h{j}" for j, v in enumerate(c.multipliers) if v != 0)
         step = f"linear_combination {cert}" if cert else "ring1"
-        proof.append(("  constructor\n  · " if i + 1 < len(run.parts) else "  ") + step)
+        proof.append(("  constructor\n  · " if i + 1 < len(checks) else "  ") + step)
     if not claims:
         raise ValueError("Нет нетривиальных компонент для проверки")
-    hyps = [f"(h{i} : {render(v)} = 0)" for i, v in enumerate(run.solution.relations)]
+    hyps = [f"(h{i} : {render(v)} = 0)" for i, v in enumerate(relations)]
     if used:
         hyps.insert(0, "(" + " ".join("p_" + s for s in sorted(used)) + " : ℝ)")
     return f"""-- Sufficient polynomial identities in the selected chart after substitution.

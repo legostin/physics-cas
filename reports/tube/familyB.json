@@ -1,0 +1,186 @@
+{
+  "certificates": {
+    "maxwell(p)": {
+      "denominator": "2*(b + 1)*(b*y**2 - b*y - 1)**3",
+      "multipliers": [],
+      "numerators": [
+        "q**3*(y - 1)**3*(b*y - b - 2)",
+        "-q**3*(y - 1)**3*(b*y - b - 2)"
+      ]
+    },
+    "metric(p,p)": {
+      "denominator": "2*(b + 1)*(b*y**2 - b*y - 1)**4",
+      "multipliers": [],
+      "numerators": [
+        "-q**2*(y - 1)**4*(3*b**2*y**4 - 6*b**2*y**3 + 3*b**2*y**2 - 6*b*y**2 + 6*b*y - b - 1)",
+        "2*b*q**2*y*(y - 1)**5*(b*y**2 - b*y - 1)",
+        "q**2*(y - 1)**4*(b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1)"
+      ]
+    },
+    "metric(t,t)": {
+      "denominator": "2*(b + 1)*(b*y**2 - b*y - 1)**4",
+      "multipliers": [],
+      "numerators": [
+        "-q**2*(y - 1)**4*(b*y**2 + 1)*(b*y**2 - 2*b*y + b + 1)",
+        "2*b*q**2*y*(y - 1)**5*(b*y**2 - b*y - 1)",
+        "-q**2*(y - 1)**4*(b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1)"
+      ]
+    },
+    "metric(y,y)": {
+      "denominator": "2*(b + 1)*(b*y**2 - b*y - 1)**4",
+      "multipliers": [],
+      "numerators": [
+        "q**2*(y - 1)**4*(b*y**2 + 1)*(b*y**2 - 2*b*y + b + 1)",
+        "-2*b*q**2*y*(y - 1)**5*(b*y**2 - b*y - 1)",
+        "q**2*(y - 1)**4*(b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1)"
+      ]
+    },
+    "metric(z,z)": {
+      "denominator": "2*(b + 1)*(b*y**2 - b*y - 1)**4",
+      "multipliers": [],
+      "numerators": [
+        "-q**2*(y - 1)**4*(b*y**2 + 1)*(b*y**2 - 2*b*y + b + 1)",
+        "2*b*q**2*y*(y - 1)**5*(b*y**2 - b*y - 1)",
+        "-q**2*(y - 1)**4*(b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1)"
+      ]
+    },
+    "scalar": {
+      "denominator": "(b + 1)*(b*y**2 - b*y - 1)**4",
+      "multipliers": [],
+      "numerators": [
+        "2*b*q**2*(y - 1)**4*(2*y - 1)*(b*y**2 - b*y - 1)",
+        "-b**2*q**2*y*(y - 1)**5*(2*y - 1)",
+        "-b*q**2*(y - 1)**4*(2*y - 1)*(b*y**2 - b*y - 2)"
+      ]
+    }
+  },
+  "checked_components": 21,
+  "determinant": "-16*(b + 1)**2*(b*y**2 - b*y - 1)**4/(q**4*(y - 1)**8)",
+  "differential_identities": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "format": "physics-cas/curved/1",
+  "initial": {
+    "coefficient_counts": {},
+    "differential_identities": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "nonzero": [
+      "b + 1",
+      "b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1",
+      "b*y**2 - b*y - 1",
+      "q",
+      "y",
+      "y - 1"
+    ]
+  },
+  "input": {
+    "coordinates": [
+      "t",
+      "y",
+      "z",
+      "p"
+    ],
+    "metric": [
+      [
+        "-(b*y^2 - b*y - 1)^2/(y - 1)^2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-2*(b + 1)*(b*y^2 - b*y - 1)^2/(q^2*y*(y - 1)^5)",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "(b*y^2 - b*y - 1)^2/(y - 1)^2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-8*y*(b + 1)*(y - 1)/(q^2*(b*y^2 - b*y - 1)^2)"
+      ]
+    ],
+    "parameters": [
+      "q",
+      "b"
+    ],
+    "scalar": "y",
+    "theory": {
+      "gauge": "-(b + 1)/(b^2*phi^4 - 2*b^2*phi^3 + b^2*phi^2 - 4*b*phi^2 + 4*b*phi - b - 1)",
+      "kinetic": "-4*b/(b*phi^2 - b*phi - 1)"
+    },
+    "vector": [
+      "0",
+      "0",
+      "0",
+      "-4*y*(b*y^2 - 2*b*y + b + 1)/(q*(b*y^2 - b*y - 1))"
+    ]
+  },
+  "maxwell_square": "2*q**2*(y - 1)**4*(b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1)**2/((b + 1)**2*(b*y**2 - b*y - 1)**4)",
+  "metric": [
+    [
+      "-(b*y**2 - b*y - 1)**2/(y - 1)**2",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "-2*(b + 1)*(b*y**2 - b*y - 1)**2/(q**2*y*(y - 1)**5)",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "(b*y**2 - b*y - 1)**2/(y - 1)**2",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "-8*y*(b + 1)*(y - 1)/(q**2*(b*y**2 - b*y - 1)**2)"
+    ]
+  ],
+  "nonzero": [
+    "b + 1",
+    "b**2*y**4 - 2*b**2*y**3 + b**2*y**2 - 4*b*y**2 + 4*b*y - b - 1",
+    "b*y**2 - b*y - 1",
+    "q",
+    "y",
+    "y - 1"
+  ],
+  "ricci_scalar": "2*b*q**2*y*(y - 1)**5/((b + 1)*(b*y**2 - b*y - 1)**3)",
+  "scalar": "y",
+  "scope": "Rational local field equations on the stated nonzero domain. No claim of real existence or global regularity.",
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0",
+  "theory": {
+    "curvature": "1",
+    "energy": "0",
+    "gauge": "(-b - 1)/(b**2*phi**4 - 2*b**2*phi**3 + b**2*phi**2 - 4*b*phi**2 + 4*b*phi - b - 1)",
+    "kinetic": "-4*b/(b*phi**2 - b*phi - 1)"
+  },
+  "vector": [
+    "0",
+    "0",
+    "0",
+    "-4*y*(b*y**2 - 2*b*y + b + 1)/(q*(b*y**2 - b*y - 1))"
+  ]
+}

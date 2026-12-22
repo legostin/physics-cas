@@ -1,0 +1,8 @@
+# Both sensors miss the zero of D at the midpoint.
+degree = 2
+data = [
+    ["lapse", "1/3", "17/6"],
+    ["lapse", "2/3", "17/3"],
+]
+[points]
+middle = ["2", "2", "1"]

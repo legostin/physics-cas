@@ -1,0 +1,12 @@
+# Synthetic lapse U at two scalar values on the Q=4 background.
+degree = 2
+alternative = true
+data = [
+    ["lapse", "1/5", "29/20"],
+    ["lapse", "4/5", "29/5"],
+]
+# New amplitude Q, chart radius r and multiplicative error of each channel.
+[points]
+inside = ["2", "1/2", "101/100"]
+middle = ["2", "2", "101/100"]
+outside = ["2", "6", "101/100"]

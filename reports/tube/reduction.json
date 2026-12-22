@@ -1,0 +1,87 @@
+{
+  "components": 21,
+  "factor": "(1 - y)**4/(2*f(y)**4)",
+  "identities": {
+    "induction": {
+      "denominator": "1",
+      "terms": [
+        "m",
+        "-m"
+      ]
+    },
+    "isolate K": {
+      "denominator": "2*f0**4*h0",
+      "terms": [
+        "-8*h0*l*(-f0 + f1*y)*(y - 1)**4*(-f0 + f1*y - f1)",
+        "-4*f0**2*h0*k0*l*y*(y - 1)**5",
+        "(y - 1)**4*(e**2*h0**2 + m**2)",
+        "-8*h0*l*(y - 1)**4*(-f0**2 + 2*f0*f1*y - f0*f1 + 2*f0*f2*y**2 - 2*f0*f2*y - f1**2*y**2 + f1**2*y)",
+        "-4*f0**2*h0*k0*l*y*(y - 1)**5",
+        "-(y - 1)**4*(e**2*h0**2 + m**2)",
+        "8*f0*h0*l*y*(y - 1)**5*(f0*k0 + 2*f2)"
+      ]
+    },
+    "maxwell(p)": {
+      "denominator": "f0**3",
+      "terms": [
+        "-4*l*m*(y - 1)**3*(-2*f0 + f1*y - f1)",
+        "4*l*m*(y - 1)**3*(-2*f0 + f1*y - f1)"
+      ]
+    },
+    "metric(p,p)": {
+      "denominator": "2*f0**4*h0",
+      "terms": [
+        "-8*h0*l*(y - 1)**4*(-f0**2 + 2*f0*f1*y - f0*f1 + 2*f0*f2*y**2 - 2*f0*f2*y - f1**2*y**2 + f1**2*y)",
+        "8*f0*f2*h0*l*y*(y - 1)**5",
+        "-(y - 1)**4*(e**2*h0**2 + m**2)",
+        "(y - 1)**4*(e**2*h0**2 - 8*f0**2*h0*l + 16*f0*f1*h0*l*y - 8*f0*f1*h0*l + 8*f0*f2*h0*l*y**2 - 8*f0*f2*h0*l*y - 8*f1**2*h0*l*y**2 + 8*f1**2*h0*l*y + m**2)"
+      ]
+    },
+    "metric(t,t)": {
+      "denominator": "2*f0**4*h0",
+      "terms": [
+        "-8*h0*l*(-f0 + f1*y)*(y - 1)**4*(-f0 + f1*y - f1)",
+        "8*f0*f2*h0*l*y*(y - 1)**5",
+        "(y - 1)**4*(e**2*h0**2 + m**2)",
+        "-(y - 1)**4*(e**2*h0**2 - 8*f0**2*h0*l + 16*f0*f1*h0*l*y - 8*f0*f1*h0*l + 8*f0*f2*h0*l*y**2 - 8*f0*f2*h0*l*y - 8*f1**2*h0*l*y**2 + 8*f1**2*h0*l*y + m**2)"
+      ]
+    },
+    "metric(y,y)": {
+      "denominator": "2*f0**4*h0",
+      "terms": [
+        "8*h0*l*(-f0 + f1*y)*(y - 1)**4*(-f0 + f1*y - f1)",
+        "-8*f0*f2*h0*l*y*(y - 1)**5",
+        "-(y - 1)**4*(e**2*h0**2 + m**2)",
+        "(y - 1)**4*(e**2*h0**2 - 8*f0**2*h0*l + 16*f0*f1*h0*l*y - 8*f0*f1*h0*l + 8*f0*f2*h0*l*y**2 - 8*f0*f2*h0*l*y - 8*f1**2*h0*l*y**2 + 8*f1**2*h0*l*y + m**2)"
+      ]
+    },
+    "metric(z,z)": {
+      "denominator": "2*f0**4*h0",
+      "terms": [
+        "-8*h0*l*(-f0 + f1*y)*(y - 1)**4*(-f0 + f1*y - f1)",
+        "8*f0*f2*h0*l*y*(y - 1)**5",
+        "(y - 1)**4*(e**2*h0**2 + m**2)",
+        "-(y - 1)**4*(e**2*h0**2 - 8*f0**2*h0*l + 16*f0*f1*h0*l*y - 8*f0*f1*h0*l + 8*f0*f2*h0*l*y**2 - 8*f0*f2*h0*l*y - 8*f1**2*h0*l*y**2 + 8*f1**2*h0*l*y + m**2)"
+      ]
+    },
+    "scalar": {
+      "denominator": "2*f0**4*h0**2",
+      "terms": [
+        "16*f0*f2*h0**2*l*(y - 1)**4*(2*y - 1)",
+        "8*h0**2*l*y*(y - 1)**5*(f0*f3 - f1*f2)",
+        "h1*(y - 1)**4*(e*h0 - m)*(e*h0 + m)",
+        "-(y - 1)**4*(e**2*h0**2*h1 + 32*f0*f2*h0**2*l*y - 16*f0*f2*h0**2*l + 8*f0*f3*h0**2*l*y**2 - 8*f0*f3*h0**2*l*y - 8*f1*f2*h0**2*l*y**2 + 8*f1*f2*h0**2*l*y - h1*m**2)"
+      ]
+    }
+  },
+  "kinetic": "-2*Derivative(f(y), (y, 2))/f(y)",
+  "metric": {
+    "metric(p,p)": -1,
+    "metric(t,t)": 1,
+    "metric(y,y)": -1,
+    "metric(z,z)": 1
+  },
+  "potential_derivative": "m/(2*l*f(y)**2*h(y))",
+  "scalar": "source residual derivative",
+  "source": "-8*l*y**2*f(y)*Derivative(f(y), (y, 2)) + 8*l*y**2*Derivative(f(y), y)**2 - 16*l*y*f(y)*Derivative(f(y), y) + 8*l*y*f(y)*Derivative(f(y), (y, 2)) - 8*l*y*Derivative(f(y), y)**2 + 8*l*f(y)**2 + 8*l*f(y)*Derivative(f(y), y)"
+}

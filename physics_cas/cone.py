@@ -6,6 +6,10 @@ from fractions import Fraction as Q
 from .contrast import Limit, dot
 
 
+class Unbounded(Limit):
+    """The finite master has an improving ray."""
+
+
 @dataclass(frozen=True)
 class Solution:
     feasible: bool
@@ -64,7 +68,7 @@ def solve(columns, b, rewards, *, pivots=4096):
                 return tuple(-v for v in gains[n:aux])
             candidates = [(r[-1] / r[j], basis[k], k) for k, r in enumerate(rows) if r[j] > 0]
             if not candidates:
-                raise Limit("Неограниченная конечная задача")
+                raise Unbounded("Неограниченная конечная задача")
             move(min(candidates)[2], j, gains)
 
     if min(b) < 0:

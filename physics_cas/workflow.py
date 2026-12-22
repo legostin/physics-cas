@@ -16,6 +16,8 @@ ROOTS = (
     "response",
     "power",
     "optics",
+    "tube",
+    "curved",
     "scatter",
     "field",
     "waves",
@@ -62,8 +64,8 @@ def submit(step, reports):
     data = attrs.get("data")
     if op == "run":
         require(source in ROOTS and set(attrs) == {"data"} and isinstance(data, dict))
-        if source == "field":
-            return commands.engine("field").experiment(data).report
+        if source in ("field", "curved"):
+            return commands.engine(source).experiment(data).report
         return lab.compute(data) if source == "lab" else commands.engine(source).study(data)
 
     require(source in reports, "Шаг должен ссылаться на уже рассчитанный результат")
@@ -72,7 +74,7 @@ def submit(step, reports):
     api = commands.engine(kind)
     if op == "observe":
         require(set(attrs) == {"data"} and isinstance(data, dict) and data)
-        if kind in ("waves", "response", "power", "scatter", "optics", "enclose"):
+        if kind in ("waves", "response", "power", "scatter", "optics", "tube", "enclose"):
             return api.observe(parent, data)
         if kind == "drive":
             require(set(data) == {"data"})
@@ -84,6 +86,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "tube":
+        require(set(attrs) == {"data"})
+        return commands.engine("curved").experiment(api.export(parent, data)).report
     if kind in ("scatter", "optics"):
         require(set(attrs) == {"data"})
         return commands.engine("field").experiment(api.export(parent, data)).report
