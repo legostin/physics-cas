@@ -275,6 +275,7 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
                 "PhysicsCAS.Lab",
                 "PhysicsCAS.Measure",
                 "PhysicsCAS.Spectra",
+                "PhysicsCAS.Layered",
             )
             if f"import {name}" in source
         ),

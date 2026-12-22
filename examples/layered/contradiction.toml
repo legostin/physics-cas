@@ -1,0 +1,10 @@
+# Falsification control. The isolated second positive spike has the wrong sign.
+[layered]
+vector_nm = "100"
+window_nm = ["50","200"]
+readings = [
+  ["10","0","0"],
+  ["40","1","0"],
+  ["80","0","0"],
+  ["130","0","0"]
+]

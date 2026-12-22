@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_layered_certificates(self):
+        from research.layered_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"layered/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_layered_reject_stronger_limit(self):
+        src = (EXAMPLES / "layered/decca.lean").read_text()
+        self.assertEqual(src.count("2776377/25000"), 2)
+        wrong = src.replace("2776377/25000", "110")
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
+    def test_layered_exact_expression(self):
+        from physics_cas import exchange
+        from research.layered_checks import experiment
+
+        data = experiment("irregular")
+        data["layered"]["window_nm"][0] = "1"
+        verify(exchange.experiment(data).certificate(), theorem=synthesis_lean.THEOREM)
+
     def test_spectra_certificates(self):
         from research.spectra_checks import CASES, LEMMAS
 

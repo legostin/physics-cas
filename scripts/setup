@@ -20,4 +20,4 @@ scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.
   Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.LinearCombination Mathlib.Algebra.BigOperators.Group.Finset.Basic \
   Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
   Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
-scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra
+scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered

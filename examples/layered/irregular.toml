@@ -1,0 +1,11 @@
+# Hypothetical readings with a large common background.
+[layered]
+vector_nm = "100"
+window_nm = ["50","200"]
+readings = [
+  ["10","37","1/1000"],
+  ["25","37","1/1000"],
+  ["110","37","1/1000"],
+  ["240","37","1/1000"],
+  ["340","37","1/1000"]
+]

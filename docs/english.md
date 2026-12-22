@@ -10,7 +10,11 @@ Physics CAS explores conserved quantities, symmetries and model constraints. The
 uv run --locked python -m physics_cas exchange examples/spectra/portal.toml
 uv run --locked python -m physics_cas exchange examples/spectra/radii.toml
 scripts/spectra --replay
+uv run --locked python -m physics_cas exchange examples/layered/decca.toml
+scripts/layered --replay
 ~~~
+
+The [layered solver](layered.md) selects four separations and bounds the change in attractive pressure outside a range window. It allows a free common offset and a single compensating exponential with fixed range. [Study 021](../research/021-layered.md) uses [published measurements](https://arxiv.org/pdf/0706.3283#page=4) for a coated sphere and plate. The [Lean certificate](../examples/layered/decca.lean) proves the numerical bound conditional on simultaneous tolerances. The example makes no joint confidence claim.
 
 The [spectrum solver](spectra.md) searches a parameterized action for exact cancellation, computes masses and residues, and ranks triples of radii under specified errors. [Study 020](../research/020-spectra.md) treats static point sources of identical composition. For a fixed background and one vector mass, exact cancellation by any finite positive scalar mixture at three distinct separations forces cancellation at every separation. [Lean](../PhysicsCAS/Spectra.lean) checks this result and the four-radius variant with an unknown common offset. The [numerical example](../examples/spectra/Three.lean) uses hypothetical tolerances.
 

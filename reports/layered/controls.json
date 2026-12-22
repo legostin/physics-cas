@@ -1,0 +1,74 @@
+{
+  "contradiction": {
+    "negative_budget_mPa": "-1.0"
+  },
+  "decca": {
+    "bound_mPa": "111.055079892597",
+    "count": 105,
+    "runner_up_mPa": "111.9980090165944",
+    "winner_nm": [
+      "162",
+      "400",
+      "550",
+      "746"
+    ]
+  },
+  "irregular": {
+    "bound_mPa": "0.1091629879489829",
+    "count": 3,
+    "runner_up_mPa": "0.1199111341339982",
+    "winner_nm": [
+      "10",
+      "110",
+      "240",
+      "340"
+    ]
+  },
+  "quadrature": [
+    {
+      "alpha_cap": "1.7574869635777e+17",
+      "curved_over_flat": "0.99980393105124",
+      "drop_mPa": "6.3189703362875e-16",
+      "range_nm": "30"
+    },
+    {
+      "alpha_cap": "7.5268416796932e+15",
+      "curved_over_flat": "0.99969495588655",
+      "drop_mPa": "1.4754539103993e-14",
+      "range_nm": "50"
+    },
+    {
+      "alpha_cap": "1.245637849705e+15",
+      "curved_over_flat": "0.99959423796751",
+      "drop_mPa": "8.9155190586811e-14",
+      "range_nm": "75"
+    },
+    {
+      "curved_over_flat": "0.99951496058307",
+      "drop_mPa": "2.4010065672049e-13",
+      "range_nm": "100"
+    },
+    {
+      "curved_over_flat": "0.99937601967968",
+      "drop_mPa": "7.0304738569592e-13",
+      "range_nm": "150"
+    },
+    {
+      "curved_over_flat": "0.99923615174287",
+      "drop_mPa": "1.2476468537369e-12",
+      "range_nm": "200"
+    },
+    {
+      "alpha_cap": "48976280551464.0",
+      "curved_over_flat": "0.99892168075633",
+      "drop_mPa": "2.2675278449514e-12",
+      "range_nm": "300"
+    },
+    {
+      "alpha_cap": "29729338285271.0",
+      "curved_over_flat": "0.99814837372916",
+      "drop_mPa": "3.7355382358987e-12",
+      "range_nm": "500"
+    }
+  ]
+}

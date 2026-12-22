@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "layered" in data:
+        from .layered import solve
+
+        return solve(data)
     if isinstance(data, dict) and "spectra" in data:
         from .spectra import solve
 
@@ -357,6 +361,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "layered" in report:
+        from .layered import summary as layered_summary
+
+        return layered_summary(report)
     if "spectra" in report:
         from .spectra import summary as spectral_summary
 
