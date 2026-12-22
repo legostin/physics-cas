@@ -1,0 +1,163 @@
+{
+  "balance": {
+    "m00": {}
+  },
+  "duals": {},
+  "forecasts": {
+    "m00": {}
+  },
+  "format": "physics-cas/scatter/1",
+  "input": {
+    "left": "1",
+    "order": 3,
+    "right": "34/13",
+    "samples": [
+      [
+        "-1",
+        "3/2",
+        "1323/4418"
+      ],
+      [
+        "-1/3",
+        "4/3",
+        "8132/8907"
+      ],
+      [
+        "1/3",
+        "5/4",
+        "40535/53644"
+      ]
+    ],
+    "sweep": {
+      "radius": "1/2",
+      "samples": [
+        [
+          "-1",
+          "3/2",
+          "5400/54289",
+          "5304/54289"
+        ],
+        [
+          "-1/3",
+          "4/3",
+          "83072/194283",
+          "14144/194283"
+        ],
+        [
+          "1/3",
+          "5/4",
+          "49708/109205",
+          "7956/109205"
+        ]
+      ]
+    }
+  },
+  "inverse": {
+    "denominator": [
+      "1",
+      "-1/15",
+      "-13/60",
+      "1/15"
+    ],
+    "inverse_transmission": [
+      "5393/1768",
+      "-240/221",
+      "-398/221",
+      "240/221"
+    ],
+    "method": "two_circles",
+    "nodes": {
+      "-1": "2209/1768",
+      "-1/3": "2969/936",
+      "1": "2209/1768",
+      "1/3": "13411/5304"
+    },
+    "numerator_scale_squared": "1/4",
+    "numerator_shape": [
+      "1",
+      "13/30",
+      "-1",
+      "4/15"
+    ],
+    "order": 3,
+    "radius": "1/2",
+    "real_complete": true,
+    "status": "real_complete",
+    "throughput": "221/450"
+  },
+  "models": {
+    "m00": {
+      "denominator": [
+        "1",
+        "-1/15",
+        "-13/60",
+        "1/15"
+      ],
+      "impedances": [
+        "1",
+        "3",
+        "6",
+        "2",
+        "34/13"
+      ],
+      "interfaces": [
+        "-1/2",
+        "-1/3",
+        "1/2",
+        "-2/15"
+      ],
+      "left": [
+        "-1/2",
+        "-13/60",
+        "1/2",
+        "-2/15"
+      ],
+      "right": [
+        "2/15",
+        "-1/2",
+        "13/60",
+        "1/2"
+      ],
+      "throughput": "221/450"
+    }
+  },
+  "plan": {
+    "active": [
+      "m00"
+    ],
+    "choice": 0,
+    "margin": "0",
+    "pairs": {},
+    "selected": [],
+    "separated": 0,
+    "training": {
+      "m00": "compatible"
+    },
+    "trials": [
+      {
+        "cost": 0,
+        "margin": "0",
+        "points": [],
+        "separated": 0,
+        "unresolved": 0
+      }
+    ]
+  },
+  "reductions": {
+    "Ay": {
+      "kinetic": "b*d/(a*c)",
+      "stiffness": "a*d/(b*c)",
+      "weight": "d/c"
+    },
+    "Az": {
+      "kinetic": "b*c/(a*d)",
+      "stiffness": "a*c/(b*d)",
+      "weight": "c/d"
+    },
+    "scalar": {
+      "kinetic": "b*c*d/a",
+      "stiffness": "a*c*d/b",
+      "weight": "c*d"
+    }
+  }
+}

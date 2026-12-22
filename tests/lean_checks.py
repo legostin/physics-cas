@@ -25,6 +25,30 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_scatter_proofs(self):
+        from physics_cas.scatter_lean import LEMMAS
+        from research.scatter_checks import FIELDS, LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"scatter/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        for name in FIELDS:
+            with self.subTest(case=name):
+                verify((EXAMPLES / f"scatter/{name}.lean").read_text(), theorem=field_lean.THEOREM)
+
+    def test_scatter_reject_flipped_phase(self):
+        from physics_cas.scatter_lean import LEMMAS
+
+        src = (EXAMPLES / "scatter/pair.lean").read_text()
+        key = "|y-(-4/5 : ℝ)|"
+        self.assertIn(key, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(key, "|y-(4/5 : ℝ)|"), theorem=synthesis_lean.THEOREM, also=LEMMAS)
+
     def test_power_proofs(self):
         from physics_cas.power_lean import LEMMAS
         from research.power_checks import LEAN

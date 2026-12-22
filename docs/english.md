@@ -97,9 +97,21 @@ scripts/workflow --replay
 scripts/waves --replay
 ~~~
 
-[Workflow](workflow.md) connects eleven engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+[Workflow](workflow.md) connects thirteen engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
+## Inferring layers from reflected and transmitted power
+
+~~~sh
+uv run --locked python -m physics_cas scatter examples/scatter/plan.toml --json build/plan.json
+uv run --locked python -m physics_cas scatter --resume build/plan.json --read examples/scatter/read.toml --json build/opened.json
+scripts/scatter --replay
+~~~
+
+[Scatter](scatter.md) generates profiles from power ratios at normal incidence. It assumes positive weights, equal one-way travel times and no matched exterior pads. Each initial row gives the cosine of the round-trip phase and two exact fluxes, incident and reflected. A known right exterior supplies a static constraint. The [workflow](../examples/workflow/scatter.toml) chooses a probe before opening either control and passes one surviving region to `field` for local equations and currents.
+
+In [study 043](../research/043-scatter.md) one controlled attenuation separates all eight profiles that share a lossless spectrum. An optional [second sweep](../examples/scatter/two.toml) uses exact reflected and transmitted fluxes with a known single-pass power transmission per layer. [Lean](../PhysicsCAS/Scatter.lean) proves uniqueness up to sign for real degree n polynomials with nonzero end coefficients from n + 1 and n distinct cosine nodes in the two Chebyshev spectra. This is an exact-data statement. The [16-layer example](../reports/scatter/comparison.svg) shows how a bounded detector error can conceal a factor of 25 in two interior weights. All data here are synthetic.
 
 ## Can a detector distinguish mechanisms without measuring phase?
 

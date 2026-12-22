@@ -9,7 +9,7 @@ fi
 export MATHLIB_NO_CACHE_ON_UPDATE=1
 if [ ! -f lake-manifest.json ]; then scripts/lake update; fi
 scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.Deriv.Add \
-  Mathlib.Algebra.Polynomial.Derivative Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity \
+  Mathlib.Algebra.Polynomial.OfFn Mathlib.RingTheory.Polynomial.Chebyshev Mathlib.Algebra.Polynomial.Derivative Mathlib.RingTheory.UniqueFactorizationDomain.Multiplicity \
   Mathlib.RingTheory.Polynomial.UniqueFactorization Mathlib.RingTheory.PowerSeries.Order \
   Mathlib.Analysis.Calculus.FDeriv.Symmetric Mathlib.Analysis.Calculus.Deriv.Comp \
   Mathlib.Analysis.Complex.Basic Mathlib.Topology.Separation.Connected \
@@ -21,4 +21,4 @@ scripts/lake exe cache get Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.
   Mathlib.LinearAlgebra.Dimension.Constructions Mathlib.LinearAlgebra.Dimension.StrongRankCondition \
   Mathlib.Algebra.Field.TransferInstance Mathlib.Algebra.Field.Rat \
   Mathlib.Algebra.Order.Ring.InjSurj Mathlib.Algebra.Order.Ring.Rat
-scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals PhysicsCAS.Structure PhysicsCAS.Probes PhysicsCAS.Relations PhysicsCAS.Continuation PhysicsCAS.Scaling PhysicsCAS.Universal PhysicsCAS.Bridge PhysicsCAS.Repair PhysicsCAS.Resolve PhysicsCAS.Profile PhysicsCAS.Transport PhysicsCAS.Feedback PhysicsCAS.Passive PhysicsCAS.Drive PhysicsCAS.Enclose PhysicsCAS.Waves PhysicsCAS.Response PhysicsCAS.Power
+scripts/lake build PhysicsCAS PhysicsCAS.Magnetic PhysicsCAS.Lab PhysicsCAS.Frames PhysicsCAS.Measure PhysicsCAS.Spectra PhysicsCAS.Layered PhysicsCAS.Mixtures PhysicsCAS.Transfer PhysicsCAS.Portals PhysicsCAS.Structure PhysicsCAS.Probes PhysicsCAS.Relations PhysicsCAS.Continuation PhysicsCAS.Scaling PhysicsCAS.Universal PhysicsCAS.Bridge PhysicsCAS.Repair PhysicsCAS.Resolve PhysicsCAS.Profile PhysicsCAS.Transport PhysicsCAS.Feedback PhysicsCAS.Passive PhysicsCAS.Drive PhysicsCAS.Enclose PhysicsCAS.Waves PhysicsCAS.Response PhysicsCAS.Power PhysicsCAS.Scatter
