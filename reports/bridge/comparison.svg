@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img">
+<title>Два способа проверить общую формулу</title>
+<desc>Четыре варианта прогноза скорости различаются при независимом выборе обоих зарядов. Уточнённая симметрией формула частот не укладывается в выбранный допуск на двух измерениях позитрония.</desc>
+<rect width="1200" height="615" fill="#eff4f7"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="47" font-size="32" font-weight="700" fill="#122e46" text-anchor="start">Где расходятся предсказания</text>
+<text x="33" y="82" font-size="19" font-weight="400" fill="#466078" text-anchor="start">Physics CAS    /    031     •     Проверка общей зависимости в разных физических системах</text>
+<rect x="26" y="110" width="559" height="451" rx="4" fill="white"/>
+<rect x="604" y="110" width="570" height="451" rx="4" fill="white"/>
+<text x="48" y="150" font-size="23" font-weight="700" fill="#122e46" text-anchor="start">Как различить четыре гипотезы</text>
+<text x="48" y="185" font-size="17" font-weight="400" fill="#466078" text-anchor="start">Модельные орбиты  /  прогноз квадрата скорости</text>
+<text x="48" y="217" font-size="16" font-weight="400" fill="#466078" text-anchor="start">Меняем q или Q</text>
+<text x="558" y="217" font-size="16" font-weight="400" fill="#466078" text-anchor="end">Вариантов</text>
+<text x="48" y="266" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Ни один</text>
+<line x1="192" x2="488" y1="260" y2="260" stroke="#d7e2eb" stroke-width="1"/>
+<circle cx="320.00" cy="260" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<text x="537" y="266" font-size="18" font-weight="700" fill="#122e46" text-anchor="middle">1</text>
+<text x="48" y="322" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Пробный</text>
+<line x1="192" x2="488" y1="316" y2="316" stroke="#d7e2eb" stroke-width="1"/>
+<circle cx="277.33" cy="316" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<circle cx="320.00" cy="316" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<circle cx="384.00" cy="316" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<text x="537" y="322" font-size="18" font-weight="700" fill="#122e46" text-anchor="middle">3</text>
+<text x="48" y="378" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Источника</text>
+<line x1="192" x2="488" y1="372" y2="372" stroke="#d7e2eb" stroke-width="1"/>
+<circle cx="264.00" cy="372" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<circle cx="288.00" cy="372" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<circle cx="320.00" cy="372" r="6.5" fill="#3656a1" stroke="white" stroke-width="1.5"/>
+<text x="537" y="378" font-size="18" font-weight="700" fill="#122e46" text-anchor="middle">3</text>
+<text x="48" y="434" font-size="17" font-weight="700" fill="#006c5c" text-anchor="start">Оба</text>
+<line x1="192" x2="488" y1="428" y2="428" stroke="#d7e2eb" stroke-width="1"/>
+<circle cx="224.00" cy="428" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<circle cx="264.00" cy="428" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<circle cx="320.00" cy="428" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<circle cx="480.00" cy="428" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<text x="537" y="434" font-size="18" font-weight="700" fill="#006c5c" text-anchor="middle">4</text>
+<text x="192" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">0</text>
+<text x="256" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">2</text>
+<text x="320" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">4</text>
+<text x="384" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">6</text>
+<text x="448" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">8</text>
+<text x="48" y="508" font-size="17" font-weight="400" fill="#466078" text-anchor="start">При изменении обоих зарядов получаем</text>
+<text x="48" y="534" font-size="17" font-weight="700" fill="#006c5c" text-anchor="start">четыре разных ответа. В модели v² = 9.</text>
+<text x="627" y="150" font-size="23" font-weight="700" fill="#122e46" text-anchor="start">Перенос на атомные переходы</text>
+<text x="627" y="185" font-size="17" font-weight="400" fill="#466078" text-anchor="start">Прогноз с приведённой массой  /  отклонение, ppm</text>
+<rect x="791.75" y="216" width="34.5" height="232" rx="4" fill="#d6f2eb"/>
+<line x1="809" x2="809" y1="216" y2="448" stroke="#006c5c" stroke-width="1"/>
+<text x="627" y="244" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">D   2 → 8</text>
+<line x1="775" x2="1100" y1="238" y2="238" stroke="#d7e2eb" stroke-width="1"/>
+<line x1="809" x2="797.4484440219159" y1="238" y2="238" stroke="#006c5c" stroke-width="3"/>
+<circle cx="797.45" cy="238" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<text x="1152" y="244" font-size="17" font-weight="700" fill="#006c5c" text-anchor="end">-3,3</text>
+<text x="627" y="291" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">H   1 → 3</text>
+<line x1="775" x2="1100" y1="285" y2="285" stroke="#d7e2eb" stroke-width="1"/>
+<line x1="809" x2="816.0169413557348" y1="285" y2="285" stroke="#006c5c" stroke-width="3"/>
+<circle cx="816.02" cy="285" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<text x="1152" y="291" font-size="17" font-weight="700" fill="#006c5c" text-anchor="end">+2,0</text>
+<text x="627" y="338" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Mu   1 → 2</text>
+<line x1="775" x2="1100" y1="332" y2="332" stroke="#d7e2eb" stroke-width="1"/>
+<line x1="809" x2="820.2238100744772" y1="332" y2="332" stroke="#006c5c" stroke-width="3"/>
+<circle cx="820.22" cy="332" r="6.5" fill="#006c5c" stroke="white" stroke-width="1.5"/>
+<text x="1152" y="338" font-size="17" font-weight="700" fill="#006c5c" text-anchor="end">+3,3</text>
+<text x="627" y="385" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Ps   1993</text>
+<line x1="775" x2="1100" y1="379" y2="379" stroke="#d7e2eb" stroke-width="1"/>
+<line x1="809" x2="1086.2734036150416" y1="379" y2="379" stroke="#af4421" stroke-width="3"/>
+<circle cx="1086.27" cy="379" r="6.5" fill="#af4421" stroke="white" stroke-width="1.5"/>
+<text x="1152" y="385" font-size="17" font-weight="700" fill="#af4421" text-anchor="end">+80,4</text>
+<text x="627" y="432" font-size="17" font-weight="400" fill="#122e46" text-anchor="start">Ps   2025*</text>
+<line x1="775" x2="1100" y1="426" y2="426" stroke="#d7e2eb" stroke-width="1"/>
+<line x1="809" x2="1086.2518674773746" y1="426" y2="426" stroke="#af4421" stroke-width="3"/>
+<circle cx="1086.25" cy="426" r="6.5" fill="#af4421" stroke="white" stroke-width="1.5"/>
+<text x="1152" y="432" font-size="17" font-weight="700" fill="#af4421" text-anchor="end">+80,4</text>
+<text x="809.0" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">0</text>
+<text x="878.0" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">20</text>
+<text x="947.0" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">40</text>
+<text x="1016.0" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">60</text>
+<text x="1085.0" y="469" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">80</text>
+<text x="627" y="508" font-size="17" font-weight="700" fill="#006c5c" text-anchor="start">Зелёная полоса показывает допуск ±5 ppm.</text>
+<text x="627" y="534" font-size="16" font-weight="400" fill="#466078" text-anchor="start">* Год первой версии препринта о позитронии.</text>
+<text x="32" y="594" font-size="16" font-weight="400" fill="#466078" text-anchor="start">Слева синтетический контроль. Справа частоты из публикаций без подгонки коэффициента на проверочных строках.</text>
+</g>
+</svg>

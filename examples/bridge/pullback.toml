@@ -1,0 +1,7 @@
+kind = "flow"
+variables = ["x", "y", "vx", "vy"]
+parameters = ["G", "M", "m", "K", "Q", "q"]
+radius = ["x", "y"]
+rates = ["vx", "vy", "-((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*x*r^(-3)", "-((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*y*r^(-3)"]
+degree = 0
+extra = ["vx*y - vy*x", "2*((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))/r - vx**2 - vy**2", "((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*x/r + vx*vy*y - vy**2*x", "((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*y/r - vx**2*y + vx*vy*x"]

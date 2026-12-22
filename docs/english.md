@@ -28,6 +28,19 @@ scripts/universal --replay
 
 In [study 030](../research/030-universal.md), the selected law covers 22 of 36 training galaxies and 60 of 96 held-out galaxies at the chosen tolerance. A separate pooled optimization allows **any nondecreasing response** and one gain per galaxy. Its exact maximum is 95 of 132 galaxies under the stated bounds. These are deterministic feasibility results sensitive to the assumed errors and stellar masses. Python checks the subset certificate. Lean checks supporting lemmas and numerical inequalities.
 
+## Discovering the parameter map
+
+~~~sh
+uv run --locked python -m physics_cas bridge examples/bridge/ambiguity.toml --json build/alias.json
+uv run --locked python -m physics_cas bridge --resume build/alias.json --read electric.both=3
+uv run --locked python -m physics_cas bridge examples/bridge/lines.toml
+scripts/bridge --replay
+~~~
+
+[Bridge](bridge.md) searches for a shared response and local expressions built from different sets of physical variables. In [study 031](../research/031-bridge.md), separate synthetic gravity and electrostatics data recover the two contributions to relative acceleration. Their sum passes four mixed tests. Under a central-force assumption, Lean checks conservation of the four integrals after substitution of masses and charges.
+
+A separate test on hydrogen and deuterium frequencies gives a sharp bound for arbitrary positive products of an atomic factor and a transition factor. At least 1.324842 parts per billion of additional relative tolerance are required under the specified hard intervals. This result concerns separability alone. The experiment does not model the physical corrections needed for a new-force limit.
+
 ## Testing finite-range forces
 
 ~~~sh

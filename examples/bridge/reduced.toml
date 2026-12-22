@@ -1,0 +1,7 @@
+kind = "flow"
+variables = ["x", "y", "vx", "vy"]
+parameters = ["mu"]
+radius = ["x", "y"]
+rates = ["vx", "vy", "-mu*x*r^(-3)", "-mu*y*r^(-3)"]
+degree = 3
+extra = ["1/r", "x/r", "y/r"]

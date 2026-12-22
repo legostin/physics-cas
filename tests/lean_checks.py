@@ -25,6 +25,27 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_bridge_proofs(self):
+        from physics_cas.bridge_lean import LEMMAS
+        from research.bridge_checks import CASES, FLOWS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"bridge/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        for name in FLOWS:
+            verify((EXAMPLES / f"bridge/{name}.lean").read_text())
+
+    def test_bridge_reject_false_rectangle(self):
+        src = (EXAMPLES / "bridge/lines.lean").read_text()
+        target = "(4752464341513375776530216425/4752464316328304253530115799 : ℝ) ≤ R^2"
+        self.assertIn(target, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(target, "(2 : ℝ) ≤ R^2", 1), theorem=synthesis_lean.THEOREM)
+
     def test_universal_proofs(self):
         from physics_cas.universal_lean import LEMMAS
         from research.universal_checks import CASES

@@ -1,0 +1,73 @@
+{
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [
+    "M",
+    "m",
+    "x**2 + y**2"
+  ],
+  "initial_residuals": {},
+  "input": {
+    "degree": 0,
+    "extra": [
+      "vx*y - vy*x",
+      "2*((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))/r - vx**2 - vy**2",
+      "((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*x/r + vx*vy*y - vy**2*x",
+      "((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*y/r - vx**2*y + vx*vy*x"
+    ],
+    "kind": "flow",
+    "parameters": [
+      "G",
+      "M",
+      "m",
+      "K",
+      "Q",
+      "q"
+    ],
+    "radius": [
+      "x",
+      "y"
+    ],
+    "rates": [
+      "vx",
+      "vy",
+      "-((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*x*r^(-3)",
+      "-((1)*((G*m + G*M)+(-K*Q*q*M^(-1) - K*Q*q*m^(-1))))*y*r^(-3)"
+    ],
+    "variables": [
+      "x",
+      "y",
+      "vx",
+      "vy"
+    ]
+  },
+  "nonzero": [
+    "M",
+    "m",
+    "x**2 + y**2"
+  ],
+  "rates": {
+    "vx": "x*(-G*M - G*m + K*Q*q/m + K*Q*q/M)/r**3",
+    "vy": "y*(-G*M - G*m + K*Q*q/m + K*Q*q/M)/r**3",
+    "x": "vx",
+    "y": "vy"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 4,
+    "functional_rank": 3,
+    "independent": [
+      1,
+      2,
+      3
+    ],
+    "invariants": [
+      "vx*y - vy*x",
+      "-vx**2 - vy**2 + (2*G*M + 2*G*m - 2*K*Q*q/m - 2*K*Q*q/M)/r",
+      "vx*vy*y - vy**2*x + x*(G*M + G*m - K*Q*q/m - K*Q*q/M)/r",
+      "-vx**2*y + vx*vy*x + y*(G*M + G*m - K*Q*q/m - K*Q*q/M)/r"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}
