@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="562" viewBox="0 0 1180 562" role="img">
+<title>Два теста связи формфакторов пиона</title>
+<desc>Слева границы продолжения конформной модели. Справа прогноз для ядра четвёртой степени и чувствительность различий к данным DESY.</desc>
+<rect width="1180" height="562" fill="#f0f5f8"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="48" text-anchor="start" fill="#132a43" font-size="32" font-weight="700">Формфакторы пиона</text>
+<text x="33" y="81" text-anchor="start" fill="#466077" font-size="19" font-weight="400">Два независимых расчёта   /   x = Q² в ГэВ²</text>
+<rect x="24.00" y="106" width="555.00" height="408" fill="white" rx="14"/>
+<rect x="601.00" y="106" width="555.00" height="408" fill="white" rx="14"/>
+<text x="50" y="148" text-anchor="start" fill="#132a43" font-size="23" font-weight="700">До какого x сохраняется связь?</text>
+<text x="50" y="179" text-anchor="start" fill="#466077" font-size="17" font-weight="400">Конформная аппроксимация при mπ = 169 МэВ</text>
+<text x="50" y="220" text-anchor="start" fill="#466077" font-size="16" font-weight="400">Оператор</text>
+<text x="535" y="220" text-anchor="end" fill="#466077" font-size="16" font-weight="400">Предел x</text>
+<rect x="157.00" y="236" width="1.00" height="113" fill="#dae5ed" rx="0"/>
+<text x="157.0" y="373" text-anchor="middle" fill="#466077" font-size="16" font-weight="400">0</text>
+<rect x="253.67" y="236" width="1.00" height="113" fill="#dae5ed" rx="0"/>
+<text x="253.66666666666669" y="373" text-anchor="middle" fill="#466077" font-size="16" font-weight="400">1</text>
+<rect x="350.33" y="236" width="1.00" height="113" fill="#dae5ed" rx="0"/>
+<text x="350.33333333333337" y="373" text-anchor="middle" fill="#466077" font-size="16" font-weight="400">2</text>
+<rect x="447.00" y="236" width="1.00" height="113" fill="#dae5ed" rx="0"/>
+<text x="447.0" y="373" text-anchor="middle" fill="#466077" font-size="16" font-weight="400">3</text>
+<text x="49" y="266" text-anchor="start" fill="#132a43" font-size="18" font-weight="700">S1/2 T3</text>
+<rect x="157.00" y="252" width="193.33" height="16" fill="#007066" rx="0"/>
+<rect x="350.33" y="252" width="85.99" height="16" fill="#305bad" rx="0"/>
+<text x="535" y="266" text-anchor="end" fill="#132a43" font-size="18" font-weight="700">2,8895</text>
+<text x="49" y="331" text-anchor="start" fill="#132a43" font-size="18" font-weight="700">S2/3 T2</text>
+<rect x="157.00" y="317" width="193.33" height="16" fill="#007066" rx="0"/>
+<rect x="350.33" y="317" width="11.25" height="16" fill="#305bad" rx="0"/>
+<text x="535" y="331" text-anchor="end" fill="#132a43" font-size="18" font-weight="700">2,1163</text>
+<rect x="50.00" y="399" width="14.00" height="14" fill="#007066" rx="0"/>
+<text x="73" y="412" text-anchor="start" fill="#466077" font-size="16" font-weight="400">Область подгонки</text>
+<rect x="275.00" y="399" width="14.00" height="14" fill="#305bad" rx="0"/>
+<text x="298" y="412" text-anchor="start" fill="#466077" font-size="16" font-weight="400">Экстраполяция</text>
+<text x="50" y="455" text-anchor="start" fill="#132a43" font-size="18" font-weight="700">На всём отрезке [0, 2] совместимы 2 из 27 связей.</text>
+<text x="50" y="484" text-anchor="start" fill="#466077" font-size="16" font-weight="400">Дальше допускается выпуклое продолжение F.</text>
+<text x="627" y="148" text-anchor="start" fill="#132a43" font-size="23" font-weight="700">Что различает модели?</text>
+<text x="627" y="179" text-anchor="start" fill="#466077" font-size="17" font-weight="400">Физическая масса пиона   /   A при x = 1,6</text>
+<rect x="781.00" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="781.0" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,49</text>
+<rect x="848.80" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="848.8000000000001" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,51</text>
+<rect x="916.60" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="916.6000000000001" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,53</text>
+<rect x="984.40" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="984.4000000000002" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,55</text>
+<rect x="1052.20" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="1052.1999999999998" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,57</text>
+<rect x="1120.00" y="211" width="1.00" height="157" fill="#dae5ed" rx="0"/>
+<text x="1120.0" y="389" text-anchor="middle" fill="#466077" font-size="15" font-weight="400">0,59</text>
+<text x="627" y="232" text-anchor="start" fill="#132a43" font-size="17" font-weight="700">Ядро K</text>
+<rect x="897.66" y="220" width="182.08" height="14" fill="#007066" rx="2"/>
+<text x="627" y="271" text-anchor="start" fill="#132a43" font-size="17" font-weight="700">Один полюс</text>
+<rect x="801.57" y="259" width="53.17" height="14" fill="#305bad" rx="2"/>
+<text x="627" y="316" text-anchor="start" fill="#132a43" font-size="17" font-weight="400">Без DESY 0,35</text>
+<circle cx="854.74" cy="311" r="6" fill="#ae401e"/>
+<text x="869.7402133032249" y="316" text-anchor="start" fill="#ae401e" font-size="16" font-weight="400">пример для K</text>
+<text x="627" y="358" text-anchor="start" fill="#132a43" font-size="17" font-weight="400">Без DESY 0,70</text>
+<circle cx="808.44" cy="353" r="6" fill="#ae401e"/>
+<text x="823.4449559607594" y="358" text-anchor="start" fill="#ae401e" font-size="16" font-weight="400">пример для K</text>
+<text x="627" y="425" text-anchor="start" fill="#007066" font-size="18" font-weight="700">Зазор с обеими точками ≥ 0,0126.</text>
+<text x="627" y="455" text-anchor="start" fill="#132a43" font-size="17" font-weight="400">Когда исключаем любую из двух точек DESY,</text>
+<text x="627" y="481" text-anchor="start" fill="#132a43" font-size="17" font-weight="400">прогноз может попасть в полосу одного полюса.</text>
+<text x="34" y="545" text-anchor="start" fill="#466077" font-size="16" font-weight="400">Границы зависят от выбора модели и допусков. Показаны допустимые значения, без статистической интерпретации.</text>
+</g>
+</svg>

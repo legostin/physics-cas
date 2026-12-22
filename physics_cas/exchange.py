@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and set(data) in ({"continuation"}, {"kernel"}):
+        from .continuation import solve
+
+        return solve(data)
     if isinstance(data, dict) and set(data) == {"relations"}:
         from .relations import solve
 
@@ -386,6 +390,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "continuation" in report or "kernel" in report:
+        from .continuation import summary as continuation_summary
+
+        return continuation_summary(report)
     if "relations" in report:
         from .relations import summary as relation_summary
 
@@ -508,6 +516,12 @@ def main(argv):
     src.add_argument("model", nargs="?", type=Path, help="Эксперимент TOML")
     src.add_argument("--replay", type=Path, metavar="FILE.json")
     src.add_argument(
+        "--audit-continuation",
+        type=Path,
+        metavar="FILE.json",
+        help="Проверить границы продолжения без оптимизатора",
+    )
+    src.add_argument(
         "--audit-relations",
         type=Path,
         metavar="FILE.json",
@@ -523,7 +537,9 @@ def main(argv):
     parser.add_argument("--emit", type=Path, metavar="FILE.lean")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args(argv)
-    if (args.audit_portals or args.audit_relations) and (args.json or args.emit or args.verify):
+    if (args.audit_portals or args.audit_relations or args.audit_continuation) and (
+        args.json or args.emit or args.verify
+    ):
         parser.error("Для вывода файлов и Lean используйте --replay")
     if args.replay and args.json:
         parser.error("При воспроизведении отчёт сохранять нельзя")
@@ -533,6 +549,12 @@ def main(argv):
         ):
             parser.error("Проверьте выходной файл " + suffix)
     try:
+        if args.audit_continuation:
+            from .continuation import audit
+
+            summary(audit(args.audit_continuation))
+            print("CERTIFICATES_CHECKED")
+            return 0
         if args.audit_relations:
             from .relation_audit import audit
 

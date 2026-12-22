@@ -26,7 +26,12 @@ scripts/probes --replay
 uv run --locked python -m physics_cas exchange examples/relations/pair.toml
 uv run --locked python -m physics_cas exchange --audit-relations reports/relations/monopole.json
 scripts/relations --replay
+uv run --locked python -m physics_cas exchange examples/continuation/physical.toml
+uv run --locked python -m physics_cas exchange --audit-continuation reports/continuation/pion.json
+scripts/continuation --replay
 ~~~
+
+The [continuation and kernel tools](continuation.md) invert weighted means on an entire interval, synthesize positive polynomial densities and test predictions with each reading omitted in turn. [Study 028](../research/028-continuation.md) finds two feasible operators for the specified conformal fit. A separate test at the physical pion mass constructs a quartic kernel. Its minimal degree depends on endpoint and slope assumptions. The predicted separation from a single pole requires both DESY readings. Neither calculation establishes a fundamental law.
 
 The [functional relation generator](relations.md) searches compositions of dilations and weighted averages. Each law may fit its own decreasing convex response. [Study 027](../research/027-relations.md) tests 27 such programs on the pion. A secant bound excludes the final monopole candidate under the assumed charge radius, mass range and DESY bands. Three programs still fit a discrete set of points from a conformal parametrization. Neither the statistical significance nor a physical law is established. The audit checks hinge mixtures, continuum certificates and experiment selection without calling the optimizer.
 

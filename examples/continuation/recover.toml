@@ -1,0 +1,13 @@
+[continuation]
+cut = "1"
+span = "15"
+extent = "3"
+profiles = [["1","-1"]]
+readings = [
+  ["F","slope","0.33333","0.33334"],
+  ["F","3","0.60937","0.60938"],
+  ["F","24/25","0.79337","0.79338"],
+]
+denominator = 2
+averages = 1
+depth = 1

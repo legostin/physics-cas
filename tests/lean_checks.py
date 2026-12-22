@@ -25,6 +25,25 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_continuation_certificates(self):
+        from research.continuation_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"continuation/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {k}\n" for k in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_continuation_reject_false_witness(self):
+        src = (EXAMPLES / "continuation/recover.lean").read_text()
+        edge = "≤ (30469/50000 : ℝ)"
+        self.assertIn(edge, src)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+            verify(src.replace(edge, "≤ (0 : ℝ)"), theorem=synthesis_lean.THEOREM)
+
     def test_relation_certificates(self):
         from research.relation_checks import CASES, LEMMAS
 

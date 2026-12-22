@@ -24,6 +24,16 @@ def hinge(law, obs, h):
     """
     if h is None:
         return Q(int(obs.x is not None))
+    if obs.target and hasattr(law, "coefficients"):
+        # Integrate the polynomial density up to the hinge directly.
+        if obs.x is None:
+            return law.scale * sum(v / (i + 2) for i, v in enumerate(law.coefficients))
+        x = obs.x * law.scale
+        t = min(Q(1), h / x) if x else Q(1)
+        return sum(
+            v * (h * t ** (i + 1) / (i + 1) - x * t ** (i + 2) / (i + 2))
+            for i, v in enumerate(law.coefficients)
+        )
     m, tail = Q(1), {}
     s = law.scale if obs.target else Q(1)
     if obs.target:
