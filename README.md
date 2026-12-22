@@ -3,7 +3,9 @@
 [English guide](docs/english.md) · [Синтез моделей](docs/synthesis.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
 Исследовательская платформа для поиска законов сохранения, симметрий и
-параметров физических моделей. [Режим bridge](docs/bridge.md) ищет общий
+параметров физических моделей. [Режим repair](docs/repair.md) восстанавливает
+пропущенные члены уравнения и выбирает опыт, различающий оставшиеся формулы.
+[Режим bridge](docs/bridge.md) ищет общий
 закон у систем с разными исходными величинами и передаёт найденную силу
 в лабораторию для поиска интегралов. [Режим universal](docs/universal.md)
 проверяет, переносится ли найденная формула с тем же коэффициентом на
@@ -499,6 +501,23 @@ scripts/bridge --replay
 обратной подстановки. На [атомных спектрах](reports/bridge/lines.json)
 она проверяет, могут ли масса и переход входить раздельными множителями.
 [Руководство](docs/bridge.md) объясняет поиск и границы применимости.
+
+## Как найти недостающие члены уравнения
+
+~~~sh
+uv run --locked python -m physics_cas repair examples/repair/orbits.toml --metric u b --export build/flow.toml
+uv run --locked python -m physics_cas lab build/flow.toml
+uv run --locked python -m physics_cas repair examples/repair/blind.toml --json build/blind.json
+uv run --locked python -m physics_cas repair --resume build/blind.json --read DD8.A14=770859195701.8 --read DD8.A15=770859252849.5
+scripts/repair --replay
+~~~
+
+В [исследовании 032](research/032-repair.md) система по модельным орбитам
+массивных частиц восстанавливает три поправки к уравнению движения,
+предсказывает движение света и проверяет, допускает ли уравнение единую
+функцию метрики. На спектрах водорода и дейтерия она выбирает различающий
+опыт до открытия его результата. [График](reports/repair/comparison.svg)
+показывает, какие выводы о массе зависят от формы поправки.
 
 ## Как выбрать между несколькими законами
 

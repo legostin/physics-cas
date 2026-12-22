@@ -28,6 +28,20 @@ scripts/universal --replay
 
 In [study 030](../research/030-universal.md), the selected law covers 22 of 36 training galaxies and 60 of 96 held-out galaxies at the chosen tolerance. A separate pooled optimization allows **any nondecreasing response** and one gain per galaxy. Its exact maximum is 95 of 132 galaxies under the stated bounds. These are deterministic feasibility results sensitive to the assumed errors and stellar masses. Python checks the subset certificate. Lean checks supporting lemmas and numerical inequalities.
 
+## Finding missing terms
+
+~~~sh
+uv run --locked python -m physics_cas repair examples/repair/orbits.toml --metric u b --export build/flow.toml
+uv run --locked python -m physics_cas lab build/flow.toml
+uv run --locked python -m physics_cas repair examples/repair/blind.toml --json build/blind.json
+uv run --locked python -m physics_cas repair --resume build/blind.json --read DD8.A14=770859195701.8 --read DD8.A15=770859252849.5
+scripts/repair --replay
+~~~
+
+[Repair](repair.md) freezes the specified terms of an equation and finds every minimum-size correction in a finite library. It handles an unknown common offset per series, computes exact prediction intervals and selects a discriminating observation before seeing its value. Use `--audit` to verify a JSON report without solving the optimization problems again.
+
+In [study 032](../research/032-repair.md), synthetic massive orbits recover the Reissner–Nordström metric within a one-function ansatz. A modified dataset predicts its own light rays equally well but fails the metric test. Lean verifies the compatibility criterion and the integral of the recovered flow. On measured hydrogen doublets six candidates survive. Deuterium 8D selects one under the chosen hard bounds. Allowing a continuous angular shift admits three integer mass exponents. This sensitivity limits the physical interpretation.
+
 ## Discovering the parameter map
 
 ~~~sh

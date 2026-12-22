@@ -1,0 +1,41 @@
+{
+  "format": "physics-cas/lab/1",
+  "initial_nonzero": [],
+  "initial_residuals": {},
+  "input": {
+    "degree": 4,
+    "kind": "flow",
+    "parameters": [
+      "M",
+      "Q",
+      "b"
+    ],
+    "rates": [
+      "w",
+      "M*b + 3*M*u**2 - Q**2*b*u - 2*Q**2*u**3 - u"
+    ],
+    "variables": [
+      "u",
+      "w"
+    ]
+  },
+  "nonzero": [],
+  "rates": {
+    "u": "w",
+    "w": "M*b + 3*M*u**2 - Q**2*b*u - 2*Q**2*u**3 - u"
+  },
+  "remaining_residuals": {},
+  "scope": "Exact identities on the regular domain at generic remaining parameters",
+  "search": {
+    "basis_size": 14,
+    "functional_rank": 1,
+    "independent": [
+      1
+    ],
+    "invariants": [
+      "-2*M*b*u - 2*M*u**3 + Q**2*u**4 + u**2*(Q**2*b + 1) + w**2"
+    ]
+  },
+  "status": "SYMBOLIC",
+  "sympy": "1.14.0"
+}

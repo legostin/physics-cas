@@ -1,0 +1,5 @@
+kind = "flow"
+variables = ["u", "w"]
+parameters = ["M", "Q", "b"]
+rates = ["w", "M*b + 3*M*u**2 - Q**2*b*u - 2*Q**2*u**3 - u"]
+degree = 4

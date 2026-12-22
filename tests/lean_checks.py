@@ -25,6 +25,26 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_repair_proofs(self):
+        from physics_cas.repair_lean import LEMMAS
+        from research.repair_checks import CASES
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"repair/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        verify((EXAMPLES / "repair/flow.lean").read_text())
+
+    def test_repair_reject_false_endpoint(self):
+        src = (EXAMPLES / "repair/doublets.lean").read_text()
+        target = "≤ (175504512 : ℝ)"
+        self.assertIn(target, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(target, "≤ (175504511 : ℝ)", 1), theorem=synthesis_lean.THEOREM)
+
     def test_bridge_proofs(self):
         from physics_cas.bridge_lean import LEMMAS
         from research.bridge_checks import CASES, FLOWS
