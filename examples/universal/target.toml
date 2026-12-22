@@ -1,0 +1,15 @@
+# Independent systems for the central-force example.
+variables = ["mu","radius","speed"]
+units = [[3,-2],[1,0],[1,-1]]
+
+[[system]]
+name = "electric"
+part = "test"
+calibration = ["1","1",["1","5/4"]]
+rows = [["a","25","1","4"],["b","25","4","2"],["c","25","25","4/5"]]
+
+[[system]]
+name = "oscillator"
+part = "test"
+calibration = ["1","1",["1","5/4"]]
+rows = [["a","25","1","4"],["b","25","4","16"]]

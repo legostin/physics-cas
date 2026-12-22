@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img">
+<title>Проверка общей зависимости ускорений на галактиках SPARC</title>
+<desc>Максимальное число целиком совместимых галактик при разных калибровках и допусках. Обе панели показывают оптимизацию на всей выборке.</desc>
+<rect width="1200" height="615" fill="#f1f6f8"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="47" font-size="31" font-weight="700" fill="#15324b" text-anchor="start">Сколько галактик согласуются с одной зависимостью?</text>
+<text x="35" y="81" font-size="19" font-weight="400" fill="#466078" text-anchor="start">SPARC   /   132 галактики   /   2650 радиусов     •     Для каждой галактики должны подходить все её радиусы.</text>
+<rect x="28" y="111" width="556.00" height="427" rx="3" fill="white"/>
+<rect x="606" y="111" width="566.00" height="427" rx="3" fill="white"/>
+<text x="51" y="149" font-size="23" font-weight="700" fill="#15324b" text-anchor="start">Как влияет калибровка</text>
+<text x="51" y="180" font-size="18" font-weight="400" fill="#466078" text-anchor="start">Общий C в формуле y² − xy = Cx, множитель 1,25</text>
+<text x="51" y="220" font-size="18" font-weight="400" fill="#15324b" text-anchor="start">Без поправок</text>
+<text x="558" y="220" font-size="18" font-weight="700" fill="#375ab1" text-anchor="end">40 / 132</text>
+<rect x="51" y="230" width="507.00" height="14" rx="3" fill="#eaf0f4"/>
+<rect x="51" y="230" width="153.64" height="14" rx="3" fill="#375ab1"/>
+<text x="51" y="295" font-size="18" font-weight="400" fill="#15324b" text-anchor="start">Одна поправка на галактику</text>
+<text x="558" y="295" font-size="18" font-weight="700" fill="#006c5c" text-anchor="end">84 / 132</text>
+<rect x="51" y="305" width="507.00" height="14" rx="3" fill="#eaf0f4"/>
+<rect x="51" y="305" width="322.64" height="14" rx="3" fill="#006c5c"/>
+<text x="51" y="370" font-size="18" font-weight="400" fill="#15324b" text-anchor="start">Отдельная поправка на каждый радиус</text>
+<text x="558" y="370" font-size="18" font-weight="700" fill="#a54e26" text-anchor="end">96 / 132</text>
+<rect x="51" y="380" width="507.00" height="14" rx="3" fill="#eaf0f4"/>
+<rect x="51" y="380" width="368.73" height="14" rx="3" fill="#a54e26"/>
+<text x="51" y="445" font-size="18" font-weight="400" fill="#15324b" text-anchor="start">Любая неубывающая функция*</text>
+<text x="558" y="445" font-size="18" font-weight="700" fill="#006c5c" text-anchor="end">95 / 132</text>
+<rect x="51" y="455" width="507.00" height="14" rx="3" fill="#eaf0f4"/>
+<rect x="51" y="455" width="364.89" height="14" rx="3" fill="#006c5c"/>
+<text x="51" y="508" font-size="16" font-weight="400" fill="#466078" text-anchor="start">* С одной поправкой на галактику.</text>
+<text x="631" y="149" font-size="23" font-weight="700" fill="#15324b" text-anchor="start">Как влияет допуск</text>
+<text x="631" y="180" font-size="18" font-weight="400" fill="#466078" text-anchor="start">Одна поправка на галактику при каждом допуске</text>
+<line x1="632" y1="214" x2="656" y2="214" stroke="#006c5c" stroke-width="4"/>
+<text x="664" y="220" font-size="17" font-weight="400" fill="#006c5c" text-anchor="start">Неубывающая</text>
+<line x1="845" y1="214" x2="869" y2="214" stroke="#375ab1" stroke-width="4"/>
+<text x="877" y="220" font-size="17" font-weight="400" fill="#375ab1" text-anchor="start">С ограничениями*</text>
+<line x1="686" y1="440.0" x2="1130" y2="440.0" stroke="#dbe5eb" stroke-width="1"/>
+<text x="671" y="445.0" font-size="15" font-weight="400" fill="#466078" text-anchor="end">0</text>
+<line x1="686" y1="379.2" x2="1130" y2="379.2" stroke="#dbe5eb" stroke-width="1"/>
+<text x="671" y="384.2" font-size="15" font-weight="400" fill="#466078" text-anchor="end">40</text>
+<line x1="686" y1="318.4" x2="1130" y2="318.4" stroke="#dbe5eb" stroke-width="1"/>
+<text x="671" y="323.4" font-size="15" font-weight="400" fill="#466078" text-anchor="end">80</text>
+<line x1="686" y1="257.6" x2="1130" y2="257.6" stroke="#dbe5eb" stroke-width="1"/>
+<text x="671" y="262.6" font-size="15" font-weight="400" fill="#466078" text-anchor="end">120</text>
+<text x="686.0" y="465" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">1,0</text>
+<line x1="686.0" y1="439" x2="686.0" y2="249" stroke="#dbe5eb" stroke-width="1"/>
+<circle cx="680.0" cy="406.56" r="5" fill="#006c5c" stroke="#fff" stroke-width="1.4"/>
+<text x="680.0" y="394.56" font-size="16" font-weight="700" fill="#006c5c" text-anchor="middle">22</text>
+<circle cx="692.0" cy="411.12" r="5" fill="#375ab1" stroke="#fff" stroke-width="1.4"/>
+<text x="692.0" y="434.12" font-size="16" font-weight="700" fill="#375ab1" text-anchor="middle">19</text>
+<text x="861.0" y="465" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">1,2</text>
+<line x1="861.0" y1="439" x2="861.0" y2="249" stroke="#dbe5eb" stroke-width="1"/>
+<circle cx="855.0" cy="309.28" r="5" fill="#006c5c" stroke="#fff" stroke-width="1.4"/>
+<text x="855.0" y="297.28" font-size="16" font-weight="700" fill="#006c5c" text-anchor="middle">86</text>
+<circle cx="867.0" cy="316.88" r="5" fill="#375ab1" stroke="#fff" stroke-width="1.4"/>
+<text x="867.0" y="339.88" font-size="16" font-weight="700" fill="#375ab1" text-anchor="middle">81</text>
+<text x="904.75" y="465" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">1,25</text>
+<line x1="904.75" y1="439" x2="904.75" y2="249" stroke="#dbe5eb" stroke-width="1"/>
+<circle cx="898.75" cy="295.6" r="5" fill="#006c5c" stroke="#fff" stroke-width="1.4"/>
+<text x="898.75" y="283.6" font-size="16" font-weight="700" fill="#006c5c" text-anchor="middle">95</text>
+<circle cx="910.75" cy="298.64" r="5" fill="#375ab1" stroke="#fff" stroke-width="1.4"/>
+<text x="910.75" y="321.64" font-size="16" font-weight="700" fill="#375ab1" text-anchor="middle">93</text>
+<text x="977.6666666666666" y="465" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">4/3</text>
+<line x1="977.6666666666666" y1="439" x2="977.6666666666666" y2="249" stroke="#dbe5eb" stroke-width="1"/>
+<circle cx="971.6666666666666" cy="280.4" r="5" fill="#006c5c" stroke="#fff" stroke-width="1.4"/>
+<text x="971.6666666666666" y="268.4" font-size="16" font-weight="700" fill="#006c5c" text-anchor="middle">105</text>
+<circle cx="983.6666666666666" cy="283.44" r="5" fill="#375ab1" stroke="#fff" stroke-width="1.4"/>
+<text x="983.6666666666666" y="306.44" font-size="16" font-weight="700" fill="#375ab1" text-anchor="middle">103</text>
+<text x="1123.5" y="465" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">1,5</text>
+<line x1="1123.5" y1="439" x2="1123.5" y2="249" stroke="#dbe5eb" stroke-width="1"/>
+<circle cx="1117.5" cy="263.68" r="5" fill="#006c5c" stroke="#fff" stroke-width="1.4"/>
+<text x="1117.5" y="251.68" font-size="16" font-weight="700" fill="#006c5c" text-anchor="middle">116</text>
+<circle cx="1129.5" cy="265.2" r="5" fill="#375ab1" stroke="#fff" stroke-width="1.4"/>
+<text x="1129.5" y="288.2" font-size="16" font-weight="700" fill="#375ab1" text-anchor="middle">115</text>
+<text x="909" y="495" font-size="16" font-weight="400" fill="#466078" text-anchor="middle">Множитель допуска</text>
+<text x="631" y="519" font-size="16" font-weight="400" fill="#466078" text-anchor="start">* Дополнительно y ≥ x и отношение y/x не растёт.</text>
+<text x="35" y="582" font-size="19" font-weight="400" fill="#15324b" text-anchor="start">Показаны максимумы на всей выборке. Перенос с фиксированным C проверяется отдельно.</text>
+</g>
+</svg>

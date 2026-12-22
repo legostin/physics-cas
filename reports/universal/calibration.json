@@ -1,0 +1,552 @@
+{
+  "details": {
+    "3": {
+      "fixed": {
+        "constants": 2,
+        "frozen": 0,
+        "individual": 2,
+        "intervals": {
+          "changed": [
+            "2",
+            "2"
+          ],
+          "reference": [
+            "1",
+            "1"
+          ]
+        },
+        "joint": 1,
+        "joint_hits": [
+          "reference"
+        ],
+        "joint_point": "1",
+        "partition": {
+          "changed": "2",
+          "reference": "1"
+        },
+        "passed_test": [],
+        "passed_train": [
+          "reference"
+        ],
+        "plateaus": [
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "point": "1",
+        "refit": 1,
+        "test_range": [
+          0,
+          0
+        ],
+        "train": 1
+      },
+      "independent": {
+        "constants": 2,
+        "frozen": 2,
+        "individual": 5,
+        "intervals": {
+          "both_scales": [
+            "0",
+            "1"
+          ],
+          "changed": [
+            "2",
+            "2"
+          ],
+          "drift": [
+            "1",
+            "1"
+          ],
+          "new": [
+            "1",
+            "15/8"
+          ],
+          "reference": [
+            "1",
+            "1"
+          ]
+        },
+        "joint": 4,
+        "joint_hits": [
+          "reference",
+          "both_scales",
+          "new",
+          "drift"
+        ],
+        "joint_point": "1",
+        "partition": {
+          "both_scales": "1",
+          "changed": "2"
+        },
+        "passed_test": [
+          "new",
+          "drift"
+        ],
+        "passed_train": [
+          "reference",
+          "both_scales"
+        ],
+        "plateaus": [
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "point": "1",
+        "refit": 2,
+        "test_range": [
+          2,
+          2
+        ],
+        "train": 2
+      },
+      "shared": {
+        "constants": 2,
+        "frozen": 1,
+        "individual": 4,
+        "intervals": {
+          "both_scales": [
+            "1",
+            "1"
+          ],
+          "changed": [
+            "2",
+            "2"
+          ],
+          "new": [
+            "1",
+            "1"
+          ],
+          "reference": [
+            "1",
+            "1"
+          ]
+        },
+        "joint": 3,
+        "joint_hits": [
+          "reference",
+          "both_scales",
+          "new"
+        ],
+        "joint_point": "1",
+        "partition": {
+          "both_scales": "1",
+          "changed": "2"
+        },
+        "passed_test": [
+          "new"
+        ],
+        "passed_train": [
+          "reference",
+          "both_scales"
+        ],
+        "plateaus": [
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "point": "1",
+        "refit": 1,
+        "test_range": [
+          1,
+          1
+        ],
+        "train": 2
+      }
+    }
+  },
+  "format": "physics-cas/universal/1",
+  "input": {
+    "coefficient": [
+      1
+    ],
+    "order": 1,
+    "power": 2,
+    "system": [
+      {
+        "calibration": [
+          "1",
+          "1"
+        ],
+        "name": "reference",
+        "part": "train",
+        "rows": [
+          [
+            "a",
+            "1/2",
+            "1"
+          ],
+          [
+            "b",
+            "4/3",
+            "2"
+          ],
+          [
+            "c",
+            "9/4",
+            "3"
+          ]
+        ]
+      },
+      {
+        "calibration": [
+          [
+            "3/4",
+            "1"
+          ],
+          [
+            "1",
+            "3/2"
+          ]
+        ],
+        "name": "both_scales",
+        "part": "train",
+        "rows": [
+          [
+            "a",
+            "2/3",
+            "2/3"
+          ],
+          [
+            "b",
+            "16/9",
+            "4/3"
+          ],
+          [
+            "c",
+            "3",
+            "2"
+          ]
+        ]
+      },
+      {
+        "calibration": [
+          "1",
+          [
+            "4/5",
+            "1"
+          ]
+        ],
+        "name": "new",
+        "part": "test",
+        "rows": [
+          [
+            "a",
+            "1/2",
+            "5/4"
+          ],
+          [
+            "b",
+            "4/3",
+            "5/2"
+          ],
+          [
+            "c",
+            "9/4",
+            "15/4"
+          ]
+        ]
+      },
+      {
+        "calibration": [
+          "1",
+          "1"
+        ],
+        "name": "changed",
+        "part": "test",
+        "rows": [
+          [
+            "a",
+            "1/3",
+            "1"
+          ],
+          [
+            "b",
+            "1",
+            "2"
+          ],
+          [
+            "c",
+            "9/5",
+            "3"
+          ]
+        ]
+      },
+      {
+        "calibration": [
+          "1",
+          [
+            "1",
+            "3/2"
+          ]
+        ],
+        "name": "drift",
+        "part": "test",
+        "rows": [
+          [
+            "a",
+            "1/2",
+            "1"
+          ],
+          [
+            "b",
+            "4/3",
+            "4/3"
+          ],
+          [
+            "c",
+            "9/4",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "transition": 1,
+    "units": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "variables": [
+      "x",
+      "y"
+    ]
+  },
+  "laws": [
+    {
+      "base": null,
+      "cost": 1,
+      "cuts": "2:0 2:0 2:0 2:0 2:0",
+      "degree": 1,
+      "dimension": [
+        1
+      ],
+      "fixed": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "formula": "y = C",
+      "independent": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "k": 1,
+      "n": 0,
+      "powers": [
+        0
+      ],
+      "shared": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "slopes": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "base": 0,
+      "cost": 2,
+      "cuts": "2:0 1:0,0:2 2:0 2:0 2:1",
+      "degree": 1,
+      "dimension": [
+        1
+      ],
+      "fixed": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "formula": "y * (1 - (x/y)) = C",
+      "independent": {
+        "constants": 2,
+        "frozen": 0,
+        "individual": 2,
+        "joint": 1,
+        "refit": 1,
+        "test_range": [
+          0,
+          0
+        ],
+        "train": 1
+      },
+      "k": 1,
+      "n": 1,
+      "powers": [
+        0
+      ],
+      "shared": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "slopes": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "base": null,
+      "cost": 3,
+      "cuts": "2:0 2:0 2:0 2:0 2:1",
+      "degree": 1,
+      "dimension": [
+        1
+      ],
+      "fixed": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "formula": "y^2 = C * x",
+      "independent": {
+        "constants": 1,
+        "frozen": 0,
+        "individual": 1,
+        "joint": 1,
+        "refit": 0,
+        "test_range": [
+          0,
+          0
+        ],
+        "train": 1
+      },
+      "k": 2,
+      "n": 0,
+      "powers": [
+        1
+      ],
+      "shared": {
+        "constants": 0,
+        "frozen": null,
+        "individual": 0,
+        "joint": 0,
+        "refit": 0,
+        "test_range": null,
+        "train": 0
+      },
+      "slopes": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "base": 0,
+      "cost": 4,
+      "cuts": "- 0:2 2:0 - 2:1",
+      "degree": 1,
+      "dimension": [
+        1
+      ],
+      "fixed": {
+        "constants": 2,
+        "frozen": 0,
+        "individual": 2,
+        "joint": 1,
+        "refit": 1,
+        "test_range": [
+          0,
+          0
+        ],
+        "train": 1
+      },
+      "formula": "y^2 * (1 - (x/y)) = C * x",
+      "independent": {
+        "constants": 2,
+        "frozen": 2,
+        "individual": 5,
+        "joint": 4,
+        "refit": 2,
+        "test_range": [
+          2,
+          2
+        ],
+        "train": 2
+      },
+      "k": 2,
+      "n": 1,
+      "powers": [
+        1
+      ],
+      "shared": {
+        "constants": 2,
+        "frozen": 1,
+        "individual": 4,
+        "joint": 3,
+        "refit": 1,
+        "test_range": [
+          1,
+          1
+        ],
+        "train": 2
+      },
+      "slopes": [
+        "1/2",
+        "1"
+      ]
+    }
+  ],
+  "selection": {
+    "fixed": {
+      "joint_ties": [
+        3
+      ],
+      "train_ties": [
+        3
+      ],
+      "winner": 3
+    },
+    "independent": {
+      "joint_ties": [
+        3
+      ],
+      "train_ties": [
+        3
+      ],
+      "winner": 3
+    },
+    "shared": {
+      "joint_ties": [
+        3
+      ],
+      "train_ties": [
+        3
+      ],
+      "winner": 3
+    }
+  },
+  "shapes": {}
+}

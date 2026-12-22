@@ -15,6 +15,19 @@ scripts/scaling --replay
 
 [Scaling](scaling.md) enumerates implicit power laws from variable dimensions and complexity limits. It intersects exact coefficient intervals, selects withheld measurements by their worst-case ambiguity and exports tangent flows to `lab`. In [study 029](../research/029-scaling.md) five of 213 candidates fit the 14 SPARC bins under the stated tolerance. The preferred low-acceleration slope changes with the search space. Separate counts on individual observations illustrate the cost of requiring one coefficient to fit both representations. The two tables share a source. These counts have no likelihood interpretation.
 
+## Transferring a law across systems
+
+~~~sh
+uv run --locked python -m physics_cas universal examples/universal/central.toml --json build/source.json
+uv run --locked python -m physics_cas universal --transfer build/source.json --target examples/universal/target.toml
+uv run --locked python -m physics_cas universal --audit reports/universal/rotation.json
+scripts/universal --replay
+~~~
+
+[Universal](universal.md) learns a formula and a coefficient on whole training systems and freezes both for transfer. Each new system can adjust its calibration within the specified bounds. On synthetic circular orbits the recovered inverse-square relation transfers from gravity to electrostatic attraction and fails for an oscillator. The mapping of force parameters to the input columns is supplied.
+
+In [study 030](../research/030-universal.md), the selected law covers 22 of 36 training galaxies and 60 of 96 held-out galaxies at the chosen tolerance. A separate pooled optimization allows **any nondecreasing response** and one gain per galaxy. Its exact maximum is 95 of 132 galaxies under the stated bounds. These are deterministic feasibility results sensitive to the assumed errors and stellar masses. Python checks the subset certificate. Lean checks supporting lemmas and numerical inequalities.
+
 ## Testing finite-range forces
 
 ~~~sh

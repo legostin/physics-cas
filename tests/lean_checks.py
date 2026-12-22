@@ -25,6 +25,25 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_universal_proofs(self):
+        from physics_cas.universal_lean import LEMMAS
+        from research.universal_checks import CASES
+
+        for name in CASES:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"universal/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_universal_reject_false_membership(self):
+        src = (EXAMPLES / "universal/transfer.lean").read_text()
+        bound = "(16/25 : ℝ) ≤ (1 : ℝ)"
+        self.assertIn(bound, src)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False|failed"):
+            verify(src.replace(bound, "(26/25 : ℝ) ≤ (1 : ℝ)", 1), theorem=synthesis_lean.THEOREM)
+
     def test_scaling_proofs(self):
         from physics_cas.scaling_lean import LEMMAS
         from research.scaling_checks import CASES

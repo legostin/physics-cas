@@ -1,0 +1,37 @@
+# One shape, hidden gain, different coefficient and inconsistent gain.
+variables = ["x","y"]
+units = [[1],[1]]
+power = 2
+order = 1
+transition = 1
+coefficient = [1]
+
+[[system]]
+name = "reference"
+part = "train"
+calibration = ["1","1"]
+rows = [["a","1/2","1"],["b","4/3","2"],["c","9/4","3"]]
+
+[[system]]
+name = "both_scales"
+part = "train"
+calibration = [["3/4","1"],["1","3/2"]]
+rows = [["a","2/3","2/3"],["b","16/9","4/3"],["c","3","2"]]
+
+[[system]]
+name = "new"
+part = "test"
+calibration = ["1",["4/5","1"]]
+rows = [["a","1/2","5/4"],["b","4/3","5/2"],["c","9/4","15/4"]]
+
+[[system]]
+name = "changed"
+part = "test"
+calibration = ["1","1"]
+rows = [["a","1/3","1"],["b","1","2"],["c","9/5","3"]]
+
+[[system]]
+name = "drift"
+part = "test"
+calibration = ["1",["1","3/2"]]
+rows = [["a","1/2","1"],["b","4/3","4/3"],["c","9/4","3"]]

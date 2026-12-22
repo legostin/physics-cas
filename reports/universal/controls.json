@@ -1,0 +1,60 @@
+{
+  "independent_projection": {
+    "150": {
+      "expanded": {
+        "constants": 3,
+        "frozen": 61,
+        "individual": 100,
+        "joint": 84,
+        "refit": 64,
+        "test_range": [
+          60,
+          61
+        ],
+        "train": 22
+      },
+      "systems": 132
+    },
+    "16": {
+      "expanded": {
+        "constants": 5,
+        "frozen": 60,
+        "individual": 102,
+        "joint": 84,
+        "refit": 64,
+        "test_range": [
+          59,
+          60
+        ],
+        "train": 22
+      },
+      "systems": 132
+    }
+  },
+  "rows": 2650,
+  "shape_sensitivity": {
+    "1": {
+      "baseline": 19,
+      "monotone": 22
+    },
+    "3/2": {
+      "baseline": 115,
+      "monotone": 116
+    },
+    "4/3": {
+      "baseline": 103,
+      "monotone": 105
+    },
+    "6/5": {
+      "baseline": 81,
+      "monotone": 86
+    },
+    "expanded": {
+      "baseline": 93,
+      "bounded": 93,
+      "monotone": 95
+    }
+  },
+  "test": 96,
+  "train": 36
+}
