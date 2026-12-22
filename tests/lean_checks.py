@@ -25,6 +25,25 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_relation_certificates(self):
+        from research.relation_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(case=name):
+                src = (EXAMPLES / f"relations/{name}.lean").read_text()
+                verify(
+                    src + "".join(f"#print axioms {k}\n" for k in LEMMAS),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_relation_reject_false_gap(self):
+        src = (EXAMPLES / "relations/pair.lean").read_text()
+        gap = "(-113/650 : ℝ) < (-51/325 : ℝ)"
+        self.assertIn(gap, src)
+        with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+            verify(src.replace(gap, "(0 : ℝ) < (-51/325 : ℝ)", 1), theorem=synthesis_lean.THEOREM)
+
     def test_probe_certificates(self):
         from research.probes_checks import CASES, LEMMAS
 

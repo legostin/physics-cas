@@ -1,0 +1,11 @@
+# Can two measurements separate the laws when neither suffices alone?
+[relations]
+width = "1"
+averages = 1
+denominator = 1
+depth = 1
+readings = [
+  ["F","slope","0","1"],
+  ["F","1","3/10","3/5"],
+]
+queries = [["F","1","1/100"],["A","1","1/100"]]

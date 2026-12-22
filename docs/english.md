@@ -23,7 +23,12 @@ uv run --locked python -m physics_cas exchange examples/structure/nonlocal.toml
 scripts/structure --replay
 uv run --locked python -m physics_cas exchange examples/probes/pion.toml
 scripts/probes --replay
+uv run --locked python -m physics_cas exchange examples/relations/pair.toml
+uv run --locked python -m physics_cas exchange --audit-relations reports/relations/monopole.json
+scripts/relations --replay
 ~~~
+
+The [functional relation generator](relations.md) searches compositions of dilations and weighted averages. Each law may fit its own decreasing convex response. [Study 027](../research/027-relations.md) tests 27 such programs on the pion. A secant bound excludes the final monopole candidate under the assumed charge radius, mass range and DESY bands. Three programs still fit a discrete set of points from a conformal parametrization. Neither the statistical significance nor a physical law is established. The audit checks hinge mixtures, continuum certificates and experiment selection without calling the optimizer.
 
 The [partial response solver](probes.md) infers shared poles from individual bilinear observations with bounded calibration errors. [Study 026](../research/026-probes.md) tests a differential relation between the electromagnetic and gravitational form factors of the pion. One candidate fits five published JLab bands and predicts the sixth within its band. A charge-radius test then excludes those fixed coefficients for positive mixtures in the stated mass range. The refit uses all data. The gravitational input is a normalized lattice parametrization with a different pion mass. The comparison gives a conditional consistency test.
 
