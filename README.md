@@ -3,7 +3,9 @@
 [English guide](docs/english.md) · [Синтез моделей](docs/synthesis.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
 Исследовательская платформа для поиска законов сохранения, симметрий и
-параметров физических моделей. [Режим profile](docs/profile.md) по измерениям
+параметров физических моделей. [Режим transport](docs/transport.md) ищет
+общую динамику по наблюдениям разных приборов и находит причину противоречия
+между ними. [Режим profile](docs/profile.md) по измерениям
 выбирает допустимые формы неизвестной функции, проверяет прогноз на скрытой
 точке и выделяет наблюдения, исключающие гипотезу. [Режим resolve](docs/resolve.md) находит
 комбинации показаний, устраняющие помехи, и рассчитывает, какой эффект
@@ -555,6 +557,22 @@ scripts/profile --replay
 по данным 132 галактик. Для NGC 3109 [две строки](examples/profile/ngc.lean)
 дают ту же нижнюю границу допуска, что и вся кривая.
 [Сравнение прогнозов](reports/profile/comparison.svg) показывает цену расширения класса.
+
+## Одна траектория по разным измерениям
+
+~~~sh
+uv run --locked python -m physics_cas transport examples/transport/orbits.toml
+uv run --locked python -m physics_cas transport examples/transport/broken.toml
+uv run --locked python -m physics_cas transport --audit reports/transport/bao.json
+scripts/transport --replay
+~~~
+
+[Руководство](docs/transport.md) показывает, как задать уравнения и формулы
+приборов. В [исследовании 035](research/035-transport.md) программа отличает два
+орбитальных опыта с одинаковым профилем эффекта. Для данных DESI DR2 она
+выводит [два знака параметра замедления](reports/transport/comparison.svg)
+при плоской геометрии и заданных границах ошибок. [Lean](examples/transport/bao.lean)
+проверяет этот вывод без выбора полинома для истории расширения.
 
 ## Как выбрать между несколькими законами
 

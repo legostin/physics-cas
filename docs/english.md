@@ -68,6 +68,19 @@ scripts/profile --replay
 
 [Study 034](../research/034-profile.md) tests a synthetic composition signal and, separately, mass profiles on [SPARC](https://astroweb.case.edu/SPARC/) rotation curves. Of 132 galaxies, 39 admit nonincreasing density but exclude nonincreasing radius times density under specified hard bounds. This conditional test does not identify a central core. [Lean](../examples/profile/ngc.lean) verifies a two-row lower bound for NGC 3109. Python verifies attaining profiles and the [survey](../reports/profile/summary.json).
 
+## One trajectory for several instruments
+
+~~~sh
+uv run --locked python -m physics_cas transport examples/transport/orbits.toml
+uv run --locked python -m physics_cas transport examples/transport/broken.toml
+uv run --locked python -m physics_cas transport --audit reports/transport/bao.json
+scripts/transport --replay
+~~~
+
+[Transport](transport.md) integrates triangular affine systems exactly, searches for shared sparse coefficients and identifies which propagated fields are needed for an exclusion. [Study 035](../research/035-transport.md) distinguishes two synthetic light and matter experiments that have identical projected effect intervals.
+
+In a separate test on [DESI DR2](https://arxiv.org/abs/2503.14738), three one-sided bounds suffice under flat FLRW kinematics to require acceleration somewhere in 0 < z < 0.934 and deceleration somewhere in 0.934 < z < 2.330. The [generated Lean proof](../examples/transport/bao.lean) uses hard bands of twice the published marginal errors. The result supplies neither a transition redshift nor a statistical significance or a mechanism for acceleration.
+
 ## Discovering the parameter map
 
 ~~~sh

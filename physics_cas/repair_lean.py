@@ -13,7 +13,17 @@ LEMMAS = tuple(
 
 
 def certificate(result):
-    p = read(result["input"])
+    proof = compiled(read(result["input"]), result)
+    return (
+        "-- Compiled bands, coefficient bounds, predictions and joint tests.\n"
+        "-- The library, minimal supports and metric extraction are checked externally.\n"
+        "import PhysicsCAS.Repair\n"
+        + proof.finish().split("import PhysicsCAS.Relations\n", 1)[1]
+        + "".join(f"#print axioms {n}\n" for n in LEMMAS)
+    )
+
+
+def compiled(p, result, *, exclusions=False, contrasts=()):
     proof = RelationProof()
     facts = {}
     seen = set()
@@ -66,6 +76,14 @@ def certificate(result):
 
     if "conflict" in result["initial"]:
         conflict(p.train, (), result["initial"]["conflict"])
+    for rows, ids, raw in contrasts:
+        conflict(rows, ids, raw)
+    if exclusions:
+        for index, w in result["forced"].items():
+            conflict(p.train, [i for i in range(len(p.terms)) if i != int(index)], w)
+        for item in result["conflicts"]:
+            if item["ids"]:
+                conflict(p.train, item["ids"], item["weights"])
     for m in result["models"]:
         ids = m["ids"]
         feasible(p.train, ids, m["training"])
@@ -97,10 +115,4 @@ def certificate(result):
     items = list(facts)
     for i in range(0, len(items), 4):
         proof.claim(" ∧\n  ".join("(" + s + ")" for s in items[i : i + 4]), "norm_num")
-    return (
-        "-- Compiled bands, coefficient bounds, predictions and joint tests.\n"
-        "-- The library, minimal supports and metric extraction are checked externally.\n"
-        "import PhysicsCAS.Repair\n"
-        + proof.finish().split("import PhysicsCAS.Relations\n", 1)[1]
-        + "".join(f"#print axioms {n}\n" for n in LEMMAS)
-    )
+    return proof

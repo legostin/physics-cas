@@ -94,7 +94,11 @@ def design(p, models):
 
 
 def run(spec, saved=None):
-    p = read(spec)
+    return search(spec, read(spec), saved)
+
+
+def search(spec, p, saved=None):
+    """Sparse search shared by dimensioned repairs and propagated ODE channels."""
     indices = tuple(range(len(p.terms)))
     direct = lp.fit(p.train, ()) if saved is None else saved["initial"]
     lp.validate_fit(p.train, (), direct)

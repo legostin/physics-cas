@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img" aria-labelledby="title desc">
+<title id="title">DESI DR2. Изменение взвешенной скорости P</title>
+<desc id="desc">При z равном 0,934 значение P выше его среднего с нуля и выше значения при 2,330. При плоской геометрии это требует двух разных знаков замедления.</desc>
+<rect width="1200" height="615" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40.00" y="41" font-size="15" fill="#006c62" font-weight="700" text-anchor="start">PHYSICS CAS    /    035     +     DESI DR2</text>
+<text x="39.00" y="91" font-size="37" fill="#102e45" font-weight="700" text-anchor="start">Три измерения ограничивают историю расширения</text>
+<text x="41.00" y="128" font-size="20" fill="#456075" font-weight="400" text-anchor="start">P = (1 + z) D<tspan baseline-shift='sub' font-size='14'>H</tspan> / r<tspan baseline-shift='sub' font-size='14'>d</tspan>     ·     Среднее P от нуля до z взято по шкале ln(1 + z).</text>
+<path d="M40.00 153 L1160.00 153" stroke="#cbd9e0" stroke-width="1"/>
+<path d="M345.00 202 L345.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="345.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">28</text>
+<path d="M423.00 202 L423.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="423.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">29</text>
+<path d="M501.00 202 L501.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="501.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">30</text>
+<path d="M579.00 202 L579.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="579.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">31</text>
+<path d="M657.00 202 L657.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="657.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">32</text>
+<path d="M735.00 202 L735.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="735.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">33</text>
+<path d="M813.00 202 L813.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="813.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">34</text>
+<path d="M891.00 202 L891.00 432" stroke="#cbd9e0" stroke-width="1"/>
+<text x="891.00" y="188" font-size="16" fill="#456075" font-weight="400" text-anchor="middle">35</text>
+<text x="42.00" y="187" font-size="16" fill="#456075" font-weight="400" text-anchor="start">Наблюдаемая величина</text>
+<text x="1152.00" y="187" font-size="16" fill="#456075" font-weight="400" text-anchor="end">Диапазон P</text>
+<text x="42.00" y="238" font-size="21" fill="#456075" font-weight="700" text-anchor="start">Среднее P</text>
+<text x="42.00" y="261" font-size="16" fill="#456075" font-weight="400" text-anchor="start">от 0 до 0,934</text>
+<path d="M676.52 238 L748.42 238" stroke="#456075" stroke-width="10"/>
+<path d="M676.52 225 L676.52 251" stroke="#456075" stroke-width="3"/>
+<path d="M748.42 225 L748.42 251" stroke="#456075" stroke-width="3"/>
+<text x="1152.00" y="244" font-size="20" fill="#456075" font-weight="700" text-anchor="end">32,250 … 33,172</text>
+<text x="42.00" y="316" font-size="21" fill="#006c62" font-weight="700" text-anchor="start">P при z = 0,934</text>
+<text x="42.00" y="339" font-size="16" fill="#456075" font-weight="400" text-anchor="start">LRG3 + ELG1</text>
+<path d="M763.95 316 L880.41 316" stroke="#006c62" stroke-width="10"/>
+<path d="M763.95 303 L763.95 329" stroke="#006c62" stroke-width="3"/>
+<path d="M880.41 303 L880.41 329" stroke="#006c62" stroke-width="3"/>
+<text x="1152.00" y="322" font-size="20" fill="#006c62" font-weight="700" text-anchor="end">33,371 … 34,864</text>
+<text x="42.00" y="394" font-size="21" fill="#a34623" font-weight="700" text-anchor="start">P при z = 2,330</text>
+<text x="42.00" y="417" font-size="16" fill="#456075" font-weight="400" text-anchor="start">лес Лайман-α</text>
+<path d="M350.61 394 L455.54 394" stroke="#a34623" stroke-width="10"/>
+<path d="M350.61 381 L350.61 407" stroke="#a34623" stroke-width="3"/>
+<path d="M455.54 381 L455.54 407" stroke="#a34623" stroke-width="3"/>
+<text x="1152.00" y="400" font-size="20" fill="#a34623" font-weight="700" text-anchor="end">28,072 … 29,417</text>
+<path d="M748.42 238 V356 M763.95 202 V316" stroke="#456075" stroke-dasharray="4 4" fill="none"/>
+<path d="M40.00 452 L1160.00 452" stroke="#cbd9e0" stroke-width="1"/>
+<text x="41.00" y="492" font-size="22" fill="#102e45" font-weight="700" text-anchor="start">Ускорение при некотором 0 &lt; z &lt; 0,934. Замедление при некотором 0,934 &lt; z &lt; 2,330.</text>
+<text x="41.00" y="533" font-size="18" fill="#456075" font-weight="400" text-anchor="start">Это два интервала существования. Положение перехода между режимами не определено.</text>
+<text x="41.00" y="583" font-size="16" fill="#456075" font-weight="400" text-anchor="start">Плоская геометрия FLRW    /    Удвоенные табличные ошибки как жёсткие границы    /    DESI DR2, таблица IV</text>
+</g>
+</svg>

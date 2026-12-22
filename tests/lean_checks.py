@@ -25,6 +25,27 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_transport_proofs(self):
+        from physics_cas.transport_lean import LEMMAS
+        from research.transport_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"transport/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_transport_reject_weak_data(self):
+        src = (EXAMPLES / "transport/bao.lean").read_text()
+        bound = " (547/25 : ℝ) (3451/200 : ℝ)"
+        self.assertIn(bound, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(bound, " (24 : ℝ) (3451/200 : ℝ)", 1), theorem=synthesis_lean.THEOREM
+            )
+
     def test_profile_proofs(self):
         from physics_cas.profile_lean import LEMMAS
         from research.profile_checks import CASES
