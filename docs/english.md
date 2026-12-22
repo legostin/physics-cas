@@ -76,6 +76,17 @@ uv run --locked python -m physics_cas replay --json reports/feedback/exact.json 
 
 The batch command selects the solver by the versioned `format` field and reruns it from the inputs in each report. It returns a nonzero exit code if any report fails. Use the study scripts to check raw inputs and aggregate tables, and the individual solver commands for Lean.
 
+## Recovering model families under bounded errors
+
+~~~sh
+uv run --locked python -m physics_cas enclose examples/enclose/gaps.toml
+uv run --locked python -m physics_cas enclose examples/enclose/desi.toml
+uv run --locked python -m physics_cas enclose examples/enclose/joint.toml
+scripts/enclose --replay
+~~~
+
+[Enclose](enclose.md) propagates shared measurement errors through linear equations, searches sparse supports and separates outer bounds from verified examples. [Study 039](../research/039-enclose.md) recovers two competing hidden-field families from noisy records. A separate test on six DESI DR2 bins [compares radial and transverse distances](../reports/enclose/comparison.svg). The resulting thresholds apply to a finite set of powers, flat geometry and componentwise error bounds. No statistical significance is inferred.
+
 ## Controlled excitation with an unknown waveform
 
 ~~~sh

@@ -1,0 +1,4 @@
+device = "pushG"
+first = ["0", "6/5"]
+monitor = "3/20"
+second = ["0", "-53/70"]

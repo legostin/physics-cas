@@ -3,7 +3,9 @@
 [English guide](docs/english.md) · [Синтез моделей](docs/synthesis.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
 Исследовательская платформа для поиска законов сохранения, симметрий и
-параметров физических моделей. [Режим drive](docs/drive.md) восстанавливает
+параметров физических моделей. [Режим enclose](docs/enclose.md) ищет
+семейства уравнений по неполным данным с погрешностями и проверяет их
+по новым измерениям. [Режим drive](docs/drive.md) восстанавливает
 кандидатов со скрытым полем при неизвестной форме силы и выбирает опыт,
 который поможет их различить. [Режим passive](docs/passive.md) ищет
 закономерности во временных рядах при неизвестном начальном состоянии,
@@ -610,6 +612,22 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как восстановить семейства уравнений по данным с погрешностями
+
+~~~sh
+uv run --locked python -m physics_cas enclose examples/enclose/noisy.toml --json build/families.json
+uv run --locked python -m physics_cas enclose --resume build/families.json --read examples/enclose/readings.toml
+uv run --locked python -m physics_cas enclose examples/enclose/joint.toml
+scripts/enclose --replay
+~~~
+
+В [исследовании 039](research/039-enclose.md) поиск по зашумлённым записям
+восстановил две области параметров скрытой динамики и выбрал опыт с учётом
+неточной калибровки силы. В отдельном тесте на [таблице DESI DR2](https://pure.port.ac.uk/ws/portalfiles/portal/112032813/DESI_DR2_Results_II.pdf#page=15)
+добавление поперечных расстояний [изменило выбор формулы](reports/enclose/comparison.svg).
+[Руководство](docs/enclose.md) объясняет, как задать свои уравнения
+с погрешностями в обеих частях и проверить результат.
 
 ## Как отличить скрытое поле от неизвестной формы силы
 

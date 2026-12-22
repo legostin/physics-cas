@@ -25,6 +25,7 @@ COMMANDS = {
     "transport": "Общая динамика измерительных каналов",
     "feedback": "Направления связи между полями",
     "passive": "Динамика по записям свободного движения",
+    "enclose": "Поиск семейств уравнений по интервальным данным",
     "drive": "Поиск скрытых полей при неизвестной форме силы",
 }
 # The first release of the synthesis report predates the short CLI spelling.

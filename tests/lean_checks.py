@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_enclose_proofs(self):
+        from physics_cas.enclose_lean import LEMMAS
+        from research.enclose_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"enclose/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_enclose_reject_false_distance(self):
+        from physics_cas.enclose_lean import LEMMAS
+
+        src = (EXAMPLES / "enclose/joint.lean").read_text()
+        bound = "< (1334618233/100000000 : ℝ)"
+        self.assertIn(bound, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(bound, "< (13 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_drive_proofs(self):
         from physics_cas.drive_lean import LEMMAS
         from research.drive_checks import LEAN

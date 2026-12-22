@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Проверка двух законов по 12 расстояниям DESI DR2</title>
+<desc id="desc">Отклонения от наблюдений в единицах табличных погрешностей. Верхние границы минимального допуска равны 1,44802 и 1,97842.</desc>
+<rect width="1200" height="790" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42.00" y="42.00" font-size="16" fill="#006c62" font-weight="700" text-anchor="start">PHYSICS CAS    /    039     •     DESI DR2    /    ТАБЛИЦА IV</text>
+<text x="42.00" y="89.00" font-size="34" fill="#112f44" font-weight="700" text-anchor="start">Какие расстояния труднее всего объяснить?</text>
+<text x="42.00" y="130.00" font-size="21" fill="#4b6475" font-weight="400" text-anchor="start">Прогноз минус наблюдение, в единицах опубликованной погрешности</text>
+<circle cx="51.00" cy="172.00" r="7" fill="#006c62"/>
+<text x="70.00" y="179.00" font-size="19" fill="#006c62" font-weight="700" text-anchor="start">Радиальное расстояние</text>
+<rect x="382.00" y="166.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="408.00" y="179.00" font-size="19" fill="#aa4219" font-weight="700" text-anchor="start">Поперечное расстояние</text>
+<rect x="740.00" y="160.00" width="25.00" height="24.00" fill="#dcebe7"/>
+<text x="778.00" y="179.00" font-size="19" fill="#4b6475" font-weight="400" text-anchor="start">Исходный допуск от −1 до +1</text>
+<text x="43.00" y="242.00" font-size="21" fill="#4b6475" font-weight="700" text-anchor="start">z</text>
+<text x="370.00" y="242.00" font-size="24" fill="#112f44" font-weight="700" text-anchor="middle">A + B (1 + z)³</text>
+<rect x="254.00" y="265.00" width="232.00" height="336.00" fill="#dcebe7"/>
+<rect x="138.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="138.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">-2</text>
+<rect x="254.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="254.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">-1</text>
+<rect x="370.00" y="265.00" width="1.00" height="336.00" fill="#4b6475"/>
+<text x="370.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0</text>
+<rect x="486.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="486.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">+1</text>
+<rect x="602.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="602.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">+2</text>
+<text x="42.00" y="299.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">0,510</text>
+<rect x="138.00" y="293.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="370.00" y="285.00" width="167.22" height="2.00" fill="#006c62"/>
+<circle cx="537.22" cy="286.00" r="7" fill="#006c62"/>
+<rect x="202.03" y="299.00" width="167.97" height="2.00" fill="#aa4219"/>
+<rect x="196.03" y="294.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="42.00" y="355.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">0,706</text>
+<rect x="138.00" y="349.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="370.00" y="341.00" width="167.97" height="2.00" fill="#006c62"/>
+<circle cx="537.97" cy="342.00" r="7" fill="#006c62"/>
+<rect x="370.00" y="355.00" width="95.94" height="2.00" fill="#aa4219"/>
+<rect x="459.94" y="350.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="42.00" y="411.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">0,934</text>
+<rect x="138.00" y="405.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="202.03" y="397.00" width="167.97" height="2.00" fill="#006c62"/>
+<circle cx="202.03" cy="398.00" r="7" fill="#006c62"/>
+<rect x="370.00" y="411.00" width="125.89" height="2.00" fill="#aa4219"/>
+<rect x="489.89" y="406.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="42.00" y="467.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">1,321</text>
+<rect x="138.00" y="461.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="223.89" y="453.00" width="146.11" height="2.00" fill="#006c62"/>
+<circle cx="223.89" cy="454.00" r="7" fill="#006c62"/>
+<rect x="370.00" y="467.00" width="56.46" height="2.00" fill="#aa4219"/>
+<rect x="420.46" y="462.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="42.00" y="523.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">1,484</text>
+<rect x="138.00" y="517.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="349.69" y="509.00" width="20.31" height="2.00" fill="#006c62"/>
+<circle cx="349.69" cy="510.00" r="7" fill="#006c62"/>
+<rect x="280.19" y="523.00" width="89.81" height="2.00" fill="#aa4219"/>
+<rect x="274.19" y="518.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="42.00" y="579.00" font-size="18" fill="#112f44" font-weight="700" text-anchor="start">2,330</text>
+<rect x="138.00" y="573.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="233.69" y="565.00" width="136.31" height="2.00" fill="#006c62"/>
+<circle cx="233.69" cy="566.00" r="7" fill="#006c62"/>
+<rect x="312.41" y="579.00" width="57.59" height="2.00" fill="#aa4219"/>
+<rect x="306.41" y="574.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="370.00" y="687.00" font-size="24" fill="#112f44" font-weight="700" text-anchor="middle">1,44801 &lt; k ≤ 1,44802</text>
+<text x="905.00" y="242.00" font-size="24" fill="#112f44" font-weight="700" text-anchor="middle">A (1 + z) + B (1 + z)⁴</text>
+<rect x="789.00" y="265.00" width="232.00" height="336.00" fill="#dcebe7"/>
+<rect x="673.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="673.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">-2</text>
+<rect x="789.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="789.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">-1</text>
+<rect x="905.00" y="265.00" width="1.00" height="336.00" fill="#4b6475"/>
+<text x="905.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">0</text>
+<rect x="1021.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="1021.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">+1</text>
+<rect x="1137.00" y="265.00" width="1.00" height="336.00" fill="#ccd9df"/>
+<text x="1137.00" y="631.00" font-size="17" fill="#4b6475" font-weight="400" text-anchor="middle">+2</text>
+<rect x="673.00" y="293.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="905.00" y="285.00" width="151.75" height="2.00" fill="#006c62"/>
+<circle cx="1056.75" cy="286.00" r="7" fill="#006c62"/>
+<rect x="675.51" y="299.00" width="229.49" height="2.00" fill="#aa4219"/>
+<rect x="669.51" y="294.00" width="12.00" height="12.00" fill="#aa4219"/>
+<rect x="673.00" y="349.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="905.00" y="341.00" width="229.50" height="2.00" fill="#006c62"/>
+<circle cx="1134.50" cy="342.00" r="7" fill="#006c62"/>
+<rect x="905.00" y="355.00" width="45.88" height="2.00" fill="#aa4219"/>
+<rect x="944.88" y="350.00" width="12.00" height="12.00" fill="#aa4219"/>
+<rect x="673.00" y="405.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="905.00" y="397.00" width="47.75" height="2.00" fill="#006c62"/>
+<circle cx="952.75" cy="398.00" r="7" fill="#006c62"/>
+<rect x="905.00" y="411.00" width="115.77" height="2.00" fill="#aa4219"/>
+<rect x="1014.77" y="406.00" width="12.00" height="12.00" fill="#aa4219"/>
+<rect x="673.00" y="461.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="905.00" y="453.00" width="70.43" height="2.00" fill="#006c62"/>
+<circle cx="975.43" cy="454.00" r="7" fill="#006c62"/>
+<rect x="905.00" y="467.00" width="109.45" height="2.00" fill="#aa4219"/>
+<rect x="1008.45" y="462.00" width="12.00" height="12.00" fill="#aa4219"/>
+<rect x="673.00" y="517.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="905.00" y="509.00" width="61.66" height="2.00" fill="#006c62"/>
+<circle cx="966.66" cy="510.00" r="7" fill="#006c62"/>
+<rect x="847.10" y="523.00" width="57.90" height="2.00" fill="#aa4219"/>
+<rect x="841.10" y="518.00" width="12.00" height="12.00" fill="#aa4219"/>
+<rect x="673.00" y="573.00" width="464.00" height="1.00" fill="#ccd9df"/>
+<rect x="675.50" y="565.00" width="229.50" height="2.00" fill="#006c62"/>
+<circle cx="675.50" cy="566.00" r="7" fill="#006c62"/>
+<rect x="905.00" y="579.00" width="15.84" height="2.00" fill="#aa4219"/>
+<rect x="914.84" y="574.00" width="12.00" height="12.00" fill="#aa4219"/>
+<text x="905.00" y="687.00" font-size="24" fill="#112f44" font-weight="700" text-anchor="middle">1,97841 &lt; k ≤ 1,97842</text>
+<text x="42.00" y="740.00" font-size="20" fill="#4b6475" font-weight="400" text-anchor="start">k — наименьший общий множитель допусков. Показаны решения на верхних границах.</text>
+<text x="42.00" y="768.00" font-size="18" fill="#4b6475" font-weight="400" text-anchor="start">Проверка по интервалам без ковариаций. Статистическая значимость не вычислялась.</text>
+</g></svg>
