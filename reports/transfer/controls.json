@@ -1,0 +1,29 @@
+{
+  "at_200_fN": "4411.818527792227",
+  "backgrounds": [
+    {
+      "cap_fN": "16.86895354412178",
+      "degree": 0,
+      "gain_ceiling": "0.02934540509487233",
+      "padding_needed_fN": "5.106818686700725",
+      "trials": 9
+    },
+    {
+      "cap_fN": "45.42830801251825",
+      "degree": 1,
+      "gain_ceiling": "0.07902755188193185",
+      "padding_needed_fN": "1.697776947304693",
+      "trials": 6
+    },
+    {
+      "cap_fN": "325.2484626442994",
+      "degree": 2,
+      "gain_ceiling": "0.5658055710342117",
+      "padding_needed_fN": "0",
+      "trials": 4
+    }
+  ],
+  "fixed_gain_ceiling": "0.0002602664773929572",
+  "nominal_fN_per_mPa": "48.4101014738519",
+  "planar_test_fN_per_mPa": "48.44403488222518"
+}

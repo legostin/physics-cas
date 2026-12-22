@@ -241,7 +241,7 @@ theorem tail_bound (hM : 0 < M) (hb : 0 < b) (hbc : b < c) (hcd : c < d)
 
 def upper (a x e : ℝ) := a*x + |a| * e
 
-private theorem one_bound (a x e y : ℝ) (h : |y-x| ≤ e) : a*y ≤ upper a x e := by
+theorem one_bound (a x e y : ℝ) (h : |y-x| ≤ e) : a*y ≤ upper a x e := by
   have h' := (le_abs_self (a*(y-x))).trans
     ((abs_mul a (y-x)).le.trans (mul_le_mul_of_nonneg_left h (abs_nonneg a)))
   unfold upper

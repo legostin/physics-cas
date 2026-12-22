@@ -14,7 +14,11 @@ uv run --locked python -m physics_cas exchange examples/layered/decca.toml
 scripts/layered --replay
 uv run --locked python -m physics_cas exchange examples/mixtures/finite.toml
 scripts/mixtures --replay
+uv run --locked python -m physics_cas exchange examples/transfer/chen.toml
+scripts/transfer --replay
 ~~~
+
+The [transfer solver](transfer.md) calibrates a finite-range force on pressure measurements, then predicts the differential force over two other material stacks with the same couplings. [Study 023](../research/023-transfer.md) selects four gaps to eliminate two scalar amplitudes and an unknown offset. [Lean](../examples/transfer/chen.lean) checks a conditional upper limit on the magnitude of the second instrument's gain for a neutron-coupled vector. The test uses explicit simultaneous tolerances and makes no joint confidence claim.
 
 The [mixture solver](mixtures.md) constructs explicit spectra from all samples and checks inequalities over continuous ranges of decay rates. [Study 022](../research/022-mixtures.md) finds how much repulsion could hide a prescribed attractive signal under the same pressure tolerances as study 021. [Lean checks](../examples/mixtures/finite.lean) a necessary lower bound and a two-mode example that satisfies every measurement band. A [synthetic relaxation example](../examples/mixtures/relaxation.toml) includes shared calibration drift.
 

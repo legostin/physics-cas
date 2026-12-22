@@ -1,0 +1,97 @@
+# X-neutral Higgs. All charged-fermion Yukawa couplings are allowed.
+# Hypercharge y = 6 Y. Right-handed fields are written as particles.
+channels = ["p","n"]
+[currents]
+vertices = ["u-Q", "d-Q", "e-L"]
+vector = {p="2*u+d+e", n="u+2*d"}
+operators = {diracA="a-L", diracB="b-L", majoranaA="2*a", majoranaB="2*b"}
+insertions = {chi="3*(u+2*d)"}
+degree = 3
+
+[currents.fermions]
+Q = {hand="L",color=3,weak=2,y=1,copies=3}
+u = {hand="R",color=3,y=4,copies=3}
+d = {hand="R",color=3,y=-2,copies=3}
+L = {hand="L",weak=2,y=-3,copies=3}
+e = {hand="R",y=-6,copies=3}
+a = {hand="R",y=0,copies=2}
+b = {hand="R",y=0}
+
+# Dimensionless mass ratios and matter directions. Each distinct pole
+# gets one physical normalization determined only by the pressure fit.
+[spectra]
+fields = ["chi","s"]
+vacuum = ["1","0"]
+coupling = "1/3"
+potential = "9*(chi^2-1)^2/800 + 25*s^2/2"
+mass = "1 + (p+n)*(chi^2-1)/2 + (p+n)*s"
+
+# Idealized neutral isotope counts per nucleon.
+[composition]
+Au = {p="79/197",n="118/197"}
+Cr = {p="24/52",n="28/52"}
+Si = {p="14/28",n="14/28"}
+Sapphire = {p="50/102",n="52/102"}
+
+[transfer]
+unit_nm = "150"
+
+[transfer.calibration]
+# Decca et al. arXiv:0706.3283. Pressure in mPa.
+radius_nm = "151300"
+sphere = [["180","19280","Au"], ["10","7140","Cr"], ["151110","4100","Sapphire"]]
+plate = [["210","19280","Au"], ["10","7140","Cr"], ["3500","2330","Si"]]
+
+[transfer.test]
+# Chen et al. arXiv:1410.7267v2. Differential force in fN.
+radius_nm = "149300"
+sphere = [["250","19280","Au"], ["10","7140","Cr"], ["149040","4100","Sapphire"]]
+plate = [["150","19280","Au"], ["10","7140","Cr"], ["2100","19280","Au"]]
+reference = [["150","19280","Au"], ["10","7140","Cr"], ["2100","2330","Si"]]
+# Chosen deterministic tolerances, not a confidence region.
+spread = "2"
+padding_fN = "0.102"
+min_abs_gain = "0.4"
+# Fig. 3 blue circles. Gap in nm, quadrature and one plotted SD in fN.
+samples = [
+  ["200", "-0.028", "0.220"],
+  ["300", "0.136", "0.138"],
+  ["400", "-0.052", "0.095"],
+  ["500", "-0.081", "0.128"],
+  ["600", "0.115", "0.090"],
+  ["700", "-0.019", "0.120"],
+  ["800", "-0.052", "0.138"],
+  ["900", "0.092", "0.111"],
+  ["1000", "-0.019", "0.117"]
+]
+
+# Decca et al., arXiv:0706.3283, Table 1 and sections 2,4.
+# Measured magnitude minus plasma prediction (a-b), half-width (e).
+# The three length scales below are our hypotheses.
+[mixtures]
+rate = "1/150"
+target = "40"
+support = ["1/500","1/30"]
+caps = ["0","1","10","11","12","100","free"]
+probes = [["162","1"],["200","1"],["250","0.1"],["320","0.1"],["400","0.1"],["700","0.1"],["900","0.1"]]
+window = ["1/300", "1/75"]
+# separation (nm), excess and tolerance (mPa)
+samples = [
+  ["162", "10", "21.2"],
+  ["166", "5.6", "19"],
+  ["170", "3.14", "17.1"],
+  ["180", "0.61", "13.3"],
+  ["190", "-0.71", "10.5"],
+  ["200", "-0.76", "8.40"],
+  ["250", "-0.55", "3.30"],
+  ["300", "-0.05", "1.63"],
+  ["350", "0.06", "0.98"],
+  ["400", "0.102", "0.69"],
+  ["450", "0.121", "0.54"],
+  ["500", "0.037", "0.47"],
+  ["550", "0.009", "0.42"],
+  ["600", "0.045", "0.39"],
+  ["650", "0.065", "0.38"],
+  ["700", "0.104", "0.36"],
+  ["746", "-0.006", "0.35"]
+]

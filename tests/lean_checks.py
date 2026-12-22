@@ -25,6 +25,24 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_transfer_certificate(self):
+        from research.transfer_checks import LEMMAS
+
+        src = (EXAMPLES / "transfer/chen.lean").read_text()
+        verify(
+            src + "".join(f"#print axioms {n}\n" for n in LEMMAS),
+            theorem=synthesis_lean.THEOREM,
+            also=LEMMAS,
+        )
+
+    def test_transfer_reject_stronger_claims(self):
+        src = (EXAMPLES / "transfer/chen.lean").read_text()
+        for old, new in (("587/20000", "1/100"), ("4841009/100000", "49"), ("105431/6250", "16")):
+            with self.subTest(value=new):
+                self.assertEqual(src.count(old), 1)
+                with self.assertRaisesRegex(RuntimeError, "unsolved goals|⊢ False"):
+                    verify(src.replace(old, new), theorem=synthesis_lean.THEOREM)
+
     def test_mixtures_certificates(self):
         from research.mixtures_checks import FORMAL, LEMMAS
 

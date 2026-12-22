@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "transfer" in data:
+        from .transfer import solve
+
+        return solve(data)
     if isinstance(data, dict) and "mixtures" in data:
         from .mixtures import solve
 
@@ -365,6 +369,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "transfer" in report:
+        from .transfer import summary as transfer_summary
+
+        return transfer_summary(report)
     if "mixtures" in report:
         from .mixtures import summary as mixture_summary
 

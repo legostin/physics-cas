@@ -100,14 +100,12 @@ def _compile(p, out, proof):
     steps = "\n  ".join(
         [f"intro s m w v o hv {intro} level", *calc.lines, f"exact {rule} hv{CHECK * 2} level"]
     )
-    proof.claim(
-        f"""∀ (s : Finset ℕ) (m w : ℕ → ℝ) (v o : ℝ), 0 ≤ v →
+    premises = f"""∀ (s : Finset ℕ) (m w : ℕ → ℝ) (v o : ℝ), 0 ≤ v →
   {condition}
-  {_real(p.target)} ≤ (∑ i ∈ s, w i * Layered.dropAt {_real(d)} (m i)) →
-  {_real(r)} < v""",
-        steps,
-    )
+  {_real(p.target)} ≤ (∑ i ∈ s, w i * Layered.dropAt {_real(d)} (m i)) →"""
+    proof.claim(f"{premises}\n  {_real(r)} < v", steps)
     out["threshold"]["claim"] = {"kind": kind, "strict_lower": str(r), "quantity": "total"}
+    return premises, f"s m w v o hv {intro} level", r
 
 
 def _witness(p, out, proof):
