@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_power_proofs(self):
+        from physics_cas.power_lean import LEMMAS
+        from research.power_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"power/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_power_reject_wrong_gain(self):
+        from physics_cas.power_lean import LEMMAS
+
+        src = (EXAMPLES / "power/phase.lean").read_text()
+        before = "(-1 : ℝ) * z0 ≤ (-1/2 : ℝ)"
+        self.assertIn(before, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(before, "(-1 : ℝ) * z0 ≤ (0 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_response_proofs(self):
         from physics_cas.response_lean import LEMMAS
         from research.response_checks import LEAN

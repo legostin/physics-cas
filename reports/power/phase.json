@@ -1,0 +1,637 @@
+{
+  "contrasts": {},
+  "forecasts": {
+    "backward": {
+      "phase": {
+        "q": "0",
+        "reading": [
+          "28551/88300",
+          "127449/88300"
+        ],
+        "signal": [
+          "624/883",
+          "624/883"
+        ]
+      },
+      "power1": {
+        "q": "0",
+        "reading": [
+          "24383/121700",
+          "225317/121700"
+        ],
+        "signal": [
+          "512/1217",
+          "512/1217"
+        ]
+      },
+      "power3": {
+        "q": "0",
+        "reading": [
+          "46711/448900",
+          "658189/448900"
+        ],
+        "signal": [
+          "1024/4489",
+          "1024/4489"
+        ]
+      },
+      "power5": {
+        "q": "0",
+        "reading": [
+          "24717/88300",
+          "191583/88300"
+        ],
+        "signal": [
+          "512/883",
+          "512/883"
+        ]
+      }
+    },
+    "forward": {
+      "phase": {
+        "q": "0",
+        "reading": [
+          "-145547/264900",
+          "-26453/264900"
+        ],
+        "signal": [
+          "-688/2649",
+          "-688/2649"
+        ]
+      },
+      "power1": {
+        "q": "0",
+        "reading": [
+          "24383/121700",
+          "225317/121700"
+        ],
+        "signal": [
+          "512/1217",
+          "512/1217"
+        ]
+      },
+      "power3": {
+        "q": "0",
+        "reading": [
+          "46711/448900",
+          "658189/448900"
+        ],
+        "signal": [
+          "1024/4489",
+          "1024/4489"
+        ]
+      },
+      "power5": {
+        "q": "0",
+        "reading": [
+          "24717/88300",
+          "191583/88300"
+        ],
+        "signal": [
+          "512/883",
+          "512/883"
+        ]
+      }
+    }
+  },
+  "format": "physics-cas/power/1",
+  "input": {
+    "budget": 3,
+    "detectors": {
+      "diode": {
+        "gain": [
+          "1/2",
+          "2"
+        ],
+        "mode": "power",
+        "offset": [
+          "0",
+          "1"
+        ]
+      },
+      "lockin": {
+        "gain": [
+          "1/2",
+          "2"
+        ],
+        "mode": "real",
+        "offset": [
+          "-1/50",
+          "1/50"
+        ]
+      }
+    },
+    "models": {
+      "backward": {
+        "engine": "lab",
+        "loss": [
+          [
+            "1/4",
+            "0"
+          ],
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "model": {
+          "kind": "lagrangian",
+          "lagrangian": "(vx^2+vy^2-3*x^2-3*y^2)/2-x*y-y*vx",
+          "parameters": [],
+          "variables": [
+            "x",
+            "y"
+          ]
+        },
+        "port": "x",
+        "sensor": "y",
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "forward": {
+        "engine": "lab",
+        "loss": [
+          [
+            "1/4",
+            "0"
+          ],
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "model": {
+          "kind": "lagrangian",
+          "lagrangian": "(vx^2+vy^2-3*x^2-3*y^2)/2-x*y+y*vx",
+          "parameters": [],
+          "variables": [
+            "x",
+            "y"
+          ]
+        },
+        "port": "x",
+        "sensor": "y",
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "points": {
+      "phase": [
+        "lockin",
+        "0",
+        "5",
+        "1/100",
+        2
+      ],
+      "power1": [
+        "diode",
+        "0",
+        "1",
+        "1/100",
+        1
+      ],
+      "power3": [
+        "diode",
+        "0",
+        "3",
+        "1/100",
+        1
+      ],
+      "power5": [
+        "diode",
+        "0",
+        "5",
+        "1/100",
+        1
+      ]
+    }
+  },
+  "models": {
+    "backward": {
+      "collocated": false,
+      "denominator": "(256*z**4 - 3552*z**3 + 16481*z**2 - 28352*z + 16384)/256",
+      "determinant_w": "(16*w**4 + 8*w**3 + 113*w**2 + 24*w + 128)/16",
+      "drive": [
+        "1",
+        "0"
+      ],
+      "guards": [],
+      "numerator_w": "-w - 1",
+      "numerators": {
+        "power": "z + 1",
+        "real": "-(8*z**2 - 89*z + 128)/16"
+      },
+      "sensor": [
+        "0",
+        "1"
+      ],
+      "squared": [],
+      "variables": []
+    },
+    "forward": {
+      "collocated": false,
+      "denominator": "(256*z**4 - 3552*z**3 + 16481*z**2 - 28352*z + 16384)/256",
+      "determinant_w": "(16*w**4 + 8*w**3 + 113*w**2 + 24*w + 128)/16",
+      "drive": [
+        "1",
+        "0"
+      ],
+      "guards": [],
+      "numerator_w": "w - 1",
+      "numerators": {
+        "power": "z + 1",
+        "real": "-(24*z**2 - 137*z + 128)/16"
+      },
+      "sensor": [
+        "0",
+        "1"
+      ],
+      "squared": [],
+      "variables": []
+    }
+  },
+  "plan": {
+    "active": [
+      "backward",
+      "forward"
+    ],
+    "choice": 1,
+    "selected": [
+      "phase"
+    ],
+    "separated": [
+      "backward|forward"
+    ],
+    "trials": [
+      {
+        "cost": 0,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": []
+            },
+            "common": {},
+            "detectors": [],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "backward|forward": {
+            "cover": {
+              "dual": {
+                "1": "1872/10507",
+                "3": "2649/10507",
+                "5": "688/10507",
+                "6": "2649/10507",
+                "8": "2649/10507"
+              }
+            },
+            "status": "separated"
+          }
+        },
+        "points": [
+          "phase"
+        ],
+        "separated": [
+          "backward|forward"
+        ]
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power1": "256/1217"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power1"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power3": "512/4489"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power3"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power5": "256/883"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power5"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "backward|forward": {
+            "cover": {
+              "dual": {
+                "13": "688/10507",
+                "14": "2649/10507",
+                "16": "2649/10507",
+                "5": "1872/10507",
+                "7": "2649/10507"
+              }
+            },
+            "status": "separated"
+          }
+        },
+        "points": [
+          "phase",
+          "power1"
+        ],
+        "separated": [
+          "backward|forward"
+        ]
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "backward|forward": {
+            "cover": {
+              "dual": {
+                "13": "688/10507",
+                "14": "2649/10507",
+                "16": "2649/10507",
+                "5": "1872/10507",
+                "7": "2649/10507"
+              }
+            },
+            "status": "separated"
+          }
+        },
+        "points": [
+          "phase",
+          "power3"
+        ],
+        "separated": [
+          "backward|forward"
+        ]
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "backward|forward": {
+            "cover": {
+              "dual": {
+                "13": "688/10507",
+                "14": "2649/10507",
+                "16": "2649/10507",
+                "5": "1872/10507",
+                "7": "2649/10507"
+              }
+            },
+            "status": "separated"
+          }
+        },
+        "points": [
+          "phase",
+          "power5"
+        ],
+        "separated": [
+          "backward|forward"
+        ]
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power1": "256/1217",
+              "power3": "512/4489"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power1",
+          "power3"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power1": "256/1217",
+              "power5": "256/883"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power1",
+          "power5"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power3": "512/4489",
+              "power5": "256/883"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power3",
+          "power5"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "backward|forward": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "power1": "256/1217",
+              "power3": "512/4489",
+              "power5": "256/883"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "power1",
+          "power3",
+          "power5"
+        ],
+        "separated": []
+      }
+    ]
+  },
+  "poles": {},
+  "structure": {
+    "backward|forward": {
+      "power": {
+        "identity": true,
+        "slices": {},
+        "variables": {}
+      },
+      "real": {
+        "identity": false,
+        "slices": {},
+        "variables": {}
+      }
+    }
+  },
+  "training": {
+    "backward": {
+      "calibration": {
+        "point": []
+      },
+      "common": {},
+      "detectors": [],
+      "parameters": [],
+      "status": "witness"
+    },
+    "forward": {
+      "calibration": {
+        "point": []
+      },
+      "common": {},
+      "detectors": [],
+      "parameters": [],
+      "status": "witness"
+    }
+  }
+}

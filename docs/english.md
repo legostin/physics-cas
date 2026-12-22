@@ -97,9 +97,21 @@ scripts/workflow --replay
 scripts/waves --replay
 ~~~
 
-[Workflow](workflow.md) connects ten engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+[Workflow](workflow.md) connects eleven engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
+## Can a detector distinguish mechanisms without measuring phase?
+
+[Power](power.md) derives a forced response from quadratic actions, adds Rayleigh damping and compares squared amplitudes or phase-sensitive readings. A detector shares a single gain and background across frequencies. Use `via = "power"` on a [workflow join](../examples/workflow/power.toml) to compare several `lab` actions.
+
+In [study 042](../research/042-power.md) all six pairs in a four-frequency menu admit common noisy readings. The solver finds a [three-point rule](../reports/power/comparison.svg) that eliminates a constant background. [Lean](../examples/power/opened.lean) checks opposite signs for two specified model classes with gain at least one half. A separate result guarantees separation at any nine distinct regular squared frequencies with exact data. The forced standing-wave experiment is synthetic.
+
+~~~sh
+uv run --locked python -m physics_cas power examples/power/plan.toml --json build/plan.json
+uv run --locked python -m physics_cas power --resume build/plan.json --read examples/power/read.toml --json build/opened.json
+scripts/power --replay
+~~~
 
 ## When do two models give the same signal?
 

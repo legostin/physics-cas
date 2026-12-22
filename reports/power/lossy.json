@@ -1,0 +1,855 @@
+{
+  "contrasts": {},
+  "forecasts": {
+    "axion": {
+      "blue": {
+        "q": "1",
+        "reading": [
+          "6673/3670",
+          "652801/6010"
+        ],
+        "signal": [
+          "1408/367",
+          "2560/601"
+        ]
+      },
+      "cone": {
+        "q": "1",
+        "reading": [
+          "251/50",
+          "58797/370"
+        ],
+        "signal": [
+          "256/25",
+          "1088/37"
+        ]
+      },
+      "low": {
+        "q": "1",
+        "reading": [
+          "30159/37610",
+          "5599189/53890"
+        ],
+        "signal": [
+          "6784/3761",
+          "10240/5389"
+        ]
+      },
+      "red": {
+        "q": "1",
+        "reading": [
+          "3327479/645210",
+          "186122557/1495570"
+        ],
+        "signal": [
+          "678400/64521",
+          "1820800/149557"
+        ]
+      }
+    },
+    "gravity": {
+      "blue": {
+        "q": "1",
+        "reading": [
+          "52891/27890",
+          "3014509/27890"
+        ],
+        "signal": [
+          "11136/2789",
+          "11136/2789"
+        ]
+      },
+      "cone": {
+        "q": "1",
+        "reading": [
+          "16243/2050",
+          "270997/2050"
+        ],
+        "signal": [
+          "16448/1025",
+          "16448/1025"
+        ]
+      },
+      "low": {
+        "q": "1",
+        "reading": [
+          "799679/822410",
+          "85850921/822410"
+        ],
+        "signal": [
+          "176384/82241",
+          "176384/82241"
+        ]
+      },
+      "red": {
+        "q": "1",
+        "reading": [
+          "114519253/21047470",
+          "2573347747/21047470"
+        ],
+        "signal": [
+          "23324800/2104747",
+          "23324800/2104747"
+        ]
+      }
+    }
+  },
+  "format": "physics-cas/power/1",
+  "input": {
+    "budget": 4,
+    "depth": 8,
+    "detectors": {
+      "diode": {
+        "gain": [
+          "1/2",
+          "2"
+        ],
+        "mode": "power",
+        "offset": [
+          "0",
+          "100"
+        ]
+      }
+    },
+    "length_over_pi": "1",
+    "models": {
+      "axion": {
+        "bounds": {
+          "g": [
+            "1/32",
+            "3/32"
+          ],
+          "m": [
+            "0",
+            "1/8"
+          ]
+        },
+        "engine": "lab",
+        "loss": [
+          [
+            "1/8",
+            "0"
+          ],
+          [
+            "0",
+            "1/2"
+          ]
+        ],
+        "model": {
+          "kind": "lagrangian",
+          "lagrangian": "(vA^2+va^2-q*A^2-(q+m)*a^2)/2+g*a*vA",
+          "parameters": [
+            "q",
+            "g",
+            "m"
+          ],
+          "variables": [
+            "A",
+            "a"
+          ]
+        },
+        "port": "A",
+        "squared": [
+          "g"
+        ],
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "gravity": {
+        "engine": "lab",
+        "loss": [
+          [
+            "1/8",
+            "0"
+          ],
+          [
+            "0",
+            "1/2"
+          ]
+        ],
+        "model": {
+          "kind": "lagrangian",
+          "lagrangian": "(vA^2+vh^2-k^2*A^2-(k^2+1/32)*h^2)/2-k*A*h/4",
+          "parameters": [
+            "k"
+          ],
+          "variables": [
+            "A",
+            "h"
+          ]
+        },
+        "port": "A",
+        "units": [
+          [
+            0,
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "points": {
+      "blue": [
+        "diode",
+        1,
+        "3/2",
+        "1/10",
+        1
+      ],
+      "cone": [
+        "diode",
+        1,
+        "1",
+        "1/10",
+        1
+      ],
+      "low": [
+        "diode",
+        1,
+        "1/4",
+        "1/10",
+        1
+      ],
+      "red": [
+        "diode",
+        1,
+        "7/10",
+        "1/10",
+        1
+      ]
+    },
+    "slices": [
+      "1"
+    ]
+  },
+  "models": {
+    "axion": {
+      "collocated": true,
+      "denominator": "(256*g**2*z**2 - 512*g*m*q*z + 512*g*m*z**2 - 512*g*q**2*z + 1024*g*q*z**2 - 512*g*z**3 + 32*g*z**2 + 256*m**2*q**2 - 512*m**2*q*z + 256*m**2*z**2 + 4*m**2*z + 512*m*q**3 - 1536*m*q**2*z + 1536*m*q*z**2 + 8*m*q*z - 512*m*z**3 - 8*m*z**2 + 256*q**4 - 1024*q**3*z + 1536*q**2*z**2 + 68*q**2*z - 1024*q*z**3 - 136*q*z**2 + 256*z**4 + 68*z**3 + z**2)/256",
+      "determinant_w": "(16*g**2*w**2 + 16*m*q + 16*m*w**2 + 2*m*w + 16*q**2 + 32*q*w**2 + 10*q*w + 16*w**4 + 10*w**3 + w**2)/16",
+      "drive": [
+        "1",
+        "0"
+      ],
+      "guards": [],
+      "numerator_w": "(2*m + 2*q + 2*w**2 + w)/2",
+      "numerators": {
+        "power": "(4*m**2 + 8*m*q - 8*m*z + 4*q**2 - 8*q*z + 4*z**2 + z)/4"
+      },
+      "sensor": [
+        "1",
+        "0"
+      ],
+      "squared": [
+        "g"
+      ],
+      "variables": [
+        "g",
+        "m"
+      ]
+    },
+    "gravity": {
+      "collocated": true,
+      "denominator": "(65536*q**4 - 262144*q**3*z - 4096*q**3 + 393216*q**2*z**2 + 21504*q**2*z + 64*q**2 - 262144*q*z**3 - 30720*q*z**2 + 704*q*z + 65536*z**4 + 13312*z**3 + 256*z**2 + z)/65536",
+      "determinant_w": "(256*k**4 + 512*k**2*w**2 + 160*k**2*w - 8*k**2 + 256*w**4 + 160*w**3 + 24*w**2 + w)/256",
+      "drive": [
+        "1",
+        "0"
+      ],
+      "guards": [],
+      "numerator_w": "(32*k**2 + 32*w**2 + 16*w + 1)/32",
+      "numerators": {
+        "power": "(1024*q**2 - 2048*q*z + 64*q + 1024*z**2 + 192*z + 1)/1024"
+      },
+      "sensor": [
+        "1",
+        "0"
+      ],
+      "squared": [],
+      "variables": []
+    }
+  },
+  "plan": {
+    "active": [
+      "axion",
+      "gravity"
+    ],
+    "choice": 0,
+    "selected": [],
+    "separated": [],
+    "trials": [
+      {
+        "cost": 0,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": []
+            },
+            "common": {},
+            "detectors": [],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "cone": "2122784/263425"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "cone"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "low": "420738688/421485125"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "low"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 1,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "cone": "2122784/263425"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "cone"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "low": "420738688/421485125"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "low"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "cone": "2122784/263425",
+              "low": "420738688/421485125"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "cone",
+          "low"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "cone": "2122784/263425",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "cone",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 2,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "low": "420738688/421485125",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "low",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "cone": "2122784/263425",
+              "low": "420738688/421485125"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "cone",
+          "low"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "cone": "2122784/263425",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "cone",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "low": "420738688/421485125",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "low",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 3,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "cone": "2122784/263425",
+              "low": "420738688/421485125",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "cone",
+          "low",
+          "red"
+        ],
+        "separated": []
+      },
+      {
+        "cost": 4,
+        "pairs": {
+          "axion|gravity": {
+            "calibration": {
+              "point": [
+                "1/2",
+                "0",
+                "1/2",
+                "0"
+              ]
+            },
+            "common": {
+              "blue": "5146688/2563091",
+              "cone": "2122784/263425",
+              "low": "420738688/421485125",
+              "red": "6544791531200/1170498215881"
+            },
+            "detectors": [
+              "diode"
+            ],
+            "parameters": [
+              "1/16",
+              "1/16"
+            ],
+            "status": "overlap"
+          }
+        },
+        "points": [
+          "blue",
+          "cone",
+          "low",
+          "red"
+        ],
+        "separated": []
+      }
+    ]
+  },
+  "poles": {},
+  "structure": {
+    "axion|gravity": {
+      "power": {
+        "identity": false,
+        "slices": {
+          "1": {
+            "count": 9,
+            "minor": "(x1 + 1)**2/8",
+            "nonnegative": [
+              "x1"
+            ],
+            "rows": [
+              0,
+              8,
+              6
+            ],
+            "status": "separated"
+          }
+        },
+        "variables": {
+          "x0": "axion.g",
+          "x1": "axion.m"
+        }
+      }
+    }
+  },
+  "training": {
+    "axion": {
+      "calibration": {
+        "point": []
+      },
+      "common": {},
+      "detectors": [],
+      "parameters": [
+        "1/16",
+        "1/16"
+      ],
+      "status": "witness"
+    },
+    "gravity": {
+      "calibration": {
+        "point": []
+      },
+      "common": {},
+      "detectors": [],
+      "parameters": [],
+      "status": "witness"
+    }
+  }
+}

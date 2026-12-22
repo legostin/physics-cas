@@ -1,0 +1,4 @@
+budget = 3
+detectors = {"diode" = {"mode" = "power", "gain" = ["1/2", "2"], "offset" = ["0", "1"]}}
+models = {"forward" = {"port" = "x", "sensor" = "y", "units" = [[0, 0, -2, 0], [0, 0, 0, 0]], "engine" = "lab", "model" = {"kind" = "lagrangian", "variables" = ["x", "y"], "parameters" = [], "lagrangian" = "(vx^2+vy^2-3*x^2-3*y^2)/2-x*y+y*vx"}, "loss" = [["1/4", "0"], ["0", "1/4"]]}, "backward" = {"port" = "x", "sensor" = "y", "units" = [[0, 0, -2, 0], [0, 0, 0, 0]], "engine" = "lab", "model" = {"kind" = "lagrangian", "variables" = ["x", "y"], "parameters" = [], "lagrangian" = "(vx^2+vy^2-3*x^2-3*y^2)/2-x*y-y*vx"}, "loss" = [["1/4", "0"], ["0", "1/4"]]}}
+points = {"power1" = ["diode", "0", "1", "1/100", 1], "power3" = ["diode", "0", "3", "1/100", 1], "power5" = ["diode", "0", "5", "1/100", 1]}

@@ -1,0 +1,37 @@
+# Same two actions. Freeze the detector settings before either test.
+[[steps]]
+name = "gravity"
+run = "lab"
+file = "../power/gravity.toml"
+
+[[steps]]
+name = "axion"
+run = "lab"
+file = "../response/axion.toml"
+
+[[steps]]
+name = "plan"
+join = ["gravity", "axion"]
+via = "power"
+file = "../power/ports.toml"
+[steps.expect]
+"plan.selected" = ["blue","low","red"]
+"structure.axion|gravity.power.slices.1.count" = 9
+"plan.separated" = ["axion|gravity"]
+"contrasts.axion|gravity.weights" = {blue=5, low=-4, red=-1}
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../power/read.toml"
+[steps.expect]
+"validation.gravity.status" = "witness"
+"validation.axion.status" = "excluded"
+
+[[steps]]
+name = "reverse"
+observe = "plan"
+file = "../power/other.toml"
+[steps.expect]
+"validation.gravity.status" = "excluded"
+"validation.axion.status" = "witness"

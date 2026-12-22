@@ -1,0 +1,33 @@
+{
+  "center_power": {
+    "blue": {
+      "axion": "10112/1133",
+      "gravity": "57984/9391"
+    },
+    "cone": {
+      "axion": "320/293",
+      "gravity": "64/145"
+    },
+    "low": {
+      "axion": "138496/74509",
+      "gravity": "640256/290069"
+    },
+    "red": {
+      "axion": "21641600/978209",
+      "gravity": "18089600/486719"
+    }
+  },
+  "contrast": {
+    "opened": "-2830349731078299401/159100924932108120",
+    "reverse": "182707409183047267/9909495500840760"
+  },
+  "independent_overlap_checks": {
+    "lossy": 16,
+    "plan": 14,
+    "split": 16
+  },
+  "real_at_five": {
+    "backward": "624/883",
+    "forward": "-688/2649"
+  }
+}
