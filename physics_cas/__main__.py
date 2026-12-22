@@ -210,6 +210,10 @@ def run(model, args):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "passive":
+        from .passive import main as passive_main
+
+        return passive_main(argv[1:])
     if argv and argv[0] == "feedback":
         from .feedback import main as feedback_main
 

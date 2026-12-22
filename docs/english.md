@@ -68,6 +68,17 @@ scripts/profile --replay
 
 [Study 034](../research/034-profile.md) tests a synthetic composition signal and, separately, mass profiles on [SPARC](https://astroweb.case.edu/SPARC/) rotation curves. Of 132 galaxies, 39 admit nonincreasing density but exclude nonincreasing radius times density under specified hard bounds. This conditional test does not identify a central core. [Lean](../examples/profile/ngc.lean) verifies a two-row lower bound for NGC 3109. Python verifies attaining profiles and the [survey](../reports/profile/summary.json).
 
+## Passive inference from time series
+
+~~~sh
+uv run --locked python -m physics_cas passive examples/passive/source.toml
+uv run --locked python -m physics_cas passive examples/passive/peak.toml
+uv run --locked python -m physics_cas passive examples/passive/dense.toml
+scripts/passive --replay
+~~~
+
+[Passive](passive.md) bounds linear state dimension without specifying frequencies, fits a common damped mode, and compares delayed observations with unknown initial states. [Study 037](../research/037-passive.md) constructs a hidden-field alternative to a direct coupling. It separately tests the [GWOSC GW150914](https://gwosc.org/events/GW150914/) numerical waveform and the two filtered detector records. [Lean](../examples/passive/peak.lean) proves a uniform error bound for any real second-order recurrence on selected samples. The [window comparison](../reports/passive/comparison.svg) is a deterministic approximation test. It cannot establish evidence for an overtone in noise.
+
 ## Directed couplings from calibrated experiments
 
 ~~~sh
