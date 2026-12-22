@@ -1,0 +1,10 @@
+[[steps]]
+name = "matrix"
+run = "feedback"
+file = "../feedback/exact.toml"
+
+[[steps]]
+name = "free"
+export = "matrix"
+[steps.expect]
+"search.functional_rank" = 2

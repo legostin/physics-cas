@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Прогноз амплитуды на новой пространственной моде</title>
+<desc id="desc">Модель одной сетки расходится с измерением на первом шаге. Модель с поправкой на шаг сетки проходит проверку на всех восьми шагах.</desc>
+<rect width="1200" height="790" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="54" y="46" font-size="17" font-weight="700" text-anchor="start" fill="#007466">PHYSICS CAS     /     040                                      СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="52" y="100" font-size="39" font-weight="700" text-anchor="start" fill="#132e44">Как смена сетки выявляет ложный член уравнения</text>
+<text x="54" y="139" font-size="22" font-weight="400" text-anchor="start" fill="#476476">Поле h в узле 0   ·   Пятиточечная схема   ·   Проверка на моде q = 8 при шаге сетки 1/2</text>
+<path d="M100 199.0 L1132 199.0" stroke="#cfdbdf" stroke-width="1"/>
+<text x="82" y="205.0" font-size="18" font-weight="400" text-anchor="end" fill="#476476">1</text>
+<path d="M100 280.0 L1132 280.0" stroke="#cfdbdf" stroke-width="1"/>
+<text x="82" y="286.0" font-size="18" font-weight="400" text-anchor="end" fill="#476476">0,5</text>
+<path d="M100 361.0 L1132 361.0" stroke="#476476" stroke-width="1"/>
+<text x="82" y="367.0" font-size="18" font-weight="400" text-anchor="end" fill="#476476">0</text>
+<path d="M100 442.0 L1132 442.0" stroke="#cfdbdf" stroke-width="1"/>
+<text x="82" y="448.0" font-size="18" font-weight="400" text-anchor="end" fill="#476476">-0,5</text>
+<path d="M100 523.0 L1132 523.0" stroke="#cfdbdf" stroke-width="1"/>
+<text x="82" y="529.0" font-size="18" font-weight="400" text-anchor="end" fill="#476476">-1</text>
+<text x="106" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">0</text>
+<text x="233" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">1</text>
+<text x="360" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">2</text>
+<text x="487" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">3</text>
+<text x="614" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">4</text>
+<text x="741" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">5</text>
+<text x="868" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">6</text>
+<text x="995" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">7</text>
+<text x="1122" y="565" font-size="18" font-weight="400" text-anchor="middle" fill="#476476">8</text>
+<text x="1091" y="603" font-size="17" font-weight="400" text-anchor="end" fill="#476476">Шаг времени</text>
+<polyline fill="none" stroke="#ac4822" stroke-width="4" points="106,199.0 233,231.41 360,289.71 487,362.23 614,434.41 741,491.81 868,522.96 995,521.69 1122,488.34" stroke-dasharray="11 7"/>
+<polyline fill="none" stroke="#007466" stroke-width="4" points="106,199.0 233,221.28 360,262.77 487,317.73 614,378.59 741,436.97 868,484.83 995,515.59 1122,525.06"/>
+<circle cx="233" cy="221.28" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="360" cy="262.77" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="487" cy="317.73" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="614" cy="378.59" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="741" cy="436.97" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="868" cy="484.83" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="995" cy="515.59" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<circle cx="1122" cy="525.06" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<path d="M101 597 L118 597" stroke="#ac4822" stroke-width="4"/>
+<path d="M125 597 L142 597" stroke="#ac4822" stroke-width="4"/>
+<text x="155" y="603" font-size="19" font-weight="700" text-anchor="start" fill="#ac4822">Одна сетка</text>
+<path d="M319 597 L360 597" stroke="#007466" stroke-width="4"/>
+<text x="372" y="603" font-size="19" font-weight="700" text-anchor="start" fill="#007466">С учётом шага сетки</text>
+<circle cx="642" cy="597" r="5" fill="white" stroke="#132e44" stroke-width="3"/>
+<text x="660" y="603" font-size="19" font-weight="700" text-anchor="start" fill="#132e44">Измерения</text>
+<path d="M54 633 L1146 633" stroke="#cfdbdf" stroke-width="1"/>
+<text x="54" y="672" font-size="22" font-weight="700" text-anchor="start" fill="#132e44">Первый шаг</text>
+<text x="54" y="711" font-size="17" font-weight="400" text-anchor="start" fill="#476476">Прогноз для всего семейства</text>
+<text x="54" y="739" font-size="17" font-weight="400" text-anchor="start" fill="#476476">Границы округлены</text>
+<text x="367" y="672" font-size="21" font-weight="700" text-anchor="start" fill="#ac4822">Одна сетка</text>
+<text x="367" y="710" font-size="24" font-weight="400" text-anchor="start" fill="#ac4822">0,7999630 … 0,7999719</text>
+<text x="755" y="672" font-size="21" font-weight="700" text-anchor="start" fill="#007466">С учётом шага сетки</text>
+<text x="755" y="710" font-size="24" font-weight="400" text-anchor="start" fill="#007466">0,8624671 … 0,8624679</text>
+<text x="367" y="751" font-size="21" font-weight="700" text-anchor="start" fill="#132e44">Показание    0,8624675   ±   0,0000001</text>
+</g></svg>

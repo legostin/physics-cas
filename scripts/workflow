@@ -1,0 +1,27 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+mode=${1:-}
+case "$mode" in
+  ""|--replay|--record) ;;
+  *) echo 'Usage: scripts/workflow [--replay|--record]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+dir=build/workflow
+mkdir -p "$dir"
+run() { uv run --locked python -m physics_cas workflow "$@"; }
+for name in fields mediators oscillations; do
+  file="$dir/$name.json"
+  run "examples/workflow/$name.toml" --json "$file"
+  case "$mode" in
+    --replay) cmp "$file" "reports/workflow/$name.json" ;;
+    --record) mkdir -p reports/workflow; cp "$file" reports/workflow/ ;;
+  esac
+done
+run --replay "$dir/fields.json" --extract invariants --json "$dir/mode.json"
+cmp "$dir/mode.json" reports/waves/mode.json
+run --replay "$dir/mediators.json" --extract opened --json "$dir/opened.json"
+cmp "$dir/opened.json" reports/drive/opened.json
+run --replay "$dir/oscillations.json" --extract free --json "$dir/free.json"
+cmp "$dir/free.json" reports/feedback/free.json
+echo REPRODUCED

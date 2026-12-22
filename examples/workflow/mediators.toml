@@ -1,0 +1,19 @@
+# Reuse the independent campaign design and the records of study 038.
+[[steps]]
+name = "training"
+run = "drive"
+file = "../drive/training.toml"
+
+[[steps]]
+name = "plan"
+export = "training"
+file = "../drive/options.toml"
+[steps.expect]
+"plan.selected" = ["fall", "ref1"]
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../drive/readings.toml"
+[steps.expect]
+"plan.selected" = ["fall", "ref1"]

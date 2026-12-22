@@ -1,0 +1,37 @@
+# Run through "invariants" before acquiring the test trajectories.
+[[steps]]
+name = "seed"
+run = "waves"
+file = "../waves/seed.toml"
+[steps.expect]
+"family.rank" = 2
+"forecasts.mode.status" = "unbounded_operator"
+"plan.selected" = ["edge", "fine", "high"]
+
+[[steps]]
+name = "fit"
+observe = "seed"
+file = "../waves/next.toml"
+[steps.expect]
+"family.rank" = 8
+"family.compatible" = true
+"forecasts.mode.status" = "outer"
+
+[[steps]]
+name = "invariants"
+export = "fit"
+mode = "3"
+[steps.expect]
+status = "SYMBOLIC"
+"search.functional_rank" = 2
+
+[[steps]]
+name = "checked"
+observe = "fit"
+file = "../waves/hidden.toml"
+[steps.expect]
+"joint_first_steps.compatible" = true
+"validation.mode.status" = "witness"
+"validation.held.status" = "witness"
+"validation.pulse_test.status" = "witness"
+"validation.repeat.status" = "witness"

@@ -3,7 +3,11 @@
 [English guide](docs/english.md) · [Синтез моделей](docs/synthesis.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
 Исследовательская платформа для поиска законов сохранения, симметрий и
-параметров физических моделей. [Режим enclose](docs/enclose.md) ищет
+параметров физических моделей. [Сценарии исследований](docs/workflow.md)
+связывают несколько режимов, сохраняют прогноз до измерения и проверяют
+результат на новых данных. [Режим waves](docs/waves.md) ищет пространственные
+уравнения и проверяет, какие связи сохраняются при смене сетки.
+[Режим enclose](docs/enclose.md) ищет
 семейства уравнений по неполным данным с погрешностями и проверяет их
 по новым измерениям. [Режим drive](docs/drive.md) восстанавливает
 кандидатов со скрытым полем при неизвестной форме силы и выбирает опыт,
@@ -612,6 +616,25 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## От измерений до проверяемого закона
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/fields.toml --through invariants --json build/before.json
+uv run --locked python -m physics_cas workflow examples/workflow/fields.toml --resume build/before.json --json build/after.json
+uv run --locked python -m physics_cas replay build/after.json
+scripts/workflow --replay
+scripts/waves --replay
+~~~
+
+В [опыте 040](research/040-waves.md) система выбрала три дополнительных
+измерения, восстановила уравнения пары полей и нашла два интеграла для
+одной моды. Отдельный [контроль на более мелкой сетке](reports/waves/comparison.svg)
+исключил семейство с ложной поправкой четвёртого порядка. Данные синтетические.
+
+[Сценарий](examples/workflow/fields.toml) останавливается перед чтением контрольных
+данных. При продолжении сначала проверяются сохранённые результаты. Есть
+[руководство по сценариям](docs/workflow.md) и [пример со своим полем](docs/waves.md).
 
 ## Как восстановить семейства уравнений по данным с погрешностями
 

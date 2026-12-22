@@ -13,6 +13,16 @@ def _sum(terms):
 
 
 class RelationProof(ProbeProof):
+    def upper(self, rows, goal, weights, target):
+        faces = []
+        prices = []
+        for i, w in weights.items():
+            sign = 1 if w > 0 else -1
+            r = rows[i]
+            faces.append((tuple(sign * x for x in r.row), r.width + sign * r.residual))
+            prices.append(abs(w))
+        self.bound(faces, goal, target, prices)
+
     def finish(self):
         if not self.claims:
             raise ValueError("Нет завершённых проверок")

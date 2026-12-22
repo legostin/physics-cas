@@ -87,6 +87,20 @@ scripts/enclose --replay
 
 [Enclose](enclose.md) propagates shared measurement errors through linear equations, searches sparse supports and separates outer bounds from verified examples. [Study 039](../research/039-enclose.md) recovers two competing hidden-field families from noisy records. A separate test on six DESI DR2 bins [compares radial and transverse distances](../reports/enclose/comparison.svg). The resulting thresholds apply to a finite set of powers, flat geometry and componentwise error bounds. No statistical significance is inferred.
 
+## Reproducible workflows and spatial field equations
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/fields.toml --through invariants --json build/before.json
+uv run --locked python -m physics_cas workflow examples/workflow/fields.toml --resume build/before.json --json build/after.json
+uv run --locked python -m physics_cas replay build/after.json
+scripts/workflow --replay
+scripts/waves --replay
+~~~
+
+[Workflow](workflow.md) connects nine engines through named steps. Each step runs a solver, opens observations or transfers a model. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+
+[Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
 ## Controlled excitation with an unknown waveform
 
 ~~~sh

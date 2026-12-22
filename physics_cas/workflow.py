@@ -1,0 +1,212 @@
+"""Replayable, typed research steps. Recorded workflows never read external inputs."""
+
+import argparse
+import json
+import sys
+import tomllib
+from pathlib import Path
+
+from . import commands, lab
+from .bridge_models import num
+from .expressions import symbols
+
+FORMAT = "physics-cas/workflow/1"
+ROOTS = ("lab", "waves", "feedback", "enclose", "drive", "passive", "repair", "scaling", "bridge")
+OPS = {"run", "observe", "export"}
+
+
+def require(ok, msg="Проверьте шаг сценария"):
+    if not ok:
+        raise ValueError(msg)
+
+
+def submit(step, reports):
+    ops = OPS.intersection(step)
+    require(len(ops) == 1, "Нужна одна операция run, observe или export")
+    op = next(iter(ops))
+    source = step[op]
+    require(isinstance(source, str))
+    attrs = {k: v for k, v in step.items() if k not in ("name", op, "expect")}
+    data = attrs.get("data")
+    if op == "run":
+        require(source in ROOTS and set(attrs) == {"data"} and isinstance(data, dict))
+        return lab.compute(data) if source == "lab" else commands.engine(source).study(data)
+
+    require(source in reports, "Шаг должен ссылаться на уже рассчитанный результат")
+    parent = reports[source]
+    kind = commands.FORMATS[parent["format"]]
+    api = commands.engine(kind)
+    if op == "observe":
+        require(set(attrs) == {"data"} and isinstance(data, dict) and data)
+        if kind in ("waves", "enclose"):
+            return api.observe(parent, data)
+        if kind == "drive":
+            require(set(data) == {"data"})
+            return api.observe(parent, data["data"])
+        require(kind in ("passive", "repair", "feedback", "bridge", "scaling"))
+        require(
+            set(data) == {"readings"} and isinstance(data["readings"], list) and data["readings"]
+        )
+        follow = api.follow if kind == "scaling" else api.observe
+        return follow(parent, data["readings"])
+
+    if kind == "waves":
+        require(set(attrs) == {"mode"})
+        return lab.compute(api.export(parent, num(attrs["mode"])))
+    if kind == "feedback":
+        require(not attrs)
+        return lab.compute(api.export(parent))
+    if kind == "scaling":
+        require(set(attrs) == {"index", "axis"} and type(attrs["index"]) is int)
+        return lab.compute(tomllib.loads(api.export(parent, attrs["index"], attrs["axis"])))
+    if kind == "bridge":
+        require(
+            set(attrs) == {"index", "domains", "circular"}
+            and type(attrs["index"]) is int
+            and type(attrs["circular"]) is bool
+        )
+        symbols(attrs["domains"])
+        _, model = api.export(parent, attrs["index"], attrs["domains"], attrs["circular"])
+        return lab.compute(tomllib.loads(model))
+    require(kind in ("enclose", "drive") and isinstance(data, dict))
+    drive = commands.engine("drive")
+    if kind == "enclose":
+        require(set(attrs) == {"data"})
+        spec = api.export(parent, data)
+    else:
+        require(set(attrs) <= {"data", "group"})
+        spec = api.design_input(parent, data, attrs.get("group"))
+    return drive.study(spec)
+
+
+def expect(result, conditions):
+    require(isinstance(conditions, dict))
+    for key, target in conditions.items():
+        value = result
+        for k in key.split("."):
+            if isinstance(value, list):
+                require(k.isdecimal() and int(k) < len(value), "Нет элемента " + key)
+                value = value[int(k)]
+            else:
+                require(isinstance(value, dict) and k in value, "Нет поля " + key)
+                value = value[k]
+        require(lab.encode(value) == lab.encode(target), f"Не выполнен критерий {key} = {target!r}")
+
+
+def study(steps, prior=None):
+    """Consume steps lazily. Verify the complete prefix before loading the next input."""
+    report = {"format": FORMAT, "steps": [], "results": {}}
+    if prior is not None:
+        require(prior["format"] == FORMAT and isinstance(prior["steps"], list) and prior["steps"])
+    for step in steps:
+        require(len(report["steps"]) < 64 and isinstance(step, dict))
+        name = step["name"]
+        symbols([name])
+        require(name not in report["results"], "Повтор имени " + name)
+        try:
+            result = submit(step, report["results"])
+            expect(result, step.get("expect", {}))
+        except (
+            ValueError,
+            LookupError,
+            TypeError,
+            ArithmeticError,
+            AttributeError,
+            RuntimeError,
+        ) as exc:
+            raise ValueError(f"Шаг {name} · {exc}") from exc
+        report["results"][name] = result
+        report["steps"].append(step)
+        if prior is not None and len(report["steps"]) == len(prior["steps"]):
+            require(
+                lab.encode(report) == lab.encode(prior), "Изменилась сохранённая часть исследования"
+            )
+            prior = None
+    require(report["steps"] and prior is None, "Не воспроизведены все сохранённые шаги")
+    return report
+
+
+def run(path, through=None, prior=None):
+    manifest = tomllib.loads(path.read_text())
+    require(set(manifest) == {"steps"} and isinstance(manifest["steps"], list))
+    steps = manifest["steps"]
+    require(1 <= len(steps) <= 64 and all(isinstance(s, dict) for s in steps))
+    names = [s["name"] for s in steps]
+    symbols(names)
+    if through is not None:
+        require(through in names, "Нет шага " + through)
+        steps = steps[: names.index(through) + 1]
+
+    def resolve():
+        for entry in steps:
+            step = entry.copy()
+            require("data" not in step, "Укажите файл TOML через file")
+            if "file" in step:
+                source = path.parent / step.pop("file")
+                require(source.suffix == ".toml")
+                step["data"] = tomllib.loads(source.read_text())
+            yield step
+
+    return study(resolve(), prior)
+
+
+def replay(path):
+    saved = json.loads(path.read_text())
+    require(saved["format"] == FORMAT and isinstance(saved["steps"], list))
+    return study(saved["steps"], saved)
+
+
+def main(argv):
+    parser = argparse.ArgumentParser(
+        prog="physics_cas workflow", description="Воспроизводимый сценарий исследования"
+    )
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("manifest", nargs="?", type=Path)
+    mode.add_argument("--replay", type=Path)
+    parser.add_argument("--resume", type=Path)
+    parser.add_argument("--through")
+    parser.add_argument("--json", type=Path)
+    parser.add_argument("--extract")
+    args = parser.parse_args(argv)
+    if args.replay and (args.through or args.resume or (args.json and not args.extract)):
+        parser.error("--replay проверяет весь сценарий. Для записи выберите --extract")
+    if args.extract is not None and not args.json:
+        parser.error("Для --extract укажите --json")
+    if args.json and (
+        args.json.suffix != ".json"
+        or args.json.resolve()
+        in {p.resolve() for p in [args.manifest, args.replay, args.resume] if p}
+    ):
+        parser.error("Укажите отдельный файл JSON")
+    try:
+        if args.replay:
+            r = replay(args.replay)
+            print("REPRODUCED")
+        else:
+            prior = json.loads(args.resume.read_text()) if args.resume else None
+            r = run(args.manifest, args.through, prior)
+        for s in r["steps"]:
+            name = s["name"]
+            result = r["results"][name]
+            print(
+                name,
+                "•",
+                commands.FORMATS[result["format"]],
+                "• критериев",
+                len(s.get("expect", {})),
+            )
+        if args.json:
+            output = r if args.extract is None else r["results"][args.extract]
+            lab.write_file(args.json, lab.encode(output))
+        return 0
+    except (
+        OSError,
+        ValueError,
+        TypeError,
+        LookupError,
+        ArithmeticError,
+        RuntimeError,
+        AttributeError,
+    ) as exc:
+        print(f"Ошибка workflow · {exc}", file=sys.stderr)
+        return 1

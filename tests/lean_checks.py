@@ -25,6 +25,28 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_waves_proofs(self):
+        from physics_cas.waves_lean import LEMMAS
+        from research.waves_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"waves/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+        verify((EXAMPLES / "waves/mode.lean").read_text())
+
+    def test_waves_reject_false_bound(self):
+        from physics_cas.waves_lean import LEMMAS
+
+        src = (EXAMPLES / "waves/checked.lean").read_text()
+        bound = "≤ (234503/7500000 : ℝ)"
+        self.assertIn(bound, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(bound, "≤ (0 : ℝ)", 1), theorem=synthesis_lean.THEOREM, also=LEMMAS)
+
     def test_enclose_proofs(self):
         from physics_cas.enclose_lean import LEMMAS
         from research.enclose_checks import LEAN

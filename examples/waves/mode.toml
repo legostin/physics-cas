@@ -1,0 +1,4 @@
+degree = 2
+kind = "flow"
+rates = ["v0", "v1", "-95*x0/32 - x1/2", "-95*x0/256 - 49*x1/16"]
+variables = ["x0", "x1", "v0", "v1"]
