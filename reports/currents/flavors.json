@@ -1,0 +1,291 @@
+{
+  "channels": [
+    "p",
+    "n"
+  ],
+  "currents": {
+    "anomalies": {
+      "X3": "2*Le**3 + 2*Lm**3 + 2*Lt**3 + 18*Q**3 - 9*d**3 - e**3 - mu**3 - tau**3 - 9*u**3",
+      "Y2X": "18*Le + 18*Lm + 18*Lt + 18*Q - 36*d - 36*e - 36*mu - 36*tau - 144*u",
+      "YX2": "-6*Le**2 - 6*Lm**2 - 6*Lt**2 + 18*Q**2 + 18*d**2 + 6*e**2 + 6*mu**2 + 6*tau**2 - 36*u**2",
+      "color": "6*Q - 3*d - 3*u",
+      "gravity": "2*Le + 2*Lm + 2*Lt + 18*Q - 9*d - e - mu - tau - 9*u",
+      "weak": "Le + Lm + Lt + 9*Q"
+    },
+    "branches": [
+      {
+        "dimension": 1,
+        "image": 0,
+        "invisible": [],
+        "lifts": [
+          [
+            "1",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1",
+            "0",
+            "0"
+          ]
+        ],
+        "operators": {
+          "em": {
+            "degree": 0,
+            "insertions": {}
+          },
+          "et": {
+            "degree": null
+          },
+          "mt": {
+            "degree": null
+          }
+        }
+      },
+      {
+        "dimension": 1,
+        "image": 1,
+        "invisible": [
+          [
+            "0",
+            "1",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1",
+            "0"
+          ]
+        ],
+        "lifts": [],
+        "operators": {
+          "em": {
+            "degree": null
+          },
+          "et": {
+            "degree": null
+          },
+          "mt": {
+            "degree": 0,
+            "insertions": {}
+          }
+        }
+      },
+      {
+        "dimension": 1,
+        "image": 0,
+        "invisible": [],
+        "lifts": [
+          [
+            "1",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "1",
+            "0",
+            "-1",
+            "0"
+          ]
+        ],
+        "operators": {
+          "em": {
+            "degree": null
+          },
+          "et": {
+            "degree": 0,
+            "insertions": {}
+          },
+          "mt": {
+            "degree": null
+          }
+        }
+      }
+    ],
+    "chart": null,
+    "contrasts": [
+      {
+        "branches": [
+          0,
+          2
+        ],
+        "different_degrees": [
+          "em",
+          "et"
+        ]
+      }
+    ],
+    "linear_upper": [
+      [
+        "1",
+        "0"
+      ]
+    ],
+    "projection_status": "COMPLETE",
+    "sections": [],
+    "species": [
+      "Le",
+      "Lm",
+      "Lt",
+      "Q",
+      "d",
+      "e",
+      "mu",
+      "tau",
+      "u"
+    ],
+    "status": "COMPLETE",
+    "trace": [
+      {
+        "basis": [
+          [
+            "1",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "1",
+            "0",
+            "-1",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "1",
+            "-1",
+            "0"
+          ]
+        ],
+        "factors": [
+          [
+            "z1",
+            1
+          ],
+          [
+            "z0",
+            1
+          ],
+          [
+            "z0 + z1",
+            1
+          ]
+        ],
+        "residual": "-3*z0**2*z1 - 3*z0*z1**2"
+      }
+    ],
+    "unresolved": []
+  },
+  "format": "physics-cas/exchange/1",
+  "images": [
+    {
+      "matching": {
+        "events": [],
+        "generic": {
+          "common": 0,
+          "joint": 1,
+          "scalar": 0,
+          "vector": 1
+        }
+      },
+      "vector_map": [
+        [
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "matching": {
+        "events": [],
+        "generic": {
+          "common": 0,
+          "joint": 0,
+          "scalar": 0,
+          "vector": 0
+        }
+      },
+      "vector_map": []
+    }
+  ],
+  "input": {
+    "channels": [
+      "p",
+      "n"
+    ],
+    "currents": {
+      "fermions": {
+        "Le": {
+          "hand": "L",
+          "weak": 2,
+          "y": -3
+        },
+        "Lm": {
+          "hand": "L",
+          "weak": 2,
+          "y": -3
+        },
+        "Lt": {
+          "hand": "L",
+          "weak": 2,
+          "y": -3
+        },
+        "Q": {
+          "color": 3,
+          "copies": 3,
+          "hand": "L",
+          "weak": 2,
+          "y": 1
+        },
+        "d": {
+          "color": 3,
+          "copies": 3,
+          "hand": "R",
+          "y": -2
+        },
+        "e": {
+          "hand": "R",
+          "y": -6
+        },
+        "mu": {
+          "hand": "R",
+          "y": -6
+        },
+        "tau": {
+          "hand": "R",
+          "y": -6
+        },
+        "u": {
+          "color": 3,
+          "copies": 3,
+          "hand": "R",
+          "y": 4
+        }
+      },
+      "operators": {
+        "em": "Le+Lm",
+        "et": "Le+Lt",
+        "mt": "Lm+Lt"
+      },
+      "vector": {
+        "n": "u+2*d",
+        "p": "2*u+d+e"
+      },
+      "vertices": [
+        "u-Q",
+        "d-Q",
+        "e-Le",
+        "mu-Lm",
+        "tau-Lt"
+      ]
+    }
+  },
+  "scalar_map": [],
+  "sympy": "1.14.0"
+}

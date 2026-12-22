@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## From particle charges to free fall
+
+~~~sh
+uv run --locked python -m physics_cas exchange examples/currents/singlets.toml
+uv run --locked python -m physics_cas exchange examples/currents/binding.toml
+scripts/currents --replay
+~~~
+
+The [current solver](currents.md) constructs anomaly equations for an extra abelian gauge symmetry. [Study 019](../research/019-currents.md) recovers distinct right-handed neutrino charges with identical predictions for neutral atoms. The solver distinguishes the branches by their allowed operators. With an assumed scalar mass law it computes all real parameter intervals in which a given coupling strength can be approached. [Lean](../examples/currents/Classification.lean) checks the reduced charge classification. The [generated proof](../examples/currents/binding.lean) checks why only zero Coulomb admixture permits unbounded strength for the chosen bands and charge directions. A second adjustable scalar direction changes that conclusion.
+
 ## Generating scalar and vector interactions
 
 ~~~sh

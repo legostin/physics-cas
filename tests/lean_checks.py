@@ -25,6 +25,34 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_currents_certificates(self):
+        from research.currents_checks import CASES, LEMMAS
+
+        for name in CASES:
+            with self.subTest(model=name):
+                verify(
+                    (EXAMPLES / f"currents/{name}.lean").read_text(), theorem=synthesis_lean.THEOREM
+                )
+        verify(
+            (EXAMPLES / "currents/Classification.lean").read_text(),
+            theorem="Currents.paired",
+            also=LEMMAS,
+        )
+
+    def test_currents_reject_bad_branch(self):
+        source = (EXAMPLES / "currents/Classification.lean").read_text()
+        wrong = source.replace("a = 4*l", "a = 5*l", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem="Currents.paired")
+
+    def test_currents_reject_bad_parameter(self):
+        source = (EXAMPLES / "currents/binding.lean").read_text()
+        wrong = source.replace("→ k = (0 : ℝ)", "→ k = (1 : ℝ)", 1)
+        self.assertNotEqual(wrong, source)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error:"):
+            verify(wrong, theorem=synthesis_lean.THEOREM)
+
     def test_mediators_certificates(self):
         from research.mediators_checks import CASES, LEMMAS
 

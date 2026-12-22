@@ -1,0 +1,69 @@
+# X-neutral Higgs. All charged-fermion Yukawa couplings are allowed.
+# Hypercharge y = 6 Y. Right-handed fields are written as particles.
+channels = ["p","n","coulomb"]
+[currents]
+vertices = ["u-Q", "d-Q", "e-L"]
+vector = {p="2*u+d+e", n="u+2*d"}
+operators = {diracA="a-L", diracB="b-L", majoranaA="2*a", majoranaB="2*b"}
+insertions = {chi="3*(u+2*d)"}
+degree = 3
+
+[currents.fermions]
+Q = {hand="L",color=3,weak=2,y=1,copies=3}
+u = {hand="R",color=3,y=4,copies=3}
+d = {hand="R",color=3,y=-2,copies=3}
+L = {hand="L",weak=2,y=-3,copies=3}
+e = {hand="R",y=-6,copies=3}
+a = {hand="R",y=0,copies=2}
+b = {hand="R",y=0}
+
+# Illustrative normalized mass. k is a sensitivity ratio, not a measurement.
+[scalar]
+fields = ["phi"]
+mass = "1+phi*(n+k*coulomb)"
+parameter = "k"
+samples = ["0","1/10^6","1/100","1","-1"]
+thresholds = ["1/10^6","1/10^9","1/10^12"]
+
+[materials]
+H = {A="1", Z="1"}
+He = {A="4", Z="2"}
+O = {A="16", Z="8"}
+Si = {A="281/10", Z="14"}
+Fe = {A="56", Z="26"}
+Mg = {A="243/10", Z="12"}
+Be = {A="9", Z="4"}
+Al = {A="27", Z="13"}
+V = {A="509/10", Z="23"}
+Ti = {A="479/10", Z="22"}
+Rh = {A="1029/10", Z="45"}
+Pt = {A="1951/10", Z="78"}
+SiO2 = {mix={Si="281/10", O="32"}}
+TA6V = {mix={Ti="90",Al="6",V="4"}}
+PtRh = {mix={Pt="90",Rh="10"}}
+rock = {mix={SiO2="45",Fe="32",Mg="14"}}
+gas = {mix={H="74",He="25"}}
+
+D = {A="2", Z="1"}
+
+[composition]
+Earth = {p="49/100",n="51/100",coulomb="@rock"}
+Sun = {p="86/100",n="14/100",coulomb="@gas"}
+Be = {p="44384/100000",n="55480/100000",coulomb="@Be"}
+Ti = {p="45961/100000",n="54147/100000",coulomb="@Ti"}
+Al = {p="48181/100000",n="51887/100000",coulomb="@Al"}
+TA6V = {p="46061/100000",n="54044/100000",coulomb="@TA6V"}
+PtRh = {p="40358/100000",n="59668/100000",coulomb="@PtRh"}
+H = {p="1000000/1007825",n="0",coulomb="@H"}
+D = {p="1000000/2014102",n="1000000/2014102",coulomb="@D"}
+
+[conjugates]
+antiH = "H"
+antiD = "D"
+
+[observations]
+microscope = {source="Earth",eta=["TA6V","PtRh"],scale="10^10*10^5",band=["-91/10","61/10"]}
+be_ti = {source="Earth",eta=["Be","Ti"],scale="10^10*10^5",band=["-330","390"]}
+be_al = {source="Sun",eta=["Be","Al"],scale="10^10*10^5",band=["-210","210"]}
+# Model the reference g as the acceleration of a test body of bulk Earth composition.
+alpha_g = {source="Earth",ratio=["antiH","Earth"],band=["17/100","133/100"]}

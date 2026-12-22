@@ -1,0 +1,18 @@
+# X-neutral Higgs. All charged-fermion Yukawa couplings are allowed.
+# Hypercharge y = 6 Y. Right-handed fields are written as particles.
+channels = ["p","n"]
+[currents]
+vertices = ["u-Q", "d-Q", "e-L"]
+vector = {p="2*u+d+e", n="u+2*d"}
+operators = {diracA="a-L", diracB="b-L", majoranaA="2*a", majoranaB="2*b"}
+insertions = {chi="3*(u+2*d)"}
+degree = 3
+
+[currents.fermions]
+Q = {hand="L",color=3,weak=2,y=1,copies=3}
+u = {hand="R",color=3,y=4,copies=3}
+d = {hand="R",color=3,y=-2,copies=3}
+L = {hand="L",weak=2,y=-3,copies=3}
+e = {hand="R",y=-6,copies=3}
+a = {hand="R",y=0,copies=2}
+b = {hand="R",y=0}

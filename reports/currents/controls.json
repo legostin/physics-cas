@@ -1,0 +1,59 @@
+{
+  "earth_blind": "-2789241000000/9322163167",
+  "independent_checks": {
+    "binding": {
+      "1/1000000": {
+        "open_cells": 81,
+        "points": 80
+      },
+      "1/1000000000": {
+        "open_cells": 81,
+        "points": 80
+      },
+      "1/1000000000000": {
+        "open_cells": 77,
+        "points": 76
+      },
+      "unbounded": {
+        "open_cells": 32,
+        "points": 31
+      }
+    },
+    "earth": {
+      "1/1000000": {
+        "open_cells": 47,
+        "points": 46
+      },
+      "1/1000000000": {
+        "open_cells": 47,
+        "points": 46
+      },
+      "1/1000000000000": {
+        "open_cells": 45,
+        "points": 44
+      },
+      "unbounded": {
+        "open_cells": 15,
+        "points": 14
+      }
+    },
+    "no_alpha": {
+      "1/1000000": {
+        "open_cells": 55,
+        "points": 54
+      },
+      "1/1000000000": {
+        "open_cells": 55,
+        "points": 54
+      },
+      "1/1000000000000": {
+        "open_cells": 51,
+        "points": 50
+      },
+      "unbounded": {
+        "open_cells": 30,
+        "points": 29
+      }
+    }
+  }
+}

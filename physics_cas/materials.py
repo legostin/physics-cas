@@ -1,4 +1,4 @@
-"""Material sensitivities in the convention of Bernus et al. (2023), eqs. 19–22."""
+"""Bernus et al. (2023), eqs. 19–22 and the Coulomb term of Damour & Donoghue."""
 
 import sympy as sp
 
@@ -41,6 +41,7 @@ def atom(a, z):
     asym = 1 - 2 * fraction
     coulomb = fraction * (z - 1)
     return {
+        "coulomb": rounded(ZERO, sp.Rational(77, 100000) * coulomb, a),
         "q": rounded(
             -(asym**2) / 50, -sp.Rational(36, 1000) - sp.Rational(14, 100000) * coulomb, a
         ),
@@ -54,8 +55,8 @@ def compile_materials(spec, channels):
     if not isinstance(spec, dict) or not 1 <= len(spec) <= 80:
         raise ValueError("Нужна таблица материалов до 80 строк")
     symbols(list(spec))
-    if not set(channels) <= {"q", "alpha", "delta", "electron"}:
-        raise ValueError("Для materials допустимы q, alpha, delta и electron")
+    if not set(channels) <= {"q", "alpha", "delta", "electron", "coulomb"}:
+        raise ValueError("Для materials допустимы q, alpha, delta, electron и coulomb")
     compiled = {}
 
     def resolve(name, path):

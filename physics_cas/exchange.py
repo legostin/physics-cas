@@ -216,6 +216,10 @@ def _forecast(region, row, proof, unpack=None):
 
 
 def experiment(data):
+    if isinstance(data, dict) and "currents" in data:
+        from .currents import solve
+
+        return solve(data)
     if isinstance(data, dict) and "mediators" in data:
         from .mediators import solve
 
@@ -349,6 +353,10 @@ def _union(segments):
 
 
 def summary(report):
+    if "currents" in report:
+        from .currents import summary as current_summary
+
+        return current_summary(report)
     if "mediators" in report:
         from .mediators import summary as mediation_summary
 

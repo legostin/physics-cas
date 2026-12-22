@@ -321,7 +321,7 @@ class Search:
         }
 
 
-def solve(data):
+def solve(data, *, active=None, proof=None, compiled=None):
     if set(data) - {
         "mediators",
         "channels",
@@ -351,7 +351,7 @@ def solve(data):
     raw = data.get("composition")
     names = [s for s, _ in _table(raw, "composition", 40)]
     symbols(names)
-    charges = read_charges(raw, channels, names, {})
+    charges = read_charges(raw, channels, names, {}) if compiled is None else dict(compiled)
     parity = dict.fromkeys(names, ONE)
     for s, base in _table(data.get("conjugates", {}), "conjugates", 40):
         symbols([s])
@@ -401,6 +401,12 @@ def solve(data):
                 }
             )
     search = Search(channels, sectors, obs, probes, config, vertices)
+    if active is not None:
+        search.all = tuple((s, j) for s, j in search.all if channels[j] in active[s])
+        if {s for s, _ in search.all} != set(sectors):
+            raise ValueError("Пустой сектор взаимодействий")
+    if proof is not None:
+        search.proof = proof
     fit = search.test(search.all)
     forms, bounds, _ = _compile([*obs, *probes], search.all, search.window)
     report = {

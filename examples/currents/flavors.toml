@@ -1,0 +1,18 @@
+# Neutral Higgs, universal quarks, separate lepton generations,
+# diagonal charged-lepton Yukawas, no right-handed neutrinos.
+channels = ["p", "n"]
+[currents]
+vertices = ["u-Q","d-Q","e-Le","mu-Lm","tau-Lt"]
+vector = {p="2*u+d+e", n="u+2*d"}
+operators = {em="Le+Lm",et="Le+Lt",mt="Lm+Lt"}
+
+[currents.fermions]
+Q = {hand="L",color=3,weak=2,y=1,copies=3}
+u = {hand="R",color=3,y=4,copies=3}
+d = {hand="R",color=3,y=-2,copies=3}
+Le = {hand="L",weak=2,y=-3}
+Lm = {hand="L",weak=2,y=-3}
+Lt = {hand="L",weak=2,y=-3}
+e = {hand="R",y=-6}
+mu = {hand="R",y=-6}
+tau = {hand="R",y=-6}
