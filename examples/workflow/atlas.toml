@@ -1,0 +1,60 @@
+[[steps]]
+name = "seed"
+run = "causality"
+file = "../causality/recover.toml"
+
+[[steps]]
+name = "first"
+export = "seed"
+via = "atlas"
+file = "../atlas/first.toml"
+[steps.expect]
+"law.status" = "family"
+"law.rank" = 3
+
+[[steps]]
+name = "inferred"
+observe = "first"
+file = "../atlas/complete.toml"
+[steps.expect]
+"law.status" = "common"
+"law.rank" = 6
+
+[[steps]]
+name = "check"
+observe = "inferred"
+file = "../atlas/test.toml"
+[steps.expect]
+"tests.new.status" = "matches"
+"tests.changed.status" = "different"
+
+[[steps]]
+name = "prediction"
+export = "inferred"
+via = "causality"
+file = "../atlas/predict.toml"
+[steps.expect]
+"format" = "physics-cas/causality/1"
+
+[[steps]]
+name = "optics"
+observe = "inferred"
+file = "../atlas/optics.toml"
+[steps.expect]
+"points.single.status" = "excluded"
+"points.equal.status" = "feasible"
+"paths.ratio.bands.1.status" = "feasible"
+
+[[steps]]
+name = "wrong"
+observe = "first"
+file = "../atlas/wrong.toml"
+[steps.expect]
+"law.status" = "excluded"
+
+[[steps]]
+name = "common"
+run = "atlas"
+file = "../atlas/common.toml"
+[steps.expect]
+"law.status" = "common"

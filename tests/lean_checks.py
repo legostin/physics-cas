@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_atlas_proofs(self):
+        from physics_cas.atlas_lean import LEMMAS
+        from research.atlas_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"atlas/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_atlas_reject_wrong_calibration(self):
+        from physics_cas.atlas_lean import LEMMAS
+
+        src = (EXAMPLES / "atlas/wrong.lean").read_text()
+        value = "(40 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(20 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_causality_proofs(self):
         from physics_cas.causality_lean import LEMMAS
         from research.causality_checks import LEAN

@@ -1,0 +1,16 @@
+fields = 2
+energy = [
+    "(d1^2 + d2^2 + b1^2 + b2^2)/2",
+    "-(d1^2 + d2^2 + b1^2 + b2^2)^2/40",
+]
+
+[points.fixed]
+state = ["1", "0", "0", "0"]
+
+[points.tight]
+state = ["1", "0", "0", "0"]
+cap = "9/10"
+
+[points.too_low]
+state = ["1", "0", "0", "0"]
+cap = "89/100"

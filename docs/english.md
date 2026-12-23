@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## A common constitutive law for an entire family
+
+~~~sh
+uv run --locked python -m physics_cas atlas examples/atlas/common.toml --verify
+uv run --locked python -m physics_cas workflow examples/workflow/atlas.toml
+scripts/atlas --replay
+~~~
+
+[Atlas](atlas.md) recovers the aligned Hamiltonian from a rational metric family or fits an even polynomial to calibrated charge profiles. It designs a minimal set of additional profiles in the chosen basis and tests held-out geometries without refitting. It computes the lowest possible maximum squared angular wave speed across compatible local theories.
+
+[Study 053](../research/053-atlas.md) derives the bound for several Abelian fields with positive quadratic energy. Two smooth local actions generate the same open family of spherical metrics yet predict different spectra. A two-field example exhibits an [excluded interval of charge ratios](../reports/atlas/bound.svg). The data are synthetic. The general result is analytical and its novelty has not been established. Lean checks selected algebraic steps and compiled examples.
+
 ## Testing coupled waves and reconstructing a magnetic source
 
 ~~~sh

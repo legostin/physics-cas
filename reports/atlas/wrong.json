@@ -1,0 +1,63 @@
+{
+  "format": "physics-cas/atlas/1",
+  "input": {
+    "basis": "norms",
+    "degree": 4,
+    "fields": 2,
+    "train": {
+      "change": {
+        "charges": [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "lapse": "1 - 2/r + 1/(4*r^2) - 1/(200*r^6)"
+      },
+      "first": {
+        "charges": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "lapse": "1 + 1/(4*r^2) - 1/(400*r^6)"
+      }
+    }
+  },
+  "law": {
+    "basis": "norms",
+    "conflict": {
+      "change.0": "-2",
+      "first.0": "1"
+    },
+    "degree": 4,
+    "nonzero": {
+      "change": [
+        "200*r**6",
+        "4*r**2",
+        "r"
+      ],
+      "first": [
+        "4*r**2",
+        "400*r**6"
+      ]
+    },
+    "order": [
+      "d1",
+      "d2",
+      "b1",
+      "b2"
+    ],
+    "rank": 3,
+    "status": "excluded",
+    "terms": [
+      "1",
+      "b1**2 + d1**2",
+      "b2**2 + d2**2",
+      "(b1**2 + d1**2)**2",
+      "(b1**2 + d1**2)*(b2**2 + d2**2)",
+      "(b2**2 + d2**2)**2"
+    ]
+  }
+}

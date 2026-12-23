@@ -1,0 +1,12 @@
+fields = 1
+energy = ["(b1^2 + d1^2/(1+b1^2))/2"]
+
+[points.regular]
+state = ["1", "1"]
+
+[points.edge]
+state = ["2", "1"]
+
+[paths.electric]
+interval = ["0", "3"]
+state = ["t", "1"]

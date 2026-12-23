@@ -1,0 +1,16 @@
+[points.single]
+state = ["1", "0", "0", "0"]
+
+[points.equal]
+state = ["1", "1", "0", "0"]
+
+[points.dyon]
+state = ["3/5", "1/2", "4/5", "0"]
+
+[paths.ratio]
+interval = ["0", "1"]
+state = ["1", "t", "0", "0"]
+
+[paths.radius]
+interval = ["0", "2"]
+state = ["t", "t/2", "0", "0"]

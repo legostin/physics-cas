@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Наименьшая возможная граница скорости для двух полей</title>
+<rect width="1200" height="660" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="50.00" y="54.00" fill="#162f45" font-size="31" font-weight="700" text-anchor="start">Какая скорость неизбежна при заданной геометрии?</text>
+<text x="50.00" y="93.00" fill="#47626f" font-size="20" font-weight="400" text-anchor="start">Два поля. По вертикали показан минимум квадрата скорости самой быстрой угловой волны.</text>
+<polyline points="50.00,122.00 1150.00,122.00" stroke="#dae3e2" stroke-width="2" fill="none"/>
+<polyline points="118.00,543.00 118.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="118.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0,0</text>
+<polyline points="243.00,543.00 243.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="243.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0,2</text>
+<polyline points="368.00,543.00 368.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="368.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0,4</text>
+<polyline points="493.00,543.00 493.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="493.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0,6</text>
+<polyline points="618.00,543.00 618.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="618.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0,8</text>
+<polyline points="743.00,543.00 743.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="743.00" y="575.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">1,0</text>
+<polyline points="118.00,543.00 743.00,543.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="549.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,88</text>
+<polyline points="118.00,503.00 743.00,503.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="509.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,90</text>
+<polyline points="118.00,463.00 743.00,463.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="469.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,92</text>
+<polyline points="118.00,423.00 743.00,423.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="429.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,94</text>
+<polyline points="118.00,383.00 743.00,383.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="389.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,96</text>
+<polyline points="118.00,343.00 743.00,343.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="349.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">0,98</text>
+<polyline points="118.00,303.00 743.00,303.00" stroke="#162f45" stroke-width="2" fill="none"/>
+<text x="100.00" y="309.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">1,00</text>
+<polyline points="118.00,263.00 743.00,263.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="269.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">1,02</text>
+<polyline points="118.00,223.00 743.00,223.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="229.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">1,04</text>
+<polyline points="118.00,183.00 743.00,183.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="100.00" y="189.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="end">1,06</text>
+<text x="50.00" y="159.00" fill="#162f45" font-size="18" font-weight="700" text-anchor="start">v² / c²</text>
+<polyline points="440.41,543.00 440.41,183.00" stroke="#47626f" stroke-width="1.5" fill="none"/>
+<text x="440.41" y="166.00" fill="#162f45" font-size="18" font-weight="700" text-anchor="middle">0,51586…</text>
+<polyline points="118.00,203.00 124.25,203.04 130.50,203.15 136.75,203.34 143.00,203.61 149.25,203.95 155.50,204.37 161.75,204.87 168.00,205.44 174.25,206.08 180.50,206.81 186.75,207.61 193.00,208.48 199.25,209.43 205.50,210.46 211.75,211.56 218.00,212.74 224.25,214.00 230.50,215.33 236.75,216.73 243.00,218.22 249.25,219.77 255.50,221.41 261.75,223.11 268.00,224.90 274.25,226.75 280.50,228.69 286.75,230.70 293.00,232.78 299.25,234.94 305.50,237.17 311.75,239.47 318.00,241.85 324.25,244.31 330.50,246.83 336.75,249.44 343.00,252.11 349.25,254.86 355.50,257.68 361.75,260.57 368.00,263.53 374.25,266.57 380.50,269.68 386.75,272.86 393.00,276.11 399.25,279.43 405.50,282.81 411.75,286.27 418.00,289.80 424.25,293.39 430.50,297.06 436.75,300.78 440.41,303.00" stroke="#b6442c" stroke-width="4" fill="none"/>
+<polyline points="440.41,303.00 443.00,304.58 449.25,308.44 455.50,312.36 461.75,316.35 468.00,320.40 474.25,324.50 480.50,328.67 486.75,332.90 493.00,337.18 499.25,341.52 505.50,345.91 511.75,350.36 518.00,354.85 524.25,359.39 530.50,363.97 536.75,368.60 543.00,373.26 549.25,377.96 555.50,382.70 561.75,387.46 568.00,392.24 574.25,397.05 580.50,401.87 586.75,406.69 593.00,411.52 599.25,416.35 605.50,421.16 611.75,425.96 618.00,430.72 624.25,435.45 630.50,440.12 636.75,444.73 643.00,449.27 649.25,453.71 655.50,458.04 661.75,462.24 668.00,466.29 674.25,470.15 680.50,473.79 686.75,477.19 693.00,480.31 699.25,483.15 705.50,485.71 711.75,488.04 718.00,490.19 724.25,492.22 730.50,494.17 736.75,496.10 743.00,498.00" stroke="#006963" stroke-width="4" fill="none"/>
+<circle cx="118.00" cy="203.00" r="6" fill="#b6442c"/>
+<circle cx="743.00" cy="498.00" r="6" fill="#006963"/>
+<circle cx="440.41" cy="303.00" r="6" fill="#006963"/>
+<text x="135.00" y="193.00" fill="#b6442c" font-size="18" font-weight="700" text-anchor="start">21/20</text>
+<text x="730.00" y="528.00" fill="#006963" font-size="18" font-weight="700" text-anchor="end">361/400</text>
+<text x="431.00" y="620.00" fill="#162f45" font-size="18" font-weight="400" text-anchor="middle">Второе электрическое смещение при первом, равном 1</text>
+<text x="804.00" y="187.00" fill="#162f45" font-size="22" font-weight="700" text-anchor="start">Одна модель на все заряды</text>
+<text x="804.00" y="240.00" fill="#b6442c" font-size="21" font-weight="700" text-anchor="start">До границы</text>
+<text x="804.00" y="278.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">При любом выборе действия</text>
+<text x="804.00" y="305.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">хотя бы одна мода быстрее</text>
+<text x="804.00" y="332.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">света в данной метрике.</text>
+<text x="804.00" y="409.00" fill="#006963" font-size="21" font-weight="700" text-anchor="start">Начиная с границы</text>
+<text x="804.00" y="447.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">Существует локальный отклик,</text>
+<text x="804.00" y="474.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">при котором все скорости</text>
+<text x="804.00" y="501.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">укладываются в предел c.</text>
+<text x="804.00" y="566.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="start">Нулевые магнитные потоки.</text>
+<text x="804.00" y="593.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="start">Закон восстановлен по трём</text>
+<text x="804.00" y="620.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="start">синтетическим профилям.</text>
+</g>
+</svg>

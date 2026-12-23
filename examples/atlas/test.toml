@@ -1,0 +1,7 @@
+[tests.new]
+charges = ["1", "1", "1", "0"]
+lapse = "1 - 4/r + 3/(4*r^2) - 3/(400*r^6)"
+
+[tests.changed]
+charges = ["1", "1", "1", "0"]
+lapse = "1 - 4/r + 3/(4*r^2) - 5/(400*r^6)"

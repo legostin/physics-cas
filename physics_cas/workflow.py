@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "atlas",
     "causality",
     "extend",
     "uplift",
@@ -89,6 +90,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "atlas",
             "causality",
             "extend",
             "uplift",
@@ -108,6 +110,12 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "causality" and attrs.get("via") == "atlas":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("atlas").from_radial(parent, data)
+    if kind == "atlas" and attrs.get("via") == "causality":
+        require(set(attrs) == {"via", "data"})
+        return api.predict(parent, data)
     if kind == "extend" and attrs.get("via") == "causality":
         require(set(attrs) == {"via", "data"})
         return commands.engine("causality").from_extend(parent, data)

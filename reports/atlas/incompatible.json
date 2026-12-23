@@ -1,0 +1,25 @@
+{
+  "format": "physics-cas/atlas/1",
+  "input": {
+    "fields": 1,
+    "lapse": [
+      "1 - 2*M/r + (q1^2 + g1^2)/(4*r^2) - M*(q1^2 + g1^2)^2/(400*r^6)"
+    ]
+  },
+  "law": {
+    "defects": {
+      "M": "-(b1**2 + d1**2)**2/40"
+    },
+    "nonzero": [
+      "4*r**2",
+      "400*r**6",
+      "r"
+    ],
+    "normalized": "-(b1**2 + d1**2)*(M*b1**2 + M*d1**2 - 20)/40",
+    "order": [
+      "d1",
+      "b1"
+    ],
+    "status": "incompatible"
+  }
+}

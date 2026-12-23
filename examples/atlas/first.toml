@@ -1,0 +1,5 @@
+fields = 2
+degree = 4
+basis = "norms"
+name = "first"
+charges = ["1", "0", "0", "0"]
