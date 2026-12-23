@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+<title id="title">Одна кривая отклика для D631-7 и DDO168</title>
+<desc id="desc">Кружки модели лежат внутри всех 23 интервалов. Границу разности коэффициентов задают три выделенных радиуса.</desc>
+<rect width="1200" height="750" fill="#f7fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="48.00" y="46.00" text-anchor="start" font-size="18" font-weight="700" fill="#445f73">SPARC    /    047      •      Верхняя граница</text>
+<text x="48.00" y="93.00" text-anchor="start" font-size="35" font-weight="700" fill="#142b44">Одна функция отклика, два коэффициента при радиусе</text>
+<text x="48.00" y="132.00" text-anchor="start" font-size="22" font-weight="400" fill="#445f73">Наблюдаемое ускорение с общей для каждой галактики поправкой  ·  (км/с)²/кпк</text>
+<text x="100.00" y="188.00" text-anchor="start" font-size="24" font-weight="700" fill="#1563a0">D631-7     K ≈ 64,721</text>
+<path d="M100.00 501.50 L566.00 501.50" stroke="#cedce3" stroke-width="1"/>
+<text x="89.00" y="507.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">400</text>
+<path d="M100.00 442.50 L566.00 442.50" stroke="#cedce3" stroke-width="1"/>
+<text x="89.00" y="448.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">600</text>
+<path d="M100.00 383.50 L566.00 383.50" stroke="#cedce3" stroke-width="1"/>
+<text x="89.00" y="389.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">800</text>
+<path d="M100.00 324.50 L566.00 324.50" stroke="#cedce3" stroke-width="1"/>
+<text x="89.00" y="330.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">1000</text>
+<path d="M100.00 265.50 L566.00 265.50" stroke="#cedce3" stroke-width="1"/>
+<text x="89.00" y="271.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">1200</text>
+<path d="M100.00 531.00 L566.00 531.00" stroke="#445f73" stroke-width="1"/>
+<text x="100.00" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">0</text>
+<text x="216.50" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">2</text>
+<text x="333.00" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">4</text>
+<text x="449.50" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">6</text>
+<text x="566.00" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">8</text>
+<path d="M178.64 379.21 L178.64 512.48" stroke="#1563a0" stroke-width="2"/>
+<path d="M172.64 512.48 L184.64 512.48" stroke="#1563a0" stroke-width="2"/>
+<path d="M172.64 379.21 L184.64 379.21" stroke="#1563a0" stroke-width="2"/>
+<circle cx="178.64" cy="455.39" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M204.85 373.54 L204.85 501.46" stroke="#1563a0" stroke-width="2"/>
+<path d="M198.85 501.46 L210.85 501.46" stroke="#1563a0" stroke-width="2"/>
+<path d="M198.85 373.54 L210.85 373.54" stroke="#1563a0" stroke-width="2"/>
+<circle cx="204.85" cy="456.71" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M231.06 380.26 L231.06 495.39" stroke="#1563a0" stroke-width="2"/>
+<path d="M225.06 495.39 L237.06 495.39" stroke="#1563a0" stroke-width="2"/>
+<path d="M225.06 380.26 L237.06 380.26" stroke="#1563a0" stroke-width="2"/>
+<circle cx="231.06" cy="462.40" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M256.69 372.06 L256.69 488.11" stroke="#1563a0" stroke-width="2"/>
+<path d="M250.69 488.11 L262.69 488.11" stroke="#1563a0" stroke-width="2"/>
+<path d="M250.69 372.06 L262.69 372.06" stroke="#1563a0" stroke-width="2"/>
+<circle cx="256.69" cy="464.07" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M282.90 369.86 L282.90 481.69" stroke="#1563a0" stroke-width="2"/>
+<path d="M276.90 481.69 L288.90 481.69" stroke="#1563a0" stroke-width="2"/>
+<path d="M276.90 369.86 L288.90 369.86" stroke="#1563a0" stroke-width="2"/>
+<circle cx="282.90" cy="465.36" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M309.12 369.14 L309.12 480.14" stroke="#1563a0" stroke-width="2"/>
+<path d="M303.12 480.14 L315.12 480.14" stroke="#1563a0" stroke-width="2"/>
+<path d="M303.12 369.14 L315.12 369.14" stroke="#1563a0" stroke-width="2"/>
+<circle cx="309.12" cy="463.93" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M335.33 363.41 L335.33 478.44" stroke="#1563a0" stroke-width="2"/>
+<path d="M329.33 478.44 L341.33 478.44" stroke="#1563a0" stroke-width="2"/>
+<path d="M329.33 363.41 L341.33 363.41" stroke="#1563a0" stroke-width="2"/>
+<circle cx="335.33" cy="460.46" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M361.54 360.19 L361.54 476.31" stroke="#1563a0" stroke-width="2"/>
+<path d="M355.54 476.31 L367.54 476.31" stroke="#1563a0" stroke-width="2"/>
+<path d="M355.54 360.19 L367.54 360.19" stroke="#1563a0" stroke-width="2"/>
+<circle cx="361.54" cy="456.09" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M387.75 354.14 L387.75 474.77" stroke="#1563a0" stroke-width="2"/>
+<path d="M381.75 474.77 L393.75 474.77" stroke="#1563a0" stroke-width="2"/>
+<path d="M381.75 354.14 L393.75 354.14" stroke="#1563a0" stroke-width="2"/>
+<circle cx="387.75" cy="450.13" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M413.97 355.92 L413.97 480.43" stroke="#1563a0" stroke-width="2"/>
+<path d="M407.97 480.43 L419.97 480.43" stroke="#1563a0" stroke-width="2"/>
+<path d="M407.97 355.92 L419.97 355.92" stroke="#1563a0" stroke-width="2"/>
+<circle cx="413.97" cy="443.40" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M440.18 356.66 L440.18 485.07" stroke="#1563a0" stroke-width="2"/>
+<path d="M434.18 485.07 L446.18 485.07" stroke="#1563a0" stroke-width="2"/>
+<path d="M434.18 356.66 L446.18 356.66" stroke="#1563a0" stroke-width="2"/>
+<circle cx="440.18" cy="435.72" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M466.39 369.25 L466.39 497.30" stroke="#1563a0" stroke-width="2"/>
+<path d="M460.39 497.30 L472.39 497.30" stroke="#1563a0" stroke-width="2"/>
+<path d="M460.39 369.25 L472.39 369.25" stroke="#1563a0" stroke-width="2"/>
+<circle cx="466.39" cy="427.36" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M492.61 391.02 L492.61 509.27" stroke="#1563a0" stroke-width="2"/>
+<path d="M486.61 509.27 L498.61 509.27" stroke="#1563a0" stroke-width="2"/>
+<path d="M486.61 391.02 L498.61 391.02" stroke="#1563a0" stroke-width="2"/>
+<circle cx="492.61" cy="418.39" r="6" stroke="white" stroke-width="1.5" fill="#1563a0"/>
+<path d="M518.82 408.98 L518.82 517.21" stroke="#af4224" stroke-width="2"/>
+<path d="M512.82 517.21 L524.82 517.21" stroke="#af4224" stroke-width="2"/>
+<path d="M512.82 408.98 L524.82 408.98" stroke="#af4224" stroke-width="2"/>
+<circle cx="518.82" cy="408.98" r="6" stroke="white" stroke-width="1.5" fill="#af4224"/>
+<text x="518.82" y="395.98" text-anchor="middle" font-size="17" font-weight="700" fill="#af4224">r35</text>
+<text x="654.00" y="188.00" text-anchor="start" font-size="24" font-weight="700" fill="#007764">DDO168     K ≈ 79,600</text>
+<path d="M654.00 501.50 L1120.00 501.50" stroke="#cedce3" stroke-width="1"/>
+<text x="643.00" y="507.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">400</text>
+<path d="M654.00 442.50 L1120.00 442.50" stroke="#cedce3" stroke-width="1"/>
+<text x="643.00" y="448.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">600</text>
+<path d="M654.00 383.50 L1120.00 383.50" stroke="#cedce3" stroke-width="1"/>
+<text x="643.00" y="389.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">800</text>
+<path d="M654.00 324.50 L1120.00 324.50" stroke="#cedce3" stroke-width="1"/>
+<text x="643.00" y="330.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">1000</text>
+<path d="M654.00 265.50 L1120.00 265.50" stroke="#cedce3" stroke-width="1"/>
+<text x="643.00" y="271.50" text-anchor="end" font-size="16" font-weight="400" fill="#445f73">1200</text>
+<path d="M654.00 531.00 L1120.00 531.00" stroke="#445f73" stroke-width="1"/>
+<text x="654.00" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">0</text>
+<text x="747.20" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">1</text>
+<text x="840.40" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">2</text>
+<text x="933.60" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">3</text>
+<text x="1026.80" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">4</text>
+<text x="1120.00" y="556.00" text-anchor="middle" font-size="17" font-weight="400" fill="#445f73">5</text>
+<path d="M730.42 381.36 L730.42 497.49" stroke="#af4224" stroke-width="2"/>
+<path d="M724.42 497.49 L736.42 497.49" stroke="#af4224" stroke-width="2"/>
+<path d="M724.42 381.36 L736.42 381.36" stroke="#af4224" stroke-width="2"/>
+<circle cx="730.42" cy="381.36" r="6" stroke="white" stroke-width="1.5" fill="#af4224"/>
+<text x="730.42" y="368.36" text-anchor="middle" font-size="17" font-weight="700" fill="#af4224">r94</text>
+<path d="M769.57 376.22 L769.57 492.75" stroke="#007764" stroke-width="2"/>
+<path d="M763.57 492.75 L775.57 492.75" stroke="#007764" stroke-width="2"/>
+<path d="M763.57 376.22 L775.57 376.22" stroke="#007764" stroke-width="2"/>
+<circle cx="769.57" cy="390.54" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M806.85 347.97 L806.85 465.62" stroke="#007764" stroke-width="2"/>
+<path d="M800.85 465.62 L812.85 465.62" stroke="#007764" stroke-width="2"/>
+<path d="M800.85 347.97 L812.85 347.97" stroke="#007764" stroke-width="2"/>
+<circle cx="806.85" cy="404.02" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M845.99 303.47 L845.99 436.49" stroke="#007764" stroke-width="2"/>
+<path d="M839.99 436.49 L851.99 436.49" stroke="#007764" stroke-width="2"/>
+<path d="M839.99 303.47 L851.99 303.47" stroke="#007764" stroke-width="2"/>
+<circle cx="845.99" cy="402.48" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M884.20 251.37 L884.20 404.64" stroke="#af4224" stroke-width="2"/>
+<path d="M878.20 404.64 L890.20 404.64" stroke="#af4224" stroke-width="2"/>
+<path d="M878.20 251.37 L890.20 251.37" stroke="#af4224" stroke-width="2"/>
+<circle cx="884.20" cy="404.64" r="6" stroke="white" stroke-width="1.5" fill="#af4224"/>
+<text x="884.20" y="238.37" text-anchor="middle" font-size="17" font-weight="700" fill="#af4224">r98</text>
+<path d="M923.35 289.33 L923.35 433.69" stroke="#007764" stroke-width="2"/>
+<path d="M917.35 433.69 L929.35 433.69" stroke="#007764" stroke-width="2"/>
+<path d="M917.35 289.33 L929.35 289.33" stroke="#007764" stroke-width="2"/>
+<circle cx="923.35" cy="406.34" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M961.56 304.38 L961.56 447.76" stroke="#007764" stroke-width="2"/>
+<path d="M955.56 447.76 L967.56 447.76" stroke="#007764" stroke-width="2"/>
+<path d="M955.56 304.38 L967.56 304.38" stroke="#007764" stroke-width="2"/>
+<circle cx="961.56" cy="406.16" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M999.77 334.26 L999.77 467.32" stroke="#007764" stroke-width="2"/>
+<path d="M993.77 467.32 L1005.77 467.32" stroke="#007764" stroke-width="2"/>
+<path d="M993.77 334.26 L1005.77 334.26" stroke="#007764" stroke-width="2"/>
+<circle cx="999.77" cy="403.54" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<path d="M1037.98 387.05 L1037.98 498.66" stroke="#007764" stroke-width="2"/>
+<path d="M1031.98 498.66 L1043.98 498.66" stroke="#007764" stroke-width="2"/>
+<path d="M1031.98 387.05 L1043.98 387.05" stroke="#007764" stroke-width="2"/>
+<circle cx="1037.98" cy="401.67" r="6" stroke="white" stroke-width="1.5" fill="#007764"/>
+<text x="600.00" y="591.00" text-anchor="middle" font-size="18" font-weight="400" fill="#445f73">Радиус в каталоге, кпк</text>
+<path d="M48.00 615.00 L1152.00 615.00" stroke="#cedce3" stroke-width="1"/>
+<text x="48.00" y="654.00" text-anchor="start" font-size="21" font-weight="400" fill="#142b44">Вертикали показывают интервалы при ρ = 1,25. Кружки показывают расчёт по одной формуле.</text>
+<text x="48.00" y="696.00" text-anchor="start" font-size="21" font-weight="700" fill="#af4224">Три выделенных радиуса исключают равные K даже при свободном выборе отклика в классе.</text>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+# Stop after trial to save both forecasts before either control.
+[[steps]]
+name = "bins"
+run = "implicit"
+file = "../implicit/galaxies.toml"
+[steps.expect]
+remaining = 5
+
+[[steps]]
+name = "shape"
+export = "bins"
+via = "index"
+file = "../index/sector.toml"
+[steps.expect]
+training = ["monotone.gbar", "transition.gbar"]
+
+[[steps]]
+name = "trial"
+run = "index"
+file = "../index/trial.toml"
+[steps.expect]
+training_minimal = ["transition.gas+diskA+diskB+core+tailA+tailB+extraB", "root.gas+diskA+diskB+core+tailA+tailB+extraB"]
+
+[[steps]]
+name = "binsOpened"
+observe = "shape"
+file = "../implicit/odd.toml"
+[steps.expect]
+frozen = []
+joint = ["monotone.gbar", "transition.gbar"]
+
+[[steps]]
+name = "curves"
+observe = "trial"
+file = "../index/open.toml"
+[steps.expect]
+frozen = ["root.gas+diskA+diskB+core+tailA+tailB+extraB", "root.gas+diskA+diskB+core+tailA+tailB+extraA+extraB"]
+joint_unresolved = []
+
+[[steps]]
+name = "shared"
+run = "index"
+file = "../index/shared.toml"
+[steps.expect]
+training = []
+training_unresolved = []
+
+[[steps]]
+name = "gap"
+run = "index"
+file = "../index/gap.toml"
+[steps.expect]
+training_unresolved = []
+
+[[steps]]
+name = "upper"
+run = "index"
+file = "../index/upper.toml"
+[steps.expect]
+training = ["transition.gas+diskA+diskB+core+tailA+tailB+extraA+extraB"]

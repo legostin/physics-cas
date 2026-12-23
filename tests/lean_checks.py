@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_index_proofs(self):
+        from physics_cas.index_lean import LEMMAS
+        from research.index_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"index/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_index_reject_wrong_response(self):
+        from physics_cas.index_lean import LEMMAS
+
+        src = (EXAMPLES / "index/upper.lean").read_text()
+        value = "(104511641577/100000000 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(10 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_implicit_proofs(self):
         from physics_cas.implicit_lean import LEMMAS
         from research.implicit_checks import LEAN

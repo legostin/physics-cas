@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Inferring a shared source with correlated calibration errors
+
+~~~sh
+uv run --locked python -m physics_cas index examples/index/trial.toml --json build/trial.json
+uv run --locked python -m physics_cas index --resume build/trial.json --read examples/index/open.toml --json build/revealed.json
+scripts/index --replay
+~~~
+
+[Index](index.md) searches for nonnegative source weights and continuous responses with bounded log slopes. With `calibration`, one unknown response is shared across groups and each group has a single gain. Without it, only the weights are shared. The solver separates feasible witnesses, exclusions and unresolved cases.
+
+[Study 047](../research/047-index.md) uses 2,650 SPARC measurements to screen response shapes. For an exploratory pair of galaxies, [three radii exclude a common coefficient](../examples/index/gap.lean) on a radial term under specified assumptions. An [explicit curve](../examples/index/upper.lean) fits all 23 retained rows with different coefficients. Removing one inner point restores compatibility with equal coefficients.
+
 ## Finding both sides of an implicit law
 
 ~~~sh
