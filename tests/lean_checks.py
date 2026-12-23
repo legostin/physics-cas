@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_polar_proofs(self):
+        from physics_cas.polar_lean import LEMMAS
+        from research.polar_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"polar/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_polar_reject_false_response(self):
+        from physics_cas.polar_lean import LEMMAS
+
+        src = (EXAMPLES / "polar/impossible.lean").read_text()
+        value = "(1/100 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(0 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_atlas_proofs(self):
         from physics_cas.atlas_lean import LEMMAS
         from research.atlas_checks import LEAN

@@ -50,6 +50,7 @@ def excluded_loci(xs, spec):
     else:
         parser = Expressions(xs)
         parser.vector(spec["energy"])
+        parser.vector(spec.get("add_sqrt", []))
     scaled = dict(zip(qs, (x * r**2 for x in xs), strict=True))
     result = []
     for entry in parser.nonzero:

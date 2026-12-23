@@ -68,7 +68,7 @@ def derivatives(xs, h):
     return grad, grad.jacobian(xs).applyfunc(sp.cancel)
 
 
-def probe(xs, h, jets, raw, domain=()):
+def evaluate(xs, h, jets, raw, domain=()):
     check(isinstance(raw, dict) and {"state"} <= set(raw) <= {"state", "cap"})
     point = vector(raw["state"], len(xs))
     cap = number(raw.get("cap", "1"))
@@ -86,6 +86,11 @@ def probe(xs, h, jets, raw, domain=()):
         "longitudinal": encode(G.tolist()),
         "pairing": str(x.dot(p)),
     }
+    return x, p, G, cap, data
+
+
+def probe(xs, h, jets, raw, domain=()):
+    x, p, G, cap, data = evaluate(xs, h, jets, raw, domain)
     if x.dot(p) <= 0 or inertia(G)["positive"] < len(xs):
         return data | {"status": "energy_excluded"}
     run = bound(x, p, G)

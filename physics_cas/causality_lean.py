@@ -55,7 +55,8 @@ def gram(proof, M, strict):
     right = form(M, z)
     steps = f"intro {args}\n  apply sub_nonneg.mp\n  rw [show ({right}) - ({left}) = {squares} by ring]\n  "
     proof.claim(
-        f"∀ {args} : ℝ, {left} ≤ {right}", steps + ("positivity" if terms else "exact le_rfl")
+        f"∀ {args} : ℝ, {left} ≤ {right}",
+        steps + "positivity" if terms else f"intro {args}\n  apply le_of_eq\n  ring",
     )
 
 

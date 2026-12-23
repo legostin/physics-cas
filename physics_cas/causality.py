@@ -15,11 +15,11 @@ from .uplift_system import number, vector
 FORMAT = "physics-cas/causality/1"
 
 
-def local(spec):
+def local_jet(spec):
     check(
         {"dimension", "fields", "density"}
         <= set(spec)
-        <= {"dimension", "fields", "density", "point", "normals", "aligned"}
+        <= {"dimension", "fields", "density", "point", "normals", "aligned", "subtract_sqrt"}
     )
     dim, fields = spec["dimension"], spec["fields"]
     check(type(dim) is int and 2 <= dim <= 4 and isinstance(fields, list) and 1 <= len(fields) <= 4)
@@ -29,6 +29,10 @@ def local(spec):
     parser = Expressions(variables)
     terms = parser.vector(spec["density"])
     check(terms)
+    if "subtract_sqrt" in spec:
+        rad = sum(parser.vector(spec["subtract_sqrt"]), sp.S.Zero)
+        check(rad != 0)
+        terms += (-sp.sqrt(rad),)
     point = spec.get("point", {})
     check(isinstance(point, dict) and set(point) <= set(parser.scope))
     at = {x: number(point.get(str(x), "0")) for x in variables}
@@ -36,12 +40,22 @@ def local(spec):
         all(g.xreplace(at).is_zero is False and g.xreplace(at).is_finite for g in parser.nonzero),
         "Полюс в точке расчёта",
     )
+    if "subtract_sqrt" in spec:
+        val = rad.xreplace(at)
+        check(
+            val.is_positive and sp.sqrt(val).is_Rational,
+            "Нужен положительный рациональный корень в точке",
+        )
     # Freeze the background only after varying with respect to independent components.
     H = sp.hessian(sum(terms), variables).xreplace(at)
-    sys = System(dim, tuple(fields), H)
+    return System(dim, tuple(fields), H), sum(terms), variables, at
+
+
+def local(spec):
+    sys, density, variables, at = local_jet(spec)
     check(type(spec.get("aligned", False)) is bool)
     if spec.get("aligned"):
-        gradient = sp.Matrix([sum(terms).diff(v).xreplace(at) for v in variables])
+        gradient = sp.Matrix([density.diff(v).xreplace(at) for v in variables])
         return sys, {"ward": trial(sys, sp.Matrix([at[v] for v in variables]), gradient)}
     return sys, {}
 

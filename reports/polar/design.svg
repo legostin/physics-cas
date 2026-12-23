@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Диск допустимых ответов и ошибка восстановления при ограниченном числе проб</title>
+<rect width="1200" height="660" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="50.00" y="52.00" fill="#162f45" font-size="33" font-weight="700" text-anchor="start">Какие измерения различают модели?</text>
+<polyline points="50.00,78.00 1150.00,78.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<polyline points="590.00,108.00 590.00,614.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="50.00" y="127.00" fill="#162f45" font-size="24" font-weight="700" text-anchor="start">Два поля  /  Один векторный ответ</text>
+<text x="50.00" y="161.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="start">Поперечная электрическая проба по второму полю</text>
+<circle cx="296.00" cy="365.00" r="146" fill="#e3f2ec" stroke="#006963" stroke-width="4"/>
+<polyline points="105.00,365.00 486.00,365.00" stroke="#47626f" stroke-width="1" fill="none"/>
+<polyline points="296.00,203.00 296.00,529.00" stroke="#47626f" stroke-width="1" fill="none"/>
+<text x="307.00" y="206.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">δH₂</text>
+<text x="495.00" y="371.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">δD₂</text>
+<circle cx="150.00" cy="365.00" r="8" fill="#b6442c" stroke="#fbfbf8" stroke-width="2"/>
+<text x="116.00" y="398.00" fill="#162f45" font-size="19" font-weight="700" text-anchor="middle">4/5</text>
+<circle cx="442.00" cy="365.00" r="8" fill="#b6442c" stroke="#fbfbf8" stroke-width="2"/>
+<text x="476.00" y="398.00" fill="#162f45" font-size="19" font-weight="700" text-anchor="middle">5/4</text>
+<circle cx="296.00" cy="365.00" r="4" fill="#162f45" stroke="#162f45" stroke-width="2"/>
+<text x="309.00" y="352.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="start">41/40</text>
+<text x="310.00" y="247.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="start">9/40</text>
+<text x="50.00" y="576.00" fill="#006963" font-size="19" font-weight="700" text-anchor="start">На всей окружности скорости волн одинаковы.</text>
+<text x="50.00" y="609.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="start">Точки по краям дают разные ответы на одну пробу.</text>
+<text x="632.00" y="127.00" fill="#162f45" font-size="24" font-weight="700" text-anchor="start">Четыре поля  /  План эксперимента</text>
+<text x="632.00" y="161.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="start">Наибольшая ошибка в операторной норме</text>
+<text x="663.00" y="490.00" fill="#47626f" font-size="16" font-weight="400" text-anchor="end">0</text>
+<polyline points="679.00,484.00 1140.00,484.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="663.00" y="394.00" fill="#47626f" font-size="16" font-weight="400" text-anchor="end">0,2</text>
+<polyline points="679.00,388.00 1140.00,388.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="663.00" y="298.00" fill="#47626f" font-size="16" font-weight="400" text-anchor="end">0,4</text>
+<polyline points="679.00,292.00 1140.00,292.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="663.00" y="202.00" fill="#47626f" font-size="16" font-weight="400" text-anchor="end">0,6</text>
+<polyline points="679.00,196.00 1140.00,196.00" stroke="#dae3e2" stroke-width="1" fill="none"/>
+<text x="704.00" y="511.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<text x="844.00" y="511.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="984.00" y="511.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<text x="1124.00" y="511.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<text x="908.00" y="541.00" fill="#47626f" font-size="17" font-weight="400" text-anchor="middle">Число проб</text>
+<rect x="707" y="228.00" width="36" height="256.00" rx="2" fill="#b6442c"/>
+<rect x="847" y="376.00" width="36" height="108.00" rx="2" fill="#b6442c"/>
+<rect x="987" y="439.06" width="36" height="44.94" rx="2" fill="#b6442c"/>
+<circle cx="1145.00" cy="484.00" r="4" fill="#b6442c" stroke="#b6442c" stroke-width="2"/>
+<text x="1045.00" y="365.00" fill="#b6442c" font-size="18" font-weight="700" text-anchor="middle">624/6665</text>
+<polyline points="1045.00,376.00 1005.00,433.06" stroke="#b6442c" stroke-width="1.5" fill="none"/>
+<circle cx="650.00" cy="594.00" r="6" fill="#b6442c" stroke="#b6442c" stroke-width="2"/>
+<text x="667.00" y="600.00" fill="#162f45" font-size="18" font-weight="400" text-anchor="start">Доступный набор</text>
+<rect x="665" y="228.00" width="36" height="256.00" rx="2" fill="#006963"/>
+<rect x="805" y="376.00" width="36" height="108.00" rx="2" fill="#006963"/>
+<rect x="945" y="459.37" width="36" height="24.63" rx="2" fill="#006963"/>
+<circle cx="1103.00" cy="484.00" r="4" fill="#006963" stroke="#006963" stroke-width="2"/>
+<text x="923.00" y="365.00" fill="#006963" font-size="18" font-weight="700" text-anchor="middle">39/760</text>
+<polyline points="923.00,376.00 963.00,453.37" stroke="#006963" stroke-width="1.5" fill="none"/>
+<circle cx="906.00" cy="594.00" r="6" fill="#006963" stroke="#006963" stroke-width="2"/>
+<text x="923.00" y="600.00" fill="#162f45" font-size="18" font-weight="400" text-anchor="start">Свободный выбор</text>
+</g></svg>

@@ -1,0 +1,229 @@
+{
+  "cone": {
+    "multiplier": {
+      "index": 1,
+      "source": "electric",
+      "weights": [
+        [
+          "5/4",
+          "0"
+        ],
+        [
+          "0",
+          "5/4"
+        ]
+      ]
+    },
+    "status": "inside"
+  },
+  "energy": {
+    "electric": {
+      "negative": 0,
+      "positive": 6,
+      "zero": 0
+    },
+    "magnetic": {
+      "negative": 0,
+      "positive": 6,
+      "zero": 0
+    }
+  },
+  "format": "physics-cas/causality/1",
+  "input": {
+    "aligned": true,
+    "density": [
+      "1"
+    ],
+    "dimension": 3,
+    "fields": [
+      "a",
+      "b"
+    ],
+    "normals": {
+      "angle": [
+        "0",
+        "1",
+        "0"
+      ],
+      "tilt": [
+        "3/5",
+        "0",
+        "4/5"
+      ]
+    },
+    "point": {
+      "a1": "3/5"
+    },
+    "subtract_sqrt": [
+      "1 - (a1^2+a2^2+a3^2-a12^2-a13^2-a23^2) - (b1^2+b2^2+b3^2-b12^2-b13^2-b23^2)",
+      "-((a1*a23-a2*a13+a3*a12)-(b1*b23-b2*b13+b3*b12))^2",
+      "-(a1*b23-a2*b13+a3*b12+b1*a23-b2*a13+b3*a12)^2"
+    ]
+  },
+  "modes": {
+    "angle": {
+      "at_light_cone": [
+        {
+          "negative": 0,
+          "positive": 3,
+          "zero": 1
+        },
+        {
+          "negative": 0,
+          "positive": 3,
+          "zero": 1
+        }
+      ],
+      "constraint_zeros": 4,
+      "determinant": "(v - 1)*(v + 1)*(5*v - 4)**3*(5*v + 4)**3/15625",
+      "longitudinal_correction": false,
+      "nonreal": 0,
+      "normal": [
+        "0",
+        "1",
+        "0"
+      ],
+      "polarizations": 4,
+      "real": [
+        [
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "-4/5",
+          "-4/5",
+          3
+        ],
+        [
+          "4/5",
+          "4/5",
+          3
+        ],
+        [
+          "1",
+          "1",
+          1
+        ]
+      ]
+    },
+    "tilt": {
+      "at_light_cone": [
+        {
+          "negative": 0,
+          "positive": 3,
+          "zero": 1
+        },
+        {
+          "negative": 0,
+          "positive": 3,
+          "zero": 1
+        }
+      ],
+      "constraint_zeros": 4,
+      "determinant": "(v - 1)*(v + 1)*(625*v**2 - 481)**3/244140625",
+      "longitudinal_correction": true,
+      "nonreal": 0,
+      "normal": [
+        "3/5",
+        "0",
+        "4/5"
+      ],
+      "polarizations": 4,
+      "real": [
+        [
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "-12230/13941",
+          "-16919/19286",
+          3
+        ],
+        [
+          "16919/19286",
+          "12230/13941",
+          3
+        ],
+        [
+          "1",
+          "1",
+          1
+        ]
+      ]
+    }
+  },
+  "system": {
+    "hessian": {
+      "0,0": "125/64",
+      "1,1": "5/4",
+      "10,10": "-5/4",
+      "11,11": "-4/5",
+      "2,2": "5/4",
+      "3,3": "5/4",
+      "4,4": "5/4",
+      "5,5": "5/4",
+      "6,6": "-5/4",
+      "7,7": "-5/4",
+      "8,8": "-4/5",
+      "9,9": "-5/4"
+    },
+    "order": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "a12",
+      "a13",
+      "a23",
+      "b12",
+      "b13",
+      "b23"
+    ]
+  },
+  "ward": {
+    "angular": {
+      "amplitude": [
+        "48/125",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "normal": [
+        "0",
+        "1",
+        "0"
+      ],
+      "value": "324/3125"
+    },
+    "beta": [
+      "0",
+      "0"
+    ],
+    "cost": "729/12500",
+    "d": [
+      "3/4",
+      "0"
+    ],
+    "flux": "9/20",
+    "h": [
+      "0",
+      "0"
+    ],
+    "p": [
+      "3/5",
+      "0"
+    ],
+    "q": [
+      "48/125",
+      "0"
+    ],
+    "scaled_trial": "36*(5*v - 4)*(5*v + 4)/3125",
+    "slope": "81/500"
+  }
+}

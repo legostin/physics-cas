@@ -1,0 +1,13 @@
+fields = 2
+energy = ["-1"]
+add_sqrt = ["1 + d1^2 + d2^2 + b1^2 + b2^2"]
+
+[points.electric]
+state = ["3/4", "0", "0", "0"]
+
+[points.mixed]
+state = ["1/2", "1/4", "1/2", "0"]
+
+[points.tight]
+state = ["3/4", "0", "0", "0"]
+cap = "4/5"

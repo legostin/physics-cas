@@ -1,0 +1,68 @@
+[[steps]]
+name = "born"
+run = "atlas"
+file = "../polar/born.toml"
+[steps.expect]
+"points.electric.test.unique_even" = false
+"points.tight.test.unique_even" = true
+
+[[steps]]
+name = "electric"
+export = "born"
+via = "polar"
+file = "../polar/electric.toml"
+[steps.expect]
+next = "e2"
+"posterior.parameters" = 2
+
+[[steps]]
+name = "plus"
+run = "causality"
+file = "../polar/plus.toml"
+[steps.expect]
+"cone.status" = "inside"
+
+[[steps]]
+name = "minus"
+run = "causality"
+file = "../polar/minus.toml"
+[steps.expect]
+"cone.status" = "inside"
+
+[[steps]]
+name = "low"
+observe = "electric"
+simulate = "plus"
+[steps.expect]
+status = "identified"
+"posterior.center.1.1" = "4/5"
+
+[[steps]]
+name = "high"
+observe = "electric"
+simulate = "minus"
+[steps.expect]
+status = "identified"
+"posterior.center.1.1" = "5/4"
+
+[[steps]]
+name = "impossible"
+observe = "electric"
+file = "../polar/impossible.toml"
+[steps.expect]
+status = "conflict"
+
+[[steps]]
+name = "four"
+run = "polar"
+file = "../polar/four.toml"
+[steps.expect]
+next = "e4"
+"posterior.parameters" = 12
+
+[[steps]]
+name = "restricted"
+observe = "four"
+file = "../polar/menu.toml"
+[steps.expect]
+"plan.menu.2.error" = ["624/6665", "624/6665"]

@@ -97,9 +97,21 @@ scripts/workflow --replay
 scripts/waves --replay
 ~~~
 
-[Workflow](workflow.md) connects fourteen engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
+[Workflow](workflow.md) connects the engines through named steps. Each step runs a solver, opens observations, transfers a model or joins earlier branches. The next file is read only after the preceding steps and their optional acceptance criteria pass. A completed JSON report embeds all inputs. Replay checks reproducibility, without establishing data provenance.
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
+
+## Which measurement distinguishes theories with identical wave speeds?
+
+~~~sh
+uv run --locked python -m physics_cas polar examples/polar/four.toml
+uv run --locked python -m physics_cas workflow examples/workflow/polar.toml
+scripts/polar --replay
+~~~
+
+[Polar](polar.md) describes all admissible transverse linear responses, predicts the full set of replies and updates it after each measurement. It computes the sharp worst-case operator error for a finite menu of probes and the optimum with unrestricted directions.
+
+[Study 054](../research/054-polar.md) constructs a circle of two-field actions analytic near vacuum with the same spherical metric family and wave speeds on every aligned background. A single calibrated local probe with a full vector reply identifies the transverse response at a nonzero state. The [experiment](../reports/polar/design.svg) uses synthetic data. The general argument is analytical, with selected steps and numerical witnesses checked in Lean. Priority has not been established.
 
 ## A common constitutive law for an entire family
 

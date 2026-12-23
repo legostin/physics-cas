@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/polar
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/polar [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.polar_checks "$out" --verify
+else
+    uv run --locked python -m research.polar_checks "$out"
+fi
+uv run --locked python -m research.polar_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in born electric plus minus low high impossible four restricted mixed direct identities; do
+    record reports/polar "$name.json"
+done
+record reports/polar design.svg
+record reports/workflow polar.json
+for name in electric low impossible direct; do
+    record examples/polar "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

@@ -33,16 +33,26 @@ def recover(spec):
     if inputs == {"lapse"}:
         check(spec["lapse"])
         h, data = family(xs, spec["lapse"])
-    elif inputs == {"energy"}:
+    elif inputs in ({"energy"}, {"energy", "add_sqrt"}):
         lang = Expressions(xs)
         check(spec["energy"])
         h = sp.cancel(sum(lang.vector(spec["energy"])))
+        if "add_sqrt" in spec:
+            check(
+                spec["add_sqrt"] and not {"paths", "tests"} & set(spec),
+                "Корень поддерживается для отдельных состояний",
+            )
+            rad = sp.cancel(sum(lang.vector(spec["add_sqrt"])))
+            check(rad != 0)
+            h += sp.sqrt(rad)
         data = {"status": "common", "nonzero": guards(lang)}
+        if "add_sqrt" in spec:
+            data["positive"] = str(rad)
     else:
         check(inputs == {"basis", "degree", "train"})
         h, data = infer(xs, spec)
     if h is not None:
-        check(h.is_rational_function(*xs))
+        check("add_sqrt" in spec or h.is_rational_function(*xs))
         data["energy"] = str(sp.factor(h))
         sign = sp.factor(h.xreplace({x: -x for x in xs}) - h)
         if sign != 0:
@@ -51,6 +61,19 @@ def recover(spec):
             h = None
     data["order"] = strings(xs)
     return xs, h, data
+
+
+def validate_root(xs, spec):
+    rad = sum(Expressions(xs).vector(spec["add_sqrt"]))
+    check(isinstance(spec.get("points"), dict))
+    for row in spec["points"].values():
+        check(isinstance(row, dict) and "state" in row)
+        at = dict(zip(xs, vector(row["state"], len(xs)), strict=True))
+        val = rad.xreplace(at)
+        check(
+            val.is_positive and sp.sqrt(val).is_Rational,
+            "Нужен положительный рациональный корень в точке",
+        )
 
 
 def study(spec):
@@ -71,6 +94,8 @@ def study(spec):
         report["tests"] = compare(h, xs, spec["tests"], domain)
     if "points" in spec or "paths" in spec:
         jets = derivatives(xs, h)
+        if "add_sqrt" in spec:
+            validate_root(xs, spec)
         for group, fn in (("points", probe), ("paths", scan)):
             if group not in spec:
                 continue

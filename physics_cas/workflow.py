@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "polar",
     "atlas",
     "causality",
     "extend",
@@ -80,6 +81,11 @@ def submit(step, reports):
     parent = reports[source]
     kind = commands.FORMATS[parent["format"]]
     api = commands.engine(kind)
+    if op == "observe" and kind == "polar" and "simulate" in attrs:
+        require(set(attrs) == {"simulate"})
+        model = reports[attrs["simulate"]]
+        require(commands.FORMATS[model["format"]] == "causality")
+        return api.simulate(parent, model)
     if op == "observe":
         require(set(attrs) == {"data"} and isinstance(data, dict) and data)
         if kind in (
@@ -90,6 +96,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "polar",
             "atlas",
             "causality",
             "extend",
@@ -113,6 +120,9 @@ def submit(step, reports):
     if kind == "causality" and attrs.get("via") == "atlas":
         require(set(attrs) == {"via", "data"})
         return commands.engine("atlas").from_radial(parent, data)
+    if kind == "atlas" and attrs.get("via") == "polar":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("polar").from_atlas(parent, data)
     if kind == "atlas" and attrs.get("via") == "causality":
         require(set(attrs) == {"via", "data"})
         return api.predict(parent, data)
