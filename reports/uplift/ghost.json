@@ -1,0 +1,67 @@
+{
+  "format": "physics-cas/uplift/1",
+  "input": {
+    "fields": 1,
+    "twist": [
+      "2",
+      "0"
+    ]
+  },
+  "reduction": {
+    "formal": {
+      "chern": {
+        "C_1_1_2": "6",
+        "C_2_2_2": "-6"
+      },
+      "kinetic": [
+        [
+          "-6",
+          "0"
+        ],
+        [
+          "0",
+          "6"
+        ]
+      ],
+      "minors": [
+        "-6",
+        "-36"
+      ]
+    },
+    "forms": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "gram": [
+      [
+        "-6",
+        "0"
+      ],
+      [
+        "0",
+        "6"
+      ]
+    ],
+    "parent_fields": 2,
+    "quadratic_tests": 3,
+    "reason": "kinetic",
+    "required_rank": 2,
+    "status": "excluded",
+    "twist_norm_squared": "4",
+    "unknowns": [
+      "G_1_1",
+      "G_1_2",
+      "G_2_2",
+      "C_1_1_1",
+      "C_1_1_2",
+      "C_1_2_2",
+      "C_2_2_2"
+    ]
+  }
+}

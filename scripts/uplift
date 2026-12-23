@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/uplift
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/uplift [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.uplift_checks "$out" --verify
+else
+    uv run --locked python -m research.uplift_checks "$out"
+fi
+uv run --locked python -m research.uplift_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in minimal pair triple four rotated electric dyons pure ghost without boundary contrast thermal identities; do
+    record reports/uplift "$name.json"
+done
+record reports/uplift window.svg
+record reports/workflow uplift.json
+for name in minimal pair pure ghost without contrast thermal boundary; do
+    record examples/uplift "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "uplift",
     "channels",
     "index",
     "implicit",
@@ -86,6 +87,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "uplift",
             "channels",
             "index",
             "implicit",
@@ -102,6 +104,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "channels" and attrs.get("via") == "uplift":
+        require(set(attrs) == {"via"})
+        return commands.engine("uplift").from_channels(parent)
     if kind == "duality" and attrs.get("via") == "channels":
         require(set(attrs) == {"via", "data"})
         return commands.engine("channels").from_duality(parent, data)

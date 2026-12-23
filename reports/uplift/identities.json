@@ -1,0 +1,59 @@
+{
+  "jets": [
+    {
+      "dimension": 1,
+      "horizontal": 10,
+      "jets": 70,
+      "vertical_trace": true
+    },
+    {
+      "dimension": 2,
+      "horizontal": 10,
+      "jets": 154,
+      "vertical_trace": true
+    },
+    {
+      "dimension": 3,
+      "horizontal": 10,
+      "jets": 252,
+      "vertical_trace": true
+    }
+  ],
+  "local_forms": {
+    "four": {
+      "components": 24,
+      "cubic_entries": 120,
+      "gauge": 7,
+      "horizontal": 10,
+      "vertical": 1
+    },
+    "minimal": {
+      "components": 6,
+      "cubic_entries": 4,
+      "gauge": 1,
+      "horizontal": 10,
+      "vertical": 1
+    },
+    "pair": {
+      "components": 12,
+      "cubic_entries": 20,
+      "gauge": 3,
+      "horizontal": 10,
+      "vertical": 1
+    },
+    "rotated": {
+      "components": 12,
+      "cubic_entries": 20,
+      "gauge": 3,
+      "horizontal": 10,
+      "vertical": 1
+    },
+    "triple": {
+      "components": 18,
+      "cubic_entries": 56,
+      "gauge": 5,
+      "horizontal": 10,
+      "vertical": 1
+    }
+  }
+}

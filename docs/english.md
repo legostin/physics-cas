@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Can electromagnetism be part of an extra dimension?
+
+~~~sh
+uv run --locked python -m physics_cas uplift examples/uplift/pair.toml --verify
+uv run --locked python -m physics_cas workflow examples/workflow/uplift.toml --through contrast --json build/geometries.json
+scripts/uplift --replay
+~~~
+
+[Uplift](uplift.md) reconstructs constant gauge kinetic and symmetric Chern–Simons tensors for a specified circle embedding. In the linear horizontal ansatz with positive kinetic energy, uplifting all Einstein–Maxwell solutions with $n$ independent Maxwell fields and zero cosmological constant takes at least $2n-1$ active five-dimensional vectors. For $n=2$, four charge configurations determine all 16 couplings through the five-dimensional equations. This is a theoretical test design.
+
+[Study 050](../research/050-uplift.md) also derives a separate [geometric criterion](../reports/uplift/window.svg) for the complete static exterior of a charged de Sitter black hole with three simple positive horizons. A smooth spacelike torus lift in the four-dimensional Einstein frame satisfying null convergence exists exactly when $q>1$ and $16\lambda\ge q$, with $q=Q^2/M^2$ and $\lambda=\Lambda_4 M^2/3$. The positive case supplies a metric. A suitable dynamical action remains open in this setting. Lean checks the algebraic certificates. The general curvature calculation and global argument are analytical. Novelty has not been established.
+
 ## Recovering a shared two-field operator
 
 ~~~sh

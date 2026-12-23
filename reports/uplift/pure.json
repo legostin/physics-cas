@@ -1,0 +1,30 @@
+{
+  "format": "physics-cas/uplift/1",
+  "input": {
+    "fields": 1,
+    "forms": []
+  },
+  "reduction": {
+    "contradiction": {
+      "0": "1/3"
+    },
+    "forms": [],
+    "gram": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "3"
+      ]
+    ],
+    "parent_fields": 0,
+    "quadratic_tests": 3,
+    "reason": "equations",
+    "required_rank": 1,
+    "status": "excluded",
+    "twist_norm_squared": "1",
+    "unknowns": []
+  }
+}

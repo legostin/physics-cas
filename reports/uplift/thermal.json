@@ -1,0 +1,114 @@
+{
+  "circle": {
+    "angular_null": "(-h**2 + 4*q)/(2*r**4)",
+    "remaining": "-3*lam + 3*q/r**4",
+    "ricci_components": 15,
+    "saturating_h_squared": "4*q",
+    "vertical_null": "(h**2 - 6*lam*r**4 + 2*q)/(2*r**4)"
+  },
+  "cone": {
+    "combined": "-E1*d/2 - E1 - E2*d/2 - E2 - E3*d/2 - E3 - L*d + S*d + 2*S - box*d/2 - box - d*g0 - 3*g0/2 - g1/2 - g2/2 - g3/2",
+    "necessary": "-L*d + S*d + 2*S",
+    "vertical": "1",
+    "weights": [
+      "1/2",
+      "1/2",
+      "1/2"
+    ]
+  },
+  "format": "physics-cas/uplift/1",
+  "input": {
+    "channels": {
+      "parent": {
+        "branch": "E",
+        "duality": {
+          "background": {
+            "coordinates": [
+              "v",
+              "r",
+              "z",
+              "p"
+            ],
+            "metric": [
+              [
+                "-(1-2*M/r+a*r+b/r^2+c/r^3+d*r^2)",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "1",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "r^2/(1-z^2)",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "r^2*(1-z^2)"
+              ]
+            ],
+            "parameters": [
+              "M",
+              "Q",
+              "P",
+              "L",
+              "a",
+              "b",
+              "c",
+              "d",
+              "j"
+            ],
+            "solve": [
+              "a",
+              "b",
+              "c",
+              "d",
+              "j"
+            ],
+            "theory": {
+              "energy": "L"
+            },
+            "vector": [
+              "-Q/r+j/r^2",
+              "0",
+              "0",
+              "P*z"
+            ]
+          },
+          "pairs": [
+            [
+              2,
+              3
+            ]
+          ],
+          "position": "1/2"
+        },
+        "length": 8,
+        "pair": [
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "patches": {
+    "l1": {
+      "circle_deficit": "21/256",
+      "constant_radius_action": "excluded",
+      "lambda": "1/32",
+      "point": "1/4",
+      "q": "1",
+      "speed": "1/256",
+      "status": "no_torus",
+      "threshold": "1/16"
+    }
+  }
+}

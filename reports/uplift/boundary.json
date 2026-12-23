@@ -1,0 +1,37 @@
+{
+  "circle": {
+    "angular_null": "(-h**2 + 4*q)/(2*r**4)",
+    "remaining": "-3*lam + 3*q/r**4",
+    "ricci_components": 15,
+    "saturating_h_squared": "4*q",
+    "vertical_null": "(h**2 - 6*lam*r**4 + 2*q)/(2*r**4)"
+  },
+  "cone": {
+    "combined": "-E1*d/2 - E1 - E2*d/2 - E2 - E3*d/2 - E3 - L*d + S*d + 2*S - box*d/2 - box - d*g0 - 3*g0/2 - g1/2 - g2/2 - g3/2",
+    "necessary": "-L*d + S*d + 2*S",
+    "vertical": "1",
+    "weights": [
+      "1/2",
+      "1/2",
+      "1/2"
+    ]
+  },
+  "format": "physics-cas/uplift/1",
+  "input": {
+    "exterior": {
+      "lambda": "21/320",
+      "q": "21/20"
+    }
+  },
+  "patches": {
+    "given": {
+      "boundary": "equal",
+      "constant_radius_action": "excluded",
+      "h_squared": "21/5",
+      "lambda": "21/320",
+      "q": "21/20",
+      "status": "circle_witness",
+      "threshold": "21/320"
+    }
+  }
+}

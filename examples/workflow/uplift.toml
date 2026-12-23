@@ -1,0 +1,56 @@
+[[steps]]
+name = "geometry"
+run = "curved"
+file = "../curved/dyon.toml"
+
+[[steps]]
+name = "modes"
+export = "geometry"
+via = "duality"
+file = "../duality/two.toml"
+
+[[steps]]
+name = "cross"
+export = "modes"
+via = "channels"
+file = "../channels/cross.toml"
+[steps.expect]
+"inverse.status" = "unique"
+"inverse.models.0.fixed_basis" = true
+
+[[steps]]
+name = "ladder"
+export = "modes"
+via = "channels"
+file = "../channels/ladder.toml"
+[steps.expect]
+"power.balance.factor" = "3"
+"power.balance.multiplicities.l8" = 17
+
+[[steps]]
+name = "contrast"
+export = "cross"
+via = "uplift"
+[steps.expect]
+"patches.left.status" = "circle_witness"
+"patches.right.status" = "no_torus"
+
+[[steps]]
+name = "thermal"
+export = "ladder"
+via = "uplift"
+
+[[steps]]
+name = "electric"
+run = "uplift"
+file = "../uplift/electric.toml"
+[steps.expect]
+"reduction.design.free" = 6
+"reduction.design.minimal" = true
+
+[[steps]]
+name = "dyons"
+observe = "electric"
+file = "../uplift/symbolic.toml"
+[steps.expect]
+"chart.independent_components" = 30
