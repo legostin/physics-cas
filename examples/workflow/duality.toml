@@ -1,0 +1,48 @@
+[[steps]]
+name = "background"
+run = "curved"
+file = "../curved/dyon.toml"
+[steps.expect]
+status = "SYMBOLIC"
+
+[[steps]]
+name = "predictions"
+export = "background"
+via = "duality"
+file = "../duality/modes.toml"
+[steps.expect]
+"geometry.components" = 21
+"recovery.selected.c" = 4
+"pairs.2_3.1.signed_scale" = "-11/175"
+"pairs.1_1" = []
+
+[[steps]]
+name = "scattering"
+observe = "predictions"
+file = "../duality/probe.toml"
+[steps.expect]
+"probe.resonances.1.order" = 160
+
+[[steps]]
+name = "blind"
+run = "duality"
+file = "../duality/blind.toml"
+[steps.expect]
+"maps.0.a" = "-35/11"
+"maps.0.scale" = "-11/175"
+
+[[steps]]
+name = "broken"
+run = "duality"
+file = "../duality/negative.toml"
+[steps.expect]
+status = "excluded"
+scope = "smooth_local"
+
+[[steps]]
+name = "quadratic"
+run = "duality"
+file = "../duality/nonlinear.toml"
+[steps.expect]
+degree = 2
+gcd = "a**2 - 1"

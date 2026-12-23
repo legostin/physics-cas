@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_duality_proofs(self):
+        from physics_cas.duality_lean import LEMMAS
+        from research.duality_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"duality/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_duality_reject_wrong_scale(self):
+        from physics_cas.duality_lean import LEMMAS
+
+        src = (EXAMPLES / "duality/blind.lean").read_text()
+        value = "(-11/175 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(-11/174 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_index_proofs(self):
         from physics_cas.index_lean import LEMMAS
         from research.index_checks import LEAN

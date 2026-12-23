@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Finding maps between wave equations
+
+~~~sh
+uv run --locked python -m physics_cas duality examples/duality/nonlinear.toml --json build/maps.json
+uv run --locked python -m physics_cas duality examples/duality/blind.toml --verify
+scripts/duality --replay
+~~~
+
+[Duality](duality.md) finds real local changes of coordinate between polynomial radial wave operators with constant frequency rescaling. A field-degree argument can certify completeness. Otherwise the solver reports the scope of its polynomial search and leaves negative cases unresolved.
+
+[Study 048](../research/048-duality.md) pairs axial gravitoelectromagnetic modes on different Reissner–Nordström–de Sitter backgrounds. Independent radial calculations check a [transmission prediction](../reports/duality/comparison.svg). Within a specified two-channel family, [five consecutive angular matches plus a match at different charge-to-mass ratios](../PhysicsCAS/Duality.lean) determine the known coefficients. Both master variables mix gravity and electromagnetism at nonzero charge. The physical ansatz and the numerical resonance calculation are external to Lean.
+
 ## Inferring a shared source with correlated calibration errors
 
 ~~~sh

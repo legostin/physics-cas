@@ -1,0 +1,77 @@
+{
+  "constraints": [
+    "1 - a**2",
+    "1 - a**2"
+  ],
+  "degree": 2,
+  "direction": "forward",
+  "format": "physics-cas/duality/1",
+  "gcd": "a**2 - 1",
+  "input": {
+    "source": {
+      "potential": "x^2+x^4",
+      "speed": "x+x^3"
+    },
+    "target": {
+      "potential": "x+x^2",
+      "speed": "2*x+2*x^2"
+    }
+  },
+  "maps": [
+    {
+      "a": "1",
+      "factor": "a - 1",
+      "interval": [
+        "1",
+        "1"
+      ],
+      "map": "x**2",
+      "scale": "1"
+    },
+    {
+      "a": "-1",
+      "factor": "a + 1",
+      "interval": [
+        "-1",
+        "-1"
+      ],
+      "map": "-x**2 - 1",
+      "scale": "-1"
+    }
+  ],
+  "rigidity": {
+    "source": {
+      "degrees": [
+        4,
+        6
+      ],
+      "divisor": 2,
+      "reduction": {
+        "coefficient": "16",
+        "degree": 8,
+        "derivative_power": 2,
+        "leading": "4",
+        "potential_power": 3
+      }
+    },
+    "target": {
+      "degrees": [
+        2,
+        3
+      ],
+      "divisor": 1
+    }
+  },
+  "scope": "smooth_local",
+  "signed_scale": "1/a",
+  "source": {
+    "potential": "x**2*(x**2 + 1)",
+    "speed": "x*(x**2 + 1)"
+  },
+  "status": "equivalent",
+  "target": {
+    "potential": "x*(x + 1)",
+    "speed": "2*x*(x + 1)"
+  },
+  "template": "(2*a*x**2 + a - 1)/2"
+}

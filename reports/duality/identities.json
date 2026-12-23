@@ -1,0 +1,18 @@
+{
+  "charge_gap": "9*(t - 1)*(t + 1)*(t**2 + t + 1)/(2*(t + 2)**2*(2*t + 1)**2)",
+  "degree": 17,
+  "discriminant": "8*L*N*(L + N - 2)",
+  "ladder_only": {
+    "d": 2,
+    "law": {
+      "b": 2,
+      "c": 10,
+      "g": 16,
+      "h": 12
+    },
+    "obstruction": "-36*(t - 1)*(t + 1)/(2*t + 1)**2",
+    "source": "4*(n + 4)",
+    "target": "-4*(n - 1)"
+  },
+  "leading": "-48*c*q**5*(-A + c)"
+}

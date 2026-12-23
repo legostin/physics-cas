@@ -1,0 +1,3 @@
+# (ell of the first equation, ell of the second)
+pairs = [[2,3],[3,2],[2,2],[2,1],[1,1],[6,14]]
+position = "1/2"

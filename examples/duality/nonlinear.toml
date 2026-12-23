@@ -1,0 +1,7 @@
+[source]
+speed = "x+x^3"
+potential = "x^2+x^4"
+
+[target]
+speed = "2*x+2*x^2"
+potential = "x+x^2"

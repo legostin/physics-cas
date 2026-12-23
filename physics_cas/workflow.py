@@ -16,6 +16,7 @@ ROOTS = (
     "response",
     "power",
     "optics",
+    "duality",
     "index",
     "implicit",
     "tube",
@@ -83,6 +84,7 @@ def submit(step, reports):
             "scatter",
             "optics",
             "tube",
+            "duality",
             "index",
             "implicit",
             "enclose",
@@ -98,6 +100,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "curved" and attrs.get("via") == "duality":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("duality").from_curved(parent, data)
     if kind == "implicit" and attrs.get("via") == "index":
         require(set(attrs) == {"via", "data"})
         return commands.engine("index").from_implicit(parent, data)
