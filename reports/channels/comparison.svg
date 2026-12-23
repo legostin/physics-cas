@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Прогноз потока для второго канала и ошибка при изменении заряда</title>
+<rect width="1200" height="660" fill="#fbfcf9"/>
+<g font-family="Arial, sans-serif">
+<text x="48" y="45" font-size="15" fill="#006b66" font-weight="700" text-anchor="start">PHYSICS CAS    /    049      •      СВЯЗАННЫЕ ПОЛЯ</text>
+<text x="46" y="95" font-size="39" fill="#162e43" font-weight="700" text-anchor="start">Один канал предсказывает другой</text>
+<text x="48" y="133" font-size="19" fill="#4a6571" font-weight="400" text-anchor="start">Доля потока, прошедшая через барьер, при Ω = 0,8. Приёмник собирает оба выхода без измерения фазы.</text>
+<path d="M48.00 161.00 L1152.00 161.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="48" y="202" font-size="23" fill="#162e43" font-weight="700" text-anchor="start">Восемь угловых уровней при q = 1</text>
+<text x="780" y="202" font-size="23" fill="#162e43" font-weight="700" text-anchor="start">Проверка чувствительности</text>
+<path d="M52.00 239.00 L77.00 239.00" stroke-width="8" stroke="#4a6571"/>
+<text x="88" y="245" font-size="17" fill="#162e43" font-weight="400" text-anchor="start">Вход A</text>
+<path d="M183.00 239.00 L208.00 239.00" stroke-width="8" stroke="#006b66"/>
+<text x="219" y="245" font-size="17" fill="#162e43" font-weight="400" text-anchor="start">Прогноз B</text>
+<circle cx="365.00" cy="239.00" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="382" y="245" font-size="17" fill="#162e43" font-weight="400" text-anchor="start">Прямой расчёт B</text>
+<text x="780" y="244" font-size="17" fill="#4a6571" font-weight="400" text-anchor="start">Заряд изменён, формула сохранена</text>
+<text x="780" y="272" font-size="17" fill="#4a6571" font-weight="400" text-anchor="start">q = 2575 / 2601. Ошибка B в п. п.</text>
+<path d="M101.00 531.00 L708.00 531.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="88" y="536" font-size="15" fill="#4a6571" font-weight="400" text-anchor="end">0,00</text>
+<path d="M101.00 470.00 L708.00 470.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="88" y="475" font-size="15" fill="#4a6571" font-weight="400" text-anchor="end">0,25</text>
+<path d="M101.00 409.00 L708.00 409.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="88" y="414" font-size="15" fill="#4a6571" font-weight="400" text-anchor="end">0,50</text>
+<path d="M101.00 348.00 L708.00 348.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="88" y="353" font-size="15" fill="#4a6571" font-weight="400" text-anchor="end">0,75</text>
+<path d="M101.00 287.00 L708.00 287.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="88" y="292" font-size="15" fill="#4a6571" font-weight="400" text-anchor="end">1,00</text>
+<path d="M134.00 531.00 L134.00 287.00" stroke-width="13" stroke="#4a6571"/>
+<text x="144" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">1</text>
+<path d="M210.00 531.00 L210.00 287.00" stroke-width="13" stroke="#4a6571"/>
+<text x="220" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">2</text>
+<path d="M230.00 531.00 L230.00 287.00" stroke-width="13" stroke="#006b66"/>
+<circle cx="230.00" cy="287.00" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="317" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">2</text>
+<path d="M945.00 312.00 L945.00 312.00" stroke-width="11" stroke="#006b66"/>
+<text x="1148" y="318" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">-3,95×10⁻⁸</text>
+<path d="M286.00 531.00 L286.00 287.50" stroke-width="13" stroke="#4a6571"/>
+<text x="296" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">3</text>
+<path d="M306.00 531.00 L306.00 287.20" stroke-width="13" stroke="#006b66"/>
+<circle cx="306.00" cy="287.20" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="354" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">3</text>
+<path d="M945.00 349.00 L944.90 349.00" stroke-width="11" stroke="#006b66"/>
+<text x="1148" y="355" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">-0,0002</text>
+<path d="M362.00 531.00 L362.00 444.02" stroke-width="13" stroke="#4a6571"/>
+<text x="372" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">4</text>
+<path d="M382.00 531.00 L382.00 365.86" stroke-width="13" stroke="#006b66"/>
+<circle cx="382.00" cy="365.86" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="391" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">4</text>
+<path d="M945.00 386.00 L905.81 386.00" stroke-width="11" stroke="#006b66"/>
+<text x="1148" y="392" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">-0,0938</text>
+<path d="M438.00 531.00 L438.00 527.79" stroke-width="13" stroke="#4a6571"/>
+<text x="448" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">5</text>
+<path d="M458.00 531.00 L458.00 525.39" stroke-width="13" stroke="#006b66"/>
+<circle cx="458.00" cy="525.39" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="428" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">5</text>
+<path d="M945.00 423.00 L1054.61 423.00" stroke-width="11" stroke="#c0422f"/>
+<text x="1148" y="429" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">0,2622</text>
+<path d="M514.00 531.00 L514.00 531.00" stroke-width="13" stroke="#4a6571"/>
+<text x="524" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">6</text>
+<path d="M534.00 531.00 L534.00 531.00" stroke-width="13" stroke="#006b66"/>
+<circle cx="534.00" cy="531.00" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="465" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">6</text>
+<path d="M945.00 460.00 L888.29 460.00" stroke-width="11" stroke="#006b66"/>
+<text x="1148" y="466" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">-0,1357</text>
+<path d="M590.00 531.00 L590.00 531.00" stroke-width="13" stroke="#4a6571"/>
+<text x="600" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">7</text>
+<path d="M610.00 531.00 L610.00 531.00" stroke-width="13" stroke="#006b66"/>
+<circle cx="610.00" cy="531.00" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="502" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">7</text>
+<path d="M945.00 497.00 L976.51 497.00" stroke-width="11" stroke="#c0422f"/>
+<text x="1148" y="503" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">0,0754</text>
+<path d="M666.00 531.00 L666.00 531.00" stroke-width="13" stroke="#4a6571"/>
+<text x="676" y="560" font-size="17" fill="#162e43" font-weight="700" text-anchor="middle">8</text>
+<path d="M686.00 531.00 L686.00 531.00" stroke-width="13" stroke="#006b66"/>
+<circle cx="686.00" cy="531.00" r="5" stroke="#c0422f" stroke-width="3" fill="#fbfcf9"/>
+<text x="781" y="539" font-size="16" fill="#4a6571" font-weight="700" text-anchor="start">8</text>
+<path d="M945.00 534.00 L926.10 534.00" stroke-width="11" stroke="#006b66"/>
+<text x="1148" y="540" font-size="16" fill="#162e43" font-weight="400" text-anchor="end">-0,0452</text>
+<path d="M945.00 295.00 L945.00 550.00" stroke-width="1" stroke="#4a6571"/>
+<path d="M746.00 187.00 L746.00 570.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="395" y="589" font-size="16" fill="#4a6571" font-weight="400" text-anchor="middle">Угловой номер ℓ</text>
+<text x="947" y="589" font-size="16" fill="#4a6571" font-weight="400" text-anchor="middle">Прогноз минус расчёт</text>
+<path d="M48.00 607.00 L1152.00 607.00" stroke-width="1" stroke="#d9e2e3"/>
+<text x="48" y="641" font-size="19" fill="#162e43" font-weight="700" text-anchor="start">При ℓ = 1 есть только канал A. При ℓ = 4 прогноз и расчёт B дают 0,67678649.</text>
+</g></svg>

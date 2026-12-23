@@ -1,0 +1,6 @@
+[spectrum]
+variables = ["x"]
+axis = "x"
+trace = "20"
+determinant = "100 - (1+x^2)*(4+x^2)"
+anchor = ["0"]

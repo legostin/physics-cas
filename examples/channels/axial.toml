@@ -1,0 +1,7 @@
+# Only the characteristic polynomial and one neutral calibration.
+[spectrum]
+variables = ["x","e","w","k"]
+axis = "x"
+anchor = ["1/4","0","2","0"]
+trace = "2*(x^2-2*x^3+e^2*x^4-k)*(w^2+2+4*e^2*x^2-6*x/2)"
+determinant = "(x^2-2*x^3+e^2*x^4-k)^2*((w^2+2+4*e^2*x^2-6*x/2)^2-x^2*(6^2/4+4*e^2*w^2))"

@@ -1,0 +1,36 @@
+{
+  "format": "physics-cas/channels/1",
+  "input": {
+    "spectrum": {
+      "anchor": [
+        "1",
+        "0",
+        "0"
+      ],
+      "determinant": "-x^2-y^2-z^2",
+      "trace": "0",
+      "variables": [
+        "x",
+        "y",
+        "z"
+      ]
+    }
+  },
+  "inverse": {
+    "before": 0,
+    "count": 0,
+    "factors": [
+      {
+        "absolute": "quadric",
+        "factor": "x**2 + y**2 + z**2",
+        "multiplicity": 1,
+        "paired": false
+      }
+    ],
+    "gap_squared": "x**2 + y**2 + z**2",
+    "mean": "0",
+    "models": [],
+    "scope": "real",
+    "status": "excluded"
+  }
+}

@@ -1,0 +1,3 @@
+[probe]
+frequencies = ["0.8"]
+control = true

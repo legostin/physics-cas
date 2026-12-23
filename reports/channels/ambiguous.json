@@ -1,0 +1,63 @@
+{
+  "format": "physics-cas/channels/1",
+  "input": {
+    "spectrum": {
+      "anchor": [
+        "0"
+      ],
+      "axis": "x",
+      "determinant": "100 - (1+x^2)*(4+x^2)",
+      "trace": "20",
+      "variables": [
+        "x"
+      ]
+    }
+  },
+  "inverse": {
+    "before": 2,
+    "count": 2,
+    "distinguish": {
+      "first": [
+        "11",
+        "13"
+      ],
+      "point": [
+        "1"
+      ]
+    },
+    "factors": [
+      {
+        "absolute": "linear",
+        "factor": "x - 2*I",
+        "multiplicity": 1,
+        "paired": true
+      },
+      {
+        "absolute": "linear",
+        "factor": "x - I",
+        "multiplicity": 1,
+        "paired": true
+      }
+    ],
+    "gap_squared": "(x**2 + 1)*(x**2 + 4)",
+    "mean": "10",
+    "models": [
+      {
+        "coupling": "3*x",
+        "first": "12 - x**2",
+        "fixed_basis": false,
+        "rotation": "3*(x**2 + 2)",
+        "second": "x**2 + 8"
+      },
+      {
+        "coupling": "x",
+        "first": "x**2 + 12",
+        "fixed_basis": false,
+        "rotation": "2 - x**2",
+        "second": "8 - x**2"
+      }
+    ],
+    "scope": "real",
+    "status": "ambiguous"
+  }
+}

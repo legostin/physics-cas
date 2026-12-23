@@ -1,0 +1,5 @@
+[spectrum]
+variables = ["x","y","z"]
+trace = "0"
+determinant = "-x^2-y^2-z^2"
+anchor = ["1","0","0"]

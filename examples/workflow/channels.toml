@@ -1,0 +1,53 @@
+[[steps]]
+name = "ambiguous"
+run = "channels"
+file = "../channels/ambiguous.toml"
+[steps.expect]
+"inverse.count" = 2
+
+[[steps]]
+name = "calibrated"
+observe = "ambiguous"
+file = "../channels/calibrate.toml"
+[steps.expect]
+"inverse.status" = "unique"
+"inverse.models.0.fixed_basis" = false
+
+[[steps]]
+name = "geometry"
+run = "curved"
+file = "../curved/dyon.toml"
+
+[[steps]]
+name = "modes"
+export = "geometry"
+via = "duality"
+file = "../duality/two.toml"
+
+[[steps]]
+name = "cross"
+export = "modes"
+via = "channels"
+file = "../channels/cross.toml"
+[steps.expect]
+"inverse.status" = "unique"
+"inverse.models.0.fixed_basis" = true
+
+[[steps]]
+name = "ladder"
+export = "modes"
+via = "channels"
+file = "../channels/ladder.toml"
+[steps.expect]
+"power.balance.factor" = "3"
+"power.balance.multiplicities.l8" = 17
+
+[[steps]]
+name = "pairCheck"
+observe = "cross"
+file = "../channels/cross_probe.toml"
+
+[[steps]]
+name = "ladderCheck"
+observe = "ladder"
+file = "../channels/ladder_probe.toml"

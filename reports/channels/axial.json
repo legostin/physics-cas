@@ -1,0 +1,59 @@
+{
+  "format": "physics-cas/channels/1",
+  "input": {
+    "spectrum": {
+      "anchor": [
+        "1/4",
+        "0",
+        "2",
+        "0"
+      ],
+      "axis": "x",
+      "determinant": "(x^2-2*x^3+e^2*x^4-k)^2*((w^2+2+4*e^2*x^2-6*x/2)^2-x^2*(6^2/4+4*e^2*w^2))",
+      "trace": "2*(x^2-2*x^3+e^2*x^4-k)*(w^2+2+4*e^2*x^2-6*x/2)",
+      "variables": [
+        "x",
+        "e",
+        "w",
+        "k"
+      ]
+    }
+  },
+  "inverse": {
+    "before": 1,
+    "count": 1,
+    "factors": [
+      {
+        "absolute": "linear",
+        "factor": "e*w - 3*I/2",
+        "multiplicity": 1,
+        "paired": true
+      },
+      {
+        "absolute": "linear",
+        "factor": "x",
+        "multiplicity": 2,
+        "paired": false
+      },
+      {
+        "absolute": "linear",
+        "factor": "e**2*x**4 - k - 2*x**3 + x**2",
+        "multiplicity": 2,
+        "paired": false
+      }
+    ],
+    "gap_squared": "x**2*(4*e**2*w**2 + 9)*(e**2*x**4 - k - 2*x**3 + x**2)**2",
+    "mean": "(4*e**2*x**2 + w**2 - 3*x + 2)*(e**2*x**4 - k - 2*x**3 + x**2)",
+    "models": [
+      {
+        "coupling": "2*e*w*x*(e**2*x**4 - k - 2*x**3 + x**2)",
+        "first": "(4*e**2*x**2 + w**2 + 2)*(e**2*x**4 - k - 2*x**3 + x**2)",
+        "fixed_basis": true,
+        "rotation": "0",
+        "second": "(4*e**2*x**2 + w**2 - 6*x + 2)*(e**2*x**4 - k - 2*x**3 + x**2)"
+      }
+    ],
+    "scope": "real",
+    "status": "unique"
+  }
+}

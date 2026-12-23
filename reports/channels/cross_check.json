@@ -1,0 +1,277 @@
+{
+  "format": "physics-cas/channels/1",
+  "input": {
+    "parent": {
+      "branch": "G",
+      "duality": {
+        "background": {
+          "coordinates": [
+            "v",
+            "r",
+            "z",
+            "p"
+          ],
+          "metric": [
+            [
+              "-(1-2*M/r+a*r+b/r^2+c/r^3+d*r^2)",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "r^2/(1-z^2)",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "r^2*(1-z^2)"
+            ]
+          ],
+          "parameters": [
+            "M",
+            "Q",
+            "P",
+            "L",
+            "a",
+            "b",
+            "c",
+            "d",
+            "j"
+          ],
+          "solve": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "j"
+          ],
+          "theory": {
+            "energy": "L"
+          },
+          "vector": [
+            "-Q/r+j/r^2",
+            "0",
+            "0",
+            "P*z"
+          ]
+        },
+        "pairs": [
+          [
+            2,
+            3
+          ]
+        ],
+        "position": "1/2"
+      },
+      "pair": [
+        2,
+        3
+      ]
+    },
+    "probe": {
+      "control": true,
+      "frequencies": [
+        "0.035"
+      ]
+    }
+  },
+  "inverse": {
+    "before": 1,
+    "count": 1,
+    "factors": [
+      {
+        "absolute": "linear",
+        "factor": "e*w - 3*I/2",
+        "multiplicity": 1,
+        "paired": true
+      },
+      {
+        "absolute": "linear",
+        "factor": "x",
+        "multiplicity": 2,
+        "paired": false
+      },
+      {
+        "absolute": "linear",
+        "factor": "e**2*x**4 - k - 2*x**3 + x**2",
+        "multiplicity": 2,
+        "paired": false
+      }
+    ],
+    "gap_squared": "x**2*(4*e**2*w**2 + 9)*(e**2*x**4 - k - 2*x**3 + x**2)**2",
+    "mean": "(4*e**2*x**2 + w**2 - 3*x + 2)*(e**2*x**4 - k - 2*x**3 + x**2)",
+    "models": [
+      {
+        "coupling": "2*e*w*x*(e**2*x**4 - k - 2*x**3 + x**2)",
+        "first": "(4*e**2*x**2 + w**2 + 2)*(e**2*x**4 - k - 2*x**3 + x**2)",
+        "fixed_basis": true,
+        "rotation": "0",
+        "second": "(4*e**2*x**2 + w**2 - 6*x + 2)*(e**2*x**4 - k - 2*x**3 + x**2)"
+      }
+    ],
+    "scope": "real",
+    "status": "unique"
+  },
+  "observation": [
+    {
+      "control": {
+        "change": "same_frequency",
+        "max_error": "1.3314125590643474200029739",
+        "measured": {
+          "left.a": "0.12012744922906387089873413",
+          "left.b": "0.45047793360136112164550235",
+          "right.a": "1.6416171508041876100977811e-10",
+          "right.b": "5.2885224640396998326405618e-10"
+        },
+        "predicted": {
+          "right.b": "-1.3314125585354951735990039"
+        }
+      },
+      "conversion": {
+        "left": "0.094837030837701657558015886",
+        "right": "0.44927619115132741590053652"
+      },
+      "frequency": "0.035",
+      "given": {
+        "left.a": "0.12012744922906387089873413",
+        "left.b": "0.45047793360136112164550235",
+        "right.a": "0.66784745794441713893800995"
+      },
+      "orders": [
+        112,
+        176
+      ],
+      "predicted": {
+        "right.b": "0.89474563406535623925963343"
+      },
+      "test": {
+        "right.b": "0.89474563406535623925963343"
+      }
+    }
+  ],
+  "power": {
+    "balance": null,
+    "design": {
+      "left.a": [
+        "15/19",
+        "4/19",
+        "0"
+      ],
+      "left.b": [
+        "4/19",
+        "15/19",
+        "0"
+      ],
+      "right.a": [
+        "0",
+        "10/13",
+        "3/13"
+      ],
+      "right.b": [
+        "0",
+        "3/13",
+        "10/13"
+      ]
+    },
+    "patches": {
+      "left": {
+        "minus": {
+          "flip": false,
+          "id": 1,
+          "potential": "121*(2*x**2 - 5*x + 5)*(7776*x**4 - 19008*x**3 + 12960*x**2 - 1739)/2430000"
+        },
+        "plus": {
+          "flip": false,
+          "id": 0,
+          "potential": "121*(6*x**2 + 4*x + 15)*(7776*x**4 - 19008*x**3 + 12960*x**2 - 1739)/7290000"
+        },
+        "speed": "11*(7776*x**4 - 19008*x**3 + 12960*x**2 - 1739)/194400",
+        "weight": "15/19"
+      },
+      "right": {
+        "minus": {
+          "flip": true,
+          "id": 2,
+          "potential": "121*(3*x**2 - 5*x + 3)*(7776*x**4 - 12096*x**3 + 2592*x**2 - 11)/3645000"
+        },
+        "plus": {
+          "flip": true,
+          "id": 1,
+          "potential": "121*(2*x**2 + x + 2)*(7776*x**4 - 12096*x**3 + 2592*x**2 - 11)/2430000"
+        },
+        "speed": "11*(7776*x**4 - 12096*x**3 + 2592*x**2 - 11)/194400",
+        "weight": "10/13"
+      }
+    },
+    "targets": {
+      "right.b": {
+        "coefficients": {
+          "left.a": "28/33",
+          "left.b": "-35/11",
+          "right.a": "10/3"
+        },
+        "gain": "81/11",
+        "status": "predicted"
+      }
+    }
+  },
+  "spectrum": {
+    "anchor": [
+      "1/4",
+      "0",
+      "2",
+      "0"
+    ],
+    "axis": "x",
+    "determinant": "(x^2-2*x^3+e^2*x^4-k)^2*((w^2+2+4*e^2*x^2-6*x/2)^2-x^2*(6^2/4+4*e^2*w^2))",
+    "trace": "2*(x^2-2*x^3+e^2*x^4-k)*(w^2+2+4*e^2*x^2-6*x/2)",
+    "variables": [
+      "x",
+      "e",
+      "w",
+      "k"
+    ]
+  },
+  "transport": {
+    "known": [
+      "left.a",
+      "left.b",
+      "right.a"
+    ],
+    "patches": [
+      {
+        "name": "left",
+        "point": {
+          "e": "sqrt(135/121)",
+          "k": "210419/2916000",
+          "w": "sqrt(4)"
+        },
+        "rate": "1",
+        "single": false,
+        "span": "11/15"
+      },
+      {
+        "name": "right",
+        "point": {
+          "e": "sqrt(27/49)",
+          "k": "539/23328",
+          "w": "sqrt(10)"
+        },
+        "rate": "175/11",
+        "single": false,
+        "span": "7/3"
+      }
+    ],
+    "speed": "(x^2-2*x^3+e^2*x^4-k)"
+  }
+}

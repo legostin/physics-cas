@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Recovering a shared two-field operator
+
+~~~sh
+uv run --locked python -m physics_cas channels examples/channels/axial.toml --verify
+uv run --locked python -m physics_cas workflow examples/workflow/channels.toml --through ladder --json build/forecast.json
+scripts/channels --replay
+~~~
+
+[Channels](channels.md) factors the spectral gap of a real symmetric two-by-two polynomial potential. A calibrated reference point fixes the basis up to a sign. When several realizations fit, the solver proposes a measurement to distinguish them.
+
+[Study 049](../research/049-channels.md) recovers an axial gravitoelectromagnetic system from the master potentials. On the equal-temperature de Sitter family, the [total transmitted power](../reports/channels/comparison.svg) for one canonical input can be predicted from the other input across angular levels. Both outputs are collected. Lean checks the finite sum and error bounds. The large angular momentum decay estimate is analytical.
+
 ## Finding maps between wave equations
 
 ~~~sh

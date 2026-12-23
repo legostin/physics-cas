@@ -1,0 +1,132 @@
+{
+  "format": "physics-cas/channels/1",
+  "input": {
+    "spectrum": {
+      "anchor": [
+        "0",
+        "0"
+      ],
+      "axis": "x",
+      "determinant": "(x^2+1)^2*((5+u^2)^2-9-4*u^2)",
+      "separable": true,
+      "trace": "2*(x^2+1)*(5+u^2)",
+      "variables": [
+        "x",
+        "u"
+      ]
+    },
+    "transport": {
+      "known": [
+        "one.a",
+        "one.b",
+        "two.a"
+      ],
+      "patches": [
+        {
+          "name": "one",
+          "point": {
+            "u": "2"
+          }
+        },
+        {
+          "name": "two",
+          "point": {
+            "u": "-2"
+          }
+        }
+      ],
+      "speed": "1"
+    }
+  },
+  "inverse": {
+    "before": 3,
+    "count": 1,
+    "factors": [
+      {
+        "absolute": "linear",
+        "factor": "u - 3*I/2",
+        "multiplicity": 1,
+        "paired": true
+      },
+      {
+        "absolute": "linear",
+        "factor": "x - I",
+        "multiplicity": 2,
+        "paired": true
+      }
+    ],
+    "gap_squared": "(4*u**2 + 9)*(x**2 + 1)**2",
+    "mean": "(u**2 + 5)*(x**2 + 1)",
+    "models": [
+      {
+        "coupling": "2*u*(x**2 + 1)",
+        "first": "(u**2 + 8)*(x**2 + 1)",
+        "fixed_basis": true,
+        "rotation": "0",
+        "second": "(u**2 + 2)*(x**2 + 1)"
+      }
+    ],
+    "scope": "real",
+    "status": "unique"
+  },
+  "power": {
+    "balance": null,
+    "design": {
+      "one.a": [
+        "4/5",
+        "1/5"
+      ],
+      "one.b": [
+        "1/5",
+        "4/5"
+      ],
+      "two.a": [
+        "4/5",
+        "1/5"
+      ],
+      "two.b": [
+        "1/5",
+        "4/5"
+      ]
+    },
+    "patches": {
+      "one": {
+        "minus": {
+          "flip": true,
+          "id": 1,
+          "potential": "4*(x**2 + 1)"
+        },
+        "plus": {
+          "flip": true,
+          "id": 0,
+          "potential": "14*(x**2 + 1)"
+        },
+        "speed": "1",
+        "weight": "4/5"
+      },
+      "two": {
+        "minus": {
+          "flip": true,
+          "id": 1,
+          "potential": "4*(x**2 + 1)"
+        },
+        "plus": {
+          "flip": true,
+          "id": 0,
+          "potential": "14*(x**2 + 1)"
+        },
+        "speed": "1",
+        "weight": "4/5"
+      }
+    },
+    "targets": {
+      "two.b": {
+        "coefficients": {
+          "one.b": "1"
+        },
+        "gain": "1",
+        "status": "predicted"
+      }
+    }
+  }
+}

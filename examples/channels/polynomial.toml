@@ -1,0 +1,19 @@
+[spectrum]
+variables = ["x","u"]
+axis = "x"
+separable = true
+trace = "2*(x^2+1)*(5+u^2)"
+determinant = "(x^2+1)^2*((5+u^2)^2-9-4*u^2)"
+anchor = ["0","0"]
+
+[transport]
+speed = "1"
+known = ["one.a","one.b","two.a"]
+
+[[transport.patches]]
+name = "one"
+point = {u="2"}
+
+[[transport.patches]]
+name = "two"
+point = {u="-2"}
