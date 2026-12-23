@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Finding both sides of an implicit law
+
+~~~sh
+uv run --locked python -m physics_cas implicit examples/implicit/galaxies.toml --json build/before.json
+uv run --locked python -m physics_cas implicit --resume build/before.json --read examples/implicit/odd.toml --json build/after.json
+scripts/implicit --replay
+~~~
+
+[Study 046](../research/046-implicit.md) separates the predictions of frozen coefficients from joint fitting and per-row refitting. In the SPARC example, three bins [rule out a single shared pair](../reports/implicit/comparison.svg) for one candidate. No frozen representative passed all seven held-out bins. A second application to four synthetic cylindrical backgrounds preserves a common profile, calibration and electric fraction.
+
+The [two-limit test](../physics_cas/implicit_limits.py) can exclude infinite ranges of integer powers. For 14 binned means, a fixed rounding convention and a family of trinomials with Newtonian and square-root limits, [Lean certificates](../examples/implicit/threshold.lean) bracket the minimum extra tolerance between 1.080816 and 1.080817. This is a deterministic tolerance for that table and model class. It has no interpretation as a confidence level.
+
 ## Inferring a coupling from geometry and testing a new background
 
 ~~~sh

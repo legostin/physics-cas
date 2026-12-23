@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Совместное ограничение по трём строкам SPARC</title>
+<desc id="desc">Строки b02 и b07 требуют B не меньше 1,1157. Строки b07 и b13 требуют B не больше 1,0889.</desc>
+<rect width="1200" height="790" fill="#f8fafb"/>
+<defs><clipPath id="frame"><rect x="115" y="158" width="706" height="315"/></clipPath></defs>
+<g font-family="Arial, sans-serif">
+<text x="54.00" y="54.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="34">Три наблюдения исключают общую формулу</text>
+<text x="54.00" y="93.00" text-anchor="start" fill="#466275" font-weight="normal" font-size="22">SPARC   /   Проверяем  y² = Ax + Bx²   при множителе допуска 1,08</text>
+<text x="54.00" y="138.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="20">Границы для A</text>
+<path d="M115.00,473.00 L821.00,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="98.00" y="479.00" text-anchor="end" fill="#466275" font-weight="normal" font-size="17">1,40</text>
+<path d="M115.00,403.00 L821.00,403.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="98.00" y="409.00" text-anchor="end" fill="#466275" font-weight="normal" font-size="17">1,41</text>
+<path d="M115.00,333.00 L821.00,333.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="98.00" y="339.00" text-anchor="end" fill="#466275" font-weight="normal" font-size="17">1,42</text>
+<path d="M115.00,263.00 L821.00,263.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="98.00" y="269.00" text-anchor="end" fill="#466275" font-weight="normal" font-size="17">1,43</text>
+<path d="M115.00,193.00 L821.00,193.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="98.00" y="199.00" text-anchor="end" fill="#466275" font-weight="normal" font-size="17">1,44</text>
+<path d="M115.00,158.00 L115.00,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="115.00" y="501.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,06</text>
+<path d="M291.50,158.00 L291.50,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="291.50" y="501.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,08</text>
+<path d="M468.00,158.00 L468.00,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="468.00" y="501.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,10</text>
+<path d="M644.50,158.00 L644.50,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="644.50" y="501.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,12</text>
+<path d="M821.00,158.00 L821.00,473.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="821.00" y="501.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,14</text>
+<text x="849.00" y="500.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="20">B</text>
+<g clip-path="url(#frame)">
+<path d="M115.00,354.66 L821.00,372.99" stroke="#245798" stroke-width="4"/>
+<path d="M115.00,213.89 L821.00,434.27" stroke="#007260" stroke-width="4"/>
+<path d="M115.00,-1219.46 L821.00,2979.95" stroke="#b24624" stroke-width="4"/>
+</g>
+<path d="M606.86,367.43 V473" stroke="#466275" stroke-dasharray="6 6" fill="none"/>
+<circle cx="606.86" cy="367.43" r="6" fill="#122f43" stroke="#fff" stroke-width="2"/>
+<path d="M369.32,293.28 V473" stroke="#466275" stroke-dasharray="6 6" fill="none"/>
+<circle cx="369.32" cy="293.28" r="6" fill="#122f43" stroke="#fff" stroke-width="2"/>
+<path d="M880.00,188.00 L917.00,188.00" stroke="#245798" stroke-width="4"/>
+<text x="932.00" y="194.00" text-anchor="start" fill="#245798" font-weight="bold" font-size="22">b02</text>
+<text x="880.00" y="227.00" text-anchor="start" fill="#122f43" font-weight="normal" font-size="20">A не выше синей</text>
+<path d="M880.00,290.00 L917.00,290.00" stroke="#007260" stroke-width="4"/>
+<text x="932.00" y="296.00" text-anchor="start" fill="#007260" font-weight="bold" font-size="22">b07</text>
+<text x="880.00" y="329.00" text-anchor="start" fill="#122f43" font-weight="normal" font-size="20">A не ниже зелёной</text>
+<path d="M880.00,392.00 L917.00,392.00" stroke="#b24624" stroke-width="4"/>
+<text x="932.00" y="398.00" text-anchor="start" fill="#b24624" font-weight="bold" font-size="22">b13</text>
+<text x="880.00" y="431.00" text-anchor="start" fill="#122f43" font-weight="normal" font-size="20">A не выше красной</text>
+<path d="M54.00,532.00 L1146.00,532.00" stroke="#cfdae0" stroke-width="1"/>
+<text x="54.00" y="574.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="24">Два несовместимых требования к B</text>
+<path d="M115.00,661.00 L821.00,661.00" stroke="#cfdae0" stroke-width="3"/>
+<path d="M115.00,650.00 L115.00,673.00" stroke="#466275" stroke-width="1"/>
+<text x="115.00" y="700.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,06</text>
+<path d="M291.50,650.00 L291.50,673.00" stroke="#466275" stroke-width="1"/>
+<text x="291.50" y="700.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,08</text>
+<path d="M468.00,650.00 L468.00,673.00" stroke="#466275" stroke-width="1"/>
+<text x="468.00" y="700.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,10</text>
+<path d="M644.50,650.00 L644.50,673.00" stroke="#466275" stroke-width="1"/>
+<text x="644.50" y="700.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,12</text>
+<path d="M821.00,650.00 L821.00,673.00" stroke="#466275" stroke-width="1"/>
+<text x="821.00" y="700.00" text-anchor="middle" fill="#466275" font-weight="normal" font-size="17">1,14</text>
+<path d="M115.00,661.00 L369.32,661.00" stroke="#b24624" stroke-width="8"/>
+<path d="M369.32,647.00 L369.32,675.00" stroke="#b24624" stroke-width="3"/>
+<text x="369.32" y="632.00" text-anchor="end" fill="#b24624" font-weight="bold" font-size="18">b07 + b13   ≈ 1,08882</text>
+<path d="M821.00,661.00 L606.86,661.00" stroke="#245798" stroke-width="8"/>
+<path d="M606.86,647.00 L606.86,675.00" stroke="#245798" stroke-width="3"/>
+<text x="606.86" y="632.00" text-anchor="start" fill="#245798" font-weight="bold" font-size="18">b02 + b07   ≈ 1,11574</text>
+<text x="879.00" y="648.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="21">Интервалы</text>
+<text x="879.00" y="677.00" text-anchor="start" fill="#122f43" font-weight="bold" font-size="21">не пересекаются</text>
+<text x="54.00" y="755.00" text-anchor="start" fill="#466275" font-weight="normal" font-size="18">x — барионное ускорение,  y — наблюдаемое.  Единица ускорения 10⁻¹⁰ м/с².</text>
+</g>
+</svg>

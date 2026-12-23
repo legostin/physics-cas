@@ -16,6 +16,7 @@ ROOTS = (
     "response",
     "power",
     "optics",
+    "implicit",
     "tube",
     "curved",
     "scatter",
@@ -74,7 +75,16 @@ def submit(step, reports):
     api = commands.engine(kind)
     if op == "observe":
         require(set(attrs) == {"data"} and isinstance(data, dict) and data)
-        if kind in ("waves", "response", "power", "scatter", "optics", "tube", "enclose"):
+        if kind in (
+            "waves",
+            "response",
+            "power",
+            "scatter",
+            "optics",
+            "tube",
+            "implicit",
+            "enclose",
+        ):
             return api.observe(parent, data)
         if kind == "drive":
             require(set(data) == {"data"})
@@ -86,6 +96,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "tube" and attrs.get("via") == "implicit":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("implicit").from_tube(parent, data)
     if kind == "tube":
         require(set(attrs) == {"data"})
         return commands.engine("curved").experiment(api.export(parent, data)).report

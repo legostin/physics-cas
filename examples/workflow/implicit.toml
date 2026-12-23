@@ -1,0 +1,64 @@
+# Same estimator on independent physical problems. Freeze at stage galaxies.
+[[steps]]
+name = "geometry"
+run = "tube"
+file = "../implicit/profile.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "cylinder"
+export = "geometry"
+via = "implicit"
+file = "../implicit/cylinder.toml"
+[steps.expect]
+remaining = 3
+"mixture.point.gain" = "5/4"
+"mixture.point.electric_fraction" = "11/336"
+"plan.first" = "outer"
+
+[[steps]]
+name = "galaxies"
+run = "implicit"
+file = "../implicit/galaxies.toml"
+[steps.expect]
+remaining = 5
+"catalog.trinomial" = 225
+
+[[steps]]
+name = "fields"
+observe = "cylinder"
+file = "../implicit/fields.toml"
+[steps.expect]
+"validation.joint" = ["51"]
+"validation.frozen" = ["51"]
+"mixture.control.frozen" = "witness"
+
+[[steps]]
+name = "drift"
+observe = "cylinder"
+file = "../implicit/drift.toml"
+[steps.expect]
+"validation.joint" = []
+"mixture.control.frozen" = "excluded"
+
+[[steps]]
+name = "odd"
+observe = "galaxies"
+file = "../implicit/odd.toml"
+[steps.expect]
+"validation.joint" = ["163"]
+"validation.frozen" = []
+"validation.joint_only_exclusions" = ["169"]
+"validation.models.169.joint.conflict.rows" = ["b02","b07","b13"]
+
+[[steps]]
+name = "allbins"
+run = "implicit"
+file = "../implicit/all.toml"
+[steps.expect]
+remaining = 1
+"models.163.law" = "gobs^2 = c1*gbar + c2*gbar*gobs"
+"limits.training.status" = "excluded"
+"limits.training.p_cut.start" = [2,1]
+"limits.training.r_cut.start" = [1,2]

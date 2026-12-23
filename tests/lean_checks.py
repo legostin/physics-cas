@@ -25,6 +25,30 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_implicit_proofs(self):
+        from physics_cas.implicit_lean import LEMMAS
+        from research.implicit_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"implicit/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_implicit_reject_wrong_threshold_witness(self):
+        from physics_cas.implicit_lean import LEMMAS
+
+        src = (EXAMPLES / "implicit/threshold.lean").read_text()
+        self.assertIn("(5591/5000 : ℝ)", src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace("(5591/5000 : ℝ)", "(11/10 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_tube_proofs(self):
         from physics_cas.tube_lean import LEMMAS
         from research.tube_checks import FIELDS, LEAN
