@@ -109,7 +109,12 @@ def certificate(report):
     else:
         sys, _ = build(report["input"])
         cone = report["cone"]
-        if "witness" in cone:
+        if "uniform" in report:
+            from . import hidden, hidden_lean
+
+            _, space, _, sample = hidden.run(report["input"]["hidden"])
+            hidden_lean.uniform(proof, space, sample, report["uniform"])
+        elif "witness" in cone:
             outside(proof, sys, cone["witness"])
         elif "multiplier" in cone:
             weights = sp.Matrix(

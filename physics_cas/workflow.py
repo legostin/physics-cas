@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "hidden",
     "polar",
     "atlas",
     "causality",
@@ -96,6 +97,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "hidden",
             "polar",
             "atlas",
             "causality",
@@ -120,6 +122,9 @@ def submit(step, reports):
     if kind == "causality" and attrs.get("via") == "atlas":
         require(set(attrs) == {"via", "data"})
         return commands.engine("atlas").from_radial(parent, data)
+    if kind == "hidden":
+        require(set(attrs) == {"via", "data"} and attrs["via"] in ("hidden", "causality"))
+        return api.dress(parent, data) if attrs["via"] == "hidden" else api.to_cone(parent, data)
     if kind == "atlas" and attrs.get("via") == "polar":
         require(set(attrs) == {"via", "data"})
         return commands.engine("polar").from_atlas(parent, data)

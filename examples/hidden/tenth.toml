@@ -1,0 +1,5 @@
+[[readings]]
+point = {a23="1", b13="1", c12="1"}
+order = 4
+degree = 10
+value = "2"

@@ -21,6 +21,10 @@ def symbols(names):
 
 
 class Expressions:
+    max_length = 512
+    max_nodes = 180
+    max_weight = 512
+
     def __init__(self, names, radius=()):
         self.scope = {str(s): s for s in names}
         if len(names) != len(self.scope):
@@ -35,20 +39,20 @@ class Expressions:
             self.nonzero.add(self.radius2)
 
     def parse(self, source):
-        if not isinstance(source, str) or not 0 < len(source) <= 512:
-            raise ValueError("Ожидалось выражение длиной от 1 до 512 символов")
+        if not isinstance(source, str) or not 0 < len(source) <= self.max_length:
+            raise ValueError(f"Ожидалось выражение длиной от 1 до {self.max_length} символов")
         try:
             root = ast.parse(source.strip().replace("^", "**"), mode="eval").body
         except (SyntaxError, RecursionError) as exc:
             raise ValueError(f"Синтаксическая ошибка в {source!r}") from exc
-        if sum(1 for _ in ast.walk(root)) > 180:
+        if sum(1 for _ in ast.walk(root)) > self.max_nodes:
             raise ValueError("Слишком сложное выражение")
         weight = 0
 
         def read(node, depth=1):
             nonlocal weight
             weight += depth
-            if weight > 512:
+            if weight > self.max_weight:
                 raise ValueError("Слишком высокая степень выражения")
             if (
                 isinstance(node, ast.Constant)

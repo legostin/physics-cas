@@ -1,0 +1,41 @@
+{
+  "example": {
+    "deformation": "0",
+    "weights": []
+  },
+  "fit": {
+    "deformation": "0",
+    "kernel": [],
+    "offset": [],
+    "plan": [],
+    "status": "identified"
+  },
+  "format": "physics-cas/hidden/1",
+  "input": {
+    "degree": 6,
+    "fields": 2
+  },
+  "space": {
+    "basis": [],
+    "equations": 294,
+    "hidden": 0,
+    "identities": 0,
+    "order": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "a12",
+      "a13",
+      "a23",
+      "b12",
+      "b13",
+      "b23"
+    ],
+    "orders": [],
+    "terms": 56,
+    "visible_rank": 56
+  }
+}

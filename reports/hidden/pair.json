@@ -1,0 +1,178 @@
+{
+  "example": {
+    "deformation": "x11**2*x22**2 + x11**2*y22**2 - 2*x11*x12**2*x22 - 4*x11*x12*y12*y22 + 2*x11*x22*y12**2 + x12**4 + 2*x12**2*y11*y22 + 2*x12**2*y12**2 - 4*x12*x22*y11*y12 + x22**2*y11**2 + y11**2*y22**2 - 2*y11*y12**2*y22 + y12**4",
+    "weights": [
+      "1",
+      "0",
+      "1"
+    ]
+  },
+  "fit": {
+    "deformation": "(x11*y22 - 2*x12*y12 + x22*y11)**2 + (x11*x22 - x12**2 - y11*y22 + y12**2)**2",
+    "kernel": [],
+    "offset": [
+      "1",
+      "0",
+      "1"
+    ],
+    "plan": [],
+    "status": "identified"
+  },
+  "format": "physics-cas/hidden/1",
+  "input": {
+    "degree": 8,
+    "fields": 2,
+    "rays": {
+      "plane": {
+        "normal": [
+          "1",
+          "0",
+          "0"
+        ],
+        "point": {
+          "a1": "1",
+          "b2": "1"
+        }
+      }
+    },
+    "readings": [
+      {
+        "degree": 8,
+        "order": 4,
+        "point": {
+          "a23": "1",
+          "b12": "1",
+          "b3": "1"
+        },
+        "value": "4"
+      },
+      {
+        "degree": 8,
+        "order": 4,
+        "point": {
+          "a23": "1",
+          "b12": "1",
+          "b13": "1",
+          "b3": "1"
+        },
+        "value": "5"
+      },
+      {
+        "degree": 8,
+        "order": 4,
+        "point": {
+          "a23": "1",
+          "b13": "1"
+        },
+        "value": "1"
+      }
+    ]
+  },
+  "space": {
+    "basis": [
+      "(x11*y22 - 2*x12*y12 + x22*y11)**2",
+      "(x11*y22 - 2*x12*y12 + x22*y11)*(x11*x22 - x12**2 - y11*y22 + y12**2)",
+      "(x11*x22 - x12**2 - y11*y22 + y12**2)**2"
+    ],
+    "equations": 669,
+    "hidden": 3,
+    "identities": 0,
+    "order": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "a12",
+      "a13",
+      "a23",
+      "b12",
+      "b13",
+      "b23"
+    ],
+    "orders": [
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        6,
+        8
+      ]
+    ],
+    "terms": 126,
+    "visible_rank": 123
+  },
+  "weak": {
+    "coefficient": 5,
+    "leading": {
+      "plane": [
+        {
+          "coefficient": 1,
+          "terms": [
+            [
+              0,
+              "2"
+            ]
+          ]
+        },
+        {
+          "coefficient": 2,
+          "terms": [
+            [
+              0,
+              "1"
+            ]
+          ]
+        },
+        {
+          "coefficient": 3,
+          "terms": [
+            [
+              6,
+              "16"
+            ]
+          ]
+        },
+        {
+          "coefficient": 4,
+          "terms": [
+            [
+              12,
+              "48"
+            ]
+          ]
+        },
+        {
+          "coefficient": 5,
+          "terms": [
+            [
+              18,
+              "-256"
+            ]
+          ]
+        },
+        {
+          "coefficient": 6,
+          "terms": [
+            [
+              24,
+              "-1024"
+            ]
+          ]
+        }
+      ]
+    },
+    "power": 18,
+    "ray": "plane",
+    "status": "outside"
+  }
+}

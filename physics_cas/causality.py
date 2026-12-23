@@ -61,6 +61,19 @@ def local(spec):
 
 
 def build(spec):
+    if "hidden" in spec:
+        from . import hidden, hidden_cone
+
+        check({"hidden", "point"} <= set(spec) <= {"hidden", "point", "normals"})
+        report, space, _, sample = hidden.run(spec["hidden"])
+        check(sample is not None, "Нужен определённый пример действия")
+        from .hidden_probes import components
+
+        info = {"interaction": report["example"]}
+        r = sum(v**2 for v in components(space, spec["point"]))
+        if "uniform" in report and r <= sp.Rational(report["uniform"]["norm_squared"]):
+            info["uniform"] = report["uniform"]
+        return hidden_cone.build(space, sample, spec["point"]), info
     if "extend" not in spec:
         return local(spec)
     check({"mix", "extend"} <= set(spec) <= {"mix", "extend", "normals"})
@@ -89,6 +102,9 @@ def study(spec):
     normals = {k: vector(raw[k], sys.dim) for k in sorted(raw)}
     check(all(sum(x * x for x in n) == 1 for n in normals.values()), "Нужны единичные направления")
     result = cone(sys, normals.values())
+    if "uniform" in details:
+        check(sys.positive and result["status"] in ("inside", "unresolved"))
+        result = {"status": "inside", "source": "volume", "local_test": result}
     if "ward" in details and sp.Rational(details["ward"]["angular"]["value"]) < 0:
         # The variational lower bound needs only K positive.
         result = {"status": "outside", "witness": details["ward"]["angular"], "source": "ward"}
@@ -96,7 +112,11 @@ def study(spec):
         n = tuple(map(sp.Rational, result["witness"]["normal"]))
         if n not in normals.values():
             normals["witness"] = n
-    modes = {k: sys.spectrum(n) for k, n in normals.items()} if sys.kinetic else {}
+    modes = (
+        {k: sys.spectrum(n, fast="hidden" in spec) for k, n in normals.items()}
+        if sys.kinetic
+        else {}
+    )
     return (
         report
         | details

@@ -1,0 +1,5 @@
+values = ["4", "5", "1"]
+
+[rays.plane]
+point = {a1="1", b2="1"}
+normal = ["1","0","0"]

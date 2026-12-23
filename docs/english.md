@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Discovering hidden nonlinear interactions
+
+~~~sh
+uv run --locked python -m physics_cas hidden examples/hidden/three.toml
+uv run --locked python -m physics_cas workflow examples/workflow/hidden.toml
+scripts/hidden --replay
+~~~
+
+[Hidden](hidden.md) constructs polynomial interactions that leave the aligned density, gradient and Hessian unchanged. It plans nonlinear measurements, tests propagation on weak nonparallel backgrounds and can infer a correction from a symmetry requirement.
+
+[Study 055](../research/055-hidden.md) derives local rigidity for two fields with the Maxwell aligned law under a weak-field causality assumption. For three fields, a [degree-ten interaction](../reports/hidden/repair.json) preserves all aligned linear data and satisfies a uniform cone bound near vacuum. The minimal degree proof applies to the specified even polynomial class. Data are synthetic. The general argument is analytical, with selected steps and numerical certificates checked in Lean. Priority has not been established.
+
 ## Which measurement distinguishes theories with identical wave speeds?
 
 ~~~sh

@@ -160,7 +160,7 @@ class System:
         D[self.size :, : self.size] = C
         return D * self.hamiltonian
 
-    def spectrum(self, n):
+    def spectrum(self, n, *, fast=False):
         pencil, removed = self.physical(n)
         size = self.size - self.m
         polynomial = sp.Poly(pencil.det(method="domain-ge"), v, domain=sp.QQ).monic()
@@ -169,7 +169,7 @@ class System:
         full = self.first_order(n).charpoly(v)
         zeros = self.hessian.rows - 2 * size
         check(sp.expand(full.as_expr() - polynomial.as_expr() * v**zeros) == 0)
-        real = polynomial.intervals(eps=sp.Rational(1, 10**8))
+        real = polynomial.intervals(eps=sp.Rational(1, 10**8), fast=fast)
         count = sum(mult for _, mult in real)
         if self.positive:
             check(count == 2 * size and polynomial.eval(0) != 0)

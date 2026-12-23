@@ -1,0 +1,64 @@
+[
+  {
+    "degree": 4,
+    "fields": 1,
+    "hidden": 0,
+    "orders": [],
+    "terms": 3,
+    "visible": 3
+  },
+  {
+    "degree": 4,
+    "fields": 2,
+    "hidden": 0,
+    "orders": [],
+    "terms": 21,
+    "visible": 21
+  },
+  {
+    "degree": 6,
+    "fields": 2,
+    "hidden": 0,
+    "orders": [],
+    "terms": 56,
+    "visible": 56
+  },
+  {
+    "degree": 8,
+    "fields": 2,
+    "hidden": 3,
+    "orders": [
+      4
+    ],
+    "terms": 126,
+    "visible": 123
+  },
+  {
+    "degree": 4,
+    "fields": 3,
+    "hidden": 0,
+    "orders": [],
+    "terms": 78,
+    "visible": 78
+  },
+  {
+    "degree": 6,
+    "fields": 3,
+    "hidden": 3,
+    "orders": [
+      4
+    ],
+    "terms": 365,
+    "visible": 362
+  },
+  {
+    "degree": 8,
+    "fields": 3,
+    "hidden": 102,
+    "orders": [
+      4
+    ],
+    "terms": 1377,
+    "visible": 1275
+  }
+]

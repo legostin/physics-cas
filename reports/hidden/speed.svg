@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Скорость самой быстрой моды на скрещённых полях</title>
+<rect width="1200" height="660" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="52.00" y="57.00" fill="#162f45" font-size="35" font-weight="700" text-anchor="start">Скрытое взаимодействие трёх полей</text>
+<text x="52.00" y="98.00" fill="#47626f" font-size="22" font-weight="400" text-anchor="start">Отклонение максимальной скорости вдоль оси 3 от скорости света, миллионные доли</text>
+<polyline points="104.00,543.00 954.00,543.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87.00" y="549.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="end">-8</text>
+<polyline points="104.00,447.00 954.00,447.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87.00" y="453.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="end">-4</text>
+<polyline points="104.00,351.00 954.00,351.00" stroke="#162f45" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<text x="87.00" y="357.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="end">0</text>
+<polyline points="104.00,255.00 954.00,255.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87.00" y="261.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="end">+4</text>
+<polyline points="104.00,159.00 954.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="87.00" y="165.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="end">+8</text>
+<polyline points="104.00,543.00 104.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="104.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,00</text>
+<polyline points="274.00,543.00 274.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="274.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,05</text>
+<polyline points="444.00,543.00 444.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="444.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,10</text>
+<polyline points="614.00,543.00 614.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="614.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,15</text>
+<polyline points="784.00,543.00 784.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="784.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,20</text>
+<polyline points="954.00,543.00 954.00,159.00" stroke="#dae3e2" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="954.00" y="574.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="middle">0,25</text>
+<text x="532.00" y="623.00" fill="#162f45" font-size="20" font-weight="400" text-anchor="middle">Амплитуда фона  s</text>
+<polyline points="104.00,351.00 130.56,351.00 157.12,351.00 183.69,351.00 210.25,351.00 236.81,351.00 263.38,351.00 289.94,351.00 316.50,351.00 343.06,350.99 369.62,350.98 396.19,350.96 422.75,350.93 449.31,350.86 475.88,350.75 502.44,350.57 529.00,350.28 555.56,349.84 582.12,349.16 608.69,348.17 635.25,346.74 661.81,344.70 688.38,341.86 714.94,337.96 741.50,332.67 768.06,325.59 794.62,316.22 821.19,303.97 847.75,288.08 874.31,267.69 900.88,241.74 927.44,208.96 954.00,167.89" stroke="#b6442c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="954.00" cy="167.89" r="6" fill="#b6442c"/>
+<text x="977.00" y="161.89" fill="#b6442c" font-size="19" font-weight="700" text-anchor="start">Исходная</text>
+<text x="977.00" y="191.89" fill="#b6442c" font-size="24" font-weight="700" text-anchor="start">+7,629</text>
+<polyline points="104.00,351.00 130.56,351.00 157.12,351.00 183.69,351.00 210.25,351.00 236.81,351.00 263.38,351.00 289.94,351.00 316.50,351.00 343.06,351.01 369.62,351.02 396.19,351.04 422.75,351.07 449.31,351.14 475.88,351.25 502.44,351.43 529.00,351.71 555.56,352.16 582.12,352.83 608.69,353.82 635.25,355.25 661.81,357.27 688.38,360.09 714.94,363.96 741.50,369.19 768.06,376.19 794.62,385.42 821.19,397.47 847.75,413.05 874.31,432.98 900.88,458.27 927.44,490.08 954.00,529.78" stroke="#006963" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<circle cx="954.00" cy="529.78" r="6" fill="#006963"/>
+<text x="977.00" y="523.78" fill="#006963" font-size="19" font-weight="700" text-anchor="start">С поправкой</text>
+<text x="977.00" y="553.78" fill="#006963" font-size="24" font-weight="700" text-anchor="start">-7,449</text>
+<text x="975.00" y="358.00" fill="#47626f" font-size="18" font-weight="400" text-anchor="start">Свет</text>
+<text x="137.00" y="208.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">На радиальных фонах обе</text>
+<text x="137.00" y="237.00" fill="#162f45" font-size="19" font-weight="400" text-anchor="start">модели совпадают с Максвеллом.</text>
+</g></svg>

@@ -1,0 +1,78 @@
+[[steps]]
+name = "lower"
+run = "hidden"
+file = "../hidden/lower.toml"
+[steps.expect]
+"space.hidden" = 0
+
+[[steps]]
+name = "two"
+run = "hidden"
+file = "../hidden/two.toml"
+[steps.expect]
+"space.hidden" = 3
+"space.visible_rank" = 123
+
+[[steps]]
+name = "pair"
+observe = "two"
+file = "../hidden/pair.toml"
+[steps.expect]
+"weak.status" = "outside"
+
+[[steps]]
+name = "three"
+run = "hidden"
+file = "../hidden/three.toml"
+[steps.expect]
+"space.hidden" = 3
+"space.visible_rank" = 362
+
+[[steps]]
+name = "volume"
+observe = "three"
+file = "../hidden/volume.toml"
+[steps.expect]
+"fit.status" = "identified"
+"weak.status" = "outside"
+
+[[steps]]
+name = "broken"
+export = "volume"
+via = "causality"
+file = "../hidden/finite.toml"
+[steps.expect]
+"cone.status" = "outside"
+
+[[steps]]
+name = "repair"
+export = "volume"
+via = "hidden"
+file = "../hidden/repair.toml"
+[steps.expect]
+"fit.status" = "family"
+"weak.sample" = "2"
+"uniform.norm_squared" = "1/8"
+
+[[steps]]
+name = "fixed"
+export = "repair"
+via = "causality"
+file = "../hidden/finite.toml"
+[steps.expect]
+"cone.status" = "inside"
+
+[[steps]]
+name = "tenth"
+observe = "repair"
+file = "../hidden/tenth.toml"
+[steps.expect]
+"fit.status" = "identified"
+"weak.status" = "passes"
+
+[[steps]]
+name = "conflict"
+observe = "volume"
+file = "../hidden/negative.toml"
+[steps.expect]
+"fit.status" = "conflict"
