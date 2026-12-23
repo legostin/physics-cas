@@ -1,0 +1,82 @@
+{
+  "extension": {
+    "conflict": {
+      "0.0.2": "2",
+      "0.1.1": "-2",
+      "1.0.0": "1",
+      "2.0.0": "-1"
+    },
+    "equations": 9,
+    "nonzero": [
+      [],
+      [],
+      []
+    ],
+    "rank": 6,
+    "status": "excluded",
+    "terms": [
+      "1",
+      "phi",
+      "chi",
+      "phi**2",
+      "chi*phi",
+      "chi**2"
+    ]
+  },
+  "format": "physics-cas/extend/1",
+  "input": {
+    "degree": 2,
+    "parameter": "s",
+    "paths": [
+      {
+        "at": [
+          "s",
+          "s"
+        ],
+        "data": [
+          [
+            "s^2"
+          ],
+          [
+            "s",
+            "phi"
+          ],
+          [
+            "s",
+            "chi"
+          ]
+        ]
+      },
+      {
+        "at": [
+          "1",
+          "1"
+        ],
+        "data": [
+          [
+            "3",
+            "phi",
+            "phi"
+          ]
+        ]
+      },
+      {
+        "at": [
+          "1",
+          "1"
+        ],
+        "data": [
+          [
+            "2",
+            "chi",
+            "chi"
+          ]
+        ]
+      }
+    ],
+    "variables": [
+      "phi",
+      "chi"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+variables = ["X", "B"]
+parameter = "s"
+degree = 4
+even = ["X", "B"]
+
+[[paths]]
+at = ["97/25*s-1/s", "s"]
+data = [["72/25*s^2-2"], ["s", "X"], ["47/25*s-1/s", "B"]]

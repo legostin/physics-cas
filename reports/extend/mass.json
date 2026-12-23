@@ -1,0 +1,66 @@
+{
+  "extension": {
+    "equations": 8,
+    "kernel": [],
+    "minimum_degree": 2,
+    "nonzero": [
+      [],
+      []
+    ],
+    "particular": "3*chi**2/2 - 2*chi*phi + 3*phi**2/2",
+    "probes": [],
+    "rank": 6,
+    "status": "unique",
+    "terms": [
+      "1",
+      "phi",
+      "chi",
+      "phi**2",
+      "chi*phi",
+      "chi**2"
+    ]
+  },
+  "format": "physics-cas/extend/1",
+  "input": {
+    "degree": 2,
+    "parameter": "s",
+    "paths": [
+      {
+        "at": [
+          "s",
+          "s"
+        ],
+        "data": [
+          [
+            "s^2"
+          ],
+          [
+            "s",
+            "phi"
+          ],
+          [
+            "s",
+            "chi"
+          ]
+        ]
+      },
+      {
+        "at": [
+          "1",
+          "1"
+        ],
+        "data": [
+          [
+            "3",
+            "phi",
+            "phi"
+          ]
+        ]
+      }
+    ],
+    "variables": [
+      "phi",
+      "chi"
+    ]
+  }
+}

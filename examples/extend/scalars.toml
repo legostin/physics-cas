@@ -1,0 +1,7 @@
+variables = ["phi", "chi"]
+parameter = "s"
+degree = 2
+
+[[paths]]
+at = ["s", "s"]
+data = [["s^2"], ["s", "phi"], ["s", "chi"]]

@@ -1,0 +1,96 @@
+{
+  "extension": {
+    "equations": 26,
+    "kernel": [
+      "a**2*b**2"
+    ],
+    "minimum_degree": 2,
+    "nonzero": [
+      [],
+      []
+    ],
+    "particular": "a**2/2 + b**2/2",
+    "probes": [
+      {
+        "base": "1",
+        "parameter": "1",
+        "path": 0,
+        "weights": [
+          "2"
+        ],
+        "wrt": [
+          "a",
+          "a"
+        ]
+      }
+    ],
+    "rank": 14,
+    "status": "family",
+    "terms": [
+      "1",
+      "a",
+      "b",
+      "a**2",
+      "a*b",
+      "b**2",
+      "a**3",
+      "a**2*b",
+      "a*b**2",
+      "b**3",
+      "a**4",
+      "a**3*b",
+      "a**2*b**2",
+      "a*b**3",
+      "b**4"
+    ]
+  },
+  "format": "physics-cas/extend/1",
+  "input": {
+    "degree": 4,
+    "parameter": "u",
+    "paths": [
+      {
+        "at": [
+          "0",
+          "u"
+        ],
+        "data": [
+          [
+            "u^2/2"
+          ],
+          [
+            "0",
+            "a"
+          ],
+          [
+            "u",
+            "b"
+          ]
+        ]
+      },
+      {
+        "at": [
+          "u",
+          "0"
+        ],
+        "data": [
+          [
+            "u^2/2"
+          ],
+          [
+            "u",
+            "a"
+          ],
+          [
+            "0",
+            "b"
+          ]
+        ]
+      }
+    ],
+    "variables": [
+      "a",
+      "b"
+    ]
+  }
+}

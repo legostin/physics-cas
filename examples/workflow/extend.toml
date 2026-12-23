@@ -1,0 +1,74 @@
+[[steps]]
+name = "geometry"
+run = "curved"
+file = "../curved/dyon.toml"
+
+[[steps]]
+name = "modes"
+export = "geometry"
+via = "duality"
+file = "../duality/two.toml"
+
+[[steps]]
+name = "cross"
+export = "modes"
+via = "channels"
+file = "../channels/cross.toml"
+[steps.expect]
+"inverse.status" = "unique"
+"inverse.models.0.fixed_basis" = true
+
+[[steps]]
+name = "contrast"
+export = "cross"
+via = "uplift"
+[steps.expect]
+"patches.left.status" = "circle_witness"
+"patches.right.status" = "no_torus"
+
+[[steps]]
+name = "dynamics"
+export = "contrast"
+via = "extend"
+file = "../extend/twist.toml"
+[steps.expect]
+"circle.status" = "superluminal"
+"circle.search.magnetic" = 1
+"circle.family.rank" = 14
+
+[[steps]]
+name = "transfer"
+observe = "dynamics"
+file = "../extend/new.toml"
+[steps.expect]
+"transfer.0.status" = "positive_superluminal"
+"transfer.1.status" = "electric_failure"
+
+[[steps]]
+name = "obstruction"
+export = "contrast"
+via = "extend"
+file = "../extend/other.toml"
+[steps.expect]
+"circle.status" = "geometry_excluded"
+
+[[steps]]
+name = "scalars"
+run = "extend"
+file = "../extend/scalars.toml"
+[steps.expect]
+"extension.status" = "family"
+
+[[steps]]
+name = "mass"
+observe = "scalars"
+file = "../extend/mass.toml"
+[steps.expect]
+"extension.status" = "unique"
+
+[[steps]]
+name = "wrong"
+observe = "mass"
+file = "../extend/wrong.toml"
+[steps.expect]
+"extension.status" = "excluded"

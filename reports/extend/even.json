@@ -1,0 +1,59 @@
+{
+  "extension": {
+    "conflict": {
+      "0.0.2": "-194/9765625",
+      "0.1.4": "1/15625",
+      "0.1.6": "1/60625"
+    },
+    "equations": 12,
+    "nonzero": [
+      [
+        "s"
+      ]
+    ],
+    "rank": 6,
+    "status": "excluded",
+    "terms": [
+      "1",
+      "X**2",
+      "B**2",
+      "X**4",
+      "B**2*X**2",
+      "B**4"
+    ]
+  },
+  "format": "physics-cas/extend/1",
+  "input": {
+    "degree": 4,
+    "even": [
+      "X",
+      "B"
+    ],
+    "parameter": "s",
+    "paths": [
+      {
+        "at": [
+          "97/25*s-1/s",
+          "s"
+        ],
+        "data": [
+          [
+            "72/25*s^2-2"
+          ],
+          [
+            "s",
+            "X"
+          ],
+          [
+            "47/25*s-1/s",
+            "B"
+          ]
+        ]
+      }
+    ],
+    "variables": [
+      "X",
+      "B"
+    ]
+  }
+}

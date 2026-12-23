@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_extend_proofs(self):
+        from physics_cas.extend_lean import LEMMAS
+        from research.extend_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"extend/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_extend_reject_wrong_stiffness(self):
+        from physics_cas.extend_lean import LEMMAS
+
+        src = (EXAMPLES / "extend/transfer.lean").read_text()
+        value = "(1/9 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(1/8 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_uplift_proofs(self):
         from physics_cas.uplift_lean import LEMMAS
         from research.uplift_checks import LEAN

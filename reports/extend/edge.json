@@ -1,0 +1,53 @@
+{
+  "circle": {
+    "interval": {
+      "horizons": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "254737/454712",
+          "260854/465631"
+        ]
+      ],
+      "lapse": "41371/125000000",
+      "margin": [
+        "-81221984752425854291325/37040768598806403102848",
+        "-9233401647501443213190/4210833986234858410561"
+      ],
+      "point": "13/25",
+      "t": "1171875/228488",
+      "t_bounds": [
+        "141022626840412564325763/37040768598806403102848",
+        "6"
+      ]
+    },
+    "patch": {
+      "boundary": "equal",
+      "constant_radius_action": "excluded",
+      "h_squared": "21/5",
+      "lambda": "21/320",
+      "q": "21/20",
+      "status": "circle_witness",
+      "threshold": "21/320"
+    },
+    "search": {
+      "admitted": [],
+      "angular": 296,
+      "electric": 0,
+      "magnetic": 0,
+      "trials": 361
+    },
+    "status": "matter_excluded"
+  },
+  "format": "physics-cas/extend/1",
+  "input": {
+    "circle": {
+      "denominator": 5,
+      "lambda": "21/320",
+      "q": "21/20",
+      "x": "13/25"
+    }
+  }
+}

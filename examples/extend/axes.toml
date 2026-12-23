@@ -1,0 +1,11 @@
+variables = ["a", "b"]
+parameter = "u"
+degree = 4
+
+[[paths]]
+at = ["0", "u"]
+data = [["u^2/2"], ["0", "a"], ["u", "b"]]
+
+[[paths]]
+at = ["u", "0"]
+data = [["u^2/2"], ["u", "a"], ["0", "b"]]

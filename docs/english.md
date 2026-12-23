@@ -101,6 +101,19 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Distinguishing actions that share entire families of solutions
+
+~~~sh
+uv run --locked python -m physics_cas extend examples/extend/scalars.toml --verify
+uv run --locked python -m physics_cas extend examples/extend/outside.toml --json build/theory.json
+uv run --locked python -m physics_cas extend --resume build/theory.json --read examples/extend/new.toml
+scripts/extend --replay
+~~~
+
+[Extend](extend.md) reconstructs a polynomial density from values and partial derivatives on rational curves. It returns the entire affine family within the degree bound and a minimal set of scalar derivative measurements that distinguishes its members.
+
+[Study 051](../research/051-extend.md) applies this engine to a charged de Sitter exterior lifted on a spacelike circle of constant radius. Two nonlinear electromagnetic actions reproduce the same background with positive local quadratic field energy. [Their wave speeds differ](../reports/extend/cones.svg). In the specified single-field ansatz, positive electric kinetic energy and real angular speeds force a characteristic speed above $\sqrt{8}c$ along the circle near the cosmological horizon. These are local predictions of theoretical candidates. The result excludes this class if metric causality is required. The analytical derivation and its novelty await independent review.
+
 ## Can electromagnetism be part of an extra dimension?
 
 ~~~sh
