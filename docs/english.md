@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Testing coupled waves and reconstructing a magnetic source
+
+~~~sh
+uv run --locked python -m physics_cas causality examples/causality/hidden.toml
+uv run --locked python -m physics_cas causality examples/causality/recover.toml --verify
+scripts/causality --replay
+~~~
+
+[Causality](causality.md) computes local wave speeds from a density for one to four Abelian fields in two to four spatial dimensions. It solves Gauss constraints and cross-checks the determinant against a first-order evolution system. It can certify a global bound over directions at one point or return an exact violating direction. Inconclusive scans are labelled `unresolved`.
+
+[Study 052](../research/052-causality.md) derives a local source criterion for a static spherical metric with a single lapse function in four dimensions. The proof assumes radially aligned Abelian fields, a derivative-free Lorentz-invariant density and strictly positive quadratic field energy. A single magnetic field suffices whenever the criterion holds. In the fixed-radius circle geometry of 051, even angular waves with zero fibre momentum violate the metric bound for any finite number of such fields with positive electric kinetic energy. Lean covers conditional algebra and compiled samples. The general argument and its priority require independent review.
+
 ## Distinguishing actions that share entire families of solutions
 
 ~~~sh

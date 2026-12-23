@@ -1,0 +1,58 @@
+{
+  "format": "physics-cas/causality/1",
+  "input": {
+    "radial": {
+      "lapse": "1 - 2/r + 1/(4*r^2)"
+    }
+  },
+  "radial": {
+    "bound_for_positive_flux_and_nonpositive_slope": "1",
+    "cuts": "r*(4*r**2 - 8*r + 1)/4",
+    "density_on_path": "-1/(2*r**4)",
+    "flux": "1",
+    "magnetic_density": "-X",
+    "magnetic_stiffness": "1",
+    "open_cells": [
+      {
+        "angular_squared_at_least": "1",
+        "cell": 0,
+        "flux": "1",
+        "lapse": "4084861/152100",
+        "magnetic_speed_squared": "1",
+        "sample": "195/2911",
+        "slope": "0",
+        "source": "magnetic",
+        "status": "rigid"
+      },
+      {
+        "cell": 1,
+        "lapse": "-3/4",
+        "sample": "1",
+        "slope": "0",
+        "status": "nonstatic"
+      },
+      {
+        "angular_squared_at_least": "1",
+        "cell": 2,
+        "flux": "1",
+        "lapse": "92604733/278422596",
+        "magnetic_speed_squared": "1",
+        "sample": "8343/2911",
+        "slope": "0",
+        "source": "magnetic",
+        "status": "rigid"
+      }
+    ],
+    "positive_roots": [
+      [
+        "390/2911",
+        "571/4262"
+      ],
+      [
+        "7953/4262",
+        "5432/2911"
+      ]
+    ],
+    "slope": "0"
+  }
+}

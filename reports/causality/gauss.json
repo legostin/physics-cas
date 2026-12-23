@@ -1,0 +1,133 @@
+{
+  "cone": {
+    "status": "outside",
+    "witness": {
+      "amplitude": [
+        "-1/2",
+        "1"
+      ],
+      "normal": [
+        "1",
+        "0"
+      ],
+      "value": "-1/4"
+    }
+  },
+  "energy": {
+    "electric": {
+      "negative": 0,
+      "positive": 2,
+      "zero": 0
+    },
+    "magnetic": {
+      "negative": 0,
+      "positive": 1,
+      "zero": 0
+    }
+  },
+  "format": "physics-cas/causality/1",
+  "input": {
+    "density": [
+      "(a1^2 + a2^2 - a12^2 + a1*a12)/2"
+    ],
+    "dimension": 2,
+    "fields": [
+      "a"
+    ],
+    "normals": {
+      "x": [
+        "1",
+        "0"
+      ],
+      "y": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "modes": {
+    "x": {
+      "at_light_cone": [
+        {
+          "negative": 1,
+          "positive": 0,
+          "zero": 0
+        },
+        {
+          "negative": 1,
+          "positive": 0,
+          "zero": 0
+        }
+      ],
+      "constraint_zeros": 1,
+      "determinant": "(4*v**2 - 5)/4",
+      "longitudinal_correction": true,
+      "nonreal": 0,
+      "normal": [
+        "1",
+        "0"
+      ],
+      "polarizations": 1,
+      "real": [
+        [
+          "-21246/19003",
+          "-6119/5473",
+          1
+        ],
+        [
+          "6119/5473",
+          "21246/19003",
+          1
+        ]
+      ]
+    },
+    "y": {
+      "at_light_cone": [
+        {
+          "negative": 1,
+          "positive": 0,
+          "zero": 0
+        },
+        {
+          "negative": 0,
+          "positive": 1,
+          "zero": 0
+        }
+      ],
+      "constraint_zeros": 1,
+      "determinant": "v**2 - v - 1",
+      "longitudinal_correction": false,
+      "nonreal": 0,
+      "normal": [
+        "0",
+        "1"
+      ],
+      "polarizations": 1,
+      "real": [
+        [
+          "-10946/17711",
+          "-6765/10946",
+          1
+        ],
+        [
+          "17711/10946",
+          "28657/17711",
+          1
+        ]
+      ]
+    }
+  },
+  "system": {
+    "hessian": {
+      "0,0": "1",
+      "0,2": "1/2",
+      "1,1": "1",
+      "2,2": "-1"
+    },
+    "order": [
+      "a1",
+      "a2",
+      "a12"
+    ]
+  }
+}

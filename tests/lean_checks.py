@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_causality_proofs(self):
+        from physics_cas.causality_lean import LEMMAS
+        from research.causality_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"causality/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_causality_reject_wrong_witness(self):
+        from physics_cas.causality_lean import LEMMAS
+
+        src = (EXAMPLES / "causality/gauss.lean").read_text()
+        value = "(-1/4 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(-1/3 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_extend_proofs(self):
         from physics_cas.extend_lean import LEMMAS
         from research.extend_checks import LEAN

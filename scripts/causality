@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/causality
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/causality [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.causality_checks "$out" --verify
+else
+    uv run --locked python -m research.causality_checks "$out"
+fi
+uv run --locked python -m research.causality_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in mixed three four more aligned hidden coupled plane gauss hayward rn recover identities; do
+    record reports/causality "$name.json"
+done
+record reports/causality speeds.svg
+record reports/workflow causality.json
+for name in gauss hidden coupled hayward rn mixed aligned recover; do
+    record examples/causality "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

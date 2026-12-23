@@ -1,0 +1,103 @@
+{
+  "cone": {
+    "planes": [
+      {
+        "degrees": [
+          4,
+          8
+        ],
+        "plane": [
+          1,
+          2
+        ]
+      }
+    ],
+    "status": "inside",
+    "symmetry": {
+      "axes": [
+        1,
+        2
+      ],
+      "boosts": [],
+      "rotations": []
+    }
+  },
+  "energy": {
+    "electric": {
+      "negative": 0,
+      "positive": 2,
+      "zero": 0
+    },
+    "magnetic": {
+      "negative": 0,
+      "positive": 1,
+      "zero": 0
+    }
+  },
+  "format": "physics-cas/causality/1",
+  "input": {
+    "density": [
+      "(a1^2 + a2^2)/2 - a12^2/4 + a1*a12/8"
+    ],
+    "dimension": 2,
+    "fields": [
+      "a"
+    ],
+    "normals": {
+      "y": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "modes": {
+    "y": {
+      "at_light_cone": [
+        {
+          "negative": 0,
+          "positive": 1,
+          "zero": 0
+        },
+        {
+          "negative": 0,
+          "positive": 1,
+          "zero": 0
+        }
+      ],
+      "constraint_zeros": 1,
+      "determinant": "(4*v**2 - v - 2)/4",
+      "longitudinal_correction": false,
+      "nonreal": 0,
+      "normal": [
+        "0",
+        "1"
+      ],
+      "polarizations": 1,
+      "real": [
+        [
+          "-6299/10621",
+          "-8644/14575",
+          1
+        ],
+        [
+          "10621/12598",
+          "12598/14943",
+          1
+        ]
+      ]
+    }
+  },
+  "system": {
+    "hessian": {
+      "0,0": "1",
+      "0,2": "1/8",
+      "1,1": "1",
+      "2,2": "-1/2"
+    },
+    "order": [
+      "a1",
+      "a2",
+      "a12"
+    ]
+  }
+}

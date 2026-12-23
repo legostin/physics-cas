@@ -1,0 +1,41 @@
+[[steps]]
+name = "parent"
+run = "extend"
+file = "../extend/outside.toml"
+[steps.expect]
+"circle.status" = "superluminal"
+
+[[steps]]
+name = "mixed"
+export = "parent"
+via = "causality"
+file = "../causality/mixed.toml"
+[steps.expect]
+"ward.slope" = "0"
+"cone.status" = "outside"
+"modes.angular.polarizations" = 6
+"modes.fibre.nonreal" = 0
+
+[[steps]]
+name = "more"
+observe = "mixed"
+file = "../causality/more.toml"
+[steps.expect]
+"modes.slant.nonreal" = 0
+"modes.radial.nonreal" = 0
+
+[[steps]]
+name = "hidden"
+run = "causality"
+file = "../causality/hidden.toml"
+[steps.expect]
+"cone.status" = "outside"
+"cone.coefficient" = 3
+
+[[steps]]
+name = "hayward"
+run = "causality"
+file = "../causality/hayward.toml"
+[steps.expect]
+"radial.open_cells.4.status" = "excluded"
+"radial.open_cells.4.source" = "metric_excluded"

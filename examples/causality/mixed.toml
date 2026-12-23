@@ -1,0 +1,7 @@
+[mix]
+fields = 2
+action = 1
+
+[normals]
+angular = ["0", "1", "0", "0"]
+fibre = ["0", "0", "0", "1"]

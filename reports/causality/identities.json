@@ -1,0 +1,37 @@
+{
+  "metric": {
+    "flux": "r**4*Derivative(f(r), (r, 2)) - 2*r**2*f(r) + 2*r**2",
+    "hayward": "36*M*r**7*w/(r**3 + w)**3",
+    "hayward_floor": "(4*r**3 - 5*w)/(2*(r**3 + w))",
+    "slope": "-18*M*r**7*w*(2*r**3 - 7*w)/(r**3 + w)**4"
+  },
+  "mixed": [
+    {
+      "above_one": {
+        "angular": 2,
+        "fibre": 2
+      },
+      "fibre_trial_squared": "301890571145366886938411767474680259238400/6356178328321278427102933483741960608343",
+      "fields": 2,
+      "independent_hessian_entries": 210
+    },
+    {
+      "above_one": {
+        "angular": 3,
+        "fibre": 3
+      },
+      "fibre_trial_squared": "1671745946363269259304505503465015767669281363200/39061276909163734463507892817053070778052093907",
+      "fields": 3,
+      "independent_hessian_entries": 465
+    },
+    {
+      "above_one": {
+        "angular": 4,
+        "fibre": 4
+      },
+      "fibre_trial_squared": "1020138422278192329635308859253749248726674188778482287226265600/21478797403828428252527941999340068431393907402525000112962487",
+      "fields": 4,
+      "independent_hessian_entries": 820
+    }
+  ]
+}

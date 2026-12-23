@@ -1,0 +1,6 @@
+dimension = 2
+fields = ["a"]
+density = ["(a1^2 + a2^2)/2 - a12^2/4 + a1*a12/8"]
+
+[normals]
+y = ["0", "1"]
