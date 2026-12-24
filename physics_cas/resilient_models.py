@@ -162,6 +162,12 @@ def from_collision(spec):
     return names, parent["basis"], rows, menu, pulses
 
 
+def from_amplitude(spec):
+    from . import amplitude
+
+    return amplitude.samples(spec["amplitude"], spec["scans"])
+
+
 def read(spec):
     check(isinstance(spec, dict))
     modes = {
@@ -169,6 +175,7 @@ def read(spec):
         "enclose": (from_enclose, set()),
         "repair": (from_repair, set()),
         "collision": (from_collision, {"scans"}),
+        "amplitude": (from_amplitude, {"scans"}),
     }
     found = modes.keys() & spec.keys()
     check(len(found) == 1)
@@ -210,7 +217,7 @@ def read(spec):
         and not (spec.get("precision") and tolerance is not None)
     )
     opts = spec.get("options", {})
-    check(isinstance(opts, dict) and not (mode == "collision" and opts))
+    check(isinstance(opts, dict) and not (mode in ("collision", "amplitude") and opts))
     symbols(list(opts))
     for key, entry in sorted(opts.items()):
         check(isinstance(entry, list) and len(entry) == 4)

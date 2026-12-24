@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "amplitude",
     "resilient",
     "collision",
     "hidden",
@@ -108,6 +109,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "amplitude",
             "resilient",
             "collision",
             "hidden",
@@ -132,7 +134,16 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
-    if kind in ("collision", "enclose", "repair") and attrs.get("via") == "resilient":
+    if kind == "resilient" and attrs == {"via": "amplitude"}:
+        return commands.engine("amplitude").study({"measurements": parent["input"]})
+    if kind == "amplitude" and attrs.get("via") == "amplitude":
+        require(
+            set(attrs) == {"via", "data"}
+            and isinstance(data, dict)
+            and ("weights" in data or "shadow" in data)
+        )
+        return api.observe(parent, data)
+    if kind in ("collision", "enclose", "repair", "amplitude") and attrs.get("via") == "resilient":
         require(set(attrs) == {"via", "data"} and isinstance(data, dict) and kind not in data)
         return commands.engine("resilient").study({kind: parent["input"], **data})
     if kind == "causality" and attrs.get("via") == "atlas":

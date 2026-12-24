@@ -1,0 +1,4 @@
+spin = [4, 4]
+masses2 = ["1", "10", "2", "0"]
+pole_cap = 3
+contact_layers = 4

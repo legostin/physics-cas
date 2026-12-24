@@ -1,0 +1,4 @@
+masses2 = ["1", "10"]
+[gravity]
+FK = "2"
+FF = "s*u*(s+u)"

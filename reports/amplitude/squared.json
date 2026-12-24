@@ -1,0 +1,48 @@
+{
+  "factorizations": [
+    {
+      "factors": [
+        [
+          "F*s**2*u + F*s*u**2 + K",
+          2
+        ]
+      ],
+      "polynomial": "F**2*s**4*u**2 + 2*F**2*s**3*u**3 + F**2*s**2*u**4 + 2*F*K*s**2*u + 2*F*K*s*u**2 + K**2",
+      "scale": "1"
+    }
+  ],
+  "format": "physics-cas/amplitude/1",
+  "input": {
+    "gravity": {
+      "FF": "s*u*(s+u)",
+      "FK": "2"
+    },
+    "masses2": [
+      "1",
+      "10"
+    ]
+  },
+  "objective": "factor",
+  "residual": [
+    "0",
+    "0",
+    "0"
+  ],
+  "scope": "tensor",
+  "status": "square",
+  "target": [
+    "1",
+    "2*s**2*u + 2*s*u**2",
+    "s**4*u**2 + 2*s**3*u**3 + s**2*u**4"
+  ],
+  "witness": [
+    {
+      "f": "s + u",
+      "g": "0"
+    },
+    {
+      "f": "s + u",
+      "g": "0"
+    }
+  ]
+}

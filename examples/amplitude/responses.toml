@@ -1,0 +1,8 @@
+# Synthetic helicity amplitudes. Both labB values are deliberately corrupted.
+[opened]
+a0 = "-2/17"
+a1 = "-106973/29600"
+b0 = "7"
+b1 = "11"
+c0 = "-1"
+c1 = "-10103/350"

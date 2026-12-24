@@ -1,0 +1,103 @@
+[[steps]]
+name = "photon"
+run = "amplitude"
+file = "../amplitude/photon.toml"
+[steps.expect]
+pole = 0
+numerator = "K"
+
+[[steps]]
+name = "mixed"
+run = "amplitude"
+file = "../amplitude/mixed.toml"
+[steps.expect]
+pole = 1
+numerator = "-K*P"
+"trials.1.dimension" = 0
+
+[[steps]]
+name = "gravity"
+run = "amplitude"
+file = "../amplitude/gravity.toml"
+[steps.expect]
+pole = 1
+numerator = "-K**2"
+"trials.1.dimension" = 1
+"four_dimensional.shadows.local1_1.local0_0" = "1/2"
+
+[[steps]]
+name = "single"
+export = "gravity"
+via = "amplitude"
+file = "../amplitude/shadow.toml"
+[steps.expect]
+status = "square"
+
+[[steps]]
+name = "both"
+observe = "single"
+file = "../amplitude/second.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "pair"
+run = "amplitude"
+file = "../amplitude/pair.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "squared"
+run = "amplitude"
+file = "../amplitude/squared.toml"
+[steps.expect]
+status = "square"
+residual = ["0","0","0"]
+
+[[steps]]
+name = "higher"
+run = "amplitude"
+file = "../amplitude/higher.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "four"
+run = "amplitude"
+file = "../amplitude/four.toml"
+[steps.expect]
+pole = 3
+"four_dimensional.relations" = {}
+
+[[steps]]
+name = "planes"
+run = "amplitude"
+file = "../amplitude/planes.toml"
+[steps.expect]
+"four_dimensional.independent" = ["pole0", "local0_0", "local1_0", "local1_1"]
+
+[[steps]]
+name = "plan"
+export = "planes"
+via = "resilient"
+file = "../amplitude/design.toml"
+[steps.expect]
+"plan.cost" = 6
+"plan.selected" = ["a0","a1","b0","b1","c0","c1"]
+"plan.diameter" = "32/729"
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../amplitude/responses.toml"
+[steps.expect]
+status = "resolved"
+ranges = [["728/729","730/729"]]
+
+[[steps]]
+name = "screen"
+export = "opened"
+via = "amplitude"
+[steps.expect]
+status = "excluded"

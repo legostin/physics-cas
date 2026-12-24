@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/amplitude
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/amplitude [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.amplitude_checks "$out" --verify
+else
+    uv run --locked python -m research.amplitude_checks "$out"
+fi
+uv run --locked python -m research.amplitude_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in photon mixed gravity single both pair squared higher four planes plan opened screen controls; do
+    record reports/amplitude "$name.json"
+done
+record reports/amplitude transfer.svg
+record reports/workflow amplitude.json
+for name in photon mixed gravity single both squared higher screen; do
+    record examples/amplitude "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

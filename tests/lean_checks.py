@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_amplitude_proofs(self):
+        from physics_cas.amplitude_lean import LEMMAS
+        from research.amplitude_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"amplitude/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_amplitude_reject_false_identity(self):
+        from physics_cas.amplitude_lean import LEMMAS
+
+        src = (EXAMPLES / "amplitude/single.lean").read_text()
+        value = "= (F^2/4)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "= (F^2/3)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_resilient_proofs(self):
         from physics_cas.resilient_lean import LEMMAS
         from research.resilient_checks import LEAN

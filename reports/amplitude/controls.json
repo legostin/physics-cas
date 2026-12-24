@@ -1,0 +1,237 @@
+{
+  "design": {
+    "best": [
+      6,
+      [
+        "a0",
+        "a1",
+        "b0",
+        "b1",
+        "c0",
+        "c1"
+      ],
+      "32/729"
+    ],
+    "diameters": {
+      "labA": "32/729",
+      "labB": "128/18225",
+      "labC": "2/729",
+      "labD": "9248/18225"
+    },
+    "subsets": 256,
+    "successful": 4
+  },
+  "determinant": "(b*d + s*w + u*w)*(-2*a*c*s - 2*a*c*u - 2*a*d*u - 2*b*c*s + b*d*m + m*s*w + m*u*w + 2*s*u*w)",
+  "ideal": {
+    "a0": "-2/17",
+    "a1": "-106973/29600",
+    "b0": "-2/5",
+    "b1": "-22277/1664",
+    "c0": "-1",
+    "c1": "-10103/350",
+    "d0": "-2/65",
+    "d1": "-1021757/1229984"
+  },
+  "scan": [
+    {
+      "columns": 4,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 0,
+      "spin": [
+        1,
+        0
+      ]
+    },
+    {
+      "columns": 11,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 0,
+      "spin": [
+        1,
+        1
+      ]
+    },
+    {
+      "columns": 9,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 1,
+      "spin": [
+        2,
+        0
+      ]
+    },
+    {
+      "columns": 26,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 1,
+      "spin": [
+        2,
+        1
+      ]
+    },
+    {
+      "columns": 48,
+      "independent_rank_check": true,
+      "nullity": 1,
+      "pole": 1,
+      "spin": [
+        2,
+        2
+      ]
+    },
+    {
+      "columns": 16,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 2,
+      "spin": [
+        3,
+        0
+      ]
+    },
+    {
+      "columns": 47,
+      "independent_rank_check": true,
+      "nullity": 0,
+      "pole": 2,
+      "spin": [
+        3,
+        1
+      ]
+    },
+    {
+      "columns": 90,
+      "independent_rank_check": true,
+      "nullity": 1,
+      "pole": 2,
+      "spin": [
+        3,
+        2
+      ]
+    },
+    {
+      "columns": 140,
+      "independent_rank_check": true,
+      "nullity": 2,
+      "pole": 2,
+      "spin": [
+        3,
+        3
+      ]
+    },
+    {
+      "columns": 25,
+      "independent_rank_check": false,
+      "nullity": 0,
+      "pole": 3,
+      "spin": [
+        4,
+        0
+      ]
+    },
+    {
+      "columns": 74,
+      "independent_rank_check": false,
+      "nullity": 0,
+      "pole": 3,
+      "spin": [
+        4,
+        1
+      ]
+    },
+    {
+      "columns": 144,
+      "independent_rank_check": false,
+      "nullity": 1,
+      "pole": 3,
+      "spin": [
+        4,
+        2
+      ]
+    },
+    {
+      "columns": 230,
+      "independent_rank_check": false,
+      "nullity": 3,
+      "pole": 3,
+      "spin": [
+        4,
+        3
+      ]
+    },
+    {
+      "columns": 325,
+      "independent_rank_check": false,
+      "nullity": 4,
+      "pole": 3,
+      "spin": [
+        4,
+        4
+      ]
+    },
+    {
+      "columns": 36,
+      "independent_rank_check": false,
+      "nullity": 0,
+      "pole": 4,
+      "spin": [
+        5,
+        0
+      ]
+    },
+    {
+      "columns": 107,
+      "independent_rank_check": false,
+      "nullity": 0,
+      "pole": 4,
+      "spin": [
+        5,
+        1
+      ]
+    },
+    {
+      "columns": 210,
+      "independent_rank_check": false,
+      "nullity": 1,
+      "pole": 4,
+      "spin": [
+        5,
+        2
+      ]
+    },
+    {
+      "columns": 340,
+      "independent_rank_check": false,
+      "nullity": 3,
+      "pole": 4,
+      "spin": [
+        5,
+        3
+      ]
+    },
+    {
+      "columns": 490,
+      "independent_rank_check": false,
+      "nullity": 6,
+      "pole": 4,
+      "spin": [
+        5,
+        4
+      ]
+    },
+    {
+      "columns": 651,
+      "independent_rank_check": false,
+      "nullity": 6,
+      "pole": 4,
+      "spin": [
+        5,
+        5
+      ]
+    }
+  ]
+}

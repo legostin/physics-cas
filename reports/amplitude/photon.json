@@ -1,0 +1,63 @@
+{
+  "basis": {
+    "local0_0": "F",
+    "local1_0": "F*(-s - u)",
+    "local1_1": "K"
+  },
+  "bose": true,
+  "contacts": [
+    {
+      "columns": 6,
+      "dimension": 1,
+      "equations": 10,
+      "rank": 5,
+      "weight": 2
+    },
+    {
+      "columns": 11,
+      "dimension": 2,
+      "equations": 17,
+      "rank": 9,
+      "weight": 4
+    }
+  ],
+  "denominator": "s*u",
+  "format": "physics-cas/amplitude/1",
+  "four_dimensional": {
+    "independent": [
+      "local0_0",
+      "local1_0",
+      "local1_1"
+    ],
+    "masses2": [
+      "0"
+    ],
+    "relations": {},
+    "shadows": {}
+  },
+  "generators": {
+    "F": "-b*d - s*w - u*w",
+    "K": "a*c*s + a*c*u + a*d*u + b*c*s - s*u*w",
+    "P": "a*s + a*u + b*s"
+  },
+  "input": {
+    "contact_layers": 2,
+    "spin": [
+      1,
+      1
+    ]
+  },
+  "numerator": "K",
+  "objective": "poles",
+  "pole": 0,
+  "status": "found",
+  "trials": [
+    {
+      "columns": 11,
+      "dimension": 0,
+      "equations": 27,
+      "pole": 0,
+      "rank": 11
+    }
+  ]
+}

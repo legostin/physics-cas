@@ -1,0 +1,50 @@
+{
+  "factorizations": [
+    {
+      "factors": [],
+      "polynomial": "1",
+      "scale": "1"
+    },
+    {
+      "factors": [],
+      "polynomial": "1",
+      "scale": "1"
+    }
+  ],
+  "format": "physics-cas/amplitude/1",
+  "input": {
+    "gravity": {
+      "FF": "1/2",
+      "FK": "1",
+      "KK": "0",
+      "pole": "0"
+    },
+    "masses2": [
+      "1"
+    ],
+    "mixed": true
+  },
+  "objective": "factor",
+  "residual": [
+    "0",
+    "s**2*u + s*u**2",
+    "s**2*u/2 + s*u**2/2"
+  ],
+  "scope": "helicities",
+  "status": "square",
+  "target": [
+    "1",
+    "s**2*u + s*u**2",
+    "s**2*u/2 + s*u**2/2"
+  ],
+  "witness": [
+    {
+      "f": "0",
+      "g": "0"
+    },
+    {
+      "f": "0",
+      "g": "0"
+    }
+  ]
+}

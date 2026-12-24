@@ -1,0 +1,14 @@
+spin = [2, 2]
+masses2 = ["1", "10"]
+contact_layers = 2
+
+# Centre-of-mass energy, tan(theta/2), relative helicity sign, index of mass square.
+[probes]
+a0 = ["2", "1/2", 1, 0]
+a1 = ["4", "1/2", 1, 1]
+b0 = ["2", "1", 1, 0]
+b1 = ["4", "1", 1, 1]
+c0 = ["2", "2", 1, 0]
+c1 = ["4", "2", 1, 1]
+d0 = ["2", "1/4", 1, 0]
+d1 = ["4", "1/4", 1, 1]

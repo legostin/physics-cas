@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Testing a relation between gravity and electromagnetism
+
+~~~sh
+uv run --locked python -m physics_cas amplitude examples/amplitude/gravity.toml
+uv run --locked python -m physics_cas workflow examples/workflow/amplitude.toml
+scripts/amplitude --replay
+~~~
+
+[Amplitude](amplitude.md) reconstructs four-point functions from scalar exchange residues and Ward identities. It finds the lowest required order of the third pole and resolves local interactions by helicity and mass. An inverse solver tests whether two photon amplitudes with polynomial corrections can reproduce a given gravitational amplitude with a fixed kinematic prefactor.
+
+[Study 058](../research/058-amplitude.md) recovers the known minimal factorization and constructs an interaction that mimics it at every energy and angle for one scalar mass. A second mass rules out even two distinct common photon factors for this example. A [synthetic test](../reports/amplitude/transfer.svg) excludes all such products within a four-parameter family despite one faulty lab. The calculation assumes signed helicity amplitudes and common coefficients across species. It makes no claim of physical unification or scientific priority.
+
 ## Choosing experiments when a whole series may fail
 
 ~~~sh
