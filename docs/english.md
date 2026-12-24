@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Reconstructing interactions from total intensities
+
+~~~sh
+uv run --locked python -m physics_cas intensity examples/intensity/two.toml
+uv run --locked python -m physics_cas workflow examples/workflow/intensity.toml
+scripts/intensity --replay
+~~~
+
+[Intensity](intensity.md) searches for common real polynomial interactions that produce identical summed helicity intensities. It selects a new measurement and recovers the coefficients from exact finite grids. A separate interface turns pairs of squared norms of affine signals into exact linear constraints under a shared unrestricted offset when the quadratic terms cancel.
+
+[Study 059](../research/059-intensity.md) gives a sharp mass count in this model. For spin two the first ambiguity with two distinct positive masses occurs at weight 11. A third mass [separates the pair](../reports/intensity/helicity.svg). In a smaller four-parameter family, 12 of 16 noisy synthetic readings suffice to bound one coupling even with a faulty lab. The same data exclude all products in the chosen class. The general weight bound is analytic. Lean checks polynomial uniqueness under a specified matrix condition, concrete witnesses and selected inequalities.
+
 ## Testing a relation between gravity and electromagnetism
 
 ~~~sh

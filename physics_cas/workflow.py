@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "intensity",
     "amplitude",
     "resilient",
     "collision",
@@ -109,6 +110,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "intensity",
             "amplitude",
             "resilient",
             "collision",
@@ -134,6 +136,13 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "intensity" and attrs == {"via": "amplitude"}:
+        from .intensity_series import factor
+
+        return factor(parent)
+    if kind == "amplitude" and attrs.get("via") == "intensity":
+        require(set(attrs) == {"via", "data"} and isinstance(data, dict) and set(data) == {"pairs"})
+        return commands.engine("intensity").study({"amplitude": parent["input"], **data})
     if kind == "resilient" and attrs == {"via": "amplitude"}:
         return commands.engine("amplitude").study({"measurements": parent["input"]})
     if kind == "amplitude" and attrs.get("via") == "amplitude":
@@ -143,7 +152,10 @@ def submit(step, reports):
             and ("weights" in data or "shadow" in data)
         )
         return api.observe(parent, data)
-    if kind in ("collision", "enclose", "repair", "amplitude") and attrs.get("via") == "resilient":
+    if (
+        kind in ("collision", "enclose", "repair", "amplitude", "intensity")
+        and attrs.get("via") == "resilient"
+    ):
         require(set(attrs) == {"via", "data"} and isinstance(data, dict) and kind not in data)
         return commands.engine("resilient").study({kind: parent["input"], **data})
     if kind == "causality" and attrs.get("via") == "atlas":

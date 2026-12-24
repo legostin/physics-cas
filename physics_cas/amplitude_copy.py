@@ -207,7 +207,12 @@ def screen(spec):
 
     check(set(spec) == {"measurements"} and isinstance(spec["measurements"], dict))
     raw = spec["measurements"]
-    model = raw.get("amplitude")
+    if "intensity" in raw:
+        source = raw["intensity"]
+        check(isinstance(source, dict))
+        model = source.get("amplitude")
+    else:
+        model = raw.get("amplitude")
     check(isinstance(model, dict) and model.get("spin") == [2, 2])
     p = experiment(raw)
     check(

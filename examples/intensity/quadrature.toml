@@ -1,0 +1,11 @@
+terms = 0
+always = ["x", "y"]
+faults = 0
+target = ["1","1"]
+tolerance = "0"
+[scans]
+real = ["realLab","0","0",2]
+imag = ["imagLab","0","0",2]
+[opened]
+real = ["11","3"]
+imag = ["10","14"]

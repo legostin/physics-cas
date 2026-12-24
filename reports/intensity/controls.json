@@ -1,0 +1,108 @@
+{
+  "design": {
+    "best": [
+      12,
+      [
+        "a0",
+        "a1",
+        "b0",
+        "b1",
+        "c0",
+        "c1"
+      ],
+      "101/7500"
+    ],
+    "ideal": {
+      "a0": [
+        "7339/18",
+        "6059131/450"
+      ],
+      "a1": [
+        "10838/9",
+        "66614/9"
+      ],
+      "b0": [
+        "7375/18",
+        "1157321/200"
+      ],
+      "b1": [
+        "10856/9",
+        "2558"
+      ],
+      "c0": [
+        "7411/18",
+        "140281/72"
+      ],
+      "c1": [
+        "10874/9",
+        "8696/9"
+      ],
+      "d0": [
+        "2606322750697/285768",
+        "3469320102025/329672"
+      ],
+      "d1": [
+        "318109158098/35721",
+        "424139124714/41209"
+      ]
+    },
+    "subsets": 65536,
+    "successful": 16,
+    "widths": {
+      "labA": [
+        "3/20",
+        "3/2000"
+      ],
+      "labB": [
+        "6/35",
+        "3/1750"
+      ],
+      "labC": [
+        "6/25",
+        "3/1250"
+      ],
+      "labD": [
+        "5481/25",
+        "5481/2500"
+      ]
+    }
+  },
+  "family": [
+    {
+      "columns": 15,
+      "extra_mass_nullity": 0,
+      "independent_rank": true,
+      "nullity": 1,
+      "spin": 1,
+      "weight": 5
+    },
+    {
+      "columns": 76,
+      "extra_mass_nullity": 0,
+      "independent_rank": true,
+      "nullity": 1,
+      "spin": 2,
+      "weight": 11
+    },
+    {
+      "columns": 211,
+      "extra_mass_nullity": 0,
+      "independent_rank": false,
+      "nullity": 1,
+      "spin": 3,
+      "weight": 17
+    },
+    {
+      "columns": 453,
+      "extra_mass_nullity": 0,
+      "independent_rank": false,
+      "nullity": 1,
+      "spin": 4,
+      "weight": 23
+    }
+  ],
+  "grid": {
+    "helicity_contrasts": 27,
+    "raw_grid": 588
+  }
+}

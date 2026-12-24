@@ -1,0 +1,92 @@
+[[steps]]
+name = "two"
+run = "intensity"
+file = "../intensity/two.toml"
+[steps.expect]
+status = "ambiguous"
+first_weight = 11
+"next.mass2" = "3"
+
+[[steps]]
+name = "three"
+observe = "two"
+file = "../intensity/third.toml"
+[steps.expect]
+status = "injective"
+"plan.readings" = 588
+
+[[steps]]
+name = "left"
+observe = "two"
+file = "../intensity/left.toml"
+[steps.expect]
+status = "recovered"
+
+[[steps]]
+name = "right"
+observe = "two"
+file = "../intensity/right.toml"
+[steps.expect]
+status = "recovered"
+
+[[steps]]
+name = "products"
+export = "left"
+via = "amplitude"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "gravity"
+run = "amplitude"
+file = "../intensity/gravity.toml"
+[steps.expect]
+"four_dimensional.independent" = ["pole0","local0_0","local1_0","local1_1"]
+
+[[steps]]
+name = "pairs"
+export = "gravity"
+via = "intensity"
+file = "../intensity/pairs.toml"
+[steps.expect]
+status = "affine"
+
+[[steps]]
+name = "plan"
+export = "pairs"
+via = "resilient"
+file = "../intensity/design.toml"
+[steps.expect]
+"plan.cost" = 12
+"plan.diameter" = "101/7500"
+
+[[steps]]
+name = "opened"
+observe = "plan"
+file = "../intensity/responses.toml"
+[steps.expect]
+status = "resolved"
+ranges = [["23899/24000","24101/24000"]]
+
+[[steps]]
+name = "screen"
+export = "opened"
+via = "amplitude"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "reference"
+run = "intensity"
+file = "../intensity/reference.toml"
+[steps.expect]
+"pairs.real.row" = ["4","0"]
+"pairs.imag.row" = ["0","4"]
+
+[[steps]]
+name = "quadrature"
+export = "reference"
+via = "resilient"
+file = "../intensity/quadrature.toml"
+[steps.expect]
+ranges = [["1","1"]]

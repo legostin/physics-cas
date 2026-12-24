@@ -1,0 +1,16 @@
+terms = 0
+always = ["pole0", "local0_0", "local1_0", "local1_1"]
+faults = 1
+target = ["0", "0", "0", "1"]
+tolerance = "1/50"
+
+# Fault group, two absolute errors, cost of both readings.
+[scans]
+a0 = ["labA", "1/100", "1/100", 2]
+a1 = ["labA", "1/100", "1/100", 2]
+b0 = ["labB", "1/100", "1/100", 2]
+b1 = ["labB", "1/100", "1/100", 2]
+c0 = ["labC", "1/100", "1/100", 2]
+c1 = ["labC", "1/100", "1/100", 2]
+d0 = ["labD", "1/100", "1/100", 2]
+d1 = ["labD", "1/100", "1/100", 2]

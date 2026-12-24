@@ -25,6 +25,32 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_intensity_proofs(self):
+        from physics_cas.amplitude_lean import LEMMAS as screen_lemmas
+        from physics_cas.intensity_lean import LEMMAS
+        from research.intensity_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"intensity/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=screen_lemmas if name == "screen" else LEMMAS,
+                )
+
+    def test_intensity_reject_false_identity(self):
+        from physics_cas.intensity_lean import LEMMAS
+
+        src = (EXAMPLES / "intensity/two.lean").read_text()
+        value = "16*t^3*z^5"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "15*t^3*z^5", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_amplitude_proofs(self):
         from physics_cas.amplitude_lean import LEMMAS
         from research.amplitude_checks import LEAN

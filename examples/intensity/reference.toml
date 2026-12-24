@@ -1,0 +1,5 @@
+# Complex amplitude x + i y. Each packet uses two settings of a reference.
+names = ["x", "y"]
+[pairs]
+real = [[["1","1","0"],["0","0","1"]], [["-1","1","0"],["0","0","1"]]]
+imag = [[["0","1","0"],["1","0","1"]], [["0","1","0"],["-1","0","1"]]]

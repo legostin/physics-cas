@@ -1,0 +1,3 @@
+branch = "right"
+mode = "spectra"
+masses2 = ["1", "2", "3"]

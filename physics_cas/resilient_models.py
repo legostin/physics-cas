@@ -169,6 +169,8 @@ def from_amplitude(spec):
 
 
 def read(spec):
+    from .intensity_pairs import reading, samples
+
     check(isinstance(spec, dict))
     modes = {
         "names": (direct, {"rows"}),
@@ -176,6 +178,7 @@ def read(spec):
         "repair": (from_repair, set()),
         "collision": (from_collision, {"scans"}),
         "amplitude": (from_amplitude, {"scans"}),
+        "intensity": (samples, {"scans"}),
     }
     found = modes.keys() & spec.keys()
     check(len(found) == 1)
@@ -217,7 +220,7 @@ def read(spec):
         and not (spec.get("precision") and tolerance is not None)
     )
     opts = spec.get("options", {})
-    check(isinstance(opts, dict) and not (mode in ("collision", "amplitude") and opts))
+    check(isinstance(opts, dict) and not (mode in ("collision", "amplitude", "intensity") and opts))
     symbols(list(opts))
     for key, entry in sorted(opts.items()):
         check(isinstance(entry, list) and len(entry) == 4)
@@ -243,7 +246,8 @@ def read(spec):
         if g != TRUST:
             symbols([g])
         if r.name in opened:
-            r = Band(r.name, r.row, r.fixed, num(opened[r.name]), r.width)
+            value = reading(opened[r.name]) if mode == "intensity" else num(opened[r.name])
+            r = Band(r.name, r.row, r.fixed, value, r.width)
         if r.y is None:
             options.append(Sample(g, r, natural(costs.get(r.name, item.cost), 1, 10**6)))
         else:

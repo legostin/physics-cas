@@ -1,0 +1,133 @@
+{
+  "basis": {
+    "local0_0": "F**2",
+    "local1_0": "F**2*(-s - u)",
+    "local1_1": "F*K",
+    "pole0": "F**2/(-s - u)"
+  },
+  "bose": true,
+  "contacts": [
+    {
+      "columns": 20,
+      "dimension": 1,
+      "equations": 44,
+      "rank": 19,
+      "weight": 4
+    },
+    {
+      "columns": 34,
+      "dimension": 2,
+      "equations": 68,
+      "rank": 32,
+      "weight": 6
+    }
+  ],
+  "denominator": "s*u*(-s - u)",
+  "format": "physics-cas/amplitude/1",
+  "four_dimensional": {
+    "independent": [
+      "pole0",
+      "local0_0",
+      "local1_0",
+      "local1_1"
+    ],
+    "masses2": [
+      "1",
+      "10"
+    ],
+    "relations": {},
+    "shadows": {}
+  },
+  "generators": {
+    "F": "-b*d - s*w - u*w",
+    "K": "a*c*s + a*c*u + a*d*u + b*c*s - s*u*w",
+    "P": "a*s + a*u + b*s"
+  },
+  "input": {
+    "contact_layers": 2,
+    "masses2": [
+      "1",
+      "10"
+    ],
+    "spin": [
+      2,
+      2
+    ]
+  },
+  "numerator": "-K**2",
+  "objective": "poles",
+  "pole": 1,
+  "status": "found",
+  "trials": [
+    {
+      "columns": 34,
+      "equations": 96,
+      "obstruction": [
+        [
+          5,
+          "s",
+          "1",
+          [
+            [
+              4,
+              1
+            ]
+          ],
+          "0"
+        ],
+        [
+          6,
+          "u",
+          "1",
+          [
+            [
+              5,
+              1
+            ]
+          ],
+          "1"
+        ],
+        [
+          14,
+          "s",
+          "-1/2",
+          [
+            [
+              10,
+              1
+            ]
+          ],
+          "0"
+        ],
+        [
+          54,
+          "D1",
+          "1/2",
+          [
+            [
+              4,
+              -2
+            ],
+            [
+              5,
+              -2
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "0"
+        ]
+      ],
+      "pole": 0
+    },
+    {
+      "columns": 48,
+      "dimension": 1,
+      "equations": 118,
+      "pole": 1,
+      "rank": 47
+    }
+  ]
+}
