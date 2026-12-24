@@ -1,0 +1,70 @@
+channels = ["q", "alpha", "electron", "delta"]
+
+[materials]
+[materials.Be]
+A = "9"
+Z = "4"
+
+[materials.Al]
+A = "27"
+Z = "13"
+
+[materials.Ti]
+A = "479/10"
+Z = "22"
+
+[materials.TA6V]
+[materials.TA6V.mix]
+Ti = "90"
+Al = "6"
+V = "4"
+
+[materials.PtRh]
+[materials.PtRh.mix]
+Pt = "90"
+Rh = "10"
+
+[materials.V]
+A = "509/10"
+Z = "23"
+
+[materials.Pt]
+A = "1951/10"
+Z = "78"
+
+[materials.Rh]
+A = "1029/10"
+Z = "45"
+
+[observations]
+[observations.be_ti]
+source = "Earth"
+pair = ["Be", "Ti"]
+band = ["-330", "390"]
+
+[observations.be_al]
+source = "Sun"
+pair = ["Be", "Al"]
+band = ["-210", "210"]
+
+[observations.ti_pt]
+source = "Earth"
+pair = ["TA6V", "PtRh"]
+band = ["-91/10", "61/10"]
+
+[observations.sunTi]
+source = "Sun"
+pair = ["Be", "Ti"]
+band = ["-1250", "630"]
+
+[observations.optical]
+source = "Sun"
+band = ["-8000", "36000"]
+
+[observations.optical.clock]
+alpha = "1"
+
+[targets]
+[targets.sunPt]
+source = "Sun"
+pair = ["TA6V", "PtRh"]

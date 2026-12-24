@@ -101,6 +101,19 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Predicting across sources of unknown strength
+
+~~~sh
+uv run --locked python -m physics_cas coherence examples/coherence/triangle.toml
+uv run --locked python -m physics_cas coherence examples/coherence/menu.toml
+uv run --locked python -m physics_cas workflow examples/workflow/coherence.toml
+scripts/coherence --replay
+~~~
+
+[Coherence](coherence.md) derives identities across several experiments that share an unknown response direction. It computes exact prediction intervals for arbitrary signed source strengths, including zero. One plan maximizes generic predictability. A second optimizes the worst error over all possible readings at the given precision.
+
+In [study 063](../research/063-coherence.md), a cubic identity relates measurements toward Earth, the Sun and the Galactic center to a solar clock response. The hard bounds still allow every clock value in this three-component model. A [comparison of 46 designs](../reports/coherence/plans.svg) selects two solar free-fall probes for a hypothetical precision. No nonzero coupling is required by these data.
+
 ## Revising a rejected model and testing a new transition
 
 ~~~sh

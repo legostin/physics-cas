@@ -1,0 +1,110 @@
+[[steps]]
+name = "triangle"
+run = "coherence"
+file = "../coherence/triangle.toml"
+[steps.expect]
+"structure.current.targets.Cz.relation.degree" = 3
+"forecasts.Cz.ranges.0.ends" = ["40/3","40/3"]
+
+[[steps]]
+name = "disproved"
+observe = "triangle"
+file = "../coherence/contradiction.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "sources"
+run = "coherence"
+file = "../coherence/sources.toml"
+[steps.expect]
+"structure.selected.add" = ["gAl", "gTi"]
+"structure.minimax.selected.finite" = 0
+
+[[steps]]
+name = "galaxy"
+observe = "sources"
+file = "../coherence/galaxy.toml"
+[steps.expect]
+"structure.current.targets.optical.relation.degree" = 3
+"forecasts.optical.ranges.0.closed" = [false, false]
+
+[[steps]]
+name = "checked"
+observe = "galaxy"
+file = "../coherence/clock.toml"
+[steps.expect]
+status = "retained"
+
+[[steps]]
+name = "two"
+run = "coherence"
+file = "../coherence/two.toml"
+[steps.expect]
+"structure.minimax.selected.finite" = 1
+
+[[steps]]
+name = "menu"
+run = "coherence"
+file = "../coherence/menu.toml"
+[steps.expect]
+"structure.current.targets.optical.relation.degree" = 2
+"structure.minimax.selected.add" = ["Al_Ti","Ti_PtRh"]
+
+[[steps]]
+name = "small"
+run = "coherence"
+file = "../coherence/small.toml"
+
+[[steps]]
+name = "large"
+run = "coherence"
+file = "../coherence/large.toml"
+
+[[steps]]
+name = "four"
+run = "coherence"
+file = "../coherence/four.toml"
+[steps.expect]
+"structure.blind.0.delta" = "11"
+"structure.blind.0.electron" = "68"
+
+[[steps]]
+name = "lift"
+run = "coherence"
+file = "../coherence/lift.toml"
+[steps.expect]
+"structure.selected.add" = ["independent"]
+"structure.minimax.selected.add" = ["fall","independent"]
+
+[[steps]]
+name = "joint"
+run = "campaign"
+file = "../campaign/joint.toml"
+
+[[steps]]
+name = "opened"
+observe = "joint"
+file = "../campaign/open.toml"
+
+[[steps]]
+name = "learn"
+export = "opened"
+via = "revise"
+file = "../revise/options.toml"
+
+[[steps]]
+name = "edges"
+export = "learn"
+via = "coherence"
+file = "../coherence/edges.toml"
+[steps.expect]
+"structure.minimax.selected.worst" = "1/100"
+"structure.optimal" = [2,4]
+
+[[steps]]
+name = "mock"
+observe = "edges"
+file = "../coherence/mock.toml"
+[steps.expect]
+"structure.current.targets.delta361.relation.degree" = 1

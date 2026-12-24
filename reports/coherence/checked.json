@@ -1,0 +1,393 @@
+{
+  "fit": {
+    "branches": [
+      {
+        "point": [
+          "0",
+          "0",
+          "0"
+        ],
+        "signs": {}
+      }
+    ],
+    "direction": [
+      "0",
+      "0",
+      "0"
+    ],
+    "gains": {
+      "Earth": "0",
+      "Galaxy": "0",
+      "Sun": "0"
+    }
+  },
+  "forecasts": {
+    "optical": {
+      "branches": [
+        {
+          "bounds": [
+            {
+              "point": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              "ray": [
+                "-101977/534659",
+                "1",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "point": [
+                "0",
+                "0",
+                "0",
+                "1"
+              ],
+              "ray": [
+                "101977/534659",
+                "-1",
+                "0",
+                "0"
+              ]
+            }
+          ],
+          "interval": {
+            "closed": [
+              false,
+              false
+            ],
+            "ends": [
+              null,
+              null
+            ]
+          },
+          "margin": {
+            "dual": {
+              "5": "1"
+            },
+            "point": [
+              "0",
+              "0",
+              "0",
+              "1",
+              "1"
+            ],
+            "value": "1"
+          },
+          "signs": {
+            "Sun": 1
+          }
+        }
+      ],
+      "can_switch_off": true,
+      "ranges": [
+        {
+          "closed": [
+            false,
+            false
+          ],
+          "ends": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  "format": "physics-cas/coherence/1",
+  "input": {
+    "budget": 0,
+    "channels": [
+      "q",
+      "alpha",
+      "electron"
+    ],
+    "materials": {
+      "Al": {
+        "A": "27",
+        "Z": "13"
+      },
+      "Be": {
+        "A": "9",
+        "Z": "4"
+      },
+      "Pt": {
+        "A": "1951/10",
+        "Z": "78"
+      },
+      "PtRh": {
+        "mix": {
+          "Pt": "90",
+          "Rh": "10"
+        }
+      },
+      "Rh": {
+        "A": "1029/10",
+        "Z": "45"
+      },
+      "TA6V": {
+        "mix": {
+          "Al": "6",
+          "Ti": "90",
+          "V": "4"
+        }
+      },
+      "Ti": {
+        "A": "479/10",
+        "Z": "22"
+      },
+      "V": {
+        "A": "509/10",
+        "Z": "23"
+      }
+    },
+    "observations": {
+      "be_al": {
+        "band": [
+          "-210",
+          "210"
+        ],
+        "pair": [
+          "Be",
+          "Al"
+        ],
+        "source": "Sun"
+      },
+      "be_ti": {
+        "band": [
+          "-330",
+          "390"
+        ],
+        "pair": [
+          "Be",
+          "Ti"
+        ],
+        "source": "Earth"
+      },
+      "gAl": {
+        "band": [
+          "-6.4",
+          "4"
+        ],
+        "pair": [
+          "Be",
+          "Al"
+        ],
+        "source": "Galaxy"
+      },
+      "gTi": {
+        "band": [
+          "-8.3",
+          "4.1"
+        ],
+        "pair": [
+          "Be",
+          "Ti"
+        ],
+        "source": "Galaxy"
+      },
+      "ti_pt": {
+        "band": [
+          "-91/10",
+          "61/10"
+        ],
+        "pair": [
+          "TA6V",
+          "PtRh"
+        ],
+        "source": "Earth"
+      }
+    },
+    "probes": {},
+    "targets": {
+      "optical": {
+        "clock": {
+          "alpha": "1"
+        },
+        "source": "Sun"
+      }
+    },
+    "tested": {
+      "optical": [
+        "-8000",
+        "36000"
+      ]
+    }
+  },
+  "joint": {
+    "branches": [
+      {
+        "point": [
+          "0",
+          "0",
+          "0"
+        ],
+        "signs": {}
+      }
+    ],
+    "direction": [
+      "0",
+      "0",
+      "0"
+    ],
+    "gains": {
+      "Earth": "0",
+      "Galaxy": "0",
+      "Sun": "0"
+    }
+  },
+  "rows": {
+    "be_al": [
+      "-534659/100000",
+      "-101977/100000",
+      "-11/540"
+    ],
+    "be_ti": [
+      "-722659/100000",
+      "-156357/100000",
+      "-176/21555"
+    ],
+    "gAl": [
+      "-534659/100000",
+      "-101977/100000",
+      "-11/540"
+    ],
+    "gTi": [
+      "-722659/100000",
+      "-156357/100000",
+      "-176/21555"
+    ],
+    "optical": [
+      "0",
+      "-1",
+      "0"
+    ],
+    "ti_pt": [
+      "-6722399/2500000",
+      "-4839559/2500000",
+      "45854907049919/1468409530707000"
+    ]
+  },
+  "status": "retained",
+  "structure": {
+    "blind": [],
+    "blind_with_probes": [],
+    "current": {
+      "basis": [
+        "be_al",
+        "be_ti",
+        "gAl",
+        "gTi",
+        "ti_pt"
+      ],
+      "rank": 5,
+      "relations": [],
+      "targets": {
+        "optical": {
+          "relation": {
+            "degree": 3,
+            "solve": "optical",
+            "terms": [
+              [
+                "30989888596532658515625",
+                [
+                  "be_al",
+                  "be_ti",
+                  "gAl"
+                ]
+              ],
+              [
+                "-27749971936389074646875",
+                [
+                  "be_al",
+                  "be_ti",
+                  "gTi"
+                ]
+              ],
+              [
+                "12959451389472112656250",
+                [
+                  "be_al",
+                  "gTi",
+                  "ti_pt"
+                ]
+              ],
+              [
+                "-13300746916299150950692",
+                [
+                  "be_ti",
+                  "gAl",
+                  "optical"
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "minimax": {
+      "certificates": [
+        {
+          "blind": [
+            "101977/534659",
+            "-1",
+            "0"
+          ],
+          "local": [
+            "be_al"
+          ],
+          "target": "optical"
+        }
+      ],
+      "optimal": [
+        0
+      ],
+      "selected": {
+        "add": [],
+        "cost": 0,
+        "finite": 0,
+        "guarantees": {
+          "optical": 0
+        },
+        "predict": [
+          "optical"
+        ],
+        "worst": null
+      }
+    },
+    "optimal": [
+      0
+    ],
+    "plans": [
+      {
+        "add": [],
+        "cost": 0,
+        "finite": 0,
+        "guarantees": {
+          "optical": 0
+        },
+        "predict": [
+          "optical"
+        ],
+        "worst": null
+      }
+    ],
+    "proposed": null,
+    "selected": {
+      "add": [],
+      "cost": 0,
+      "finite": 0,
+      "guarantees": {
+        "optical": 0
+      },
+      "predict": [
+        "optical"
+      ],
+      "worst": null
+    }
+  }
+}

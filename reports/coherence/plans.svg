@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 610">
+<title>Как выбор пар материалов меняет худшую ошибку прогноза по часам</title>
+<rect width="1180" height="610" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="40.00" y="49" font-size="30" fill="#162f45" font-weight="700" text-anchor="start">Часы и свободное падение в поле Солнца</text>
+<text x="40.00" y="84" font-size="19" fill="#47626f" font-weight="400" text-anchor="start">Гарантированная ошибка для 10¹² kα при полуширине каждой новой пробы 210 × 10⁻¹⁵ по η.</text>
+<text x="40.00" y="137" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">Дополнительные пары</text>
+<text x="1136.00" y="137" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">Меньше — точнее</text>
+<text x="350.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">0</text>
+<path d="M350.00,182 L350.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="446.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">500</text>
+<path d="M446.00,182 L446.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="542.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">1000</text>
+<path d="M542.00,182 L542.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="638.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">1500</text>
+<path d="M638.00,182 L638.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="734.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">2000</text>
+<path d="M734.00,182 L734.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="830.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">2500</text>
+<path d="M830.00,182 L830.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="926.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">3000</text>
+<path d="M926.00,182 L926.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="1022.00" y="169" font-size="15" fill="#47626f" font-weight="400" text-anchor="middle">3500</text>
+<path d="M1022.00,182 L1022.00,515" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="216" font-size="19" fill="#162f45" font-weight="700" text-anchor="start">Ti–PtRh</text>
+<path d="M350.00,209 L850.12,209" stroke="#b6442c" stroke-width="15"/>
+<text x="863.12" y="215" font-size="18" fill="#b6442c" font-weight="700" text-anchor="start">2604,79</text>
+<text x="40.00" y="263" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">TA6V–PtRh</text>
+<path d="M350.00,256 L859.77,256" stroke="#b6442c" stroke-width="15"/>
+<text x="872.77" y="262" font-size="18" fill="#b6442c" font-weight="700" text-anchor="start">2655,06</text>
+<text x="40.00" y="310" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">Be–PtRh</text>
+<path d="M350.00,303 L1026.36,303" stroke="#b6442c" stroke-width="15"/>
+<text x="1039.36" y="309" font-size="18" fill="#b6442c" font-weight="700" text-anchor="start">3522,70</text>
+<text x="40.00" y="398" font-size="19" fill="#162f45" font-weight="700" text-anchor="start">Al–Ti  +  Ti–PtRh</text>
+<path d="M350.00,391 L481.63,391" stroke="#006963" stroke-width="15"/>
+<text x="494.63" y="397" font-size="18" fill="#006963" font-weight="700" text-anchor="start">685,57</text>
+<text x="40.00" y="445" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">Al–Ti  +  TA6V–PtRh</text>
+<path d="M350.00,438 L483.23,438" stroke="#006963" stroke-width="15"/>
+<text x="496.23" y="444" font-size="18" fill="#006963" font-weight="700" text-anchor="start">693,90</text>
+<text x="40.00" y="492" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">Al–TA6V  +  Ti–PtRh</text>
+<path d="M350.00,485 L485.14,485" stroke="#006963" stroke-width="15"/>
+<text x="498.14" y="491" font-size="18" fill="#006963" font-weight="700" text-anchor="start">703,86</text>
+<path d="M40.00,348 L1136.00,348" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="552" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">Показаны три лучших плана для одной и для двух новых проб. Всего проверено 46 планов.</text>
+<text x="40.00" y="582" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">Предполагаются три коэффициента отклика и произвольные амплитуды источников. Точность проб задана условно.</text>
+</g></svg>

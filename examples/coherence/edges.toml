@@ -1,0 +1,11 @@
+key = "TW"
+budget = 1
+
+[targets]
+delta361 = ["n", "nd"]
+
+[probes]
+fromP = [["np", "nd"], 1, "1/100"]
+fromHole = [["nfh", "nd"], 1, "1/100"]
+fromIon = [["i", "nd"], 1, "1/100"]
+between = [["np", "nfh"], 1, "1/100"]

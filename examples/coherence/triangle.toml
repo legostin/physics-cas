@@ -1,0 +1,44 @@
+channels = ["x", "y", "z"]
+
+[observations]
+[observations.Ax]
+source = "A"
+band = ["1", "1"]
+
+[observations.Ax.response]
+x = "1"
+
+[observations.Ay]
+source = "A"
+band = ["2", "2"]
+
+[observations.Ay.response]
+y = "1"
+
+[observations.By]
+source = "B"
+band = ["3", "3"]
+
+[observations.By.response]
+y = "1"
+
+[observations.Bz]
+source = "B"
+band = ["4", "4"]
+
+[observations.Bz.response]
+z = "1"
+
+[observations.Cx]
+source = "C"
+band = ["5", "5"]
+
+[observations.Cx.response]
+x = "1"
+
+[targets]
+[targets.Cz]
+source = "C"
+
+[targets.Cz.response]
+z = "1"
