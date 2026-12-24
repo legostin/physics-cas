@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Designing experiments with shared coefficient errors
+
+~~~sh
+uv run --locked python -m physics_cas calibrate examples/calibrate/toy.toml
+uv run --locked python -m physics_cas workflow examples/workflow/calibrate.toml
+scripts/calibrate --replay
+~~~
+
+[Calibrate](calibrate.md) models each shared nuisance parameter as a rank-one perturbation of a response matrix. It computes exact conditional prediction sets and the sharp worst-case error of each fixed measurement plan. A second search constructs observable combinations that agree with the target at nominal calibration.
+
+In [study 064](../research/064-calibrate.md), including isotope masses changes the best two material pairs. Varying one common nuclear coefficient introduces an exact ambiguity in the assumed free-fall model. The [report](../reports/calibrate/uncertain.json) gives a measurable combination and [two witnesses](../reports/calibrate/controls.json) with different clock responses. These are conditional statements about identifiability. The data allow zero coupling.
+
 ## Predicting across sources of unknown strength
 
 ~~~sh

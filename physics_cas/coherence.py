@@ -43,10 +43,13 @@ def study(spec, *, proof=None):
 
 def observe(parent, data):
     check(parent["status"] == "forecast" and isinstance(data, dict) and len(data) == 1)
-    spec = parent["input"]
+    return study(updated(parent["input"], data))
+
+
+def updated(spec, data):
     if "tested" in data:
         check(data["tested"])
-        return study(spec | data)
+        return spec | data
     p = parse(spec)
     readings = data.get("readings")
     check(isinstance(readings, dict) and readings and readings.keys() <= p.probes.keys())
@@ -61,7 +64,7 @@ def observe(parent, data):
         lo, hi = bounds(band)
         check(hi - lo <= 2 * p.probes[k].band.hi, "Интервал показания шире заявленной погрешности")
         obs[k] = raw | {"band": band}
-    return study(spec | {"observations": obs, "probes": probes, "budget": p.budget - cost})
+    return spec | {"observations": obs, "probes": probes, "budget": p.budget - cost}
 
 
 def audit(report, *, proof=None):

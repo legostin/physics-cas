@@ -21,6 +21,7 @@ ROOTS = (
     "campaign",
     "revise",
     "coherence",
+    "calibrate",
     "intensity",
     "amplitude",
     "resilient",
@@ -118,6 +119,7 @@ def submit(step, reports):
             "campaign",
             "revise",
             "coherence",
+            "calibrate",
             "intensity",
             "amplitude",
             "resilient",
@@ -144,6 +146,11 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "coherence" and attrs.get("via") == "calibrate":
+        from .calibrate_models import from_coherence
+
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("calibrate").study(from_coherence(parent, data))
     if kind == "revise" and attrs.get("via") == "coherence":
         from .coherence_models import from_revise
 

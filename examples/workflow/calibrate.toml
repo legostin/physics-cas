@@ -1,0 +1,90 @@
+[[steps]]
+name = "toy"
+run = "calibrate"
+file = "../calibrate/toy.toml"
+[steps.expect]
+"design.selected.add" = ["mirror"]
+"design.selected.worst" = "1/20"
+
+[[steps]]
+name = "readout"
+observe = "toy"
+file = "../calibrate/mirror.toml"
+[steps.expect]
+"forecasts.signal.ranges.0" = ["39/20","41/20"]
+
+[[steps]]
+name = "refuted"
+observe = "readout"
+file = "../calibrate/test.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "unit"
+run = "calibrate"
+file = "../calibrate/unit.toml"
+[steps.expect]
+"shifts.0.parameters" = ["0","0","68","11"]
+"design.selected.add" = ["Al_Ti","Ti_PtRh"]
+
+[[steps]]
+name = "mass"
+run = "coherence"
+file = "../calibrate/mass.toml"
+[steps.expect]
+"structure.minimax.selected.add" = ["Al_PtRh","Ti_TA6V"]
+
+[[steps]]
+name = "known"
+export = "mass"
+via = "calibrate"
+file = "../calibrate/known.toml"
+[steps.expect]
+shifts = []
+"design.selected.add" = ["Al_PtRh","Ti_TA6V"]
+
+[[steps]]
+name = "uncertain"
+export = "mass"
+via = "calibrate"
+file = "../calibrate/uncertain.toml"
+[steps.expect]
+"design.selected.finite" = 0
+"alternative.add" = ["Al_PtRh","Ti_TA6V"]
+"alternative.recover.optical.products.nuclear" = "1/55"
+"shifts.0.parameters" = ["0","935","-918","77"]
+
+[[steps]]
+name = "opened"
+observe = "uncertain"
+file = "../calibrate/clock.toml"
+[steps.expect]
+status = "retained"
+
+[[steps]]
+name = "mock"
+observe = "uncertain"
+file = "../calibrate/mock.toml"
+[steps.expect]
+"design.selected.finite" = 1
+
+[[steps]]
+name = "prior"
+export = "mass"
+via = "calibrate"
+file = "../calibrate/prior.toml"
+[steps.expect]
+"design.selected.add" = ["Al_TA6V","TA6V_PtRh"]
+
+[[steps]]
+name = "focused"
+run = "calibrate"
+file = "../calibrate/focused.toml"
+
+[[steps]]
+name = "anchor"
+run = "calibrate"
+file = "../calibrate/anchor.toml"
+[steps.expect]
+"design.selected.add" = ["Al_PtRh","Ti_TA6V","mixed"]

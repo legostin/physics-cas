@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 610">
+<title>Зависимость лучшего плана от априорного ограничения кваркового отклика</title>
+<rect width="1180" height="610" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="40.00" y="52" font-size="31" fill="#162f45" font-weight="700" text-anchor="start">Как меняется выбор материалов для двух проб</text>
+<text x="40.00" y="89" font-size="20" fill="#47626f" font-weight="400" text-anchor="start">Общая ошибка ядерного коэффициента до 10 %. Каждый план выбран среди 46 вариантов.</text>
+<text x="40.00" y="150" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">Предел |p_q|</text>
+<text x="203.00" y="150" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">Пары материалов</text>
+<text x="528.00" y="150" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">Гарантированная ошибка отклика часов</text>
+<text x="1136.00" y="150" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">Меньше — точнее</text>
+<text x="538.00" y="191" font-size="16" fill="#47626f" font-weight="400" text-anchor="middle">100</text>
+<path d="M538.00,202 L538.00,455" stroke="#dae3e2" stroke-width="1"/>
+<text x="674.00" y="191" font-size="16" fill="#47626f" font-weight="400" text-anchor="middle">1 000</text>
+<path d="M674.00,202 L674.00,455" stroke="#dae3e2" stroke-width="1"/>
+<text x="810.00" y="191" font-size="16" fill="#47626f" font-weight="400" text-anchor="middle">10 000</text>
+<path d="M810.00,202 L810.00,455" stroke="#dae3e2" stroke-width="1"/>
+<text x="946.00" y="191" font-size="16" fill="#47626f" font-weight="400" text-anchor="middle">100 000</text>
+<path d="M946.00,202 L946.00,455" stroke="#dae3e2" stroke-width="1"/>
+<text x="1082.00" y="191" font-size="16" fill="#47626f" font-weight="400" text-anchor="middle">1 000 000</text>
+<path d="M1082.00,202 L1082.00,455" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="236" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">0</text>
+<text x="203.00" y="236" font-size="19" fill="#006963" font-weight="700" text-anchor="start">Al–Ti  +  Ti–PtRh</text>
+<path d="M538.00,230 L611.81,230" stroke="#006963" stroke-width="5"/>
+<circle cx="611.81" cy="230" r="7" fill="#006963"/>
+<text x="625.81" y="236" font-size="18" fill="#006963" font-weight="700" text-anchor="start">349</text>
+<text x="40.00" y="285" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">1 000</text>
+<text x="203.00" y="285" font-size="19" fill="#006963" font-weight="700" text-anchor="start">Al–Ti  +  Ti–PtRh</text>
+<path d="M538.00,279 L723.46,279" stroke="#006963" stroke-width="5"/>
+<circle cx="723.46" cy="279" r="7" fill="#006963"/>
+<text x="737.46" y="285" font-size="18" fill="#006963" font-weight="700" text-anchor="start">2 310</text>
+<text x="40.00" y="334" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">10 000</text>
+<text x="203.00" y="334" font-size="19" fill="#162f45" font-weight="700" text-anchor="start">Al–TA6V  +  TA6V–PtRh</text>
+<path d="M538.00,328 L850.80,328" stroke="#162f45" stroke-width="5"/>
+<circle cx="850.80" cy="328" r="7" fill="#162f45"/>
+<text x="864.80" y="334" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">19 951</text>
+<text x="40.00" y="383" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">100 000</text>
+<text x="203.00" y="383" font-size="19" fill="#162f45" font-weight="700" text-anchor="start">Al–TA6V  +  TA6V–PtRh</text>
+<path d="M538.00,377 L985.83,377" stroke="#162f45" stroke-width="5"/>
+<circle cx="985.83" cy="377" r="7" fill="#162f45"/>
+<text x="999.83" y="383" font-size="18" fill="#162f45" font-weight="700" text-anchor="start">196 270</text>
+<text x="40.00" y="432" font-size="19" fill="#162f45" font-weight="400" text-anchor="start">1 000 000</text>
+<text x="203.00" y="432" font-size="19" fill="#b6442c" font-weight="700" text-anchor="start">Al–PtRh  +  Ti–TA6V</text>
+<path d="M538.00,426 L1016.10,426" stroke="#b6442c" stroke-width="5"/>
+<circle cx="1016.10" cy="426" r="7" fill="#b6442c"/>
+<text x="1030.10" y="432" font-size="18" fill="#b6442c" font-weight="700" text-anchor="start">327 674</text>
+<path d="M40.00,474 L1137.00,474" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="511" font-size="21" fill="#b6442c" font-weight="700" text-anchor="start">Без ограничения на кварковый отклик ни один план не гарантирует конечной ошибки.</text>
+<text x="40.00" y="552" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">По горизонтали — логарифмическая шкала для ошибки в единицах 10¹² kα. Показаны округлённые результаты.</text>
+<text x="40.00" y="581" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">Все пять ограничений — сценарии чувствительности. Достижимость точности новых измерений не проверялась.</text>
+</g></svg>

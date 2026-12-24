@@ -1,0 +1,465 @@
+{
+  "alternative": {
+    "add": [],
+    "optimal": [
+      0
+    ],
+    "recover": {
+      "signal": {
+        "extreme": [
+          "0"
+        ],
+        "matches": false,
+        "products": {
+          "gain": "1/2"
+        },
+        "radius": "0",
+        "weights": {
+          "direct": "1"
+        }
+      }
+    }
+  },
+  "design": {
+    "optimal": [
+      1
+    ],
+    "plans": [
+      {
+        "add": [],
+        "cost": 0,
+        "finite": 1,
+        "targets": {
+          "signal": {
+            "branches": [
+              {
+                "cells": [
+                  1,
+                  1
+                ],
+                "dual": {
+                  "0": "2",
+                  "2": "1",
+                  "5": "2/3",
+                  "7": "1/3"
+                },
+                "point": [
+                  "4",
+                  "-4",
+                  "4/3",
+                  "4/3"
+                ],
+                "value": "8/3"
+              }
+            ],
+            "example": {
+              "centers": {},
+              "first": {
+                "calibration": {
+                  "gain": "-1"
+                },
+                "parameters": [
+                  "4"
+                ]
+              },
+              "second": {
+                "calibration": {
+                  "gain": "1"
+                },
+                "parameters": [
+                  "4/3"
+                ]
+              },
+              "values": [
+                "4",
+                "4/3"
+              ]
+            },
+            "radius": "4/3",
+            "witness": 0
+          }
+        },
+        "worst": "4/3"
+      },
+      {
+        "add": [
+          "mirror"
+        ],
+        "cost": 1,
+        "finite": 1,
+        "targets": {
+          "signal": {
+            "branches": [
+              {
+                "cells": [
+                  1,
+                  1
+                ],
+                "dual": {
+                  "0": "1/2",
+                  "5": "1/2",
+                  "8": "1/2"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "19/10",
+                  "1/5"
+                ],
+                "value": "1/10"
+              }
+            ],
+            "example": {
+              "centers": {
+                "mirror": "19/10"
+              },
+              "first": {
+                "calibration": {
+                  "gain": "0"
+                },
+                "parameters": [
+                  "2"
+                ]
+              },
+              "second": {
+                "calibration": {
+                  "gain": "2/19"
+                },
+                "parameters": [
+                  "19/10"
+                ]
+              },
+              "values": [
+                "2",
+                "19/10"
+              ]
+            },
+            "radius": "1/20",
+            "witness": 0
+          }
+        },
+        "worst": "1/20"
+      },
+      {
+        "add": [
+          "repeat"
+        ],
+        "cost": 1,
+        "finite": 1,
+        "targets": {
+          "signal": {
+            "branches": [
+              {
+                "cells": [
+                  1,
+                  1
+                ],
+                "dual": {
+                  "0": "2",
+                  "2": "1",
+                  "5": "2/3",
+                  "7": "1/3"
+                },
+                "point": [
+                  "4",
+                  "-4",
+                  "4/3",
+                  "4/3"
+                ],
+                "value": "8/3"
+              }
+            ],
+            "example": {
+              "centers": {
+                "repeat": "2"
+              },
+              "first": {
+                "calibration": {
+                  "gain": "-1"
+                },
+                "parameters": [
+                  "4"
+                ]
+              },
+              "second": {
+                "calibration": {
+                  "gain": "1"
+                },
+                "parameters": [
+                  "4/3"
+                ]
+              },
+              "values": [
+                "4",
+                "4/3"
+              ]
+            },
+            "radius": "4/3",
+            "witness": 0
+          }
+        },
+        "worst": "4/3"
+      }
+    ],
+    "selected": {
+      "add": [
+        "mirror"
+      ],
+      "cost": 1,
+      "finite": 1,
+      "worst": "1/20"
+    }
+  },
+  "drivers": {
+    "gain": [
+      "1"
+    ]
+  },
+  "fit": [
+    {
+      "conflict": {
+        "1": "1/2",
+        "2": "1/8",
+        "3": "3/8"
+      },
+      "signs": [
+        -1
+      ]
+    },
+    {
+      "dual": {},
+      "point": [
+        "2",
+        "0"
+      ],
+      "signs": [
+        1
+      ],
+      "value": "0"
+    }
+  ],
+  "forecasts": {
+    "signal": {
+      "branches": [
+        {
+          "bounds": [
+            {
+              "dual": {
+                "1": "2/3",
+                "3": "1/3"
+              },
+              "point": [
+                "4/3",
+                "4/3"
+              ],
+              "value": "-4/3"
+            },
+            {
+              "dual": {
+                "0": "2",
+                "2": "1"
+              },
+              "point": [
+                "4",
+                "-4"
+              ],
+              "value": "4"
+            }
+          ],
+          "cell": 1,
+          "range": [
+            "4/3",
+            "4"
+          ]
+        }
+      ],
+      "ranges": [
+        [
+          "4/3",
+          "4"
+        ]
+      ]
+    }
+  },
+  "format": "physics-cas/calibrate/1",
+  "input": {
+    "modes": {
+      "gain": {
+        "driver": {
+          "x": "1"
+        },
+        "effect": {
+          "direct": "1/2",
+          "mirror": "-1/2",
+          "repeat": "1/2"
+        }
+      }
+    },
+    "table": {
+      "budget": 1,
+      "channels": [
+        "x"
+      ],
+      "observations": {
+        "direct": {
+          "band": [
+            "2",
+            "2"
+          ],
+          "response": {
+            "x": "1"
+          },
+          "source": "lab"
+        }
+      },
+      "probes": {
+        "mirror": {
+          "error": "1/10",
+          "response": {
+            "x": "1"
+          },
+          "source": "lab"
+        },
+        "repeat": {
+          "error": "0",
+          "response": {
+            "x": "1"
+          },
+          "source": "lab"
+        }
+      },
+      "targets": {
+        "signal": {
+          "response": {
+            "x": "1"
+          },
+          "source": "lab"
+        }
+      }
+    }
+  },
+  "rows": {
+    "direct": [
+      "1",
+      "1/2"
+    ],
+    "mirror": [
+      "1",
+      "-1/2"
+    ],
+    "repeat": [
+      "1",
+      "1/2"
+    ],
+    "signal": [
+      "1",
+      "0"
+    ]
+  },
+  "shifts": [],
+  "status": "forecast",
+  "uniform": {
+    "all": {
+      "bound": {
+        "signal": {
+          "center": [
+            "3/20"
+          ],
+          "extreme": [
+            "1/20",
+            "-1/10"
+          ],
+          "radius": "1/20",
+          "weights": {
+            "direct": "1/2",
+            "mirror": "1/2"
+          },
+          "worlds": [
+            {
+              "calibration": {
+                "gain": "-1/2"
+              },
+              "parameters": [
+                "1/5"
+              ]
+            },
+            {
+              "calibration": {
+                "gain": "1"
+              },
+              "parameters": [
+                "1/10"
+              ]
+            }
+          ]
+        }
+      },
+      "recover": {
+        "signal": {
+          "extreme": [
+            "0"
+          ],
+          "matches": false,
+          "products": {
+            "gain": "1/2"
+          },
+          "radius": "0",
+          "weights": {
+            "direct": "1"
+          }
+        }
+      }
+    },
+    "selected": {
+      "bound": {
+        "signal": {
+          "center": [
+            "3/20"
+          ],
+          "extreme": [
+            "1/20",
+            "-1/10"
+          ],
+          "radius": "1/20",
+          "weights": {
+            "direct": "1/2",
+            "mirror": "1/2"
+          },
+          "worlds": [
+            {
+              "calibration": {
+                "gain": "-1/2"
+              },
+              "parameters": [
+                "1/5"
+              ]
+            },
+            {
+              "calibration": {
+                "gain": "1"
+              },
+              "parameters": [
+                "1/10"
+              ]
+            }
+          ]
+        }
+      },
+      "recover": {
+        "signal": {
+          "extreme": [
+            "0"
+          ],
+          "matches": false,
+          "products": {
+            "gain": "1/2"
+          },
+          "radius": "0",
+          "weights": {
+            "direct": "1"
+          }
+        }
+      }
+    }
+  }
+}

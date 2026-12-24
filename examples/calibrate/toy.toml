@@ -1,0 +1,43 @@
+[table]
+channels = ["x"]
+budget = 1
+
+[table.observations]
+[table.observations.direct]
+source = "lab"
+band = ["2", "2"]
+
+[table.observations.direct.response]
+x = "1"
+
+[table.probes]
+[table.probes.repeat]
+source = "lab"
+error = "0"
+
+[table.probes.repeat.response]
+x = "1"
+
+[table.probes.mirror]
+source = "lab"
+error = "1/10"
+
+[table.probes.mirror.response]
+x = "1"
+
+[table.targets]
+[table.targets.signal]
+source = "lab"
+
+[table.targets.signal.response]
+x = "1"
+
+[modes]
+[modes.gain]
+[modes.gain.driver]
+x = "1"
+
+[modes.gain.effect]
+direct = "1/2"
+mirror = "-1/2"
+repeat = "1/2"

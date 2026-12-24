@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/calibrate
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/calibrate [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/calibrate [--replay|--verify]' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.calibrate_checks "$out" --verify
+else
+    uv run --locked python -m research.calibrate_checks "$out"
+fi
+uv run --locked python -m research.calibrate_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy readout refuted unit known uncertain opened mock prior focused anchor controls; do
+    record reports/calibrate "$name.json"
+done
+record reports/calibrate plans.svg
+record reports/workflow calibrate.json
+for name in refuted uncertain mock focused known anchor; do
+    record examples/calibrate "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

@@ -25,6 +25,26 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_calibrate_proofs(self):
+        from physics_cas.calibrate_lean import LEMMAS
+        from research.calibrate_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"calibrate/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_calibrate_reject_false_bound(self):
+        from physics_cas.calibrate_lean import LEMMAS
+
+        src = (EXAMPLES / "calibrate/refuted.lean").read_text()
+        self.assertIn(" < 0", src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(src.replace(" < 0", " > 0", 1), theorem=synthesis_lean.THEOREM, also=LEMMAS)
+
     def test_coherence_proofs(self):
         from physics_cas.coherence_lean import LEMMAS
         from research.coherence_checks import LEAN
