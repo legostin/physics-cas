@@ -1,0 +1,86 @@
+[[steps]]
+name = "target"
+run = "hidden"
+file = "../collision/target.toml"
+[steps.expect]
+"example.weights" = ["1", "2"]
+
+[[steps]]
+name = "library"
+run = "hidden"
+file = "../collision/library.toml"
+[steps.expect]
+"space.hidden" = 4
+
+[[steps]]
+name = "vacuum"
+export = "library"
+via = "collision"
+file = "../collision/vacuum.toml"
+[steps.expect]
+status = "blind"
+vacuum_rank = 0
+
+[[steps]]
+name = "design"
+observe = "vacuum"
+file = "../collision/switch.toml"
+[steps.expect]
+status = "open"
+"plan.3.pulse.power" = 2
+
+[[steps]]
+name = "fit"
+observe = "design"
+simulate = "target"
+[steps.expect]
+status = "identified"
+offset = ["1", "0", "1", "2"]
+
+[[steps]]
+name = "transfer"
+export = "fit"
+via = "hidden"
+[steps.expect]
+"uniform.norm_squared" = "1/8"
+
+[[steps]]
+name = "test"
+observe = "fit"
+file = "../collision/forecast.toml"
+
+[[steps]]
+name = "mixed"
+run = "hidden"
+file = "../collision/mixed.toml"
+
+[[steps]]
+name = "control"
+run = "hidden"
+file = "../collision/control.toml"
+
+[[steps]]
+name = "orders"
+export = "mixed"
+via = "collision"
+file = "../collision/default.toml"
+[steps.expect]
+"plan.0.pulse.power" = 2
+"plan.1.pulse.power" = 4
+
+[[steps]]
+name = "corrected"
+observe = "orders"
+simulate = "control"
+[steps.expect]
+status = "identified"
+"calibration.1.normalized" = "4"
+"calibration.1.cascade" = "2"
+offset = ["1", "2"]
+
+[[steps]]
+name = "conflict"
+observe = "corrected"
+file = "../collision/conflict.toml"
+[steps.expect]
+status = "conflict"

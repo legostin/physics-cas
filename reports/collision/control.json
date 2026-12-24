@@ -1,0 +1,71 @@
+{
+  "example": {
+    "deformation": "(p**2 + q**2)*(2*x11*x22 - 2*x12**2 - 2*y11*y22 + 2*y12**2 + 1)",
+    "weights": [
+      "1",
+      "2"
+    ]
+  },
+  "fit": {
+    "deformation": "p**2 + q**2 + 2*(p**2 + q**2)*(x11*x22 - x12**2 - y11*y22 + y12**2)",
+    "kernel": [],
+    "offset": [
+      "1",
+      "2"
+    ],
+    "plan": [],
+    "status": "identified"
+  },
+  "format": "physics-cas/hidden/1",
+  "input": {
+    "fields": 3,
+    "fixed": {
+      "0": "1",
+      "1": "2"
+    },
+    "terms": [
+      "p**2 + q**2",
+      "(p**2+q**2)*(x11*x22-x12**2-y11*y22+y12**2)"
+    ]
+  },
+  "space": {
+    "basis": [
+      "p**2 + q**2",
+      "(p**2 + q**2)*(x11*x22 - x12**2 - y11*y22 + y12**2)"
+    ],
+    "equations": 0,
+    "hidden": 2,
+    "identities": 0,
+    "order": [
+      "a1",
+      "a2",
+      "a3",
+      "b1",
+      "b2",
+      "b3",
+      "c1",
+      "c2",
+      "c3",
+      "a12",
+      "a13",
+      "a23",
+      "b12",
+      "b13",
+      "b23",
+      "c12",
+      "c13",
+      "c23"
+    ],
+    "orders": [
+      [
+        4
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "terms": 2,
+    "visible_rank": 0
+  }
+}

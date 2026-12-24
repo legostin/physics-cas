@@ -1,0 +1,8 @@
+fields = 3
+seed = "p**2 + q**2"
+multiply = "unitary"
+interval = ["-2", "3"]
+
+[rays.cross]
+point = {a1="1/2", a13="1/2", b3="1", c1="1/2", c13="-1/2"}
+normal = ["0","0","1"]

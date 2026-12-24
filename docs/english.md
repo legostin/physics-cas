@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Identifying interactions by pulse arrival times
+
+~~~sh
+uv run --locked python -m physics_cas collision examples/collision/infer.toml
+uv run --locked python -m physics_cas workflow examples/workflow/collision.toml
+scripts/collision --replay
+~~~
+
+[Collision](collision.md) solves the formal plane-wave scattering problem over the rationals. It selects pulse polarizations and longitudinal backgrounds, subtracts lower-order scattering and infers an action from amplitude coefficients of the outgoing energy centroid. With no background, 36 of 102 hidden degree-eight modes for three fields remain invisible. The planner supplies the missing measurements.
+
+[Study 056](../research/056-collision.md) recovers a four-parameter law from synthetic magnetic-background timings and [predicts an electric-background signal](../reports/collision/delay.svg). In the specific family of study 055, positivity of a sixth-order timing coefficient for all sufficiently small nonzero backgrounds has the same threshold as weak-field causality. This concerns a coefficient in a formal expansion. The leading delay is positive on both sides of the threshold. The PDE derivation remains analytical and scientific priority is unestablished.
+
 ## Discovering hidden nonlinear interactions
 
 ~~~sh

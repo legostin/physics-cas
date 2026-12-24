@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "collision",
     "hidden",
     "polar",
     "atlas",
@@ -82,10 +83,12 @@ def submit(step, reports):
     parent = reports[source]
     kind = commands.FORMATS[parent["format"]]
     api = commands.engine(kind)
-    if op == "observe" and kind == "polar" and "simulate" in attrs:
+    if op == "observe" and kind in ("polar", "collision") and "simulate" in attrs:
         require(set(attrs) == {"simulate"})
         model = reports[attrs["simulate"]]
-        require(commands.FORMATS[model["format"]] == "causality")
+        require(
+            commands.FORMATS[model["format"]] == ("hidden" if kind == "collision" else "causality")
+        )
         return api.simulate(parent, model)
     if op == "observe":
         require(set(attrs) == {"data"} and isinstance(data, dict) and data)
@@ -97,6 +100,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "collision",
             "hidden",
             "polar",
             "atlas",
@@ -122,6 +126,11 @@ def submit(step, reports):
     if kind == "causality" and attrs.get("via") == "atlas":
         require(set(attrs) == {"via", "data"})
         return commands.engine("atlas").from_radial(parent, data)
+    if kind == "collision" and attrs == {"via": "hidden"}:
+        return api.recover(parent)
+    if kind == "hidden" and attrs.get("via") == "collision":
+        require(set(attrs) == {"via", "data"} and isinstance(data, dict) and "hidden" not in data)
+        return commands.engine("collision").study({"hidden": parent["input"], **data})
     if kind == "hidden":
         require(set(attrs) == {"via", "data"} and attrs["via"] in ("hidden", "causality"))
         return api.dress(parent, data) if attrs["via"] == "hidden" else api.to_cone(parent, data)

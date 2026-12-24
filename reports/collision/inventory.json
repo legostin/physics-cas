@@ -1,0 +1,55 @@
+[
+  {
+    "degree": 8,
+    "few_backgrounds": {
+      "6": 3
+    },
+    "fields": 2,
+    "hidden": 3,
+    "low_power": {
+      "2": 3
+    },
+    "vacuum_rank": 3,
+    "with_background_needed": 0
+  },
+  {
+    "degree": 10,
+    "few_backgrounds": {
+      "8": 18
+    },
+    "fields": 2,
+    "hidden": 18,
+    "low_power": {
+      "2": 18
+    },
+    "vacuum_rank": 18,
+    "with_background_needed": 0
+  },
+  {
+    "degree": 6,
+    "few_backgrounds": {
+      "2": 3
+    },
+    "fields": 3,
+    "hidden": 3,
+    "low_power": {
+      "2": 3
+    },
+    "vacuum_rank": 0,
+    "with_background_needed": 3
+  },
+  {
+    "degree": 8,
+    "few_backgrounds": {
+      "2": 36,
+      "6": 66
+    },
+    "fields": 3,
+    "hidden": 102,
+    "low_power": {
+      "2": 102
+    },
+    "vacuum_rank": 66,
+    "with_background_needed": 36
+  }
+]

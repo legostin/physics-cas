@@ -11,23 +11,25 @@ def components(space, raw):
     return tuple(number(raw.get(k, "0")) for k in space.order)
 
 
-def witness(poly, n):
+def witness(poly, n, step=sp.S.One):
     """Find a small nonzero evaluation without enumerating a Cartesian grid."""
     values = []
     for i in range(n):
         degree = poly.degree(0)
         for j in range(degree + 1):
             k = (-1 if j % 2 == 0 else 1) * ((j + 1) // 2)
+            k *= step
             v = poly.evaluate(0, k)
             if v:
-                values.append(sp.Integer(k))
+                values.append(k)
                 poly = v
                 break
         check(len(values) == i + 1)
     return tuple(values)
 
 
-def plans(space, answer, basis):
+def design(space, answer, basis, step=sp.S.One):
+    """Return independent evaluations and directions invisible to all of them."""
     size = len(space.modes)
     free = list(basis)
     probes = []
@@ -44,7 +46,7 @@ def plans(space, answer, basis):
                     break
             if not poly:
                 break
-            x = witness(poly, len(space.order))
+            x = witness(poly, len(space.order), step)
             row = space.row(x, order)
             coeff = [dot(row, k) for k in free]
             h = next(i for i, c in enumerate(coeff) if c)
@@ -62,6 +64,11 @@ def plans(space, answer, basis):
                 for i, k in enumerate(free)
                 if i != h
             ]
+    return probes, free
+
+
+def plans(space, answer, basis):
+    probes, free = design(space, answer, basis)
     check(not free and len(probes) == len(basis))
     return probes
 

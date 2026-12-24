@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/collision
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/collision [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Too many arguments' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.collision_checks "$out" --verify
+else
+    uv run --locked python -m research.collision_checks "$out"
+fi
+uv run --locked python -m research.collision_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in target library vacuum design fit transfer test mixed control orders corrected conflict controls inventory; do
+    record reports/collision "$name.json"
+done
+record reports/collision delay.svg
+record reports/workflow collision.json
+for name in design fit corrected conflict; do
+    record examples/collision "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

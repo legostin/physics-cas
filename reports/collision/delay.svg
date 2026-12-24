@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+<title>Два коэффициента задержки встречного импульса на электрическом фоне</title>
+<rect width="1200" height="660" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text x="52.00" y="60.00" font-size="35" font-weight="700" fill="#162f45" text-anchor="start">Как меняется задержка при столкновении волн</text>
+<text x="52.00" y="102.00" font-size="21" font-weight="400" fill="#47626f" text-anchor="start">Электрический фон 1/8   ·   амплитуды λ и λ/2   ·   время в тысячных долях длительности импульса</text>
+<text x="138.00" y="176.00" font-size="26" font-weight="700" fill="#162f45" text-anchor="start">При λ²</text>
+<path d="M138.00 211.00 L138.00 498.00" stroke="#162f45" stroke-width="1.5"/>
+<text x="138.00" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">0</text>
+<path d="M300.40 211.00 L300.40 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="300.40" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">1</text>
+<path d="M462.80 211.00 L462.80 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="462.80" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">2</text>
+<text x="115.00" y="268.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 0</text>
+<path d="M138.00 261.00 L480.89 261.00" stroke="#006963" stroke-width="5"/>
+<circle cx="480.89" cy="261" r="7" fill="#006963"/>
+<text x="480.89" y="243.00" font-size="20" font-weight="700" fill="#006963" text-anchor="middle">+2,11141</text>
+<text x="115.00" y="361.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 1</text>
+<path d="M138.00 354.00 L480.98 354.00" stroke="#006963" stroke-width="5"/>
+<circle cx="480.98" cy="354" r="7" fill="#006963"/>
+<text x="480.98" y="336.00" font-size="20" font-weight="700" fill="#006963" text-anchor="middle">+2,11192</text>
+<text x="115.00" y="454.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 2</text>
+<path d="M138.00 447.00 L481.06 447.00" stroke="#006963" stroke-width="5"/>
+<circle cx="481.06" cy="447" r="7" fill="#006963"/>
+<text x="481.06" y="429.00" font-size="20" font-weight="700" fill="#006963" text-anchor="middle">+2,11244</text>
+<text x="694.00" y="176.00" font-size="26" font-weight="700" fill="#162f45" text-anchor="start">При λ⁶</text>
+<path d="M694.00 211.00 L694.00 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="694.00" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">-8</text>
+<path d="M795.50 211.00 L795.50 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="795.50" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">-4</text>
+<path d="M897.00 211.00 L897.00 498.00" stroke="#162f45" stroke-width="1.5"/>
+<text x="897.00" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">0</text>
+<path d="M998.50 211.00 L998.50 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="998.50" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">4</text>
+<path d="M1100.00 211.00 L1100.00 498.00" stroke="#dae3e2" stroke-width="1.5"/>
+<text x="1100.00" y="527.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="middle">8</text>
+<text x="671.00" y="268.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 0</text>
+<path d="M897.00 261.00 L730.41 261.00" stroke="#b6442c" stroke-width="5"/>
+<circle cx="730.41" cy="261" r="7" fill="#b6442c"/>
+<text x="730.41" y="243.00" font-size="20" font-weight="700" fill="#b6442c" text-anchor="middle">-6,56527</text>
+<text x="671.00" y="361.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 1</text>
+<path d="M897.00 354.00 L896.74 354.00" stroke="#b6442c" stroke-width="5"/>
+<circle cx="896.74" cy="354" r="7" fill="#b6442c"/>
+<text x="896.74" y="336.00" font-size="20" font-weight="700" fill="#b6442c" text-anchor="middle">-0,01042</text>
+<text x="671.00" y="454.00" font-size="20" font-weight="400" fill="#162f45" text-anchor="end">κ = 2</text>
+<path d="M897.00 447.00 L1063.06 447.00" stroke="#006963" stroke-width="5"/>
+<circle cx="1063.06" cy="447" r="7" fill="#006963"/>
+<text x="1063.06" y="429.00" font-size="20" font-weight="700" fill="#006963" text-anchor="middle">+6,54442</text>
+<path d="M52.00 560.00 L1148.00 560.00" stroke="#dae3e2" stroke-width="1"/>
+<text x="52.00" y="602.00" font-size="21" font-weight="700" fill="#162f45" text-anchor="start">При κ = 1 ведущая задержка положительна. Поправка шестого порядка остаётся отрицательной.</text>
+<text x="52.00" y="635.00" font-size="18" font-weight="400" fill="#47626f" text-anchor="start">Синтетические данные для правой волны. Коэффициент при λ⁴ равен нулю во всех трёх случаях.</text>
+</g></svg>
