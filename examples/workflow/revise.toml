@@ -1,0 +1,73 @@
+[[steps]]
+name = "gravity"
+run = "revise"
+file = "../revise/gravity.toml"
+[steps.expect]
+status = "revised"
+"results.additive.sparse.formula_count" = 1
+"results.additive.sparse.families.0.equations" = [["ell*k"]]
+
+[[steps]]
+name = "probe"
+observe = "gravity"
+file = "../revise/probe.toml"
+[steps.expect]
+status = "forecast"
+"results.additive.sparse.prediction" = [["29/4", "29/4"]]
+
+[[steps]]
+name = "charged"
+observe = "probe"
+file = "../revise/answer.toml"
+[steps.expect]
+status = "retained"
+uniform_status = "refuted"
+
+[[steps]]
+name = "joint"
+run = "campaign"
+file = "../campaign/joint.toml"
+
+[[steps]]
+name = "opened"
+observe = "joint"
+file = "../campaign/open.toml"
+[steps.expect]
+status = "rejected"
+
+[[steps]]
+name = "learn"
+export = "opened"
+via = "revise"
+file = "../revise/options.toml"
+[steps.expect]
+status = "revised"
+"results.TW.sparse.terms" = 4
+"results.TW.sparse.formula_count" = 171
+
+[[steps]]
+name = "predict"
+observe = "learn"
+file = "../revise/predict.toml"
+[steps.expect]
+status = "forecast"
+tested = ["TW"]
+
+[[steps]]
+name = "tested"
+observe = "predict"
+file = "../revise/test.toml"
+[steps.expect]
+status = "retained"
+uniform_status = "refuted"
+"results.TW.retained" = [1, 2, 9, 12]
+
+[[steps]]
+name = "six"
+observe = "tested"
+file = "../revise/refit.toml"
+[steps.expect]
+status = "revised"
+"results.TW.sparse.terms" = 5
+"results.TW.sparse.formula_count" = 144
+"results.TW.frontier.status" = "possible"

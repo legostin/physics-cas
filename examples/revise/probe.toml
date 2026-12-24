@@ -1,0 +1,7 @@
+[forecast]
+name = "probe"
+edge = ["origin", "probe"]
+row = ["identity", ["?", "35/4", "33/2"]]
+
+[forecast.responses]
+additive = "2/5"

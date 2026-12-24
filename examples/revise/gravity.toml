@@ -1,0 +1,49 @@
+features = ["ell", "k"]
+degree = 2
+profile = ["1", "-1", "2"]
+
+[states]
+origin = ["0", "0"]
+darkA = ["0", "0"]
+darkB = ["0", "0"]
+field = ["0", "0"]
+gA = ["-1/10", "0"]
+gB = ["-1/5", "0"]
+kA = ["0", "1/5"]
+kB = ["0", "2/5"]
+both = ["-1/10", "1/5"]
+probe = ["-3/10", "1/2"]
+
+[edges]
+darkA = ["origin", "darkA"]
+darkB = ["origin", "darkB"]
+field = ["origin", "field"]
+gA = ["origin", "gA"]
+gB = ["origin", "gB"]
+kA = ["origin", "kA"]
+kB = ["origin", "kB"]
+both = ["origin", "both"]
+
+[table]
+axes = ["x", "y", "z"]
+
+[table.rows]
+darkA = ["identity", ["1", "2", "3"]]
+darkB = ["identity", ["2", "-1", "1"]]
+field = ["identity", ["2", "-4", "0"]]
+gA = ["identity", ["-21/10", "11/10", "-6/5"]]
+gB = ["identity", ["14/5", "6/5", "18/5"]]
+kA = ["identity", ["1/5", "24/5", "27/5"]]
+kB = ["identity", ["27/5", "23/5", "54/5"]]
+both = ["identity", ["52/25", "223/25", "279/25"]]
+
+[table.effects]
+[table.effects.additive]
+darkA = "0"
+darkB = "0"
+field = "1"
+gA = "-1/10"
+gB = "-1/5"
+kA = "1/5"
+kB = "2/5"
+both = "1/10"

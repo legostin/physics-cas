@@ -113,7 +113,7 @@ def inputs():
     }
 
 
-def write(folder):
+def write(folder, factory=inputs):
     def dump(spec, path=""):
         lines, groups = [], []
         for k, v in spec.items():
@@ -124,7 +124,7 @@ def write(folder):
                 lines.append(f"{k} = " + json.dumps(v))
         return "\n\n".join(part for part in ["\n".join(lines), *groups] if part)
 
-    for name, spec in inputs().items():
+    for name, spec in factory().items():
         (folder / (name + ".toml")).write_text(dump(spec) + "\n")
 
 

@@ -42,7 +42,7 @@ def sections(source, holes, raw):
     check(isinstance(raw, dict))
     if not raw:
         return {}
-    check(bool(holes))
+    check(holes is not None)
     by_name = {r.name: r for r in source.rows}
     check(raw.keys() <= by_name.keys())
     result = {}

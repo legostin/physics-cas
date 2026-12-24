@@ -101,6 +101,16 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Revising a rejected model and testing a new transition
+
+~~~sh
+uv run --locked python -m physics_cas revise examples/revise/gravity.toml
+uv run --locked python -m physics_cas workflow examples/workflow/revise.toml
+scripts/revise --replay
+~~~
+
+[Revise](revise.md) fits a shared polynomial correction as the difference of a function at the endpoints of each transition. It minimizes the largest relative change, finds the shortest formulas at the optimum, and propagates their full prediction intervals. The charged-particle control recovers the missing product $(N-1)(\gamma-1)$ on synthetic inputs. In [study 062](../research/062-revise.md), an explicit quadratic function leaves five ytterbium transitions unchanged while shifting a sixth by an arbitrary amount. With minimum support, four of [13 distinct forecasts](../reports/revise/transfer.svg) overlap the held-out interval. All fail if the training tolerance must also hold on the new transition. This retrospective result depends on the feature map, background rank and hard bounds.
+
 ## Choosing measurements from joint predictions
 
 ~~~sh

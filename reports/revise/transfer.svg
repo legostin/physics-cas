@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+<title>Перенос 171 четырёхчленной формулы на шестой переход иттербия</title>
+<rect width="1200" height="750" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text fill="#162f45" font-size="30" font-weight="700" x="42.0" y="47.0" text-anchor="start">Иттербий   /   361 нм   /   ¹⁶⁸Yb − ¹⁷⁰Yb</text>
+<text fill="#47626f" font-size="19" font-weight="400" x="42.0" y="83.0" text-anchor="start">Отклонение от опубликованного центра в кГц. Полоса показывает интервал измерения ±0,710 кГц.</text>
+<text fill="#162f45" font-size="17" font-weight="700" x="42.0" y="132.0" text-anchor="start">Пример слагаемых</text>
+<text fill="#162f45" font-size="17" font-weight="700" x="333.0" y="132.0" text-anchor="end">Наборов</text>
+<rect x="917.37" y="148" width="75.26" height="480" fill="#dce8f6"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="425.0" y="132.0" text-anchor="middle">−10</text>
+<path d="M425.00,148.00 L425.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="531.0" y="132.0" text-anchor="middle">−8</text>
+<path d="M531.00,148.00 L531.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="637.0" y="132.0" text-anchor="middle">−6</text>
+<path d="M637.00,148.00 L637.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="743.0" y="132.0" text-anchor="middle">−4</text>
+<path d="M743.00,148.00 L743.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="849.0" y="132.0" text-anchor="middle">−2</text>
+<path d="M849.00,148.00 L849.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="955.0" y="132.0" text-anchor="middle">0</text>
+<path d="M955.00,148.00 L955.00,628.00" stroke="#47626f" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="1061.0" y="132.0" text-anchor="middle">2</text>
+<path d="M1061.00,148.00 L1061.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="17" font-weight="400" x="1167.0" y="132.0" text-anchor="middle">4</text>
+<path d="M1167.00,148.00 L1167.00,628.00" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="174.0" text-anchor="start">s,  p,  d,  s²</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="174.0" text-anchor="end">39</text>
+<path d="M366.00,168.00 L1167.00,168.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M782.39,168.00 L901.43,168.00" stroke="#b6442c" stroke-width="6"/>
+<path d="M782.39,168.00 L901.43,168.00" stroke="#006963" stroke-width="11"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="211.0" text-anchor="start">s,  p,  d,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="211.0" text-anchor="end">39</text>
+<path d="M366.00,205.00 L1167.00,205.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M825.16,205.00 L940.26,205.00" stroke="#b6442c" stroke-width="6"/>
+<circle cx="354" cy="205" r="5" fill="#162f45"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="248.0" text-anchor="start">s,  p,  d,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="248.0" text-anchor="end">39</text>
+<path d="M366.00,242.00 L1167.00,242.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M867.92,242.00 L979.09,242.00" stroke="#b6442c" stroke-width="6"/>
+<circle cx="354" cy="242" r="5" fill="#162f45"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="285.0" text-anchor="start">s,  p,  s²,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="285.0" text-anchor="end">3</text>
+<path d="M366.00,279.00 L1167.00,279.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M599.04,279.00 L718.08,279.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="322.0" text-anchor="start">s,  p,  s²,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="322.0" text-anchor="end">3</text>
+<path d="M366.00,316.00 L1167.00,316.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M415.69,316.00 L534.73,316.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="359.0" text-anchor="start">s,  h,  s²,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="359.0" text-anchor="end">3</text>
+<path d="M366.00,353.00 L1167.00,353.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M751.58,353.00 L866.69,353.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="396.0" text-anchor="start">s,  h,  s²,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="396.0" text-anchor="end">3</text>
+<path d="M366.00,390.00 L1167.00,390.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M720.77,390.00 L831.94,390.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="433.0" text-anchor="start">p,  d,  s²,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="433.0" text-anchor="end">6</text>
+<path d="M366.00,427.00 L1167.00,427.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M698.41,427.00 L816.14,427.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="470.0" text-anchor="start">p,  d,  s²,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="470.0" text-anchor="end">6</text>
+<path d="M366.00,464.00 L1167.00,464.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M614.43,464.00 L730.84,464.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="507.0" text-anchor="start">p,  h,  s²,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="507.0" text-anchor="end">9</text>
+<path d="M366.00,501.00 L1167.00,501.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M897.14,501.00 L1012.25,501.00" stroke="#b6442c" stroke-width="6"/>
+<circle cx="354" cy="501" r="5" fill="#162f45"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="544.0" text-anchor="start">p,  h,  s²,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="544.0" text-anchor="end">9</text>
+<path d="M366.00,538.00 L1167.00,538.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M1011.90,538.00 L1123.07,538.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="581.0" text-anchor="start">d,  h,  s²,  s·d</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="581.0" text-anchor="end">6</text>
+<path d="M366.00,575.00 L1167.00,575.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M800.10,575.00 L915.21,575.00" stroke="#b6442c" stroke-width="6"/>
+<path d="M800.10,575.00 L915.21,575.00" stroke="#006963" stroke-width="11"/>
+<text fill="#162f45" font-size="18" font-weight="400" x="42.0" y="618.0" text-anchor="start">d,  h,  s²,  d·h</text>
+<text fill="#47626f" font-size="17" font-weight="400" x="333.0" y="618.0" text-anchor="end">6</text>
+<path d="M366.00,612.00 L1167.00,612.00" stroke="#dae3e2" stroke-width="1"/>
+<path d="M817.82,612.00 L928.99,612.00" stroke="#b6442c" stroke-width="6"/>
+<circle cx="354" cy="612" r="5" fill="#162f45"/>
+<path d="M42.00,665.00 L78.00,665.00" stroke="#b6442c" stroke-width="6"/>
+<text fill="#162f45" font-size="17" font-weight="400" x="89.0" y="671.0" text-anchor="start">Экстраполяция</text>
+<path d="M311.00,665.00 L347.00,665.00" stroke="#006963" stroke-width="11"/>
+<text fill="#162f45" font-size="17" font-weight="400" x="359.0" y="671.0" text-anchor="start">С прежним допуском</text>
+<circle cx="636" cy="665" r="5" fill="#162f45"/>
+<text fill="#162f45" font-size="17" font-weight="400" x="650.0" y="671.0" text-anchor="start">Есть пересечение с интервалом измерения</text>
+<text fill="#162f45" font-size="18" font-weight="700" x="42.0" y="718.0" text-anchor="start">В рамках прежнего допуска ближайшая граница прогноза проходит на 40,83 Гц ниже измеренного интервала.</text>
+</g></svg>

@@ -19,6 +19,7 @@ ROOTS = (
     "duality",
     "latent",
     "campaign",
+    "revise",
     "intensity",
     "amplitude",
     "resilient",
@@ -114,6 +115,7 @@ def submit(step, reports):
             "duality",
             "latent",
             "campaign",
+            "revise",
             "intensity",
             "amplitude",
             "resilient",
@@ -140,6 +142,11 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "campaign" and attrs.get("via") == "revise":
+        from .revise_models import from_campaign
+
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("revise").study(from_campaign(parent, data))
     if kind == "latent" and attrs.get("via") == "campaign":
         require(
             set(attrs) == {"via", "data"}

@@ -150,7 +150,7 @@ def parse(spec):
         names,
         source,
         holes,
-        sections(source, holes, spec.get("checks", {})),
+        sections(source, holes or None, spec.get("checks", {})),
     )
     check(out.spent <= out.budget, "Измерения выходят за пределы бюджета")
     return out
