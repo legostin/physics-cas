@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_resilient_proofs(self):
+        from physics_cas.resilient_lean import LEMMAS
+        from research.resilient_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"resilient/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_resilient_reject_false_response(self):
+        from physics_cas.resilient_lean import LEMMAS
+
+        src = (EXAMPLES / "resilient/pulses.lean").read_text()
+        value = "(46189/5859375 : ℝ) ≤ (1/20 : ℝ)"
+        self.assertIn(value, src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace(value, "(46189/5859375 : ℝ) ≤ (0 : ℝ)"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_collision_proofs(self):
         from physics_cas.collision_lean import LEMMAS
         from research.collision_checks import LEAN

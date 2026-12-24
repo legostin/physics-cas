@@ -1,0 +1,31 @@
+# Synthetic dimensionless response. One source supplies both points in each run.
+variables = ["x"]
+units = [[0]]
+target = [0]
+powers = [[0, 3]]
+order = 3
+max_terms = 1
+
+[[series]]
+name = "anchor"
+part = "train"
+offset = false
+rows = [["base", "1", "1", "1/10"]]
+
+[[series]]
+name = "first"
+part = "test"
+offset = false
+rows = [["flip", "-1", "?", "1/10"], ["double", "2", "?", "1/10"]]
+
+[[series]]
+name = "second"
+part = "test"
+offset = false
+rows = [["flip", "-1", "?", "1/10"], ["half", "1/2", "?", "1/100"]]
+
+[[series]]
+name = "third"
+part = "test"
+offset = false
+rows = [["flip", "-1", "?", "1/10"], ["triple", "3", "?", "1/5"]]

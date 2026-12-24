@@ -1,0 +1,80 @@
+[[steps]]
+name = "raw"
+run = "enclose"
+file = "../enclose/desi.toml"
+
+[[steps]]
+name = "desi"
+export = "raw"
+via = "resilient"
+file = "../resilient/menu.toml"
+[steps.expect]
+all_active = true
+supports = [["p0","p3"],["p0","p4"],["p1","p3"],["p1","p4"]]
+"plan.cost" = 4
+
+[[steps]]
+name = "shape"
+run = "resilient"
+file = "../resilient/shape.toml"
+[steps.expect]
+status = "negative"
+"boundary.status" = "bracketed"
+
+[[steps]]
+name = "wide"
+run = "resilient"
+file = "../resilient/wide.toml"
+[steps.expect]
+status = "witness"
+
+[[steps]]
+name = "library"
+run = "repair"
+file = "../resilient/power.toml"
+
+[[steps]]
+name = "protected"
+export = "library"
+via = "resilient"
+file = "../resilient/protect.toml"
+[steps.expect]
+"plan.cost" = 3
+"precision.scale" = "9"
+
+[[steps]]
+name = "opened"
+observe = "protected"
+file = "../resilient/open.toml"
+[steps.expect]
+status = "resolved"
+supports = [["t2"]]
+
+[[steps]]
+name = "target"
+run = "hidden"
+file = "../collision/target.toml"
+
+[[steps]]
+name = "family"
+run = "collision"
+file = "../resilient/family.toml"
+
+[[steps]]
+name = "pulses"
+export = "family"
+via = "resilient"
+file = "../resilient/pulses.toml"
+[steps.expect]
+"plan.selected" = ["run2","run4","run5","run6"]
+"plan.cost" = 8
+"plan.diameter" = "1293292/29296875"
+
+[[steps]]
+name = "robust"
+observe = "pulses"
+simulate = "target"
+file = "../resilient/override.toml"
+[steps.expect]
+status = "resolved"
+ranges = [["23391311/11718750","23483689/11718750"]]

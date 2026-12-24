@@ -1,0 +1,312 @@
+{
+  "all_active": true,
+  "basis": {
+    "t0": "1",
+    "t1": "x",
+    "t2": "x^(2)",
+    "t3": "x^(3)"
+  },
+  "format": "physics-cas/resilient/1",
+  "input": {
+    "faults": 1,
+    "groups": {
+      "anchor.base": "-"
+    },
+    "opened": {
+      "first.double": "4",
+      "second.half": "-5",
+      "third.triple": "9"
+    },
+    "precision": true,
+    "repair": {
+      "max_terms": 1,
+      "order": 3,
+      "powers": [
+        [
+          0,
+          3
+        ]
+      ],
+      "series": [
+        {
+          "name": "anchor",
+          "offset": false,
+          "part": "train",
+          "rows": [
+            [
+              "base",
+              "1",
+              "1",
+              "1/10"
+            ]
+          ]
+        },
+        {
+          "name": "first",
+          "offset": false,
+          "part": "test",
+          "rows": [
+            [
+              "flip",
+              "-1",
+              "?",
+              "1/10"
+            ],
+            [
+              "double",
+              "2",
+              "?",
+              "1/10"
+            ]
+          ]
+        },
+        {
+          "name": "second",
+          "offset": false,
+          "part": "test",
+          "rows": [
+            [
+              "flip",
+              "-1",
+              "?",
+              "1/10"
+            ],
+            [
+              "half",
+              "1/2",
+              "?",
+              "1/100"
+            ]
+          ]
+        },
+        {
+          "name": "third",
+          "offset": false,
+          "part": "test",
+          "rows": [
+            [
+              "flip",
+              "-1",
+              "?",
+              "1/10"
+            ],
+            [
+              "triple",
+              "3",
+              "?",
+              "1/5"
+            ]
+          ]
+        }
+      ],
+      "target": [
+        0
+      ],
+      "units": [
+        [
+          0
+        ]
+      ],
+      "variables": [
+        "x"
+      ]
+    },
+    "target": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "terms": 1
+  },
+  "menu": [
+    "first.flip",
+    "second.flip",
+    "third.flip"
+  ],
+  "minimal": [
+    3
+  ],
+  "objective": "structure",
+  "plan": {
+    "cost": 0,
+    "cuts": [],
+    "proof": [],
+    "selected": [],
+    "status": "guaranteed"
+  },
+  "precision": {
+    "proof": []
+  },
+  "pulses": {},
+  "ranges": [
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "status": "resolved",
+  "supports": [
+    [
+      "t2"
+    ]
+  ],
+  "trials": [
+    {
+      "ids": [],
+      "nodes": [
+        {
+          "fit": {
+            "conflict": {
+              "0": "1"
+            }
+          },
+          "ignored": [
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        0
+      ],
+      "nodes": [
+        {
+          "fit": {
+            "conflict": {
+              "0": "-1",
+              "1": "1"
+            }
+          },
+          "ignored": [
+            []
+          ]
+        },
+        {
+          "fit": {
+            "conflict": {
+              "0": "1",
+              "1": "-1"
+            }
+          },
+          "ignored": [
+            [
+              "first"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        1
+      ],
+      "nodes": [
+        {
+          "fit": {
+            "conflict": {
+              "0": "-2",
+              "1": "1"
+            }
+          },
+          "ignored": [
+            []
+          ]
+        },
+        {
+          "fit": {
+            "conflict": {
+              "0": "1/2",
+              "1": "-1"
+            }
+          },
+          "ignored": [
+            [
+              "first"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "example": 1,
+      "ids": [
+        2
+      ],
+      "min_faults": 1,
+      "nodes": [
+        {
+          "fit": {
+            "conflict": {
+              "0": "1/4",
+              "2": "-1"
+            }
+          },
+          "ignored": [
+            []
+          ]
+        },
+        {
+          "bounds": [
+            null,
+            null
+          ],
+          "fit": {
+            "dual": {},
+            "point": [
+              "1"
+            ],
+            "scale": "0"
+          },
+          "ignored": [
+            [
+              "second"
+            ]
+          ],
+          "range": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "ranges": [
+        [
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "ids": [
+        3
+      ],
+      "nodes": [
+        {
+          "fit": {
+            "conflict": {
+              "0": "8",
+              "1": "-1"
+            }
+          },
+          "ignored": [
+            []
+          ]
+        },
+        {
+          "fit": {
+            "conflict": {
+              "0": "1/8",
+              "1": "-1"
+            }
+          },
+          "ignored": [
+            [
+              "first"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

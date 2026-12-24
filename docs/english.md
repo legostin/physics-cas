@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Choosing experiments when a whole series may fail
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/resilient.toml
+uv run --locked python -m physics_cas resilient --audit reports/resilient/desi.json
+scripts/resilient --replay
+~~~
+
+[Resilient](resilient.md) explores sparse laws with bounded errors and a shared limit on faulty groups across past and future measurements. Each competing explanation can adjust its parameters and reject its own set of sources. The planner finds the cheapest fixed set of probes that guarantees identification of the structure or a target precision. Reports include ambiguous pairs and certificates for the surviving bounds.
+
+[Study 057](../research/057-resilient.md) uses four synthetic wave measurements to bound an interaction despite one arbitrary error and unknown normalization. A separate [shape test](../reports/resilient/expansion.svg) uses six DESI DR2 radial BAO distances. With a specific restriction on the growth of the second derivative, the sign of the present acceleration survives dropping any one row at the stated tolerances. Widening them by 25% admits a curve with zero present acceleration. The calculation treats published uncertainties as hard bounds and carries no statistical significance claim.
+
 ## Identifying interactions by pulse arrival times
 
 ~~~sh

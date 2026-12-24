@@ -17,6 +17,7 @@ ROOTS = (
     "power",
     "optics",
     "duality",
+    "resilient",
     "collision",
     "hidden",
     "polar",
@@ -83,6 +84,13 @@ def submit(step, reports):
     parent = reports[source]
     kind = commands.FORMATS[parent["format"]]
     api = commands.engine(kind)
+    if op == "observe" and kind == "resilient" and "simulate" in attrs:
+        require({"simulate"} <= set(attrs) <= {"simulate", "data"})
+        model = reports[attrs["simulate"]]
+        require(commands.FORMATS[model["format"]] == "hidden")
+        if "data" in attrs:
+            require(isinstance(data, dict) and set(data) == {"overrides"})
+        return api.simulate(parent, model, data["overrides"] if data else None)
     if op == "observe" and kind in ("polar", "collision") and "simulate" in attrs:
         require(set(attrs) == {"simulate"})
         model = reports[attrs["simulate"]]
@@ -100,6 +108,7 @@ def submit(step, reports):
             "optics",
             "tube",
             "duality",
+            "resilient",
             "collision",
             "hidden",
             "polar",
@@ -123,6 +132,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind in ("collision", "enclose", "repair") and attrs.get("via") == "resilient":
+        require(set(attrs) == {"via", "data"} and isinstance(data, dict) and kind not in data)
+        return commands.engine("resilient").study({kind: parent["input"], **data})
     if kind == "causality" and attrs.get("via") == "atlas":
         require(set(attrs) == {"via", "data"})
         return commands.engine("atlas").from_radial(parent, data)

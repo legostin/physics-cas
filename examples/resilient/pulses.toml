@@ -1,0 +1,15 @@
+terms = 2
+faults = 1
+target = ["0", "1"]
+tolerance = "1/20"
+
+# Group, index in the collision plan, longitudinal multiplier, absolute error, cost.
+[scans]
+run0 = ["lab0", 0, "1/2", "1/1000000000", 1]
+run1 = ["lab1", 0, "3/4", "1/1000000000", 1]
+run2 = ["lab2", 0, "1",   "1/1000000000", 1]
+run3 = ["lab3", 0, "5/4", "1/1000000000", 1]
+run4 = ["lab4", 0, "3/2", "1/1000000000", 2]
+run5 = ["lab5", 0, "7/4", "1/1000000000", 2]
+run6 = ["lab6", 0, "2",   "1/1000000000", 3]
+run7 = ["lab7", 0, "5/2", "1/1000000000", 4]

@@ -1,0 +1,7 @@
+terms = 1
+faults = 1
+target = ["1", "0", "0", "0"]
+precision = true
+
+[groups]
+"anchor.base" = "-"

@@ -1,0 +1,1122 @@
+{
+  "conflicts": [
+    {
+      "ids": [],
+      "weights": {
+        "0": "1"
+      }
+    }
+  ],
+  "forced": {},
+  "format": "physics-cas/repair/1",
+  "initial": {
+    "conflict": {
+      "0": "1"
+    }
+  },
+  "input": {
+    "max_terms": 1,
+    "order": 3,
+    "powers": [
+      [
+        0,
+        3
+      ]
+    ],
+    "series": [
+      {
+        "name": "anchor",
+        "offset": false,
+        "part": "train",
+        "rows": [
+          [
+            "base",
+            "1",
+            "1",
+            "1/10"
+          ]
+        ]
+      },
+      {
+        "name": "first",
+        "offset": false,
+        "part": "test",
+        "rows": [
+          [
+            "flip",
+            "-1",
+            "?",
+            "1/10"
+          ],
+          [
+            "double",
+            "2",
+            "?",
+            "1/10"
+          ]
+        ]
+      },
+      {
+        "name": "second",
+        "offset": false,
+        "part": "test",
+        "rows": [
+          [
+            "flip",
+            "-1",
+            "?",
+            "1/10"
+          ],
+          [
+            "half",
+            "1/2",
+            "?",
+            "1/100"
+          ]
+        ]
+      },
+      {
+        "name": "third",
+        "offset": false,
+        "part": "test",
+        "rows": [
+          [
+            "flip",
+            "-1",
+            "?",
+            "1/10"
+          ],
+          [
+            "triple",
+            "3",
+            "?",
+            "1/5"
+          ]
+        ]
+      }
+    ],
+    "target": [
+      0
+    ],
+    "units": [
+      [
+        0
+      ]
+    ],
+    "variables": [
+      "x"
+    ]
+  },
+  "library": [
+    "1",
+    "x",
+    "x^(2)",
+    "x^(3)"
+  ],
+  "minimum": 1,
+  "models": [
+    {
+      "coefficients": [
+        {
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        }
+      ],
+      "hits": 0,
+      "ids": [
+        0
+      ],
+      "joint": null,
+      "predictions": [
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "first.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "first.double",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "second.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "second.half",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "third.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "third.triple",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        }
+      ],
+      "terms": [
+        "1"
+      ],
+      "training": {
+        "dual": {},
+        "point": [
+          "1"
+        ],
+        "scale": "0"
+      }
+    },
+    {
+      "coefficients": [
+        {
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        }
+      ],
+      "hits": 0,
+      "ids": [
+        1
+      ],
+      "joint": null,
+      "predictions": [
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "first.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "2",
+          "hits": null,
+          "name": "first.double",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/5",
+              "dual": {
+                "0": "-2"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/5",
+              "dual": {
+                "0": "2"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/5",
+            "11/5"
+          ]
+        },
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "second.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "1/2",
+          "hits": null,
+          "name": "second.half",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/20",
+              "dual": {
+                "0": "-1/2"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/20",
+              "dual": {
+                "0": "1/2"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/20",
+            "11/20"
+          ]
+        },
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "third.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "3",
+          "hits": null,
+          "name": "third.triple",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-27/10",
+              "dual": {
+                "0": "-3"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "33/10",
+              "dual": {
+                "0": "3"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "27/10",
+            "33/10"
+          ]
+        }
+      ],
+      "terms": [
+        "x"
+      ],
+      "training": {
+        "dual": {},
+        "point": [
+          "1"
+        ],
+        "scale": "0"
+      }
+    },
+    {
+      "coefficients": [
+        {
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        }
+      ],
+      "hits": 0,
+      "ids": [
+        2
+      ],
+      "joint": null,
+      "predictions": [
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "first.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "4",
+          "hits": null,
+          "name": "first.double",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-18/5",
+              "dual": {
+                "0": "-4"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "22/5",
+              "dual": {
+                "0": "4"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "18/5",
+            "22/5"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "second.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "1/4",
+          "hits": null,
+          "name": "second.half",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/40",
+              "dual": {
+                "0": "-1/4"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/40",
+              "dual": {
+                "0": "1/4"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/40",
+            "11/40"
+          ]
+        },
+        {
+          "frozen": "1",
+          "hits": null,
+          "name": "third.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        },
+        {
+          "frozen": "9",
+          "hits": null,
+          "name": "third.triple",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-81/10",
+              "dual": {
+                "0": "-9"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "99/10",
+              "dual": {
+                "0": "9"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "81/10",
+            "99/10"
+          ]
+        }
+      ],
+      "terms": [
+        "x^(2)"
+      ],
+      "training": {
+        "dual": {},
+        "point": [
+          "1"
+        ],
+        "scale": "0"
+      }
+    },
+    {
+      "coefficients": [
+        {
+          "proof": [
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/10",
+            "11/10"
+          ]
+        }
+      ],
+      "hits": 0,
+      "ids": [
+        3
+      ],
+      "joint": null,
+      "predictions": [
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "first.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "8",
+          "hits": null,
+          "name": "first.double",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-36/5",
+              "dual": {
+                "0": "-8"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "44/5",
+              "dual": {
+                "0": "8"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "36/5",
+            "44/5"
+          ]
+        },
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "second.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "1/8",
+          "hits": null,
+          "name": "second.half",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-9/80",
+              "dual": {
+                "0": "-1/8"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "11/80",
+              "dual": {
+                "0": "1/8"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "9/80",
+            "11/80"
+          ]
+        },
+        {
+          "frozen": "-1",
+          "hits": null,
+          "name": "third.flip",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "11/10",
+              "dual": {
+                "0": "1"
+              },
+              "point": [
+                "11/10"
+              ]
+            },
+            {
+              "bound": "-9/10",
+              "dual": {
+                "0": "-1"
+              },
+              "point": [
+                "9/10"
+              ]
+            }
+          ],
+          "range": [
+            "-11/10",
+            "-9/10"
+          ]
+        },
+        {
+          "frozen": "27",
+          "hits": null,
+          "name": "third.triple",
+          "observed": null,
+          "possible": null,
+          "proof": [
+            {
+              "bound": "-243/10",
+              "dual": {
+                "0": "-27"
+              },
+              "point": [
+                "9/10"
+              ]
+            },
+            {
+              "bound": "297/10",
+              "dual": {
+                "0": "27"
+              },
+              "point": [
+                "11/10"
+              ]
+            }
+          ],
+          "range": [
+            "243/10",
+            "297/10"
+          ]
+        }
+      ],
+      "terms": [
+        "x^(3)"
+      ],
+      "training": {
+        "dual": {},
+        "point": [
+          "1"
+        ],
+        "scale": "0"
+      }
+    }
+  ],
+  "plan": {
+    "options": {
+      "first.double": {
+        "at": "4/5",
+        "survivors": [
+          0
+        ],
+        "worst": 1
+      },
+      "first.flip": {
+        "at": "-6/5",
+        "survivors": [
+          1,
+          3
+        ],
+        "worst": 2
+      },
+      "second.flip": {
+        "at": "-6/5",
+        "survivors": [
+          1,
+          3
+        ],
+        "worst": 2
+      },
+      "second.half": {
+        "at": "41/400",
+        "survivors": [
+          3
+        ],
+        "worst": 1
+      },
+      "third.flip": {
+        "at": "-6/5",
+        "survivors": [
+          1,
+          3
+        ],
+        "worst": 2
+      },
+      "third.triple": {
+        "at": "7/10",
+        "survivors": [
+          0
+        ],
+        "worst": 1
+      }
+    },
+    "selected": "first.double"
+  },
+  "rows": [
+    "anchor.base"
+  ],
+  "search": [
+    {
+      "accepted": 0,
+      "covered": 0,
+      "forced_out": 0,
+      "terms": 0,
+      "tested": 1,
+      "total": 1
+    },
+    {
+      "accepted": 4,
+      "covered": 0,
+      "forced_out": 0,
+      "terms": 1,
+      "tested": 4,
+      "total": 4
+    }
+  ]
+}
