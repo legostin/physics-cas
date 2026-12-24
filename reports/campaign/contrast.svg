@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650">
+<title>Прогнозы изотопных сдвигов иттербия при допуске 1,2 для 436 нм</title>
+<rect width="1200" height="650" fill="#fbfbf8"/>
+<g font-family="Arial,sans-serif">
+<text fill="#162f45" font-size="30" font-weight="700" x="42.0" y="47.0" text-anchor="start">Два расчёта отклика иттербия</text>
+<text fill="#47626f" font-size="18" font-weight="400" x="42.0" y="80.0" text-anchor="start">Отклонения от опубликованных сдвигов в кГц. Для 436 нм использованы пять интервалов с множителем 1,2.</text>
+<path d="M926.0,39.0 L958.0,39.0" stroke="#006963" stroke-width="9"/>
+<text fill="#006963" font-size="19" font-weight="700" x="968.0" y="46.0" text-anchor="start">S39</text>
+<path d="M1060.0,39.0 L1092.0,39.0" stroke="#b6442c" stroke-width="9"/>
+<text fill="#b6442c" font-size="19" font-weight="700" x="1102.0" y="46.0" text-anchor="start">TW</text>
+<text fill="#162f45" font-size="21" font-weight="700" x="42.0" y="130.0" text-anchor="start">Совместные прогнозы</text>
+<text fill="#162f45" font-size="21" font-weight="700" x="644.0" y="130.0" text-anchor="start">Диапазоны по отдельным линиям</text>
+<path d="M142.0,169.0 L142.0,565.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="142.0" y="590.0" text-anchor="middle">−20</text>
+<path d="M247.0,169.0 L247.0,565.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="247.0" y="590.0" text-anchor="middle">−15</text>
+<path d="M352.0,169.0 L352.0,565.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="352.0" y="590.0" text-anchor="middle">−10</text>
+<path d="M457.0,169.0 L457.0,565.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="457.0" y="590.0" text-anchor="middle">−5</text>
+<path d="M562.0,169.0 L562.0,565.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="562.0" y="590.0" text-anchor="middle">0</text>
+<path d="M79.0,521.0 L562.0,521.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="68.0" y="527.0" text-anchor="end">−16</text>
+<path d="M79.0,433.0 L562.0,433.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="68.0" y="439.0" text-anchor="end">−12</text>
+<path d="M79.0,345.0 L562.0,345.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="68.0" y="351.0" text-anchor="end">−8</text>
+<path d="M79.0,257.0 L562.0,257.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="68.0" y="263.0" text-anchor="end">−4</text>
+<path d="M79.0,169.0 L562.0,169.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#47626f" font-size="16" font-weight="400" x="68.0" y="175.0" text-anchor="end">0</text>
+<text fill="#47626f" font-size="16" font-weight="400" x="79.0" y="157.0" text-anchor="start">Δ431</text>
+<text fill="#47626f" font-size="16" font-weight="400" x="570.0" y="590.0" text-anchor="start">Δ467</text>
+<polygon points="122.28,449.41 122.28,447.57 122.30,447.54 124.99,445.60 146.22,433.60 486.02,246.26 487.38,246.26 487.38,247.53 487.37,247.55 485.89,248.65 476.61,253.97 125.09,449.41" fill="#006963" fill-opacity=".24" stroke="#006963" stroke-width="1.6"/>
+<polygon points="140.54,526.59 140.54,524.80 140.56,524.77 143.12,522.63 477.70,259.64 486.78,252.87 488.13,252.87 488.13,254.14 488.12,254.15 486.66,255.39 163.14,511.48 143.25,526.59" fill="#b6442c" fill-opacity=".24" stroke="#b6442c" stroke-width="1.6"/>
+<circle cx="562" cy="169" r="5" fill="#162f45"/>
+<text fill="#162f45" font-size="15" font-weight="400" x="548.0" y="161.0" text-anchor="end">данные</text>
+<path d="M607.0,127.0 L607.0,570.0" stroke="#dae3e2" stroke-width="1"/>
+<text fill="#162f45" font-size="18" font-weight="700" x="644.0" y="174.0" text-anchor="start">431 нм</text>
+<path d="M648.0,195.0 L1140.0,195.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M791.6,195.0 L1044.0,195.0" stroke="#006963" stroke-width="11"/>
+<path d="M648.0,219.0 L1140.0,219.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M695.7,219.0 L1035.8,219.0" stroke="#b6442c" stroke-width="11"/>
+<text fill="#47626f" font-size="14" font-weight="400" x="1148.0" y="213.0" text-anchor="start">0</text>
+<text fill="#162f45" font-size="18" font-weight="700" x="644.0" y="265.0" text-anchor="start">467 нм</text>
+<path d="M648.0,286.0 L1140.0,286.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M671.7,286.0 L1060.5,286.0" stroke="#006963" stroke-width="11"/>
+<path d="M648.0,310.0 L1140.0,310.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M691.2,310.0 L1061.3,310.0" stroke="#b6442c" stroke-width="11"/>
+<text fill="#47626f" font-size="14" font-weight="400" x="1148.0" y="304.0" text-anchor="start">0</text>
+<text fill="#162f45" font-size="21" font-weight="700" x="644.0" y="374.0" text-anchor="start">Найденная комбинация</text>
+<text fill="#162f45" font-size="18" font-weight="700" x="644.0" y="419.0" text-anchor="start">Δ431 − 6/11 × Δ467</text>
+<path d="M648.0,440.0 L1140.0,440.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M1005.2,440.0 L1039.8,440.0" stroke="#006963" stroke-width="11"/>
+<text fill="#006963" font-size="18" font-weight="700" x="644.0" y="515.0" text-anchor="start">S39     от −1,644 до −1,222</text>
+<path d="M648.0,464.0 L1140.0,464.0" stroke="#dae3e2" stroke-width="2"/>
+<path d="M699.0,464.0 L987.6,464.0" stroke="#b6442c" stroke-width="11"/>
+<text fill="#b6442c" font-size="18" font-weight="700" x="644.0" y="544.0" text-anchor="start">TW     от −5,378 до −1,858</text>
+<text fill="#47626f" font-size="14" font-weight="400" x="1148.0" y="458.0" text-anchor="start">0</text>
+<text fill="#162f45" font-size="18" font-weight="700" x="644.0" y="582.0" text-anchor="start">Зазор ≈ 214 Гц. Ошибка комбинации до 15,27 Гц.</text>
+<text fill="#47626f" font-size="16" font-weight="400" x="42.0" y="627.0" text-anchor="start">Области и полосы показывают выпуклые оболочки до ошибок будущих измерений. Опубликованная точка вне обеих.</text>
+</g></svg>

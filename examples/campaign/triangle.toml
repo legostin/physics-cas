@@ -1,0 +1,20 @@
+axes = ["x", "y"]
+budget = 2
+
+[clouds]
+vertical = [["0", "0"], ["0", "3"]]
+horizontal = [["0", "0"], ["3", "0"]]
+diagonal = [["3", "0"], ["0", "3"]]
+
+[probes]
+[probes.x]
+error = "1/2"
+
+[probes.x.weights]
+x = "1"
+
+[probes.y]
+error = "1/2"
+
+[probes.y.weights]
+y = "1"

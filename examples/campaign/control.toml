@@ -1,0 +1,15 @@
+budget = 3
+
+[probes]
+[probes.coarse]
+error = "7"
+
+[probes.coarse.weights]
+s5 = "1"
+
+[probes.fine]
+error = "1/100"
+cost = 2
+
+[probes.fine.weights]
+s5 = "1"

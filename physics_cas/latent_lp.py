@@ -69,7 +69,7 @@ def prepare(p, names, mode):
     return blocks, mixed, chart, objective, indices
 
 
-def constraints(p, mode, setup, mask, branch):
+def constraints(p, mode, setup, mask, branch, *, completions=None):
     """Unsplit correlated errors use the triangle bound, never an inner approximation."""
     blocks, mixed, chart, objective, indices = setup
     size = len(objective)
@@ -87,6 +87,11 @@ def constraints(p, mode, setup, mask, branch):
     assigned = dict(zip(mixed, branch))
     for f, s in assigned.items():
         rows.append((tuple(-s * x for x in f) + (Q(0),) * (size - len(f)), Q(0)))
+    if completions is not None:
+        # In the common normalized chart, each missing raw value contributes
+        # a prescribed linear form. All prior sign and chart rows get zeros.
+        tail = (Q(0),) * len(completions[p.rows[0].name])
+        rows = [(a + tail, b) for a, b in rows]
     for i, (r, (v, noises)) in enumerate(zip(p.rows, blocks, strict=True)):
         width = [Q(0)] * size
         for f, e in noises:
@@ -99,7 +104,10 @@ def constraints(p, mode, setup, mask, branch):
         elif size > len(v):
             v = v + (Q(r.name == p.missing[0]),)
         for s in (-1, 1):
-            rows.append((tuple(s * x - y for x, y in zip(v, width, strict=True)), Q(0)))
+            lhs = tuple(s * x - y for x, y in zip(v, width, strict=True))
+            if completions is not None:
+                lhs += tuple(s * x for x in completions[r.name])
+            rows.append((lhs, Q(0)))
     return rows
 
 

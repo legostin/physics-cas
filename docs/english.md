@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Choosing measurements from joint predictions
+
+~~~sh
+uv run --locked python -m physics_cas campaign examples/campaign/joint.toml
+uv run --locked python -m physics_cas workflow examples/workflow/campaign.toml
+scripts/campaign --replay
+~~~
+
+[Campaign](campaign.md) accepts convex prediction sets or a table of latent signals with several withheld readings along parallel directions. It finds the cheapest test for each distinguishable hypothesis and a batch minimizing the largest number of models that could explain a common readout. The [triangle example](../examples/campaign/triangle.toml) has pairwise overlap without a three-way overlap. Further readings update the feasible sets and the budget.
+
+In [study 061](../research/061-campaign.md), two atomic calculations give overlapping marginal predictions for two ytterbium isotope shifts. With the 436 nm statistical widths scaled by 1.2 and a redundant sum constraint, [a linear combination](../reports/campaign/contrast.svg) with weights 1 and $-6/11$ separates the predictions. A determinant calculation agrees exactly with the optimum of the joint design problem. Both models fail the retrospective test on published shifts. These conclusions depend on the hard bounds and restricted background.
+
 ## Inferring a common signal in the presence of unknown backgrounds
 
 ~~~sh

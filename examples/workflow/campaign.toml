@@ -1,0 +1,84 @@
+[[steps]]
+name = "laws"
+run = "latent"
+file = "../latent/control.toml"
+[steps.expect]
+minimal = [["p_q1_v1"], ["p_q2"], ["p_v2"]]
+
+[[steps]]
+name = "control"
+export = "laws"
+via = "campaign"
+file = "../campaign/control.toml"
+[steps.expect]
+"priorities.0.model" = 6
+"priorities.0.probes" = ["coarse"]
+"models.6.effects" = ["p_v2"]
+"plan.selected" = ["fine"]
+
+[[steps]]
+name = "coarse"
+observe = "control"
+file = "../campaign/coarse.toml"
+[steps.expect]
+active = [3,4]
+"plan.selected" = ["fine"]
+
+[[steps]]
+name = "fine"
+observe = "coarse"
+file = "../campaign/fine.toml"
+[steps.expect]
+status = "identified"
+active = [3]
+"models.3.effects" = ["p_q1_v1"]
+
+[[steps]]
+name = "triangle"
+run = "campaign"
+file = "../campaign/triangle.toml"
+[steps.expect]
+"plan.worst" = 2
+"plan.separated" = 0
+"plan.selected" = ["x", "y"]
+
+[[steps]]
+name = "adjacent"
+run = "campaign"
+file = "../campaign/adjacent.toml"
+[steps.expect]
+"plan.selected" = ["nm431", "nm467"]
+"simplified.0.weights.nm467" = "-11/20"
+
+[[steps]]
+name = "conflict"
+run = "campaign"
+file = "../campaign/conflict.toml"
+[steps.expect]
+status = "inconsistent"
+
+[[steps]]
+name = "wide"
+run = "campaign"
+file = "../campaign/wide.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "joint"
+run = "campaign"
+file = "../campaign/joint.toml"
+[steps.expect]
+status = "separable"
+"plans.0.worst" = 2
+"plans.1.worst" = 2
+"plan.selected" = ["nm431", "nm467"]
+"simplified.0.weights.nm467" = "-6/11"
+"simplified.0.separates" = true
+
+[[steps]]
+name = "opened"
+observe = "joint"
+file = "../campaign/open.toml"
+[steps.expect]
+status = "rejected"

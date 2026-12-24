@@ -18,6 +18,7 @@ ROOTS = (
     "optics",
     "duality",
     "latent",
+    "campaign",
     "intensity",
     "amplitude",
     "resilient",
@@ -112,6 +113,7 @@ def submit(step, reports):
             "tube",
             "duality",
             "latent",
+            "campaign",
             "intensity",
             "amplitude",
             "resilient",
@@ -138,6 +140,14 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "latent" and attrs.get("via") == "campaign":
+        require(
+            set(attrs) == {"via", "data"}
+            and isinstance(data, dict)
+            and "latent" not in data
+            and parent["objective"] == "predict"
+        )
+        return commands.engine("campaign").study({"latent": parent["input"], **data})
     if kind == "intensity" and attrs == {"via": "amplitude"}:
         from .intensity_series import factor
 
