@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Inferring a common signal in the presence of unknown backgrounds
+
+~~~sh
+uv run --locked python -m physics_cas latent examples/latent/control.toml
+uv run --locked python -m physics_cas workflow examples/workflow/latent.toml
+scripts/latent --replay
+~~~
+
+[Latent](latent.md) searches for a separable contribution to a matrix of measurements with an unknown background of rank below the number of channels. It generates candidate polynomials, predicts a withheld reading and checks the surviving models when that reading becomes available. Linear transformations of raw measurements preserve shared errors within a row. The [synthetic example](../examples/latent/control.toml) separates $q^2$, $qv$ and $v^2$ with one reading.
+
+[Study 060](../research/060-latent.md) applies the same solver to published ytterbium isotope shifts. With a mass term, two free nuclear profiles and hard intervals at the quoted uncertainties, the electronic response vector for a hypothetical mediator of mass $1~\mathrm{eV}/c^2$ requires a minimum componentwise relative tolerance of about 3.6547% across four transitions. An independent [determinant calculation](../research/latent_corners.py) agrees exactly. A [fifth transition](../reports/latent/infer.json) constrains another electronic coefficient if the first four may each vary by 4%. These conditional compatibility bounds establish neither statistical significance nor evidence of a new force.
+
 ## Reconstructing interactions from total intensities
 
 ~~~sh

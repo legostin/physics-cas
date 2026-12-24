@@ -1,0 +1,79 @@
+[[steps]]
+name = "control"
+run = "latent"
+file = "../latent/control.toml"
+[steps.expect]
+objective = "predict"
+minimal = [["p_q1_v1"],["p_q2"],["p_v2"]]
+
+[[steps]]
+name = "revealed"
+observe = "control"
+file = "../latent/read.toml"
+[steps.expect]
+minimal = [["p_q1_v1"]]
+
+[[steps]]
+name = "strength"
+observe = "revealed"
+file = "../latent/calibrate.toml"
+[steps.expect]
+ranges = [["202751/203051","203249/202949"]]
+
+[[steps]]
+name = "rank"
+run = "latent"
+file = "../latent/rank.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "sparse"
+run = "latent"
+file = "../latent/sparse.toml"
+[steps.expect]
+"minimal.9" = ["on_nm467","on_nm507","on_nm578"]
+
+[[steps]]
+name = "wide"
+run = "latent"
+file = "../latent/wide.toml"
+[steps.expect]
+minimal = [["on_nm411","on_nm431"]]
+
+[[steps]]
+name = "coupling"
+run = "latent"
+file = "../latent/coupling.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "forecast"
+run = "latent"
+file = "../latent/forecast.toml"
+[steps.expect]
+minimal = [["field"],["light"],["quadratic"]]
+
+[[steps]]
+name = "opened"
+observe = "forecast"
+file = "../latent/open.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "threshold"
+run = "latent"
+file = "../latent/threshold.toml"
+[steps.expect]
+status = "possible"
+objective = "radius"
+
+[[steps]]
+name = "infer"
+run = "latent"
+file = "../latent/infer.toml"
+[steps.expect]
+objective = "ratio"
+status = "possible"
