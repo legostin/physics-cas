@@ -102,6 +102,11 @@ def branch(n, groups, signs, target, proof):
     if not ok:
         return record
     goal = tuple(map(Q, target.band.row)) + (Q(0),) * (m - n)
+    return record | project(rows, axes, goal, proof)
+
+
+def project(rows, axes, goal, proof):
+    """Project a feasible branch, distinguishing open faces from attained limits."""
     bounds = []
     ends = []
     closed = []
@@ -121,7 +126,7 @@ def branch(n, groups, signs, target, proof):
                 sol["margin"], at = interior(face, axes, proof)
         closed.append(at)
         bounds.append(sol)
-    return record | {"bounds": bounds, "interval": span(ends, closed)}
+    return {"bounds": bounds, "interval": span(ends, closed)}
 
 
 def span(ends, closed):

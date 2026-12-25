@@ -93,7 +93,7 @@ def _reading(name, item, channels, forecast=False, materials=None):
     return Reading(name, source, Band(scale(coefficients, factor), *bounds))
 
 
-def _action(spec, channels, groups, ratios, proof):
+def action_slopes(spec, channels, groups):
     if (
         not isinstance(spec, dict)
         or set(spec) - {"action", "constants", "masses"}
@@ -123,6 +123,11 @@ def _action(spec, channels, groups, ratios, proof):
     masses = {s: derivative(spec["masses"][s]) - slope(theory.B) / 2 for s in groups}
     if any(g.subs(phi, theory.anchor) == 0 for g in env.nonzero):
         raise ValueError("Функция материи не определена на фоне")
+    return metric, slopes, masses
+
+
+def _action(spec, channels, groups, ratios, proof):
+    metric, slopes, masses = action_slopes(spec, channels, groups)
     points = {s: scale(slopes, 2 * 10**12 * m / metric) for s, m in masses.items()}
     readings = [r for group in groups.values() for r in group]
     values = {r.name: dot(r.band.row, points[r.source]) for r in readings}

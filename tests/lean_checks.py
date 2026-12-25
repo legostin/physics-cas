@@ -25,6 +25,30 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_orbit_proofs(self):
+        from physics_cas.orbit_lean import LEMMAS
+        from research.orbit_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"orbit/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_orbit_reject_false_motion(self):
+        from physics_cas.orbit_lean import LEMMAS
+
+        src = (EXAMPLES / "orbit/toy.lean").read_text()
+        self.assertIn("x0 - x0 = (0 : ℝ)", src)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                src.replace("x0 - x0 = (0 : ℝ)", "x0 - x0 = (1 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_calibrate_proofs(self):
         from physics_cas.calibrate_lean import LEMMAS
         from research.calibrate_checks import LEAN

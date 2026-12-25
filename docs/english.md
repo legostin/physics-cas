@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Finding distinct models with identical readings
+
+~~~sh
+uv run --locked python -m physics_cas orbit examples/orbit/spin.toml
+uv run --locked python -m physics_cas workflow examples/workflow/orbit.toml
+scripts/orbit --replay
+~~~
+
+[Orbit](orbit.md) recovers affine generators of parameter symmetries for polynomial observations, computes their Lie brackets and checks discrete sign changes. A separate inverse solver for a shared scalar interaction reconstructs admissible couplings when exact data determine the relative source strengths.
+
+In [study 065](../research/065-orbit.md), [two local actions](../reports/orbit/materials.json) give the same free-fall signals for every material in the assumed model and opposite clock responses. An artificial perturbation of the solar charge removes the affine symmetry. A nonlinear ambiguity still survives for two sources. A [third source](../reports/orbit/resolution.svg) resolves the prediction in a synthetic test with six exact prior readings. The reported precision threshold is conditional on those inputs.
+
 ## Designing experiments with shared coefficient errors
 
 ~~~sh

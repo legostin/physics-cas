@@ -1,0 +1,74 @@
+{
+  "affine": {
+    "initial": {
+      "brackets": [],
+      "dimension": 0,
+      "generators": []
+    },
+    "optimal": [
+      0
+    ],
+    "step": "step",
+    "with_probes": {
+      "brackets": [],
+      "dimension": 0,
+      "generators": []
+    }
+  },
+  "format": "physics-cas/orbit/1",
+  "functions": {
+    "aux": "t",
+    "one": "x",
+    "repeated": "t*x**2 + x*y",
+    "two": "t*x + y",
+    "wanted": "y"
+  },
+  "input": {
+    "budget": 0,
+    "costs": {
+      "repeated": 1
+    },
+    "observations": {
+      "aux": "t",
+      "one": "x",
+      "two": "y+x*t"
+    },
+    "probes": {
+      "repeated": "x*(y+x*t)"
+    },
+    "targets": {
+      "wanted": "y"
+    },
+    "variables": [
+      "x",
+      "y",
+      "t"
+    ]
+  },
+  "plans": [
+    {
+      "add": [],
+      "cost": 0,
+      "fixed": [
+        "wanted"
+      ],
+      "motions": 0,
+      "protected": [
+        "wanted"
+      ],
+      "sign_alternatives": 0
+    }
+  ],
+  "signs": {
+    "initial": [],
+    "optimal": [
+      0
+    ],
+    "with_probes": []
+  },
+  "variables": [
+    "x",
+    "y",
+    "t"
+  ]
+}

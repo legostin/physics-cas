@@ -1,0 +1,118 @@
+{
+  "affine": {
+    "initial": {
+      "brackets": [],
+      "dimension": 1,
+      "generators": [
+        {
+          "field": {
+            "t": "1",
+            "x": "1",
+            "y": "x"
+          },
+          "flow": {
+            "invariants": {
+              "t": "t - x",
+              "y": "-x**2/2 + y"
+            },
+            "map": {
+              "t": "step + t",
+              "x": "step + x",
+              "y": "step**2/2 + step*x + y"
+            },
+            "slice": "x",
+            "source_change": {},
+            "target_change": {
+              "position": "step**2/2 + step*x"
+            }
+          },
+          "probes": {},
+          "targets": {
+            "position": "x"
+          }
+        }
+      ]
+    },
+    "optimal": [
+      0
+    ],
+    "step": "step",
+    "with_probes": {
+      "brackets": [],
+      "dimension": 1,
+      "generators": [
+        {
+          "field": {
+            "t": "1",
+            "x": "1",
+            "y": "x"
+          },
+          "flow": {
+            "invariants": {
+              "t": "t - x",
+              "y": "-x**2/2 + y"
+            },
+            "map": {
+              "t": "step + t",
+              "x": "step + x",
+              "y": "step**2/2 + step*x + y"
+            },
+            "slice": "x",
+            "source_change": {},
+            "target_change": {
+              "position": "step**2/2 + step*x"
+            }
+          },
+          "probes": {},
+          "targets": {
+            "position": "x"
+          }
+        }
+      ]
+    }
+  },
+  "format": "physics-cas/orbit/1",
+  "functions": {
+    "a": "-t + x",
+    "b": "-x**2 + 2*y",
+    "c": "t**2 - 2*t*x + x**2",
+    "position": "y"
+  },
+  "input": {
+    "observations": {
+      "a": "x-t",
+      "b": "2*y-x^2",
+      "c": "(x-t)^2"
+    },
+    "targets": {
+      "position": "y"
+    },
+    "variables": [
+      "x",
+      "y",
+      "t"
+    ]
+  },
+  "plans": [
+    {
+      "add": [],
+      "cost": 0,
+      "fixed": [],
+      "motions": 1,
+      "protected": [],
+      "sign_alternatives": 0
+    }
+  ],
+  "signs": {
+    "initial": [],
+    "optimal": [
+      0
+    ],
+    "with_probes": []
+  },
+  "variables": [
+    "x",
+    "y",
+    "t"
+  ]
+}

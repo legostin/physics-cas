@@ -1,0 +1,12 @@
+variables = ["x", "y", "z"]
+budget = 2
+
+[observations]
+r = "x^2+y^2+z^2"
+
+[targets]
+component = "x"
+
+[probes]
+plane = "y"
+height = "z"

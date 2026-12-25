@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 675">
+<title>Когда третий источник сужает прогноз часов</title>
+<rect width="1160" height="675" fill="#fbfbf8"/>
+<g font-family="Arial, sans-serif">
+<text x="40.00" y="54" font-size="31" fill="#162f45" text-anchor="start" font-weight="700">Что добавляет третий источник гравитационного поля</text>
+<text x="40.00" y="91" font-size="18" fill="#47626f" text-anchor="start" font-weight="400">Синтетические точные показания. Линия показывает все допустимые отклики часов, точка — единственный ответ.</text>
+<text x="40.00" y="144" font-size="18" fill="#162f45" text-anchor="start" font-weight="700">Модель и число источников</text>
+<text x="1120.00" y="144" font-size="18" fill="#162f45" text-anchor="end" font-weight="700">Прогноз для 10¹² kα</text>
+<path d="M330.00 189L330.00 407" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="330.00" y="177" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,40</text>
+<path d="M470.00 189L470.00 407" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="470.00" y="177" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,45</text>
+<path d="M610.00 189L610.00 407" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="610.00" y="177" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,50</text>
+<path d="M750.00 189L750.00 407" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="750.00" y="177" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,55</text>
+<path d="M890.00 189L890.00 407" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="890.00" y="177" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,60</text>
+<text x="40.00" y="221" font-size="19" fill="#162f45" text-anchor="start" font-weight="700">Общая формула · 2</text>
+<path d="M341.10 214L902.68 214" fill="none" stroke="#162f45" stroke-width="5"/>
+<circle cx="341.10" cy="214" r="7" fill="#162f45"/>
+<circle cx="902.68" cy="214" r="7" fill="#162f45"/>
+<text x="1120.00" y="221" font-size="18" fill="#162f45" text-anchor="end" font-weight="700">1,40396 … 1,60453</text>
+<text x="40.00" y="276" font-size="19" fill="#162f45" text-anchor="start" font-weight="700">Общая формула · 3</text>
+<path d="M341.10 269L902.68 269" fill="none" stroke="#162f45" stroke-width="5"/>
+<circle cx="341.10" cy="269" r="7" fill="#162f45"/>
+<circle cx="902.68" cy="269" r="7" fill="#162f45"/>
+<text x="1120.00" y="276" font-size="18" fill="#162f45" text-anchor="end" font-weight="700">1,40396 … 1,60453</text>
+<text x="40.00" y="331" font-size="19" fill="#006963" text-anchor="start" font-weight="700">Поправка Солнца · 2</text>
+<path d="M341.07 324L902.66 324" fill="none" stroke="#006963" stroke-width="5"/>
+<circle cx="341.07" cy="324" r="7" fill="#006963"/>
+<circle cx="902.66" cy="324" r="7" fill="#006963"/>
+<text x="1120.00" y="331" font-size="18" fill="#006963" text-anchor="end" font-weight="700">1,40396 … 1,60452</text>
+<text x="40.00" y="386" font-size="19" fill="#006963" text-anchor="start" font-weight="700">Поправка Солнца · 3</text>
+<circle cx="621.87" cy="379" r="7" fill="#006963"/>
+<text x="1120.00" y="386" font-size="18" fill="#006963" text-anchor="end" font-weight="700">1,50424</text>
+<path d="M40.00 440L1120.00 440" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="486" font-size="24" fill="#162f45" text-anchor="start" font-weight="700">При какой погрешности третья проба полезна</text>
+<text x="40.00" y="530" font-size="20" fill="#b6442c" text-anchor="start" font-weight="700">В модели с поправкой полуширина по η должна быть меньше 2,894 × 10⁻²¹.</text>
+<text x="40.00" y="570" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">При полуширине 10⁻²¹ гарантированный радиус меняется с 0,10028 до 0,03466.</text>
+<text x="40.00" y="622" font-size="17" fill="#47626f" text-anchor="start" font-weight="400">Для первых шести сравнений ошибки приняты равными нулю. Поправка к солнечному заряду задана условно.</text>
+<text x="40.00" y="649" font-size="17" fill="#47626f" text-anchor="start" font-weight="400">Порог относится к этому набору данных. Это не оценка чувствительности действующей установки.</text>
+</g></svg>

@@ -1,0 +1,198 @@
+{
+  "affine": {
+    "initial": {
+      "brackets": [
+        {
+          "coefficients": [
+            "0",
+            "0",
+            "-1"
+          ],
+          "pair": [
+            0,
+            1
+          ]
+        },
+        {
+          "coefficients": [
+            "0",
+            "1",
+            "0"
+          ],
+          "pair": [
+            0,
+            2
+          ]
+        },
+        {
+          "coefficients": [
+            "-1",
+            "0",
+            "0"
+          ],
+          "pair": [
+            1,
+            2
+          ]
+        }
+      ],
+      "dimension": 3,
+      "generators": [
+        {
+          "field": {
+            "x": "-y",
+            "y": "x"
+          },
+          "probes": {
+            "plane": "x"
+          },
+          "targets": {
+            "component": "-y"
+          }
+        },
+        {
+          "field": {
+            "x": "-z",
+            "z": "x"
+          },
+          "probes": {
+            "height": "x"
+          },
+          "targets": {
+            "component": "-z"
+          }
+        },
+        {
+          "field": {
+            "y": "-z",
+            "z": "y"
+          },
+          "probes": {
+            "height": "y",
+            "plane": "-z"
+          },
+          "targets": {}
+        }
+      ]
+    },
+    "optimal": [
+      3
+    ],
+    "step": "step",
+    "with_probes": {
+      "brackets": [],
+      "dimension": 0,
+      "generators": []
+    }
+  },
+  "format": "physics-cas/orbit/1",
+  "functions": {
+    "component": "x",
+    "height": "z",
+    "plane": "y",
+    "r": "x**2 + y**2 + z**2"
+  },
+  "input": {
+    "budget": 2,
+    "observations": {
+      "r": "x^2+y^2+z^2"
+    },
+    "probes": {
+      "height": "z",
+      "plane": "y"
+    },
+    "targets": {
+      "component": "x"
+    },
+    "variables": [
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "plans": [
+    {
+      "add": [],
+      "cost": 0,
+      "fixed": [],
+      "motions": 3,
+      "protected": [],
+      "sign_alternatives": 7
+    },
+    {
+      "add": [
+        "height"
+      ],
+      "cost": 1,
+      "fixed": [],
+      "motions": 1,
+      "protected": [],
+      "sign_alternatives": 3
+    },
+    {
+      "add": [
+        "plane"
+      ],
+      "cost": 1,
+      "fixed": [],
+      "motions": 1,
+      "protected": [],
+      "sign_alternatives": 3
+    },
+    {
+      "add": [
+        "height",
+        "plane"
+      ],
+      "cost": 2,
+      "fixed": [
+        "component"
+      ],
+      "motions": 0,
+      "protected": [],
+      "sign_alternatives": 1
+    }
+  ],
+  "signs": {
+    "initial": [
+      {
+        "changed": [
+          "component"
+        ],
+        "negate": [
+          "x"
+        ]
+      },
+      {
+        "changed": [],
+        "negate": [
+          "y"
+        ]
+      },
+      {
+        "changed": [],
+        "negate": [
+          "z"
+        ]
+      }
+    ],
+    "optimal": [
+      0
+    ],
+    "with_probes": [
+      {
+        "changed": [
+          "component"
+        ],
+        "negate": [
+          "x"
+        ]
+      }
+    ]
+  },
+  "variables": [
+    "x",
+    "y",
+    "z"
+  ]
+}

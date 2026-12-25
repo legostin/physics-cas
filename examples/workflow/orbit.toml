@@ -1,0 +1,161 @@
+[[steps]]
+name = "toy"
+run = "orbit"
+file = "../orbit/toy.toml"
+[steps.expect]
+"affine.initial.dimension" = 1
+"affine.initial.generators.0.flow.slice" = "t"
+"affine.optimal" = [1]
+
+[[steps]]
+name = "resolved"
+observe = "toy"
+file = "../orbit/open.toml"
+[steps.expect]
+"affine.initial.dimension" = 0
+
+[[steps]]
+name = "spin"
+run = "orbit"
+file = "../orbit/spin.toml"
+[steps.expect]
+"affine.initial.dimension" = 3
+"affine.with_probes.dimension" = 0
+"signs.with_probes.0.changed" = ["component"]
+
+[[steps]]
+name = "chain"
+run = "orbit"
+file = "../orbit/chain.toml"
+[steps.expect]
+"affine.initial.dimension" = 1
+
+[[steps]]
+name = "mass"
+run = "coherence"
+file = "../calibrate/mass.toml"
+
+[[steps]]
+name = "free"
+export = "mass"
+via = "calibrate"
+file = "../calibrate/uncertain.toml"
+
+[[steps]]
+name = "materials"
+export = "free"
+via = "orbit"
+file = "../orbit/sources.toml"
+[steps.expect]
+"affine.with_probes.dimension" = 1
+"actions.alternatives.0.changed" = ["optical"]
+"actions.alternatives.1.outside_bands" = []
+"minimax.fixed_centers" = true
+"minimax.selected.finite" = 0
+
+[[steps]]
+name = "pair"
+run = "calibrate"
+file = "../orbit/pair.toml"
+
+[[steps]]
+name = "linked"
+export = "pair"
+via = "orbit"
+file = "../orbit/sources.toml"
+[steps.expect]
+"persistent.optical.ratio" = "1/2"
+"affine.with_probes.dimension" = 1
+
+[[steps]]
+name = "altered"
+export = "pair"
+via = "orbit"
+file = "../orbit/altered.toml"
+[steps.expect]
+"affine.with_probes.dimension" = 0
+"persistent.optical.ratio" = "1/2"
+
+[[steps]]
+name = "choices"
+export = "pair"
+via = "orbit"
+file = "../orbit/choices.toml"
+[steps.expect]
+"generic.proposed.optical.degree" = 2
+"minimax.selected.add" = ["Al_PtRh","Ti_TA6V","mixed"]
+"minimax.fixed_centers" = true
+
+[[steps]]
+name = "remote"
+observe = "choices"
+file = "../orbit/read.toml"
+[steps.expect]
+"generic.initial.optical.degree" = 2
+"minimax.selected.finite" = 0
+
+[[steps]]
+name = "ordinary"
+export = "pair"
+via = "orbit"
+file = "../orbit/ordinary.toml"
+
+[[steps]]
+name = "normal"
+observe = "ordinary"
+file = "../orbit/normal2.toml"
+[steps.expect]
+"inverse.resolution.optical.probes.labTi.threshold" = "0"
+
+[[steps]]
+name = "control"
+observe = "ordinary"
+file = "../orbit/control3.toml"
+[steps.expect]
+"inverse.status" = "forecast"
+
+[[steps]]
+name = "third"
+export = "pair"
+via = "orbit"
+file = "../orbit/third.toml"
+
+[[steps]]
+name = "before"
+observe = "third"
+file = "../orbit/exact2.toml"
+[steps.expect]
+"inverse.status" = "forecast"
+"inverse.resolution.optical.best" = "labTi"
+
+[[steps]]
+name = "fine"
+export = "pair"
+via = "orbit"
+file = "../orbit/fine.toml"
+
+[[steps]]
+name = "precise"
+observe = "fine"
+file = "../orbit/exact2.toml"
+
+[[steps]]
+name = "after"
+observe = "third"
+file = "../orbit/exact3.toml"
+[steps.expect]
+"inverse.status" = "forecast"
+
+[[steps]]
+name = "retained"
+observe = "after"
+file = "../orbit/reveal.toml"
+[steps.expect]
+"inverse.status" = "retained"
+
+[[steps]]
+name = "rejected"
+observe = "after"
+file = "../orbit/wrong.toml"
+[steps.expect]
+"inverse.status" = "refuted"

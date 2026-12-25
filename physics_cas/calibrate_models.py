@@ -30,6 +30,26 @@ class Model:
     fixed: list
 
 
+def compile_modes(modes, channels, rows):
+    check(isinstance(modes, dict) and len(modes) <= 12)
+    symbols(list(modes))
+    drivers = {}
+    for name, mode in sorted(modes.items()):
+        check(isinstance(mode, dict) and set(mode) == {"driver", "effect"})
+        d, h = mode["driver"], mode["effect"]
+        check(
+            isinstance(d, dict)
+            and d.keys() <= set(channels)
+            and isinstance(h, dict)
+            and h.keys() <= rows.keys()
+        )
+        v = tuple(ratio(d.get(k, "0")) for k in channels)
+        check(any(v) and any(ratio(a) for a in h.values()))
+        drivers[name] = v
+        rows = {k: row + (ratio(h.get(k, "0")),) for k, row in rows.items()}
+    return drivers, rows
+
+
 def parse(spec):
     check(isinstance(spec, dict) and {"table"} <= spec.keys() <= {"table", "modes", "bounds"})
     raw = spec["table"]
@@ -47,23 +67,7 @@ def parse(spec):
         for k, r in (q.observations | q.probes | q.targets).items()
         if r.source == source
     }
-    modes = spec.get("modes", {})
-    check(isinstance(modes, dict) and len(modes) <= 12)
-    symbols(list(modes))
-    drivers = {}
-    for name, mode in sorted(modes.items()):
-        check(isinstance(mode, dict) and set(mode) == {"driver", "effect"})
-        d, h = mode["driver"], mode["effect"]
-        check(
-            isinstance(d, dict)
-            and d.keys() <= set(q.channels)
-            and isinstance(h, dict)
-            and h.keys() <= rows.keys()
-        )
-        v = tuple(ratio(d.get(k, "0")) for k in q.channels)
-        check(any(v) and any(ratio(a) for a in h.values()))
-        drivers[name] = v
-        rows = {k: row + (ratio(h.get(k, "0")),) for k, row in rows.items()}
+    drivers, rows = compile_modes(spec.get("modes", {}), q.channels, rows)
     n = len(q.channels)
     size = n + len(drivers)
     fixed = []

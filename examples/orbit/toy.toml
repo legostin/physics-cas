@@ -1,0 +1,13 @@
+variables = ["x", "y", "t"]
+budget = 1
+
+[observations]
+one = "x"
+two = "y+x*t"
+
+[targets]
+wanted = "y"
+
+[probes]
+repeated = "x*(y+x*t)"
+aux = "t"

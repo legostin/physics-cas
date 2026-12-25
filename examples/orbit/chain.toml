@@ -1,0 +1,9 @@
+variables = ["x", "y", "t"]
+
+[observations]
+a = "x-t"
+b = "2*y-x^2"
+c = "(x-t)^2"
+
+[targets]
+position = "y"
