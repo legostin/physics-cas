@@ -66,4 +66,49 @@ theorem span (k s L B u e : ℝ) (he : 0 ≤ e)
   rw [le_div_iff₀ hp]
   linarith [mul_le_mul_of_nonneg_left h1 (show 0 ≤ 2*e by positivity)]
 
+/-- A common scalar times two charge differences cancels, even when it vanishes. -/
+theorem observed (gain shared a b c w : ℝ) (h : c + w = 0) :
+    (w*shared) * (gain*(a+b)) =
+      (w*shared)*(gain*a) - (b*shared)*(gain*c) := by
+  linear_combination gain*b*shared*h
+
+/-- Exact difference of two observable predictions with nonzero denominators. -/
+theorem secant (d b c w d' b' c' w' : ℝ) (hw : w ≠ 0) (hw' : w' ≠ 0) :
+    (d - b*c/w) - (d' - b'*c'/w') =
+    (d-d') - (b-b')*(c/w) - (c-c')*(b'/w') + (w-w')*(c/w)*(b'/w') := by
+  field_simp
+  ring
+
+/-- Bilinear observation without division by a possibly zero second gain. -/
+theorem band (gain remote response : ℝ) :
+    gain^2 * (remote * response) = (gain * response) *
+      (gain^2 - gain * (gain - remote)) := by ring
+
+theorem rectangle (f g a b : ℝ) :
+    f*g - (a*g + b*f - a*b) = (f-a)*(g-b) := by ring
+
+/-- Endpoint and cross coefficients of the lower inequality on a segment.
+The upper inequality follows by negating the measured form and the bound. -/
+theorem segment (x y f g h k l t : ℝ) (ht : 0 ≤ t) (hu : t ≤ 1)
+    (ha : l*x ≤ f*g) (hb : l*(x+y) ≤ f*k+h*g) (hc : l*y ≤ h*k) :
+    l*((1-t)*x+t*y) ≤ ((1-t)*f+t*h)*((1-t)*g+t*k) := by
+  have h₀ := mul_le_mul_of_nonneg_left ha (sq_nonneg (1-t))
+  have h₁ := mul_le_mul_of_nonneg_left hb (mul_nonneg (sub_nonneg.mpr hu) ht)
+  have h₂ := mul_le_mul_of_nonneg_left hc (sq_nonneg t)
+  linarith only [h₀, h₁, h₂]
+
+/-- A linear reading on the chart with a rigorously bounded quadratic residual. -/
+theorem proxy (f g D y a b d m : ℝ) (h : f*g = D*y) :
+    b*f+a*g-m*D-a*b + m*d - d*y =
+      (D-d)*(y-m) - (f-a)*(g-b) := by
+  linear_combination h
+
+/-- Two models that allow a common answer must pass the proxy cut. -/
+theorem overlap (x y a b r e t : ℝ)
+    (hx : |x-a| ≤ r) (hy : |y-b| ≤ r)
+    (ha : |a-t| ≤ e) (hb : |b-t| ≤ e) : |x-y| ≤ 2*(e+r) := by
+  rw [abs_le] at *
+  constructor <;> linarith
+
+
 end OrbitLaw

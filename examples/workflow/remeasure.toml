@@ -1,0 +1,118 @@
+[[steps]]
+name = "toy"
+run = "orbit"
+file = "../remeasure/toy.toml"
+[steps.expect]
+"intervals.exact" = ["clock"]
+"intervals.inner.clock.0.ends" = ["19/4", "63/8"]
+
+[[steps]]
+name = "missing"
+run = "orbit"
+file = "../remeasure/missing.toml"
+[steps.expect]
+"intervals.inner.clock.0.ends" = ["0", "0"]
+
+[[steps]]
+name = "blind"
+run = "orbit"
+file = "../remeasure/blind.toml"
+[steps.expect]
+"intervals.laws.clock.0.safe" = false
+
+[[steps]]
+name = "impossible"
+run = "orbit"
+file = "../remeasure/impossible.toml"
+[steps.expect]
+"intervals.status" = "incompatible"
+
+[[steps]]
+name = "pair"
+run = "calibrate"
+file = "../orbit/pair.toml"
+
+[[steps]]
+name = "ordinary"
+export = "pair"
+via = "orbit"
+file = "../orbit/ordinary.toml"
+
+[[steps]]
+name = "published"
+observe = "ordinary"
+file = "../remeasure/published.toml"
+[steps.expect]
+"intervals.exact" = ["optical"]
+"intervals.sources.Sun.zero_model" = true
+
+[[steps]]
+name = "normal"
+observe = "ordinary"
+file = "../remeasure/normal.toml"
+[steps.expect]
+"intervals.laws" = {}
+
+[[steps]]
+name = "third"
+export = "pair"
+via = "orbit"
+file = "../orbit/third.toml"
+
+[[steps]]
+name = "six"
+observe = "third"
+file = "../remeasure/six.toml"
+[steps.expect]
+"intervals.laws" = {}
+
+[[steps]]
+name = "coarse"
+observe = "third"
+file = "../remeasure/coarse.toml"
+
+[[steps]]
+name = "survey"
+observe = "third"
+file = "../remeasure/survey.toml"
+[steps.expect]
+"intervals.laws.optical.0.safe" = true
+
+[[steps]]
+name = "plan"
+observe = "survey"
+file = "../remeasure/plan.toml"
+[steps.expect]
+"intervals.repeat.status" = "unique"
+"intervals.repeat.best" = "Ti_TA6V"
+
+[[steps]]
+name = "chosen"
+observe = "plan"
+file = "../remeasure/chosen.toml"
+[steps.expect]
+"intervals.status" = "forecast"
+
+[[steps]]
+name = "lab"
+observe = "plan"
+file = "../remeasure/lab.toml"
+
+[[steps]]
+name = "all"
+observe = "third"
+file = "../remeasure/all.toml"
+
+[[steps]]
+name = "retained"
+observe = "chosen"
+file = "../orbit/reveal.toml"
+[steps.expect]
+"intervals.status" = "retained"
+
+[[steps]]
+name = "rejected"
+observe = "chosen"
+file = "../orbit/wrong.toml"
+[steps.expect]
+"intervals.status" = "refuted"

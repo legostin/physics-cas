@@ -116,8 +116,11 @@ def parse(spec):
     check(isinstance(spec, dict))
     if "coupled" in spec:
         check(
-            spec.keys() <= {"coupled", "seed", "exact", "tested"}
-            and ("tested" not in spec or "exact" in spec)
+            spec.keys() <= {"coupled", "seed", "exact", "bands", "repeat", "tested"}
+            and not {"bands", "exact"} <= spec.keys()
+            and ("tested" not in spec or "exact" in spec or "bands" in spec)
+            and ("repeat" not in spec or "bands" in spec)
+            and all(isinstance(spec[k], dict) for k in ("bands", "repeat", "tested") if k in spec)
         )
         return coupled(spec["coupled"])
     check(

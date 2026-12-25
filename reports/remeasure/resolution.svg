@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 860">
+<title>Выбор одного повторного измерения до открытия ответа</title>
+<rect width="1160" height="860" fill="#fbfbf8"/>
+<g font-family="Arial, sans-serif">
+<text x="40.00" y="52" font-size="34" fill="#162f45" text-anchor="start" font-weight="700">Какое измерение стоит повторить?</text>
+<text x="40.00" y="90" font-size="19" fill="#47626f" text-anchor="start" font-weight="400">До открытия ответа. Одна из семи погрешностей уменьшается в 1000 раз. Меньший радиус лучше.</text>
+<text x="40.00" y="146" font-size="18" fill="#47626f" text-anchor="start" font-weight="700">Источник и пара</text>
+<text x="318.00" y="146" font-size="18" fill="#47626f" text-anchor="start" font-weight="700">Радиус ошибки прогноза часов в худшем случае</text>
+<text x="1120.00" y="146" font-size="18" fill="#47626f" text-anchor="end" font-weight="700">Границы радиуса</text>
+<text x="40.00" y="193" font-size="19" fill="#006963" text-anchor="start" font-weight="700">Солнце · Ti − TA6V</text>
+<path d="M318.00 187L850.00 187" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 187L364.58 187" fill="none" stroke="#006963" stroke-width="7"/>
+<path d="M364.58 181L364.58 193" fill="none" stroke="#006963" stroke-width="2"/>
+<text x="1120.00" y="193" font-size="18" fill="#006963" text-anchor="end" font-weight="700">0,006128 … 0,006129</text>
+<text x="40.00" y="235" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Солнце · Be − Ti</text>
+<path d="M318.00 229L850.00 229" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 229L828.34 229" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M828.34 223L828.34 235" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="235" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,067150 … 0,067151</text>
+<text x="40.00" y="277" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Солнце · Be − Al</text>
+<path d="M318.00 271L850.00 271" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 271L829.34 271" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M829.34 265L829.34 277" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="277" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,067281 … 0,067282</text>
+<text x="40.00" y="319" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Земля · TA6V − PtRh</text>
+<path d="M318.00 313L850.00 313" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 313L838.13 313" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M838.13 313L840.95 313" fill="none" stroke="#b6442c" stroke-width="7"/>
+<path d="M840.95 307L840.95 319" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="319" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,068437 … 0,068810</text>
+<text x="40.00" y="361" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Лаборатория · Be − Ti</text>
+<path d="M318.00 355L850.00 355" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 355L848.80 355" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M848.80 349L848.80 361" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="361" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,069841 … 0,069842</text>
+<text x="40.00" y="403" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Солнце · Al − PtRh</text>
+<path d="M318.00 397L850.00 397" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 397L848.95 397" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M848.95 397L849.03 397" fill="none" stroke="#b6442c" stroke-width="7"/>
+<path d="M849.03 391L849.03 403" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="403" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,069861 … 0,069873</text>
+<text x="40.00" y="445" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Земля · Be − Ti</text>
+<path d="M318.00 439L850.00 439" fill="none" stroke="#dae3e2" stroke-width="6"/>
+<path d="M318.00 439L849.12 439" fill="none" stroke="#162f45" stroke-width="7"/>
+<path d="M849.12 433L849.12 445" fill="none" stroke="#162f45" stroke-width="2"/>
+<text x="1120.00" y="445" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">0,069883 … 0,069884</text>
+<path d="M40.00 479L1120.00 479" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="526" font-size="26" fill="#162f45" text-anchor="start" font-weight="700">После открытия ответов</text>
+<text x="1120.00" y="525" font-size="18" fill="#47626f" text-anchor="end" font-weight="700">Допустимый отклик E</text>
+<path d="M384.00 574L384.00 713" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="384.00" y="564" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,44</text>
+<path d="M516.00 574L516.00 713" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="516.00" y="564" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,48</text>
+<path d="M648.00 574L648.00 713" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="648.00" y="564" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,52</text>
+<path d="M780.00 574L780.00 713" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="780.00" y="564" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,56</text>
+<path d="M912.00 574L912.00 713" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="912.00" y="564" font-size="16" fill="#47626f" text-anchor="middle" font-weight="400">1,60</text>
+<text x="40.00" y="604" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">До уточнения</text>
+<path d="M390.95 598L853.05 598" fill="none" stroke="#162f45" stroke-width="5"/>
+<circle cx="390.95" cy="598" r="6" fill="#162f45"/>
+<circle cx="853.05" cy="598" r="6" fill="#162f45"/>
+<text x="1120.00" y="604" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">1,442105 … 1,582136</text>
+<text x="40.00" y="652" font-size="19" fill="#006963" text-anchor="start" font-weight="700">Повтор Ti − TA6V</text>
+<path d="M573.87 646L614.32 646" fill="none" stroke="#006963" stroke-width="5"/>
+<circle cx="573.87" cy="646" r="6" fill="#006963"/>
+<circle cx="614.32" cy="646" r="6" fill="#006963"/>
+<text x="1120.00" y="652" font-size="18" fill="#006963" text-anchor="end" font-weight="700">1,497536 … 1,509793</text>
+<text x="40.00" y="700" font-size="19" fill="#162f45" text-anchor="start" font-weight="400">Повтор в лаборатории</text>
+<path d="M391.78 694L852.73 694" fill="none" stroke="#162f45" stroke-width="5"/>
+<circle cx="391.78" cy="694" r="6" fill="#162f45"/>
+<circle cx="852.73" cy="694" r="6" fill="#162f45"/>
+<text x="1120.00" y="700" font-size="18" fill="#162f45" text-anchor="end" font-weight="400">1,442356 … 1,582041</text>
+<path d="M40.00 746L1120.00 746" fill="none" stroke="#dae3e2" stroke-width="1"/>
+<text x="40.00" y="785" font-size="18" fill="#47626f" text-anchor="start" font-weight="400">Синтетические данные с поправкой к заряду Солнца. Вверху показаны нижняя и верхняя оценки риска.</text>
+<text x="40.00" y="819" font-size="18" fill="#47626f" text-anchor="start" font-weight="400">Границы округлены наружу. Для повтора Ti − TA6V исходные границы до округления достижимы.</text>
+</g></svg>

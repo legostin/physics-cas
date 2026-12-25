@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_remeasure_proofs(self):
+        from physics_cas.orbit_lean import BAND_LEMMAS, LEMMAS
+        from research.remeasure_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"remeasure/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS + BAND_LEMMAS,
+                )
+
+    def test_remeasure_reject_false_bound(self):
+        from physics_cas.orbit_lean import BAND_LEMMAS, LEMMAS
+
+        text = (EXAMPLES / "remeasure/toy.lean").read_text()
+        term = "(1 : ℝ) * z1 ≤ (63/8 : ℝ)"
+        self.assertIn(term, text)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                text.replace(term, "(1 : ℝ) * z1 ≤ (62/8 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS + BAND_LEMMAS,
+            )
+
     def test_orbit_proofs(self):
         from physics_cas.orbit_lean import LEMMAS
         from research.orbit_checks import LEAN

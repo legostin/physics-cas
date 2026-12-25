@@ -12,6 +12,10 @@ LEMMAS = tuple(
     "OrbitLaw." + k
     for k in ("realize", "ray", "contrast", "rescale", "transfer", "material", "fractional", "span")
 ) + ("Calibrate.product", "Calibrate.lower", "Campaign.error")
+BAND_LEMMAS = tuple(
+    "OrbitLaw." + name
+    for name in ("observed", "secant", "band", "rectangle", "segment", "proxy", "overlap")
+)
 
 
 def expr(f, env):
@@ -70,6 +74,47 @@ class Proof(Base):
         for k, v in sources.items():
             identity(p.sources[k], v)
 
+    def strict(self, a, b):
+        self.number(f"{_real(a)} < {_real(b)}")
+
+    def rounded(self, value, upper):
+        if value != upper:
+            self.number(f"{_real(value)} ≤ {_real(upper)}")
+
+    def quotient(self, a, b, item, lo, hi):
+        for x in (a, b):
+            for y in (item.lo, item.hi):
+                z = f"({_real(y)} / {_real(x)})"
+                self.number(f"{_real(lo)} ≤ {z} ∧ {z} ≤ {_real(hi)}")
+
+    def readings(self, strips, w):
+        for item in strips:
+            x, y = item.factors(w)
+            val = f"{_real(x)} * {_real(y)}"
+            self.number(
+                f"{_real(item.lo)} * {_real(w[-1])} ≤ {val} ∧ {val} ≤ {_real(item.hi)} * {_real(w[-1])}"
+            )
+
+    def segment(self, parts):
+        for a, b, c in parts:
+            self.number(f"0 ≤ {_real(a)} ∧ 0 ≤ {_real(b)} ∧ 0 ≤ {_real(c)}")
+
+    def measured(self, p, k, d, b, c, w):
+        # Verify the identity after substitution of the full source law.
+        # Reduce linear combinations of measured functions in Python first.
+        env = {v: f"x{i}" for i, v in enumerate(p.variables)}
+
+        def combine(weights):
+            return sp.expand(
+                sum((sp.Rational(v) * p.functions[j] for j, v in weights.items() if v), sp.S.Zero)
+            )
+
+        lhs = expr(p.functions[k] - combine(d), env)
+        self.ring(
+            env,
+            f"{expr(combine(w), env)} * {lhs} + {expr(combine(b), env)} * {expr(combine(c), env)} = 0",
+        )
+
     def model(self, p, x, model, ratios):
         g, d = Q(model["universal"]), Q(model["denominator"])
         self.number(f"0 < {_real(d)}")
@@ -101,10 +146,11 @@ def certificate(report):
     orbit.audit(report, proof=proof)
     if not proof.claims:
         raise ValueError("Нет найденных преобразований или численных границ для сертификата Lean")
+    names = LEMMAS + (BAND_LEMMAS if "intervals" in report else ())
     return (
         "-- Polynomial identities, observation bounds and common-source reconstructions.\n"
         "-- Differentiation, kernel completeness, compilation and plan enumeration are external.\n"
         "import PhysicsCAS.Orbit\n"
         + proof.finish().split("import PhysicsCAS.Relations\n", 1)[1]
-        + "".join(f"#print axioms {name}\n" for name in LEMMAS)
+        + "".join(f"#print axioms {name}\n" for name in names)
     )

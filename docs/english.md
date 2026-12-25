@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Choosing which noisy measurement to repeat
+
+~~~sh
+uv run --locked python -m physics_cas orbit examples/remeasure/toy.toml
+uv run --locked python -m physics_cas orbit --replay reports/remeasure/plan.json
+scripts/remeasure --replay
+~~~
+
+The [interval solver](orbit.md#совместные-погрешности) accepts `bands` on previous observations and new probes of a shared scalar interaction. It distinguishes outer enclosures from inner intervals realized by explicit models. Repeated response patterns across sources yield algebraic prediction formulas with a denominator check. The `repeat` stage ranks single remeasurements by guaranteed bounds on their worst-case error.
+
+[Study 066](../research/066-remeasure.md) identifies a unique choice among seven simulated measurements before revealing a more precise reading. Remeasuring the solar Ti−TA6V contrast [reduced the prediction width by a factor of 11.4](../reports/remeasure/resolution.svg). This comparison assumes a hypothetical solar charge perturbation and idealized error bounds. The four published free-fall bands remain compatible with zero coupling.
+
 ## Finding distinct models with identical readings
 
 ~~~sh

@@ -2,7 +2,7 @@
 
 import json
 
-from . import lab, orbit_algebra, orbit_design, orbit_signs
+from . import lab, orbit_algebra, orbit_bands, orbit_design, orbit_signs
 from .coherence import equation, updated
 from .orbit_action import synthesize
 from .orbit_fiber import infer
@@ -31,6 +31,10 @@ def study(spec, *, proof=None):
             out.update(orbit_design.analyze(p, plans, proof))
         if "exact" in spec:
             out["inverse"] = infer(p, spec["exact"], spec.get("tested"), proof)
+        if "bands" in spec:
+            out["intervals"] = orbit_bands.infer(
+                p, spec["bands"], spec.get("tested"), proof, spec.get("repeat")
+            )
         if "seed" in spec:
             out["actions"] = synthesize(p, spec["seed"], basis, proof)
     return out
@@ -40,6 +44,11 @@ def observe(parent, data):
     spec = parent["input"]
     check(isinstance(data, dict))
     if "coupled" in spec:
+        if "bands" in spec:
+            check("tested" not in spec and parent["intervals"]["status"] == "forecast")
+            if set(data) == {"tested"}:
+                return study(spec | data)
+            return study(orbit_bands.update(spec, parse(spec), data))
         if "exact" in spec:
             check(
                 set(data) == {"tested"}
@@ -48,7 +57,7 @@ def observe(parent, data):
                 and parent["inverse"]["status"] == "forecast"
             )
             return study(spec | data)
-        if set(data) == {"exact"}:
+        if set(data) == {"exact"} or {"bands"} <= data.keys() <= {"bands", "repeat"}:
             return study(spec | data)
         check(set(data) == {"readings"} and isinstance(data["readings"], dict))
         c = spec["coupled"]
@@ -133,7 +142,9 @@ def summary(report):
                 "радиус",
                 display(trial["radius"]),
             )
-    if "generic" in report and "inverse" not in report:
+    if "intervals" in report:
+        orbit_bands.summary(report["intervals"])
+    if "generic" in report and "inverse" not in report and "intervals" not in report:
         for r in report["generic"]["proposed"].values():
             print("Связь для общего положения", equation(r))
         m = report["minimax"]

@@ -1,0 +1,252 @@
+{
+  "affine": {
+    "initial": {
+      "brackets": [],
+      "dimension": 0,
+      "generators": []
+    },
+    "optimal": [
+      0
+    ],
+    "step": "step",
+    "with_probes": {
+      "brackets": [],
+      "dimension": 0,
+      "generators": []
+    }
+  },
+  "charges": {
+    "A": "universal",
+    "B": "universal + x",
+    "C": "universal + y"
+  },
+  "format": "physics-cas/orbit/1",
+  "functions": {
+    "a": "universal*x",
+    "b": "x*(universal + x)",
+    "c": "x*(universal + y)",
+    "clock": "universal*y"
+  },
+  "input": {
+    "bands": {},
+    "coupled": {
+      "sources": {
+        "A": {
+          "charge": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "B": {
+          "charge": {
+            "x": "1",
+            "y": "0"
+          }
+        },
+        "C": {
+          "charge": {
+            "x": "0",
+            "y": "1"
+          }
+        }
+      },
+      "table": {
+        "channels": [
+          "x",
+          "y"
+        ],
+        "observations": {
+          "a": {
+            "band": [
+              "2",
+              "2"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "A"
+          },
+          "b": {
+            "band": [
+              "1",
+              "1"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "B"
+          },
+          "c": {
+            "band": [
+              "5",
+              "5"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "C"
+          }
+        },
+        "targets": {
+          "clock": {
+            "response": {
+              "y": "1"
+            },
+            "source": "A"
+          }
+        }
+      }
+    }
+  },
+  "intervals": {
+    "laws": {
+      "clock": [
+        {
+          "denominator": {
+            "a": "-1",
+            "b": "1"
+          },
+          "difference": {
+            "a": "-1",
+            "c": "1"
+          },
+          "local": {},
+          "projection": {
+            "a": "-1"
+          },
+          "range": [
+            "-1",
+            "-1"
+          ],
+          "safe": true,
+          "secant": {
+            "a": [
+              "5",
+              "5"
+            ],
+            "b": [
+              "-6",
+              "-6"
+            ],
+            "c": [
+              "-2",
+              "-2"
+            ]
+          }
+        }
+      ]
+    },
+    "sources": {
+      "A": {
+        "branches": [
+          {
+            "reference": "A",
+            "signs": [],
+            "steps": [
+              {
+                "margin": {
+                  "dual": {
+                    "3": "1"
+                  },
+                  "point": [
+                    "2",
+                    "0",
+                    "1",
+                    "1"
+                  ],
+                  "value": "1"
+                }
+              },
+              {
+                "duals": [
+                  {
+                    "dual": {
+                      "2": "1"
+                    },
+                    "value": "-2"
+                  },
+                  {
+                    "dual": {
+                      "1": "1"
+                    },
+                    "value": "2"
+                  }
+                ],
+                "ends": [
+                  "2",
+                  "2"
+                ],
+                "form": "b"
+              },
+              {
+                "margin": {
+                  "conflict": {
+                    "0": "1/5",
+                    "2": "2/5",
+                    "4": "2/5"
+                  }
+                }
+              }
+            ],
+            "zero": null
+          }
+        ],
+        "inner": {
+          "clock": []
+        },
+        "outer": {
+          "clock": []
+        },
+        "requires_zero_case": false,
+        "silent": {},
+        "status": "incompatible",
+        "zero_model": false
+      }
+    },
+    "status": "incompatible"
+  },
+  "plans": [
+    {
+      "add": [],
+      "cost": 0,
+      "fixed": [
+        "clock"
+      ],
+      "motions": 0,
+      "protected": [
+        "clock"
+      ],
+      "sign_alternatives": 1
+    }
+  ],
+  "signs": {
+    "initial": [
+      {
+        "changed": [],
+        "negate": [
+          "x",
+          "y",
+          "universal"
+        ]
+      }
+    ],
+    "optimal": [
+      0
+    ],
+    "with_probes": [
+      {
+        "changed": [],
+        "negate": [
+          "x",
+          "y",
+          "universal"
+        ]
+      }
+    ]
+  },
+  "variables": [
+    "x",
+    "y",
+    "universal"
+  ]
+}

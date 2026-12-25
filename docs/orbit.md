@@ -113,6 +113,60 @@ uv run --locked python -m physics_cas orbit build/orbit/direct.toml --json build
 
 Здесь $\beta_A=g+y$ и $\beta_B=g$. Из двух наблюдений $\beta_A x=2$ и $\beta_B x=1$ следует $\beta_B=\beta_A/2$. Поэтому цель $\beta_A y=\beta_A^2/2$ строго положительна. Для любого $\beta_A>0$ подойдут $g=y=\beta_A/2$, $x=2/\beta_A$. Ожидаемый результат — весь интервал $(0,\infty)$. В `inverse.ranges.goal` это `"ends": ["0", null]` с двумя открытыми концами. Замените `b` в `[exact]` на `"2"`, и единственным возможным значением цели станет ноль.
 
+## Совместные погрешности
+
+В формате `coupled` укажите `[bands]` вместо `[exact]`. Пустой раздел запускает обращение по исходным полосам. В непустом разделе можно сузить старые полосы и открыть дополнительные пробы. Каждая запись — массив из двух числовых строк `["нижняя", "верхняя"]`. Для новой пробы учитываются цена и заявленная полуширина. Те же данные можно передать через `--resume` и `--read` после построения исходной модели.
+
+[Пример с тремя источниками](../examples/remeasure/toy.toml) измеряет $a=gx$, $b=(g+x)x$ и $c=(g+y)x$. Требуется $T=gy$. Программа находит $(b-a)T=a(c-a)$. Если центры равны 2, 3 и 5 с полушириной 0,1, весь интервал $[19/4,63/8]$ для $T$ достижим. В [примере с нулевым сигналом](../examples/remeasure/missing.toml) первая амплитуда исчезает, а цель всё равно определяется. В [другом примере](../examples/remeasure/blind.toml) все показания могут быть нулевыми при произвольном $T$.
+
+~~~sh
+mkdir -p build/remeasure
+uv run --locked python -m physics_cas orbit examples/remeasure/toy.toml --json build/remeasure/demo.json
+uv run --locked python -m physics_cas orbit examples/remeasure/missing.toml
+uv run --locked python -m physics_cas orbit examples/remeasure/blind.toml
+uv run --locked python -m physics_cas orbit --resume reports/orbit/third.json --read examples/remeasure/survey.toml --json build/remeasure/first.json
+~~~
+
+| Поле внутри `intervals` | Как использовать |
+|---|---|
+| `status` | `forecast` означает наличие допустимой модели. `incompatible` означает доказанное противоречие. При `unresolved` данных или найденных свидетельств недостаточно |
+| `outer` | Все возможные значения лежат внутри этих интервалов. Некоторые точки могут оказаться недостижимы |
+| `inner` | Каждое значение из этих интервалов получено на допустимой модели или на проверенном отрезке |
+| `exact` | Цели, для которых оба множества совпали. Они могут включать целый интервал или даже всю прямую |
+| `sources` | Ветви для каждого источника цели. При `requires_zero_case` исходные локальные полосы сами по себе не исключают нулевую амплитуду. `zero_model` означает, что все полосы совместимы с нулевой моделью |
+| `laws` | Формулы, выведенные по повторяющимся строкам отклика у разных источников. Если `safe = false`, пользоваться делением нельзя |
+| `repeat` | Необязательный выбор одного измерения для уточнения |
+| `joint` | Результат совместной проверки отложенных целей. Статус `retained` требует допустимой общей модели, `refuted` — доказанного исключения |
+
+Для каждой формулы обозначим линейные комбинации измерений из `local`, `difference`, `projection`, `denominator` через $d,b,c,w$. Тогда $w(E-d)=-bc$. Если интервал `range` для $w$ исключает ноль, получаем $E=d-bc/w$. Поле `secant` даёт границы коэффициентов в выражении разности двух прогнозов через изменения показаний. [Вывод формулы](../research/066-remeasure.md#2-как-система-нашла-формулу) использует хотя бы три источника с пропорциональными строками. При повторениях внутри одного источника берётся первая строка по имени. Поиск не охватывает все возможные алгебраические связи.
+
+[Внешняя оценка](../physics_cas/orbit_cuts.py) использует линейные границы произведений. [Внутренняя оценка](../physics_cas/orbit_inside.py) строится по реальным параметрам действия и проверенным отрезкам. Концы хранятся в `ends`, замкнутость в `closed`. Значение `null` у конца обозначает бесконечность. Отдельные прогнозы для разных целей могут достигаться на разных моделях. Для совместной проверки передайте `tested` один раз.
+
+## Как выбрать измерение для уточнения
+
+Укажите `repeat.target` и `repeat.errors` с новой полушириной для каждого кандидата. Допускается до 12 уже измеренных строк. План сравнивает повторы по одной строке при равной стоимости. Выбор повторного измерения происходит отдельно от бюджета первоначальных проб.
+
+~~~sh
+uv run --locked python -m physics_cas orbit --resume build/remeasure/first.json --read examples/remeasure/plan.toml --json build/remeasure/decision.json
+uv run --locked python -m physics_cas orbit --resume build/remeasure/decision.json --read examples/remeasure/chosen.toml --json build/remeasure/updated.json
+uv run --locked python -m physics_cas orbit --resume build/remeasure/decision.json --read examples/remeasure/lab.toml --json build/remeasure/alternative.json
+uv run --locked python -m physics_cas orbit --resume build/remeasure/updated.json --read examples/orbit/wrong.toml --json build/remeasure/negative.json
+~~~
+
+[Планировщик](../physics_cas/orbit_repeat.py) ищет две модели, которые могут дать общий ответ прибора. В `candidates` указаны нижняя и верхняя границы наибольшей возможной ошибки после повтора. `upper = null` означает отсутствие конечной верхней оценки этим методом. Поле `best` содержит имя победителя, если его верхняя оценка строго меньше нижних оценок всех остальных. При `unresolved` однозначный выбор не установлен. При `unbounded` найдено направление, сохраняющее все нулевые ответы и допускающее произвольный прогноз.
+
+В `narrow` передайте новую полосу. Программа пересечёт её с предыдущей. После выбора плана можно открыть один вариант с заявленной точностью. Для сравнения разных исходов начните каждый раз с сохранённого плана. Без плана допускается одновременное уточнение нескольких измеренных строк. Пустое пересечение отклоняется как конфликт двух входных показаний.
+
+Полный [сценарий 066](../examples/workflow/remeasure.toml) можно приостановить до появления уточнённых результатов.
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/remeasure.toml --through plan --json build/remeasure/prefix.json
+uv run --locked python -m physics_cas workflow examples/workflow/remeasure.toml --resume build/remeasure/prefix.json --json build/remeasure/resumed.json
+scripts/remeasure --replay
+~~~
+
+После `scripts/setup` команда `scripts/remeasure --verify` проверяет восемь сертификатов Lean и обновляет эталоны. [Исследование 066](../research/066-remeasure.md) разбирает допущения и независимую проверку решения.
+
 ## Пределы проверки
 
 До 10 переменных, 24 наблюдений, 8 целей, 10 проб, 512 допустимых планов, 24 базисных генераторов. Для обычных полиномов степень до 8 и до 256 одночленов. Для обращения — до шести общих поправок. Для `coupled.table` действуют также ограничения `coherence`.
