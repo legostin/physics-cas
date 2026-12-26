@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="620" viewBox="0 0 1130 620" role="img" aria-labelledby="title desc">
+<title id="title">Верхние границы колебаний и чувствительность к плотности поля</title>
+<desc id="desc">Для пяти периодов показано влияние неизвестного дрейфа и доли поля на число исключённых профилей.</desc>
+<rect width="1130" height="620" fill="#f8f9f6"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="32" y="38" font-weight="700" font-size="16" fill="#06755e" text-anchor="start">071    /    ОПТИЧЕСКИЕ ЧАСЫ PTB     •     Yb⁺ / Sr</text>
+<text x="32" y="83" font-weight="700" font-size="32" fill="#153449" text-anchor="start">Что исключают 94 сравнения двух часов?</text>
+<text x="32" y="122" font-weight="400" font-size="18" fill="#4a6375" text-anchor="start">Неизвестная фаза, окна измерений и допуски в три полные неопределённости</text>
+<rect x="552" y="154" width="1" height="343" rx="2" fill="#d5dfe0"/>
+<text x="32" y="175" font-weight="700" font-size="22" fill="#153449" text-anchor="start">Амплитуда δα/α</text>
+<text x="32" y="200" font-weight="400" font-size="16" fill="#4a6375" text-anchor="start">Верхняя граница в единицах 10⁻¹⁸</text>
+<text x="587" y="175" font-weight="700" font-size="22" fill="#153449" text-anchor="start">Профили за пределом</text>
+<text x="587" y="200" font-weight="400" font-size="16" fill="#4a6375" text-anchor="start">Из 2 266 при свободном дрейфе и 0,22 ≤ w ≤ 0,24</text>
+<rect x="32" y="222" width="15" height="12" rx="2" fill="#06755e"/>
+<text x="56" y="233" font-weight="600" font-size="16" fill="#06755e" text-anchor="start">Смещение</text>
+<rect x="196" y="222" width="15" height="12" rx="2" fill="#be532d"/>
+<text x="220" y="233" font-weight="600" font-size="16" fill="#be532d" text-anchor="start">Смещение и дрейф</text>
+<text x="32" y="271" font-weight="400" font-size="14" fill="#4a6375" text-anchor="start">Сутки</text>
+<text x="587" y="271" font-weight="400" font-size="14" fill="#4a6375" text-anchor="start">Сутки</text>
+<text x="687" y="233" font-weight="500" font-size="15" fill="#4a6375" text-anchor="start">Доля локальной опорной плотности</text>
+<text x="734" y="271" font-weight="700" font-size="16" fill="#153449" text-anchor="middle">100 %</text>
+<text x="878" y="271" font-weight="700" font-size="16" fill="#153449" text-anchor="middle">10 %</text>
+<text x="1022" y="271" font-weight="700" font-size="16" fill="#153449" text-anchor="middle">1 %</text>
+<text x="80" y="307" font-weight="700" font-size="16" fill="#153449" text-anchor="end">100</text>
+<text x="637" y="307" font-weight="700" font-size="16" fill="#153449" text-anchor="end">100</text>
+<rect x="102" y="288" width="30.396" height="12" rx="2" fill="#06755e"/>
+<text x="139.39600000000002" y="299" font-weight="600" font-size="14" fill="#06755e" text-anchor="start">4,00</text>
+<rect x="102" y="305" width="49.853" height="12" rx="2" fill="#be532d"/>
+<text x="158.853" y="316" font-weight="600" font-size="14" fill="#be532d" text-anchor="start">6,56</text>
+<rect x="665" y="283" width="138" height="38" rx="2" fill="#bfe2d7"/>
+<text x="734" y="308" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">73</text>
+<rect x="809" y="283" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="878" y="308" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<rect x="953" y="283" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="1022" y="308" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<text x="80" y="351" font-weight="700" font-size="16" fill="#153449" text-anchor="end">200</text>
+<text x="637" y="351" font-weight="700" font-size="16" fill="#153449" text-anchor="end">200</text>
+<rect x="102" y="332" width="25.829" height="12" rx="2" fill="#06755e"/>
+<text x="134.829" y="343" font-weight="600" font-size="14" fill="#06755e" text-anchor="start">3,40</text>
+<rect x="102" y="349" width="61.037" height="12" rx="2" fill="#be532d"/>
+<text x="170.037" y="360" font-weight="600" font-size="14" fill="#be532d" text-anchor="start">8,04</text>
+<rect x="665" y="327" width="138" height="38" rx="2" fill="#bfe2d7"/>
+<text x="734" y="352" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">1 248</text>
+<rect x="809" y="327" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="878" y="352" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<rect x="953" y="327" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="1022" y="352" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<text x="80" y="395" font-weight="700" font-size="16" fill="#153449" text-anchor="end">400</text>
+<text x="637" y="395" font-weight="700" font-size="16" fill="#153449" text-anchor="end">400</text>
+<rect x="102" y="376" width="61.543" height="12" rx="2" fill="#06755e"/>
+<text x="170.543" y="387" font-weight="600" font-size="14" fill="#06755e" text-anchor="start">8,10</text>
+<rect x="102" y="393" width="62.684" height="12" rx="2" fill="#be532d"/>
+<text x="171.684" y="404" font-weight="600" font-size="14" fill="#be532d" text-anchor="start">8,25</text>
+<rect x="665" y="371" width="138" height="38" rx="2" fill="#06755e"/>
+<text x="734" y="396" font-weight="700" font-size="18" fill="#fff" text-anchor="middle">2 085</text>
+<rect x="809" y="371" width="138" height="38" rx="2" fill="#bfe2d7"/>
+<text x="878" y="396" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">191</text>
+<rect x="953" y="371" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="1022" y="396" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<text x="80" y="439" font-weight="700" font-size="16" fill="#153449" text-anchor="end">800</text>
+<text x="637" y="439" font-weight="700" font-size="16" fill="#153449" text-anchor="end">800</text>
+<rect x="102" y="420" width="64.785" height="12" rx="2" fill="#06755e"/>
+<text x="173.785" y="431" font-weight="600" font-size="14" fill="#06755e" text-anchor="start">8,53</text>
+<rect x="102" y="437" width="68.871" height="12" rx="2" fill="#be532d"/>
+<text x="177.87099999999998" y="448" font-weight="600" font-size="14" fill="#be532d" text-anchor="start">9,07</text>
+<rect x="665" y="415" width="138" height="38" rx="2" fill="#06755e"/>
+<text x="734" y="440" font-weight="700" font-size="18" fill="#fff" text-anchor="middle">2 201</text>
+<rect x="809" y="415" width="138" height="38" rx="2" fill="#06755e"/>
+<text x="878" y="440" font-weight="700" font-size="18" fill="#fff" text-anchor="middle">1 637</text>
+<rect x="953" y="415" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="1022" y="440" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<text x="80" y="483" font-weight="700" font-size="16" fill="#153449" text-anchor="end">1600</text>
+<text x="637" y="483" font-weight="700" font-size="16" fill="#153449" text-anchor="end">1600</text>
+<rect x="102" y="464" width="94.663" height="12" rx="2" fill="#06755e"/>
+<text x="203.663" y="475" font-weight="600" font-size="14" fill="#06755e" text-anchor="start">12,46</text>
+<rect x="102" y="481" width="366.554" height="12" rx="2" fill="#be532d"/>
+<text x="475.554" y="492" font-weight="600" font-size="14" fill="#be532d" text-anchor="start">48,24</text>
+<rect x="665" y="459" width="138" height="38" rx="2" fill="#06755e"/>
+<text x="734" y="484" font-weight="700" font-size="18" fill="#fff" text-anchor="middle">2 193</text>
+<rect x="809" y="459" width="138" height="38" rx="2" fill="#bfe2d7"/>
+<text x="878" y="484" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">1 320</text>
+<rect x="953" y="459" width="138" height="38" rx="2" fill="#e8edeb"/>
+<text x="1022" y="484" font-weight="700" font-size="18" fill="#153449" text-anchor="middle">0</text>
+<rect x="32" y="517" width="1066" height="1" rx="2" fill="#d5dfe0"/>
+<text x="32" y="551" font-weight="600" font-size="17" fill="#153449" text-anchor="start">Для периода 400 суток при потере одной произвольной строки сохраняется предел 10,56 × 10⁻¹⁸.</text>
+<text x="32" y="584" font-weight="400" font-size="16" fill="#4a6375" text-anchor="start">Числа относятся к монохроматическому полю фиксированной амплитуды. Нулевой сигнал допустим.</text>
+</g>
+</svg>

@@ -1,0 +1,242 @@
+[[steps]]
+name = "toy"
+run = "tone"
+file = "../tone/toy.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "low"
+observe = "toy"
+file = "../tone/low.toml"
+[steps.expect]
+status = "inside"
+
+[[steps]]
+name = "high"
+observe = "toy"
+file = "../tone/high.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "models"
+run = "mirror"
+file = "../mirror/survey.toml"
+[steps.expect]
+selected = 2266
+
+[[steps]]
+name = "flat100"
+run = "tone"
+file = "../tone/flat100.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "line100"
+run = "tone"
+file = "../tone/line100.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "flat200"
+run = "tone"
+file = "../tone/flat200.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "line200"
+run = "tone"
+file = "../tone/line200.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "flat400"
+run = "tone"
+file = "../tone/flat400.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "line400"
+run = "tone"
+file = "../tone/line400.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "flat800"
+run = "tone"
+file = "../tone/flat800.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "line800"
+run = "tone"
+file = "../tone/line800.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "flat1600"
+run = "tone"
+file = "../tone/flat1600.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "line1600"
+run = "tone"
+file = "../tone/line1600.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "swapped"
+run = "tone"
+file = "../tone/swapped.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "short"
+run = "tone"
+file = "../tone/short.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "wide"
+run = "tone"
+file = "../tone/wide.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "point"
+run = "tone"
+file = "../tone/point.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "loss"
+run = "tone"
+file = "../tone/loss.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "reserve"
+run = "tone"
+file = "../tone/reserve.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "rest"
+run = "tone"
+file = "../tone/rest.toml"
+[steps.expect]
+"outer.converged" = true
+"inner.converged" = true
+
+[[steps]]
+name = "trial"
+observe = "line400"
+file = "../tone/trial.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "f100"
+join = ["models", "line100"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.nominal.rejected" = 73
+
+[[steps]]
+name = "f200"
+join = ["models", "line200"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.nominal.rejected" = 1263
+
+[[steps]]
+name = "f400"
+join = ["models", "line400"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.nominal.rejected" = 2090
+
+[[steps]]
+name = "f800"
+join = ["models", "line800"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.nominal.rejected" = 2201
+
+[[steps]]
+name = "f1600"
+join = ["models", "line1600"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.nominal.rejected" = 2201
+
+[[steps]]
+name = "changed"
+join = ["models", "line400"]
+via = "tone"
+file = "../tone/coupled.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.box.rejected" = 2084
+
+[[steps]]
+name = "loose"
+join = ["models", "wide"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+
+[[steps]]
+name = "omission"
+join = ["models", "loss"]
+via = "tone"
+file = "../tone/field.toml"
+[steps.expect]
+"projection.profiles" = 2266
+"projection.fractions.1.box.rejected" = 2043

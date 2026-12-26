@@ -16,6 +16,8 @@ scripts/origin --replay
 
 [Mirror](mirror.md) imposes a reflection symmetry, derives quadratic responses and ranks material pairs by their guaranteed free-fall signal conditional on an oscillation of the fine-structure constant. [Study 070](../research/070-mirror.md) proves a beryllium–rhodium bound on up to three pairs of radii, gives a four-pair counterexample and constructs a two-source test that also covers six pairs. These predictions depend on a specific matching law and a coherent, weakly perturbing scalar background.
 
+[Tone](tone.md) bounds a sinusoid at a specified period with arbitrary phase, uncertain exposure windows and optional linear drift. [Study 071](../research/071-tone.md) uses 94 optical frequency ratio measurements from [PTB](https://doi.org/10.7795/720.20210126). At a signal period of 400 days and triple total uncertainties a [Lean theorem](../examples/tone/robust.lean) bounds the relative variation in the fine-structure constant by 10.557 × 10⁻¹⁸ even if one measurement is lost, conditional on the compiled contrasts, their dependencies and a single response. Zero is allowed. Model exclusions depend strongly on the assumed field amplitude. `scripts/tone --replay` uses the derived constraints. `scripts/tone --source build/tone/ptb.zip` verifies them against the original archive.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
