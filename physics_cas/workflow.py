@@ -24,6 +24,7 @@ ROOTS = (
     "calibrate",
     "orbit",
     "levels",
+    "origin",
     "intensity",
     "amplitude",
     "resilient",
@@ -124,6 +125,7 @@ def submit(step, reports):
             "calibrate",
             "orbit",
             "levels",
+            "origin",
             "intensity",
             "amplitude",
             "resilient",
@@ -150,6 +152,11 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "levels" and attrs.get("via") == "origin":
+        from .origin_levels import from_levels
+
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("origin").study(from_levels(parent, data))
     if kind == "calibrate" and attrs.get("via") == "orbit":
         from .orbit_models import from_calibrate
 

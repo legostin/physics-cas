@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="624" viewBox="0 0 1060 624" role="img" aria-labelledby="title desc">
+<title id="title">Один геометрический скаляр и три калибровочных сектора</title>
+<desc id="desc">Вверху отбор по измерениям. Внизу меняется расчёт ядерного масштаба при одном и том же синтетическом сигнале часов.</desc>
+<rect width="1060" height="624" fill="#f6f7f6"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="38" y="41" fill="#087261" font-size="16" text-anchor="start" font-weight="700">01    ПОЛНАЯ СВЯЗЬ     /     ОПУБЛИКОВАННЫЕ ИЗМЕРЕНИЯ</text>
+<text x="38" y="78" fill="#112d3e" font-size="29" text-anchor="start" font-weight="700">Какие геометрии проходят проверки?</text>
+<text x="38" y="142" fill="#112d3e" font-size="46" text-anchor="start" font-weight="700">2339</text>
+<text x="38" y="171" fill="#476371" font-size="17" text-anchor="start" font-weight="400">профилей</text>
+<text x="38" y="194" fill="#476371" font-size="17" text-anchor="start" font-weight="400">до проверок</text>
+<text x="250" y="142" fill="#112d3e" font-size="46" text-anchor="start" font-weight="700">15</text>
+<text x="250" y="171" fill="#476371" font-size="17" text-anchor="start" font-weight="400">после опытов</text>
+<text x="250" y="194" fill="#476371" font-size="17" text-anchor="start" font-weight="400">со свободным падением</text>
+<path d="M221 108 L221 196" stroke="#cbd4d6" stroke-width="1"/>
+<text x="530" y="142" fill="#112d3e" font-size="46" text-anchor="start" font-weight="700">3</text>
+<text x="530" y="171" fill="#476371" font-size="17" text-anchor="start" font-weight="400">после проверки</text>
+<text x="530" y="194" fill="#476371" font-size="17" text-anchor="start" font-weight="400">радиосигнала и часов</text>
+<path d="M501 108 L501 196" stroke="#cbd4d6" stroke-width="1"/>
+<text x="807" y="142" fill="#b13f2e" font-size="46" text-anchor="start" font-weight="700">0</text>
+<text x="807" y="171" fill="#476371" font-size="17" text-anchor="start" font-weight="400">со связью объёма</text>
+<text x="807" y="194" fill="#476371" font-size="17" text-anchor="start" font-weight="400">и всех трёх секторов</text>
+<path d="M778 108 L778 196" stroke="#cbd4d6" stroke-width="1"/>
+<path d="M38 224 L1022 224" stroke="#b5c3c8" stroke-width="1"/>
+<text x="38" y="261" fill="#087261" font-size="16" text-anchor="start" font-weight="700">02    ОСЛАБЛЕННАЯ СВЯЗЬ     /     СИНТЕТИЧЕСКАЯ ПРОБА</text>
+<text x="38" y="299" fill="#112d3e" font-size="28" text-anchor="start" font-weight="700">Сколько профилей допускают один сигнал часов?</text>
+<text x="38" y="335" fill="#476371" font-size="18" text-anchor="start" font-weight="400">Прогноз по свободному падению для трёх значений K  ·  шкала в 10⁻¹²</text>
+<path d="M211.0 364 L211.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="211.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">−16</text>
+<path d="M347.0 364 L347.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="347.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">−12</text>
+<path d="M483.0 364 L483.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="483.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">−8</text>
+<path d="M619.0 364 L619.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="619.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">−4</text>
+<path d="M755.0 364 L755.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="755.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">0</text>
+<path d="M891.0 364 L891.0 521" stroke="#d1dcde" stroke-width="1"/>
+<text x="891.0" y="548" fill="#476371" font-size="16" text-anchor="middle" font-weight="400">4</text>
+<text x="38" y="395" fill="#112d3e" font-size="19" text-anchor="start" font-weight="700">K = 5</text>
+<path d="M208.68 389 L862.84 389" stroke="#087261" stroke-width="10"/>
+<text x="1018" y="395" fill="#112d3e" font-size="17" text-anchor="end" font-weight="700">Осталось  9</text>
+<text x="38" y="452" fill="#112d3e" font-size="19" text-anchor="start" font-weight="700">K = 6</text>
+<path d="M505.73 446 L862.84 446" stroke="#087261" stroke-width="10"/>
+<text x="1018" y="452" fill="#112d3e" font-size="17" text-anchor="end" font-weight="700">Осталось  1</text>
+<text x="38" y="509" fill="#112d3e" font-size="19" text-anchor="start" font-weight="700">K = 7</text>
+<path d="M593.38 503 L862.84 503" stroke="#087261" stroke-width="10"/>
+<text x="1018" y="509" fill="#112d3e" font-size="17" text-anchor="end" font-weight="700">Осталось  0</text>
+<rect x="512.91" y="357" width="14.36" height="168" fill="#b13f2e" opacity="0.8"/>
+<path d="M38 589 L65 589" stroke="#b13f2e" stroke-width="9"/>
+<text x="78" y="595" fill="#112d3e" font-size="18" text-anchor="start" font-weight="400">Пробная полоса</text>
+<path d="M302 589 L332 589" stroke="#087261" stroke-width="9"/>
+<text x="345" y="595" fill="#112d3e" font-size="18" text-anchor="start" font-weight="400">Допустимый отклик α</text>
+<text x="1021" y="595" fill="#476371" font-size="17" text-anchor="end" font-weight="400">K задаёт отклик масштаба КХД</text>
+</g>
+</svg>

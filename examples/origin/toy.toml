@@ -1,0 +1,27 @@
+dimensions = [1]
+sectors = ["field"]
+
+[slopes]
+strength = "-field"
+
+[bodies]
+[bodies.Attractor]
+
+
+[bodies.Neutral]
+
+
+[bodies.Active]
+strength = "1"
+
+[observations]
+[observations.fall]
+source = "Attractor"
+pair = ["Active", "Neutral"]
+band = ["0", "1/4"]
+
+[targets]
+[targets.rate]
+variation = "strength"
+source = "Attractor"
+reference = "Neutral"

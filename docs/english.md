@@ -4,6 +4,16 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Generating geometric hypotheses
+
+~~~sh
+uv run --locked python -m physics_cas origin examples/origin/toy.toml
+uv run --locked python -m physics_cas origin examples/origin/linked.toml
+scripts/origin --replay
+~~~
+
+[Origin](origin.md) generates profiles of compact radii and gauge kinetic terms. One light mode sets the responses of all sources, materials and energy gaps. [Study 069](../research/069-origin.md) tests 2,339 profiles. All 1,214 profiles with nonzero volume and three nonzero gauge exponents fail the MICROSCOPE alloy test at full coupling under the assumed matching. A [conditional Lean bound](../PhysicsCAS/Origin.lean) covers a continuous range of input coefficients. Allowing a small common projection restores compatibility, including zero. The profile selection experiment uses synthetic clock data. The gauge groups are inputs.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

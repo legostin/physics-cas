@@ -1,0 +1,112 @@
+[[steps]]
+name = "toy"
+run = "origin"
+file = "../origin/toy.toml"
+
+[[steps]]
+name = "overlap"
+observe = "toy"
+file = "../origin/shared.toml"
+[steps.expect]
+"initial.all.targets.rate.hull" = ["-2/7","0"]
+
+[[steps]]
+name = "toySignal"
+observe = "overlap"
+file = "../origin/toy_signal.toml"
+[steps.expect]
+"after.linked.max.z" = "1/3"
+
+[[steps]]
+name = "linked"
+run = "origin"
+file = "../origin/linked.toml"
+[steps.expect]
+count = 1214
+status = "inconsistent"
+"initial.unit_rejections.ti_pt" = 1214
+
+[[steps]]
+name = "base"
+run = "origin"
+file = "../origin/base.toml"
+[steps.expect]
+count = 2339
+labelled = 17895696
+"initial.retained" = 15
+
+[[steps]]
+name = "rubidium"
+run = "levels"
+file = "../levels/rubidium.toml"
+
+[[steps]]
+name = "bragg"
+observe = "rubidium"
+file = "../levels/bragg.toml"
+
+[[steps]]
+name = "combined"
+observe = "bragg"
+file = "../levels/stanford.toml"
+
+[[steps]]
+name = "unit"
+export = "combined"
+via = "origin"
+file = "../origin/atoms.toml"
+[steps.expect]
+"initial.roles.hidden" = 12
+"initial.roles.silent" = 3
+
+[[steps]]
+name = "bare"
+observe = "unit"
+file = "../origin/check.toml"
+[steps.expect]
+"after.retained" = 3
+"after.families.volume.retained" = 0
+
+[[steps]]
+name = "mixed"
+observe = "unit"
+file = "../origin/shared.toml"
+[steps.expect]
+"initial.retained" = 2339
+"initial.all.targets.clock.design.regions" = 2
+
+[[steps]]
+name = "checked"
+observe = "mixed"
+file = "../origin/check.toml"
+[steps.expect]
+"after.families.linked.retained" = 1214
+
+[[steps]]
+name = "recover"
+observe = "mixed"
+file = "../origin/recover.toml"
+[steps.expect]
+"simulation.model" = "d6m0_6_6_1"
+"after.retained" = 1
+
+[[steps]]
+name = "refute"
+observe = "recover"
+file = "../origin/refute.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "ceiling"
+observe = "mixed"
+file = "../origin/ceiling.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "witness"
+observe = "mixed"
+file = "../origin/witness.toml"
+[steps.expect]
+"initial.linked.max.model" = "d6m0_6_6_1"
