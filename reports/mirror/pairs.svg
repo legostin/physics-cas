@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="596" viewBox="0 0 1090 596" role="img" aria-labelledby="title desc">
+<title id="title">Когда исчезает разность ускорений?</title>
+<desc id="desc">Размер самой малой геометрии с компенсацией на фиксированном срезе и минимальное отношение амплитуд для двух библиотек.</desc>
+<rect width="1090" height="596" fill="#f8f9f6"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="30" y="34" font-weight="700" font-size="15" fill="#097965" text-anchor="start">070    /    ОТКЛИК НА КОЛЕБАНИЯ ОБЩЕГО ПОЛЯ</text>
+<text x="30" y="78" font-weight="700" font-size="31" fill="#122e43" text-anchor="start">Какие материалы различают модели?</text>
+<text x="30" y="131" font-weight="700" font-size="21" fill="#122e43" text-anchor="start">Первая точная компенсация</text>
+<text x="30" y="158" font-weight="400" font-size="16" fill="#476371" text-anchor="start">Минимальное число пар радиусов при 5 ≤ K ≤ 7</text>
+<text x="30" y="180" font-weight="400" font-size="14" fill="#476371" text-anchor="start">Для таблицы взяты базовые ядерные и слабые коэффициенты</text>
+<text x="88" y="232" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Be</text>
+<text x="133" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">Al</text>
+<rect x="106" y="211" width="54" height="38" rx="2" fill="#e68f66"/>
+<text x="133" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">5</text>
+<text x="190" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">Rh</text>
+<rect x="163" y="211" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="190" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<text x="247" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">V</text>
+<rect x="220" y="211" width="54" height="38" rx="2" fill="#e68f66"/>
+<text x="247" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">5</text>
+<text x="304" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">Ti</text>
+<rect x="277" y="211" width="54" height="38" rx="2" fill="#e68f66"/>
+<text x="304" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">5</text>
+<text x="361" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">Pt</text>
+<rect x="334" y="211" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="361" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<text x="418" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">TA6V</text>
+<rect x="391" y="211" width="54" height="38" rx="2" fill="#e68f66"/>
+<text x="418" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">5</text>
+<text x="475" y="207" font-weight="600" font-size="14" fill="#122e43" text-anchor="middle">PtRh</text>
+<rect x="448" y="211" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="475" y="237" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<text x="88" y="274" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Al</text>
+<rect x="163" y="253" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="190" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<rect x="220" y="253" width="54" height="38" rx="2" fill="#e68f66"/>
+<text x="247" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">5</text>
+<rect x="277" y="253" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="304" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<rect x="334" y="253" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="361" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="391" y="253" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="418" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<rect x="448" y="253" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="475" y="279" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<text x="88" y="316" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Rh</text>
+<rect x="220" y="295" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="247" y="321" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="277" y="295" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="304" y="321" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="334" y="295" width="54" height="38" rx="2" fill="#f5d8cb"/>
+<text x="361" y="321" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">2</text>
+<rect x="391" y="295" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="418" y="321" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="448" y="295" width="54" height="38" rx="2" fill="#f5d8cb"/>
+<text x="475" y="321" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">2</text>
+<text x="88" y="358" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">V</text>
+<rect x="277" y="337" width="54" height="38" rx="2" fill="#097965"/>
+<text x="304" y="363" font-weight="700" font-size="19" fill="#fff" text-anchor="middle">—</text>
+<rect x="334" y="337" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="361" y="363" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="391" y="337" width="54" height="38" rx="2" fill="#db7859"/>
+<text x="418" y="363" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">6</text>
+<rect x="448" y="337" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="475" y="363" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<text x="88" y="400" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Ti</text>
+<rect x="334" y="379" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="361" y="405" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="391" y="379" width="54" height="38" rx="2" fill="#edab87"/>
+<text x="418" y="405" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">4</text>
+<rect x="448" y="379" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="475" y="405" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<text x="88" y="442" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Pt</text>
+<rect x="391" y="421" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="418" y="447" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<rect x="448" y="421" width="54" height="38" rx="2" fill="#f5d8cb"/>
+<text x="475" y="447" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">2</text>
+<text x="88" y="484" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">TA6V</text>
+<rect x="448" y="463" width="54" height="38" rx="2" fill="#f2c6b1"/>
+<text x="475" y="489" font-weight="700" font-size="19" fill="#122e43" text-anchor="middle">3</text>
+<text x="30" y="541" font-weight="700" font-size="16" fill="#097965" text-anchor="start">V–Ti сохраняет контраст во всём диапазоне</text>
+<text x="30" y="565" font-weight="400" font-size="15" fill="#476371" text-anchor="start">до шести пар. Отклик источника проверяется отдельно.</text>
+<rect x="530" y="113" width="1" height="450" rx="2" fill="#c9d3d3"/>
+<text x="563" y="131" font-weight="700" font-size="21" fill="#122e43" text-anchor="start">Гарантированное отношение</text>
+<text x="563" y="158" font-weight="400" font-size="16" fill="#476371" text-anchor="start">Модуль среднего η для Земли на единицу амплитуды</text>
+<text x="563" y="180" font-weight="400" font-size="16" fill="#476371" text-anchor="start">δα/α. Здесь варьируются все три коэффициента.</text>
+<rect x="563" y="207" width="15" height="12" rx="2" fill="#097965"/>
+<text x="586" y="218" font-weight="400" font-size="15" fill="#476371" text-anchor="start">До 3 пар радиусов</text>
+<rect x="773" y="207" width="15" height="12" rx="2" fill="#c55832"/>
+<text x="796" y="218" font-weight="400" font-size="15" fill="#476371" text-anchor="start">До 4 пар радиусов</text>
+<text x="666" y="266" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Be–Rh</text>
+<rect x="679" y="248" width="264.53" height="12" rx="2" fill="#097965"/>
+<text x="951.53" y="260" font-weight="600" font-size="15" fill="#097965" text-anchor="start">0,006748</text>
+<rect x="679" y="267" width="1" height="12" rx="2" fill="#c55832"/>
+<text x="687.0" y="279" font-weight="600" font-size="15" fill="#c55832" text-anchor="start">0</text>
+<text x="666" y="320" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Be–V</text>
+<rect x="679" y="302" width="258.35" height="12" rx="2" fill="#097965"/>
+<text x="945.35" y="314" font-weight="600" font-size="15" fill="#097965" text-anchor="start">0,006590</text>
+<rect x="679" y="321" width="41.73" height="12" rx="2" fill="#c55832"/>
+<text x="728.73" y="333" font-weight="600" font-size="15" fill="#c55832" text-anchor="start">0,001064</text>
+<text x="666" y="374" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Be–Ti</text>
+<rect x="679" y="356" width="250.64" height="12" rx="2" fill="#097965"/>
+<text x="937.64" y="368" font-weight="600" font-size="15" fill="#097965" text-anchor="start">0,006394</text>
+<rect x="679" y="375" width="39.93" height="12" rx="2" fill="#c55832"/>
+<text x="726.93" y="387" font-weight="600" font-size="15" fill="#c55832" text-anchor="start">0,001019</text>
+<text x="666" y="428" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">Be–Al</text>
+<rect x="679" y="410" width="192.18" height="12" rx="2" fill="#097965"/>
+<text x="879.1800000000001" y="422" font-weight="600" font-size="15" fill="#097965" text-anchor="start">0,004903</text>
+<rect x="679" y="429" width="33.24" height="12" rx="2" fill="#c55832"/>
+<text x="720.24" y="441" font-weight="600" font-size="15" fill="#c55832" text-anchor="start">0,000848</text>
+<text x="666" y="482" font-weight="700" font-size="15" fill="#122e43" text-anchor="end">TA6V–PtRh</text>
+<rect x="679" y="464" width="1" height="12" rx="2" fill="#097965"/>
+<text x="687.0" y="476" font-weight="600" font-size="15" fill="#097965" text-anchor="start">0</text>
+<rect x="679" y="483" width="1" height="12" rx="2" fill="#c55832"/>
+<text x="687.0" y="495" font-weight="600" font-size="15" fill="#c55832" text-anchor="start">0</text>
+<text x="563" y="541" font-weight="700" font-size="16" fill="#122e43" text-anchor="start">При добавлении четвёртой пары меняется лидер.</text>
+<text x="563" y="565" font-weight="400" font-size="15" fill="#476371" text-anchor="start">Ранжирование предполагает равную точность измерений.</text>
+</g>
+</svg>

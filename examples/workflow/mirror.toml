@@ -1,0 +1,86 @@
+[[steps]]
+name = "toy"
+run = "mirror"
+file = "../mirror/toy.toml"
+[steps.expect]
+"pairs.contrast.lower" = "2"
+
+[[steps]]
+name = "survey"
+run = "mirror"
+file = "../mirror/survey.toml"
+[steps.expect]
+profiles = 4310
+selected = 2266
+best = "Be_Rh"
+"pairs.Be_Rh.attained" = true
+
+[[steps]]
+name = "probe"
+observe = "survey"
+file = "../mirror/probe.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "alloy"
+observe = "survey"
+file = "../mirror/alloy.toml"
+[steps.expect]
+"after.unresolved" = 18
+
+[[steps]]
+name = "four"
+run = "mirror"
+file = "../mirror/four.toml"
+[steps.expect]
+selected = 15872
+best = "Be_V"
+"pairs.Be_Rh.lower" = "0"
+
+[[steps]]
+name = "tuned"
+run = "mirror"
+file = "../mirror/tuned.toml"
+[steps.expect]
+"pairs.Be_Rh.lower" = "0"
+
+[[steps]]
+name = "changed"
+observe = "tuned"
+file = "../mirror/probe.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "falsify"
+observe = "tuned"
+file = "../mirror/falsify.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "earth"
+run = "mirror"
+file = "../mirror/earth.toml"
+[steps.expect]
+"pairs.V_Ti.lower" = "0"
+
+[[steps]]
+name = "one"
+observe = "earth"
+file = "../mirror/null.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "both"
+run = "mirror"
+file = "../mirror/both.toml"
+
+[[steps]]
+name = "difference"
+observe = "both"
+file = "../mirror/null.toml"
+[steps.expect]
+status = "refuted"

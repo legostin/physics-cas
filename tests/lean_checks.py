@@ -25,6 +25,30 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_mirror_proofs(self):
+        from physics_cas.mirror_lean import LEMMAS
+        from research.mirror_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"mirror/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_mirror_reject_false_bound(self):
+        from physics_cas.mirror_lean import LEMMAS
+
+        source = (EXAMPLES / "mirror/design.lean").read_text()
+        self.assertIn("4.64/10^7", source)
+        with self.assertRaisesRegex(RuntimeError, "failed|type mismatch|unsolved goals|error"):
+            verify(
+                source.replace("4.64/10^7", "4.64/10^6"),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_origin_proofs(self):
         from physics_cas.origin_lean import LEMMAS
         from research.origin_checks import LEAN

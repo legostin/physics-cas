@@ -1,0 +1,5 @@
+[opened]
+minimum = 10000
+
+[opened.limits]
+Be_V = 10

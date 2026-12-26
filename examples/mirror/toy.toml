@@ -1,0 +1,20 @@
+sizes = [1]
+sectors = ["field"]
+source = "Source"
+variation = "strength"
+
+[slopes]
+strength = "-field"
+
+[bodies]
+[bodies.Source]
+
+
+[bodies.A]
+strength = 1
+
+[bodies.B]
+
+
+[pairs]
+contrast = ["A", "B"]

@@ -14,6 +14,8 @@ scripts/origin --replay
 
 [Origin](origin.md) generates profiles of compact radii and gauge kinetic terms. One light mode sets the responses of all sources, materials and energy gaps. [Study 069](../research/069-origin.md) tests 2,339 profiles. All 1,214 profiles with nonzero volume and three nonzero gauge exponents fail the MICROSCOPE alloy test at full coupling under the assumed matching. A [conditional Lean bound](../PhysicsCAS/Origin.lean) covers a continuous range of input coefficients. Allowing a small common projection restores compatibility, including zero. The profile selection experiment uses synthetic clock data. The gauge groups are inputs.
 
+[Mirror](mirror.md) imposes a reflection symmetry, derives quadratic responses and ranks material pairs by their guaranteed free-fall signal conditional on an oscillation of the fine-structure constant. [Study 070](../research/070-mirror.md) proves a beryllium–rhodium bound on up to three pairs of radii, gives a four-pair counterexample and constructs a two-source test that also covers six pairs. These predictions depend on a specific matching law and a coherent, weakly perturbing scalar background.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

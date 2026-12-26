@@ -1,0 +1,5 @@
+[opened]
+minimum = 10000
+
+[opened.limits]
+TA6V_PtRh = 0

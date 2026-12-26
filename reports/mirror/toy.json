@@ -1,0 +1,78 @@
+{
+  "best": "contrast",
+  "clock_possible": 2,
+  "clock_zero_somewhere": 0,
+  "configurations": 12,
+  "distinct_nominal": 2,
+  "format": "physics-cas/mirror/1",
+  "input": {
+    "bodies": {
+      "A": {
+        "strength": 1
+      },
+      "B": {},
+      "Source": {}
+    },
+    "pairs": {
+      "contrast": [
+        "A",
+        "B"
+      ]
+    },
+    "sectors": [
+      "field"
+    ],
+    "sizes": [
+      1
+    ],
+    "slopes": {
+      "strength": "-field"
+    },
+    "source": "Source",
+    "variation": "strength"
+  },
+  "multiplicity": 4,
+  "order": [
+    "contrast"
+  ],
+  "pairs": {
+    "contrast": {
+      "attained": true,
+      "cancellations_found": 0,
+      "lower": "2",
+      "negative_nominal": 1,
+      "nominal": {
+        "lower": "2",
+        "model": "p1_n2_n2"
+      },
+      "witness": {
+        "contrast": "2",
+        "parameters": {},
+        "profile": {
+          "id": "p1_n2_n2",
+          "multiplicity": 1,
+          "pairs": 1,
+          "sectors": {
+            "field": -2
+          },
+          "tracks": [
+            1
+          ],
+          "volume": -2,
+          "wrapping": {
+            "field": [
+              2
+            ]
+          }
+        },
+        "signed_ratio": "2",
+        "source": "1",
+        "variation": "2"
+      }
+    }
+  },
+  "profiles": 6,
+  "selected": 2,
+  "silent": [],
+  "status": "forecast"
+}
