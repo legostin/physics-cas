@@ -1,0 +1,73 @@
+[[steps]]
+name = "example"
+run = "levels"
+file = "../levels/example.toml"
+[steps.expect]
+"initial.targets.clock.interval.ends" = ["0","11"]
+
+[[steps]]
+name = "possible"
+observe = "example"
+file = "../levels/possible.toml"
+[steps.expect]
+status = "retained"
+
+[[steps]]
+name = "conflict"
+observe = "example"
+file = "../levels/conflict.toml"
+[steps.expect]
+status = "refuted"
+"after.core.names" = ["fixed","clock","motion"]
+
+[[steps]]
+name = "rubidium"
+run = "levels"
+file = "../levels/rubidium.toml"
+[steps.expect]
+status = "forecast"
+"initial.tolerance.status" = "bracket"
+"laws.9.keys" = ["r1","r2","r3","r4"]
+
+[[steps]]
+name = "bragg"
+observe = "rubidium"
+file = "../levels/bragg.toml"
+[steps.expect]
+status = "retained"
+"after.targets.hf87.interval.ends" = ["-9/5","18/5"]
+
+[[steps]]
+name = "combined"
+observe = "bragg"
+file = "../levels/stanford.toml"
+[steps.expect]
+status = "retained"
+"after.targets.upper.interval.ends" = ["-3/25","3/25"]
+
+[[steps]]
+name = "equality"
+observe = "combined"
+file = "../levels/equality.toml"
+[steps.expect]
+"after.targets.clock.interval.ends" = ["0","0"]
+
+[[steps]]
+name = "fake"
+observe = "rubidium"
+file = "../levels/fake.toml"
+[steps.expect]
+status = "refuted"
+"after.core.names" = ["r1","r2","hf87"]
+
+[[steps]]
+name = "wide"
+run = "levels"
+file = "../levels/wide.toml"
+
+[[steps]]
+name = "wideBoth"
+observe = "wide"
+file = "../levels/both.toml"
+[steps.expect]
+status = "retained"

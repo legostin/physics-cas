@@ -1,0 +1,27 @@
+reference = "a"
+joint_laws = true
+
+[states]
+a = "10"
+b = "11"
+c = "12"
+
+[lines]
+first = ["a", "b"]
+second = ["a", "c"]
+
+[observations]
+[observations.fixed]
+ratio = ["c", "a"]
+band = ["1", "1"]
+
+[observations.free]
+ratio = ["b", "a"]
+band = ["1", "2"]
+
+[targets]
+[targets.motion]
+eta = ["b", "a"]
+
+[targets.clock]
+drift = ["first", "second"]

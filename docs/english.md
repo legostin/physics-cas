@@ -101,6 +101,16 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Clocks and free fall in different internal states
+
+~~~sh
+uv run --locked python -m physics_cas levels examples/levels/example.toml
+uv run --locked python -m physics_cas levels --resume reports/levels/rubidium.json --read examples/levels/bragg.toml
+scripts/levels --replay
+~~~
+
+[Levels](levels.md) searches for identities among ratios of linear measurements. It preserves the mean-acceleration denominator of each Eötvös ratio, predicts sharp intervals and identifies conflicting inputs. [Study 068](../research/068-levels.md) checks three published rubidium experiments. The clock projection assumes a common local law for rest energies. The measurements allow zero differential acceleration.
+
 ## Which part of an unknown source response can we measure?
 
 ~~~sh

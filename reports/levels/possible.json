@@ -1,0 +1,478 @@
+{
+  "after": {
+    "fit": {
+      "dual": {},
+      "point": [
+        "1",
+        "2",
+        "1"
+      ],
+      "value": "0"
+    },
+    "order": [
+      "fixed",
+      "free",
+      "clock",
+      "motion"
+    ],
+    "targets": {
+      "clock": {
+        "bounds": [
+          {
+            "dual": {
+              "12": "11",
+              "4": "1"
+            },
+            "point": [
+              "1",
+              "2",
+              "1"
+            ],
+            "value": "-11"
+          },
+          {
+            "dual": {
+              "0": "6",
+              "11": "11",
+              "3": "11"
+            },
+            "point": [
+              "1",
+              "2",
+              "1"
+            ],
+            "value": "11"
+          }
+        ],
+        "interval": {
+          "closed": [
+            true,
+            true
+          ],
+          "ends": [
+            "11",
+            "11"
+          ]
+        }
+      },
+      "motion": {
+        "bounds": [
+          {
+            "dual": {
+              "0": "8/11",
+              "12": "2/3",
+              "4": "4/33"
+            },
+            "point": [
+              "1/3",
+              "2/3",
+              "1/3"
+            ],
+            "value": "-2/3"
+          },
+          {
+            "dual": {
+              "11": "2/3",
+              "3": "4/3"
+            },
+            "point": [
+              "1/3",
+              "2/3",
+              "1/3"
+            ],
+            "value": "2/3"
+          }
+        ],
+        "interval": {
+          "closed": [
+            true,
+            true
+          ],
+          "ends": [
+            "2/3",
+            "2/3"
+          ]
+        }
+      }
+    }
+  },
+  "format": "physics-cas/levels/1",
+  "forms": {
+    "clock": {
+      "bottom": [
+        "1",
+        "0",
+        "0"
+      ],
+      "top": [
+        "-5",
+        "11",
+        "-6"
+      ]
+    },
+    "fixed": {
+      "bottom": [
+        "1",
+        "0",
+        "0"
+      ],
+      "top": [
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    "free": {
+      "bottom": [
+        "1",
+        "0",
+        "0"
+      ],
+      "top": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    "motion": {
+      "bottom": [
+        "1",
+        "1",
+        "0"
+      ],
+      "top": [
+        "-2",
+        "2",
+        "0"
+      ]
+    }
+  },
+  "initial": {
+    "fit": {
+      "dual": {},
+      "point": [
+        "1",
+        "1",
+        "1"
+      ],
+      "value": "0"
+    },
+    "order": [
+      "fixed",
+      "free"
+    ],
+    "targets": {
+      "clock": {
+        "bounds": [
+          {
+            "dual": {
+              "1": "6",
+              "2": "11"
+            },
+            "point": [
+              "1",
+              "1",
+              "1"
+            ],
+            "value": "0"
+          },
+          {
+            "dual": {
+              "0": "6",
+              "3": "11",
+              "7": "11"
+            },
+            "point": [
+              "1",
+              "2",
+              "1"
+            ],
+            "value": "11"
+          }
+        ],
+        "interval": {
+          "closed": [
+            true,
+            true
+          ],
+          "ends": [
+            "0",
+            "11"
+          ]
+        }
+      },
+      "motion": {
+        "bounds": [
+          {
+            "dual": {
+              "2": "2"
+            },
+            "point": [
+              "1/2",
+              "1/2",
+              "1/2"
+            ],
+            "value": "0"
+          },
+          {
+            "dual": {
+              "3": "4/3",
+              "7": "2/3"
+            },
+            "point": [
+              "1/3",
+              "2/3",
+              "1/3"
+            ],
+            "value": "2/3"
+          }
+        ],
+        "interval": {
+          "closed": [
+            true,
+            true
+          ],
+          "ends": [
+            "0",
+            "2/3"
+          ]
+        }
+      }
+    }
+  },
+  "input": {
+    "joint_laws": true,
+    "lines": {
+      "first": [
+        "a",
+        "b"
+      ],
+      "second": [
+        "a",
+        "c"
+      ]
+    },
+    "observations": {
+      "fixed": {
+        "band": [
+          "1",
+          "1"
+        ],
+        "ratio": [
+          "c",
+          "a"
+        ]
+      },
+      "free": {
+        "band": [
+          "1",
+          "2"
+        ],
+        "ratio": [
+          "b",
+          "a"
+        ]
+      }
+    },
+    "opened": {
+      "clock": [
+        "11",
+        "11"
+      ],
+      "motion": [
+        "2/3",
+        "2/3"
+      ]
+    },
+    "reference": "a",
+    "states": {
+      "a": "10",
+      "b": "11",
+      "c": "12"
+    },
+    "targets": {
+      "clock": {
+        "drift": [
+          "first",
+          "second"
+        ]
+      },
+      "motion": {
+        "eta": [
+          "b",
+          "a"
+        ]
+      }
+    }
+  },
+  "laws": [
+    {
+      "after": {
+        "excludes": false,
+        "residual": [
+          "0",
+          "4/3"
+        ]
+      },
+      "initial": {
+        "denominator": [
+          "2",
+          "3"
+        ],
+        "range": [
+          "0",
+          "2/3"
+        ],
+        "target": "motion"
+      },
+      "keys": [
+        "free",
+        "motion"
+      ],
+      "terms": [
+        [
+          "2",
+          []
+        ],
+        [
+          "-2",
+          [
+            "free"
+          ]
+        ],
+        [
+          "1",
+          [
+            "motion"
+          ]
+        ],
+        [
+          "1",
+          [
+            "free",
+            "motion"
+          ]
+        ]
+      ]
+    },
+    {
+      "after": {
+        "excludes": false,
+        "residual": [
+          "0",
+          "11"
+        ]
+      },
+      "initial": {
+        "denominator": [
+          "1",
+          "1"
+        ],
+        "range": [
+          "0",
+          "11"
+        ],
+        "target": "clock"
+      },
+      "keys": [
+        "clock",
+        "fixed",
+        "free"
+      ],
+      "terms": [
+        [
+          "5",
+          []
+        ],
+        [
+          "1",
+          [
+            "clock"
+          ]
+        ],
+        [
+          "6",
+          [
+            "fixed"
+          ]
+        ],
+        [
+          "-11",
+          [
+            "free"
+          ]
+        ]
+      ]
+    },
+    {
+      "after": {
+        "excludes": false,
+        "residual": [
+          "0",
+          "0"
+        ]
+      },
+      "keys": [
+        "clock",
+        "fixed",
+        "motion"
+      ],
+      "terms": [
+        [
+          "12",
+          []
+        ],
+        [
+          "-2",
+          [
+            "clock"
+          ]
+        ],
+        [
+          "-12",
+          [
+            "fixed"
+          ]
+        ],
+        [
+          "16",
+          [
+            "motion"
+          ]
+        ],
+        [
+          "1",
+          [
+            "clock",
+            "motion"
+          ]
+        ],
+        [
+          "6",
+          [
+            "fixed",
+            "motion"
+          ]
+        ]
+      ]
+    }
+  ],
+  "lines": {
+    "first": [
+      "-10",
+      "11",
+      "0"
+    ],
+    "second": [
+      "-5",
+      "0",
+      "6"
+    ]
+  },
+  "states": [
+    "a",
+    "b",
+    "c"
+  ],
+  "status": "retained"
+}

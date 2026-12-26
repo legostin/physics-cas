@@ -25,6 +25,31 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_levels_proofs(self):
+        from physics_cas.levels_lean import LEMMAS
+        from research.levels_checks import LEAN
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                verify(
+                    (EXAMPLES / f"levels/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=LEMMAS,
+                )
+
+    def test_levels_reject_false_bound(self):
+        from physics_cas.levels_lean import LEMMAS
+
+        text = (EXAMPLES / "levels/example.lean").read_text()
+        term = "(-11 : ℝ) * z1 + (6 : ℝ) * z2 ≤ (0 : ℝ)"
+        self.assertIn(term, text)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                text.replace(term, term.replace("-11", "-10"), 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS,
+            )
+
     def test_sourcefit_proofs(self):
         import json
 

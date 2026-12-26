@@ -1,0 +1,49 @@
+reference = "c"
+precision = 80
+
+[states]
+a = "19125045161541658410311500"
+b = "19125045161541661446043939"
+c = "19574926023094556830235000"
+d = "19574926023094563664917611"
+
+[lines]
+h85 = ["a", "b"]
+h87 = ["c", "d"]
+
+[observations]
+[observations.r1]
+eta = ["a", "c"]
+scale = "10000000000"
+band = ["-17/10", "47/10"]
+
+[observations.r2]
+eta = ["a", "d"]
+scale = "10000000000"
+band = ["-43/10", "31/10"]
+
+[observations.r3]
+eta = ["b", "c"]
+scale = "10000000000"
+band = ["-33/5", "8/5"]
+
+[observations.r4]
+eta = ["b", "d"]
+scale = "10000000000"
+band = ["-63/10", "9/10"]
+
+[targets]
+[targets.hf85]
+eta = ["a", "b"]
+scale = "10000000000"
+
+[targets.hf87]
+eta = ["c", "d"]
+scale = "10000000000"
+
+[targets.upper]
+eta = ["b", "d"]
+scale = "10000000000"
+
+[targets.clock]
+drift = ["h85", "h87"]
