@@ -1,0 +1,34 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/sweep
+mode=${1:-}
+if [ "$mode" = --source ] && [ "$#" -eq 2 ]; then
+    exec uv run --locked python -m research.sweep_source "$2"
+fi
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/sweep [--replay|--verify|--source archive.zip]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/sweep [--replay|--verify]' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.sweep_checks "$out" --verify
+else
+    uv run --locked python -m research.sweep_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy later inverted ambiguous long span controls; do
+    record reports/sweep "$name.json"
+done
+record reports/workflow sweep.json
+record reports/sweep predictions.svg
+for name in toy later inverted ambiguous long span fixed; do
+    record examples/sweep "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

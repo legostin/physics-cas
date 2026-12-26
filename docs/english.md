@@ -18,6 +18,8 @@ scripts/origin --replay
 
 [Tone](tone.md) bounds a sinusoid at a specified period with arbitrary phase, uncertain exposure windows and optional linear drift. [Study 071](../research/071-tone.md) uses 94 optical frequency ratio measurements from [PTB](https://doi.org/10.7795/720.20210126). At a signal period of 400 days and triple total uncertainties a [Lean theorem](../examples/tone/robust.lean) bounds the relative variation in the fine-structure constant by 10.557 × 10⁻¹⁸ even if one measurement is lost, conditional on the compiled contrasts, their dependencies and a single response. Zero is allowed. Model exclusions depend strongly on the assumed field amplitude. `scripts/tone --replay` uses the derived constraints. `scripts/tone --source build/tone/ptb.zip` verifies them against the original archive.
 
+[Sweep](sweep.md) tests continuous frequency intervals and freezes a fitted law before evaluating the next readings. In [study 072](../research/072-sweep.md), the selected sinusoid plus drift had a larger maximum standardized error than the linear trend alone on the later observations of all seven overlapping splits. The search recovered an injected 200-day period. The [uniform lower bound](../examples/sweep/long.lean) over periods from 250 to 1,600 days assumes the compiled contrasts. Removing one specific measurement already makes a linear trend fit within twice the reported uncertainties.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

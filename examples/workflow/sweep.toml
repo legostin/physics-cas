@@ -1,0 +1,48 @@
+[[steps]]
+name = "toy"
+run = "sweep"
+file = "../sweep/toy.toml"
+[steps.expect]
+picked = "4"
+"null.cost" = ["4", "4"]
+
+[[steps]]
+name = "later"
+observe = "toy"
+file = "../sweep/later.toml"
+[steps.expect]
+status = "inside"
+"test.comparison" = "better"
+
+[[steps]]
+name = "inverted"
+observe = "toy"
+file = "../sweep/inverted.toml"
+[steps.expect]
+status = "refuted"
+"test.comparison" = "worse"
+
+[[steps]]
+name = "ambiguous"
+run = "sweep"
+file = "../sweep/ambiguous.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "long"
+run = "sweep"
+file = "../sweep/long.toml"
+[steps.expect]
+status = "refuted"
+"band.cells" = 39
+"band.gaps" = []
+
+[[steps]]
+name = "span"
+run = "sweep"
+file = "../sweep/span.toml"
+[steps.expect]
+status = "refuted"
+"band.cells" = 53
+"band.gaps" = []
