@@ -101,6 +101,18 @@ scripts/waves --replay
 
 [Waves](waves.md) infers a polynomial spatial operator from controlled initial profiles, searches sparse supports, bounds coefficients over the full feasible family and tests new trajectories. In [study 040](../research/040-waves.md) a [finer grid](../reports/waves/comparison.svg) rules out a spurious fourth-order term inferred on a single grid. The coupled-wave data are synthetic. The action and the two conserved quantities at one mode apply to a selected representative.
 
+## Which part of an unknown source response can we measure?
+
+~~~sh
+uv run --locked python -m physics_cas orbit examples/sourcefit/separated.toml
+uv run --locked python -m physics_cas orbit --resume reports/sourcefit/plan.json --read examples/sourcefit/diverse_read.toml
+scripts/sourcefit --replay
+~~~
+
+The [release option](orbit.md#неизвестные-коэффициенты-источников) lets several sources share uncertain charge coefficients. The solver searches for combinations invariant under translations in the enlarged parameter space. It projects the feasible models back onto the original coefficients, including zero factors and unattained limits. Use `more` to open new probes and `tested` to check targets jointly.
+
+In [study 067](../research/067-sourcefit.md), seven exact simulated free-fall readings determine [a product](../reports/sourcefit/product.svg). The two factors remain ambiguous. With two candidate source corrections even a clock reading can leave different explanations. The [design step](../reports/sourcefit/plan.json) selects an additional hypothetical source that distinguishes them. The published free-fall data allow zero signal.
+
 ## Choosing which noisy measurement to repeat
 
 ~~~sh

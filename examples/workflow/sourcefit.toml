@@ -1,0 +1,153 @@
+[[steps]]
+name = "separated"
+run = "orbit"
+file = "../sourcefit/separated.toml"
+[steps.expect]
+"inverse.ranges.clock@offset.0.ends" = ["6","6"]
+"inverse.parameters.outer.offset.0.closed" = [true,false]
+
+[[steps]]
+name = "read"
+observe = "separated"
+file = "../sourcefit/read.toml"
+[steps.expect]
+"inverse.conditional.outer.offset.0.ends" = ["3/2","3/2"]
+
+[[steps]]
+name = "zero"
+run = "orbit"
+file = "../sourcefit/zero.toml"
+[steps.expect]
+"inverse.parameters.outer.offset.0.ends" = ["-2","2"]
+
+[[steps]]
+name = "pair"
+run = "calibrate"
+file = "../orbit/pair.toml"
+
+[[steps]]
+name = "ordinary"
+export = "pair"
+via = "orbit"
+file = "../orbit/ordinary.toml"
+
+[[steps]]
+name = "free"
+observe = "ordinary"
+file = "../sourcefit/free.toml"
+
+[[steps]]
+name = "published"
+observe = "free"
+file = "../remeasure/published.toml"
+[steps.expect]
+"intervals.sources.Sun.zero_model" = true
+"intervals.parameters.exact" = ["nuclear","solar"]
+
+[[steps]]
+name = "ideal"
+observe = "free"
+file = "../orbit/exact3.toml"
+[steps.expect]
+"affine.with_probes.dimension" = 0
+"inverse.parameters.inner.solar.0.ends" = ["3/3200000","3/2800000"]
+
+[[steps]]
+name = "revealed"
+observe = "ideal"
+file = "../orbit/reveal.toml"
+[steps.expect]
+"inverse.conditional.inner.solar.0.ends" = ["1/1000000","1/1000000"]
+
+[[steps]]
+name = "wrong"
+observe = "ideal"
+file = "../orbit/wrong.toml"
+[steps.expect]
+"inverse.status" = "refuted"
+
+[[steps]]
+name = "survey"
+observe = "free"
+file = "../remeasure/survey.toml"
+[steps.expect]
+"intervals.laws.optical@solar.0.safe" = true
+
+[[steps]]
+name = "chosen"
+observe = "survey"
+file = "../remeasure/chosen.toml"
+[steps.expect]
+"intervals.status" = "forecast"
+
+[[steps]]
+name = "precise"
+observe = "free"
+file = "../remeasure/all.toml"
+
+[[steps]]
+name = "clock"
+observe = "precise"
+file = "../sourcefit/clock.toml"
+[steps.expect]
+"intervals.status" = "retained"
+
+[[steps]]
+name = "double"
+observe = "ordinary"
+file = "../sourcefit/double.toml"
+
+[[steps]]
+name = "mixed"
+observe = "double"
+file = "../remeasure/survey.toml"
+[steps.expect]
+"intervals.laws.Sun#matter+solar.0.safe" = true
+
+[[steps]]
+name = "fourth"
+export = "pair"
+via = "orbit"
+file = "../sourcefit/fourth.toml"
+
+[[steps]]
+name = "diverse"
+observe = "fourth"
+file = "../sourcefit/diverse.toml"
+
+[[steps]]
+name = "plan"
+observe = "diverse"
+file = "../orbit/exact3.toml"
+[steps.expect]
+"release.design.optimal" = [["auxTi"]]
+"release.combinations.Sun#matter+solar.weights.matter" = "1"
+
+[[steps]]
+name = "copy"
+observe = "plan"
+file = "../sourcefit/copy_read.toml"
+[steps.expect]
+"inverse.status" = "forecast"
+
+[[steps]]
+name = "anchored"
+observe = "copy"
+file = "../orbit/reveal.toml"
+[steps.expect]
+"inverse.conditional.outer.solar.0.ends" = ["-1/10000","1/10000"]
+
+[[steps]]
+name = "separate"
+observe = "plan"
+file = "../sourcefit/diverse_read.toml"
+[steps.expect]
+"inverse.parameters.inner.solar.0.ends" = ["0","0"]
+"inverse.parameters.inner.matter.0.ends" = ["3/11000000","3/11000000"]
+
+[[steps]]
+name = "checked"
+observe = "separate"
+file = "../orbit/reveal.toml"
+[steps.expect]
+"inverse.status" = "retained"

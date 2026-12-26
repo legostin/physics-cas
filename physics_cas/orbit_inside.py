@@ -76,7 +76,7 @@ def central(strips, rows, n):
     return vector(sol, "point")[:-1] if ok else None
 
 
-def fill(p, rec, state, goals, proof):
+def fill(p, rec, state, goals, proof, extra=()):
     strips, rows, point = state
     ref = rec["reference"]
     witnesses = []
@@ -104,12 +104,16 @@ def fill(p, rec, state, goals, proof):
     for item in rec["bounds"].values():
         a, b = [vector(e, "point") for e in item["bounds"]]
         candidates.extend([combine(Q(1, 2), a, Q(1, 2), b), a, b])
+    candidates.extend(extra)
     for w in dict.fromkeys(candidates):
         if accepts(strips, w):
             record(w)
     rec["models"] = witnesses
     if not points:
         return
+    for w in extra:
+        if w not in positions:
+            record(approach(strips, points[0], w))
     segments = []
     for key, form in goals.items():
         for sign, item in zip((-1, 1), rec["bounds"][key]["bounds"], strict=True):

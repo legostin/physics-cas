@@ -1,0 +1,63 @@
+[coupled]
+[coupled.table]
+channels = ["x", "y"]
+
+[coupled.table.observations]
+[coupled.table.observations.a]
+source = "A"
+band = ["2", "2"]
+
+[coupled.table.observations.a.response]
+x = "1"
+
+[coupled.table.observations.b]
+source = "B"
+band = ["3", "3"]
+
+[coupled.table.observations.b.response]
+x = "1"
+
+[coupled.table.observations.c]
+source = "C"
+band = ["2", "2"]
+
+[coupled.table.observations.c.response]
+x = "1"
+
+[coupled.table.targets]
+[coupled.table.targets.clock]
+source = "A"
+
+[coupled.table.targets.clock.response]
+y = "1"
+
+[coupled.sources]
+[coupled.sources.A]
+[coupled.sources.A.charge]
+x = "0"
+y = "0"
+
+[coupled.sources.B]
+[coupled.sources.B.charge]
+x = "1"
+y = "0"
+
+[coupled.sources.C]
+[coupled.sources.C.charge]
+x = "0"
+y = "0"
+
+[release]
+[release.offset]
+range = ["-2", "2"]
+
+[release.offset.driver]
+y = "1"
+
+[release.offset.sources]
+C = "1"
+
+[exact]
+a = "2"
+b = "3"
+c = "2"

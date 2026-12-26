@@ -1,0 +1,33 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/sourcefit
+mode=${1:-}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) echo 'Usage: scripts/sourcefit [--replay|--verify]' >&2; exit 1 ;;
+esac
+if [ "$#" -gt 1 ]; then echo 'Usage: scripts/sourcefit [--replay|--verify]' >&2; exit 1; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.sourcefit_checks "$out" --verify
+else
+    uv run --locked python -m research.sourcefit_checks "$out"
+fi
+uv run --locked python -m research.sourcefit_figure "$out"
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in separated read zero ordinary free published ideal revealed wrong survey chosen \
+    precise clock double mixed fourth diverse plan copy anchored separate checked controls; do
+    record reports/sourcefit "$name.json"
+done
+record reports/sourcefit product.svg
+record reports/workflow sourcefit.json
+for name in separated zero published ideal revealed chosen plan separate mixed; do
+    record examples/sourcefit "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

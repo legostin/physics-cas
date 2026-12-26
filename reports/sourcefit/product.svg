@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 830" width="1160" height="830">
+<title>Почему уточнение произведения почти не меняет прогноз часов</title>
+<desc>Семь точных синтетических измерений оставляют целую кривую допустимых пар. При уточнении Ti−TA6V сокращается интервал произведения.</desc>
+<rect width="1160" height="830" fill="#fbfbf8"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="52.00" y="43.00" font-size="16" fill="#006963" font-weight="700" text-anchor="start">PHYSICS CAS    /    067</text>
+<text x="1108.00" y="43.00" font-size="16" fill="#006963" font-weight="700" text-anchor="end">СИНТЕТИЧЕСКИЙ ОПЫТ</text>
+<text x="52.00" y="91.00" font-size="33" fill="#162f45" font-weight="700" text-anchor="start">Семь точных показаний оставляют целую кривую решений</text>
+<text x="52.00" y="128.00" font-size="18" fill="#47626f" font-weight="400" text-anchor="start">Поправка к заряду Солнца,  δ × 10⁶</text>
+<path d="M128.00 443.30 L1050.00 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="108.00" y="449.30" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">0,92</text>
+<path d="M128.00 371.70 L1050.00 371.70" stroke="#dae3e2" stroke-width="1"/>
+<text x="108.00" y="377.70" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">0,96</text>
+<path d="M128.00 300.10 L1050.00 300.10" stroke="#dae3e2" stroke-width="1"/>
+<text x="108.00" y="306.10" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">1,00</text>
+<path d="M128.00 228.50 L1050.00 228.50" stroke="#dae3e2" stroke-width="1"/>
+<text x="108.00" y="234.50" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">1,04</text>
+<path d="M128.00 156.90 L1050.00 156.90" stroke="#dae3e2" stroke-width="1"/>
+<text x="108.00" y="162.90" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">1,08</text>
+<path d="M148.95 156.90 L148.95 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="148.95" y="484.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="middle">1,40</text>
+<path d="M358.45 156.90 L358.45 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="358.45" y="484.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="middle">1,45</text>
+<path d="M567.95 156.90 L567.95 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="567.95" y="484.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="middle">1,50</text>
+<path d="M777.45 156.90 L777.45 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="777.45" y="484.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="middle">1,55</text>
+<path d="M986.95 156.90 L986.95 443.30" stroke="#dae3e2" stroke-width="1"/>
+<text x="986.95" y="484.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="middle">1,60</text>
+<text x="586.00" y="516.00" font-size="19" fill="#47626f" font-weight="400" text-anchor="middle">Оптический отклик E</text>
+<path d="M165.52 172.24 L169.72 173.61 L173.93 174.98 L178.13 176.34 L182.33 177.71 L186.53 179.07 L190.73 180.43 L194.94 181.78 L199.14 183.14 L203.34 184.49 L207.54 185.84 L211.74 187.19 L215.94 188.54 L220.15 189.89 L224.35 191.23 L228.55 192.57 L232.75 193.91 L236.95 195.25 L241.16 196.59 L245.36 197.92 L249.56 199.25 L253.76 200.59 L257.96 201.91 L262.16 203.24 L266.37 204.57 L270.57 205.89 L274.77 207.21 L278.97 208.53 L283.17 209.85 L287.38 211.16 L291.58 212.48 L295.78 213.79 L299.98 215.10 L304.18 216.41 L308.38 217.72 L312.59 219.02 L316.79 220.32 L320.99 221.62 L325.19 222.92 L329.39 224.22 L333.60 225.52 L337.80 226.81 L342.00 228.10 L346.20 229.39 L350.40 230.68 L354.61 231.97 L358.81 233.25 L363.01 234.54 L367.21 235.82 L371.41 237.10 L375.61 238.38 L379.82 239.65 L384.02 240.93 L388.22 242.20 L392.42 243.47 L396.62 244.74 L400.83 246.01 L405.03 247.27 L409.23 248.54 L413.43 249.80 L417.63 251.06 L421.83 252.32 L426.04 253.57 L430.24 254.83 L434.44 256.08 L438.64 257.34 L442.84 258.59 L447.05 259.83 L451.25 261.08 L455.45 262.33 L459.65 263.57 L463.85 264.81 L468.05 266.05 L472.26 267.29 L476.46 268.53 L480.66 269.76 L484.86 270.99 L489.06 272.23 L493.27 273.46 L497.47 274.68 L501.67 275.91 L505.87 277.14 L510.07 278.36 L514.28 279.58 L518.48 280.80 L522.68 282.02 L526.88 283.24 L531.08 284.45 L535.28 285.66 L539.49 286.88 L543.69 288.09 L547.89 289.30 L552.09 290.50 L556.29 291.71 L560.50 292.91 L564.70 294.11 L568.90 295.31 L573.10 296.51 L577.30 297.71 L581.50 298.91 L585.71 300.10 L589.91 301.29 L594.11 302.48 L598.31 303.67 L602.51 304.86 L606.72 306.05 L610.92 307.23 L615.12 308.41 L619.32 309.60 L623.52 310.78 L627.72 311.95 L631.93 313.13 L636.13 314.31 L640.33 315.48 L644.53 316.65 L648.73 317.82 L652.94 318.99 L657.14 320.16 L661.34 321.33 L665.54 322.49 L669.74 323.65 L673.94 324.81 L678.15 325.97 L682.35 327.13 L686.55 328.29 L690.75 329.44 L694.95 330.60 L699.16 331.75 L703.36 332.90 L707.56 334.05 L711.76 335.20 L715.96 336.34 L720.17 337.49 L724.37 338.63 L728.57 339.77 L732.77 340.91 L736.97 342.05 L741.17 343.19 L745.38 344.33 L749.58 345.46 L753.78 346.59 L757.98 347.72 L762.18 348.85 L766.39 349.98 L770.59 351.11 L774.79 352.24 L778.99 353.36 L783.19 354.48 L787.39 355.60 L791.60 356.72 L795.80 357.84 L800.00 358.96 L804.20 360.07 L808.40 361.19 L812.61 362.30 L816.81 363.41 L821.01 364.52 L825.21 365.63 L829.41 366.74 L833.61 367.84 L837.82 368.95 L842.02 370.05 L846.22 371.15 L850.42 372.25 L854.62 373.35 L858.83 374.45 L863.03 375.54 L867.23 376.63 L871.43 377.73 L875.63 378.82 L879.83 379.91 L884.04 381.00 L888.24 382.08 L892.44 383.17 L896.64 384.26 L900.84 385.34 L905.05 386.42 L909.25 387.50 L913.45 388.58 L917.65 389.66 L921.85 390.73 L926.06 391.81 L930.26 392.88 L934.46 393.95 L938.66 395.02 L942.86 396.09 L947.06 397.16 L951.27 398.23 L955.47 399.29 L959.67 400.36 L963.87 401.42 L968.07 402.48 L972.28 403.54 L976.48 404.60 L980.68 405.66 L984.88 406.71 L989.08 407.77 L993.28 408.82 L997.49 409.87 L1001.69 410.93 L1005.89 411.98" fill="none" stroke="#006963" stroke-width="4"/>
+<circle cx="165.52" cy="172.24" r="7" fill="#006963"/>
+<circle cx="585.71" cy="300.10" r="7" fill="#b6442c"/>
+<circle cx="1005.89" cy="411.98" r="7" fill="#006963"/>
+<text x="203.52" y="176.24" font-size="19" fill="#006963" font-weight="600" text-anchor="start">t = −1</text>
+<text x="989.89" y="432.98" font-size="19" fill="#006963" font-weight="600" text-anchor="end">t = +1</text>
+<text x="605.71" y="286.10" font-size="19" fill="#b6442c" font-weight="600" text-anchor="start">Заложенная модель</text>
+<rect x="171" y="341" width="537" height="82" fill="#fbfbf8"/>
+<text x="190.00" y="377.00" font-size="24" fill="#006963" font-weight="600" text-anchor="start">δ × E × 10⁶ = 1,50423777…</text>
+<text x="190.00" y="407.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">Модель меняется вдоль кривой, показания сохраняются.</text>
+<path d="M52.00 548.00 L1108.00 548.00" stroke="#dae3e2" stroke-width="1"/>
+<text x="52.00" y="589.00" font-size="27" fill="#162f45" font-weight="700" text-anchor="start">Что даёт повтор Ti−TA6V при исходных погрешностях</text>
+<path d="M54.00 625.00 L89.00 625.00" stroke="#94aab8" stroke-width="7"/>
+<text x="103.00" y="631.00" font-size="18" fill="#47626f" font-weight="400" text-anchor="start">Исходный интервал</text>
+<path d="M326.00 625.00 L361.00 625.00" stroke="#006963" stroke-width="7"/>
+<text x="374.00" y="631.00" font-size="18" fill="#006963" font-weight="400" text-anchor="start">После повтора</text>
+<text x="1108.00" y="631.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="end">Сужение</text>
+<text x="53.00" y="687.00" font-size="22" fill="#162f45" font-weight="600" text-anchor="start">E</text>
+<path d="M249.80 671.00 L879.61 671.00" stroke="#94aab8" stroke-width="8"/>
+<path d="M249.80 665.00 L249.80 677.00" stroke="#94aab8" stroke-width="2"/>
+<path d="M879.61 665.00 L879.61 677.00" stroke="#94aab8" stroke-width="2"/>
+<path d="M249.82 687.00 L879.60 687.00" stroke="#006963" stroke-width="8"/>
+<path d="M249.82 681.00 L249.82 693.00" stroke="#006963" stroke-width="2"/>
+<path d="M879.60 681.00 L879.60 693.00" stroke="#006963" stroke-width="2"/>
+<text x="1107.00" y="687.00" font-size="25" fill="#006963" font-weight="600" text-anchor="end">× 1,00006</text>
+<text x="53.00" y="767.00" font-size="22" fill="#162f45" font-weight="600" text-anchor="start">δ × E × 10⁶</text>
+<path d="M369.61 751.00 L809.31 751.00" stroke="#94aab8" stroke-width="8"/>
+<path d="M369.61 745.00 L369.61 757.00" stroke="#94aab8" stroke-width="2"/>
+<path d="M809.31 745.00 L809.31 757.00" stroke="#94aab8" stroke-width="2"/>
+<path d="M543.66 767.00 L582.15 767.00" stroke="#006963" stroke-width="8"/>
+<path d="M543.66 761.00 L543.66 773.00" stroke="#006963" stroke-width="2"/>
+<path d="M582.15 761.00 L582.15 773.00" stroke="#006963" stroke-width="2"/>
+<text x="1107.00" y="767.00" font-size="25" fill="#006963" font-weight="600" text-anchor="end">× 11,42</text>
+<text x="52.00" y="805.00" font-size="17" fill="#47626f" font-weight="400" text-anchor="start">Ширины внешних оценок. Коэффициент t описывает общую погрешность ядерной модели.</text>
+</g>
+</svg>

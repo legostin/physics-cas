@@ -1,6 +1,6 @@
 """Polynomial observables and their compilation from a common source and test-body law."""
 
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, field, replace
 from fractions import Fraction as Q
 from itertools import combinations
 
@@ -29,6 +29,8 @@ class Problem:
     drivers: dict
     charges: dict
     table: coherence_models.Problem | None
+    shifts: dict = field(default_factory=dict)
+    combinations: dict = field(default_factory=dict)
 
     def plans(self):
         for size in range(len(self.probes) + 1):
@@ -38,7 +40,7 @@ class Problem:
                     yield {"add": list(keys), "cost": cost}
 
 
-def coupled(raw):
+def coupled(raw, release=None):
     check(
         isinstance(raw, dict)
         and {"table", "sources"} <= raw.keys() <= {"table", "sources", "modes"}
@@ -56,17 +58,6 @@ def coupled(raw):
     n = len(table.channels)
     basis = {k: tuple(map(Q, r.band.row)) for k, r in readings.items()}
     drivers, rows = compile_modes(raw.get("modes", {}), table.channels, basis)
-    names = [*table.channels, "universal", *drivers]
-    variables = symbols(names)
-    check(len(variables) <= 10)
-    d = sp.Matrix(variables[:n])
-    x = d.col_join(
-        sp.Matrix(
-            len(drivers),
-            1,
-            [t * d.dot(v) for t, v in zip(variables[n + 1 :], drivers.values(), strict=True)],
-        )
-    )
     charges = {}
     for key, spec in sorted(sources.items()):
         check(isinstance(spec, dict) and {"charge"} <= spec.keys() <= {"charge", "effect"})
@@ -80,6 +71,23 @@ def coupled(raw):
         charges[key] = tuple(ratio(a[c]) for c in table.channels) + tuple(
             ratio(h.get(c, "0")) for c in drivers
         )
+    shifts = {}
+    if release is not None:
+        from .orbit_release import compile_shifts
+
+        table, shifts = compile_shifts(release, table, drivers, rows, charges)
+        readings = table.observations | table.probes | table.targets
+    names = [*table.channels, "universal", *drivers]
+    variables = symbols(names)
+    check(len(variables) <= 10)
+    d = sp.Matrix(variables[:n])
+    x = d.col_join(
+        sp.Matrix(
+            len(drivers),
+            1,
+            [t * d.dot(v) for t, v in zip(variables[n + 1 :], drivers.values(), strict=True)],
+        )
+    )
     check(len(set(charges.values())) >= 2, "Для сравнения нужны различные функции заряда")
     beta = {s: variables[n] + x.dot(v) for s, v in charges.items()}
     functions = {k: beta[r.source] * x.dot(rows[k]) for k, r in readings.items()}
@@ -109,6 +117,7 @@ def coupled(raw):
         drivers,
         charges,
         lifted,
+        shifts,
     )
 
 
@@ -116,13 +125,21 @@ def parse(spec):
     check(isinstance(spec, dict))
     if "coupled" in spec:
         check(
-            spec.keys() <= {"coupled", "seed", "exact", "bands", "repeat", "tested"}
+            spec.keys() <= {"coupled", "seed", "exact", "bands", "repeat", "tested", "release"}
+            and ("release" not in spec or isinstance(spec["release"], dict))
             and not {"bands", "exact"} <= spec.keys()
             and ("tested" not in spec or "exact" in spec or "bands" in spec)
             and ("repeat" not in spec or "bands" in spec)
             and all(isinstance(spec[k], dict) for k in ("bands", "repeat", "tested") if k in spec)
         )
-        return coupled(spec["coupled"])
+        p = coupled(spec["coupled"], spec.get("release"))
+        if p.shifts:
+            from .orbit_release import discover
+
+            data = spec.get("bands", spec.get("exact", {}))
+            check(isinstance(data, dict) and data.keys() <= set(p.observations + p.probes))
+            return discover(p, sorted(set(p.observations) | data.keys()))
+        return p
     check(
         {"variables", "observations", "targets"}
         <= spec.keys()

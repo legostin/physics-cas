@@ -1,0 +1,724 @@
+{
+  "affine": {
+    "initial": {
+      "brackets": [],
+      "dimension": 1,
+      "generators": [
+        {
+          "field": {
+            "offset": "offset",
+            "y": "-y"
+          },
+          "probes": {},
+          "targets": {
+            "clock": "-universal*y"
+          }
+        }
+      ]
+    },
+    "optimal": [
+      0
+    ],
+    "step": "step",
+    "with_probes": {
+      "brackets": [],
+      "dimension": 1,
+      "generators": [
+        {
+          "field": {
+            "offset": "offset",
+            "y": "-y"
+          },
+          "probes": {},
+          "targets": {
+            "clock": "-universal*y"
+          }
+        }
+      ]
+    }
+  },
+  "charges": {
+    "A": "universal",
+    "B": "universal + x",
+    "C": "2*offset*y + universal"
+  },
+  "format": "physics-cas/orbit/1",
+  "functions": {
+    "a": "universal*x",
+    "b": "x*(universal + x)",
+    "c": "x*(2*offset*y + universal)",
+    "clock": "universal*y",
+    "clock@offset": "2*offset*universal*y"
+  },
+  "input": {
+    "coupled": {
+      "sources": {
+        "A": {
+          "charge": {
+            "x": "0",
+            "y": "0"
+          }
+        },
+        "B": {
+          "charge": {
+            "x": "1",
+            "y": "0"
+          }
+        },
+        "C": {
+          "charge": {
+            "x": "0",
+            "y": "0"
+          }
+        }
+      },
+      "table": {
+        "channels": [
+          "x",
+          "y"
+        ],
+        "observations": {
+          "a": {
+            "band": [
+              "2",
+              "2"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "A"
+          },
+          "b": {
+            "band": [
+              "3",
+              "3"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "B"
+          },
+          "c": {
+            "band": [
+              "2",
+              "2"
+            ],
+            "response": {
+              "x": "1"
+            },
+            "source": "C"
+          }
+        },
+        "targets": {
+          "clock": {
+            "response": {
+              "y": "1"
+            },
+            "source": "A"
+          }
+        }
+      }
+    },
+    "exact": {
+      "a": "2",
+      "b": "3",
+      "c": "2"
+    },
+    "release": {
+      "offset": {
+        "driver": {
+          "y": "1"
+        },
+        "range": [
+          "-2",
+          "2"
+        ],
+        "sources": {
+          "C": "1"
+        }
+      }
+    }
+  },
+  "inverse": {
+    "branches": [
+      {
+        "margin": {
+          "dual": {
+            "13": "1"
+          },
+          "point": [
+            "2",
+            "0",
+            "0",
+            "4",
+            "1"
+          ],
+          "value": "1"
+        },
+        "model": {
+          "axis": [
+            "2",
+            "0"
+          ],
+          "calibration": {
+            "offset": "0"
+          },
+          "denominator": "4",
+          "universal": "4"
+        },
+        "profiles": {
+          "offset": {
+            "free": true,
+            "interval": {
+              "closed": [
+                true,
+                true
+              ],
+              "ends": [
+                "-2",
+                "2"
+              ]
+            },
+            "zero": {
+              "dual": {
+                "15": "1"
+              },
+              "point": [
+                "2",
+                "0",
+                "0",
+                "4",
+                "1"
+              ],
+              "value": "1"
+            }
+          }
+        },
+        "signs": [
+          -1
+        ],
+        "targets": {
+          "clock": {
+            "bounds": [
+              {
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "ray": [
+                  "0",
+                  "-1",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "dual": {
+                  "11": "1",
+                  "9": "1/2"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              }
+            ],
+            "interval": {
+              "closed": [
+                false,
+                true
+              ],
+              "ends": [
+                null,
+                "0"
+              ]
+            }
+          },
+          "clock@offset": {
+            "bounds": [
+              {
+                "dual": {
+                  "8": "1"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              },
+              {
+                "dual": {
+                  "9": "1"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              }
+            ],
+            "interval": {
+              "closed": [
+                true,
+                true
+              ],
+              "ends": [
+                "0",
+                "0"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "margin": {
+          "dual": {
+            "13": "1"
+          },
+          "point": [
+            "2",
+            "0",
+            "0",
+            "4",
+            "1"
+          ],
+          "value": "1"
+        },
+        "model": {
+          "axis": [
+            "2",
+            "0"
+          ],
+          "calibration": {
+            "offset": "0"
+          },
+          "denominator": "4",
+          "universal": "4"
+        },
+        "profiles": {
+          "offset": {
+            "free": true,
+            "interval": {
+              "closed": [
+                true,
+                true
+              ],
+              "ends": [
+                "-2",
+                "2"
+              ]
+            },
+            "zero": {
+              "dual": {
+                "15": "1"
+              },
+              "point": [
+                "2",
+                "0",
+                "0",
+                "4",
+                "1"
+              ],
+              "value": "1"
+            }
+          }
+        },
+        "signs": [
+          1
+        ],
+        "targets": {
+          "clock": {
+            "bounds": [
+              {
+                "dual": {
+                  "11": "1",
+                  "9": "1/2"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              },
+              {
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "ray": [
+                  "0",
+                  "1",
+                  "0",
+                  "0"
+                ]
+              }
+            ],
+            "interval": {
+              "closed": [
+                true,
+                false
+              ],
+              "ends": [
+                "0",
+                null
+              ]
+            }
+          },
+          "clock@offset": {
+            "bounds": [
+              {
+                "dual": {
+                  "8": "1"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              },
+              {
+                "dual": {
+                  "9": "1"
+                },
+                "point": [
+                  "2",
+                  "0",
+                  "0",
+                  "4"
+                ],
+                "value": "0"
+              }
+            ],
+            "interval": {
+              "closed": [
+                true,
+                true
+              ],
+              "ends": [
+                "0",
+                "0"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "gains": {
+      "bounds": {
+        "A": [
+          {
+            "dual": {
+              "1": "1"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "-1"
+          },
+          {
+            "dual": {
+              "0": "1"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "1"
+          }
+        ],
+        "B": [
+          {
+            "dual": {
+              "1": "2/3",
+              "3": "1/3",
+              "4": "1/3"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "-2/3"
+          },
+          {
+            "dual": {
+              "0": "2/3",
+              "2": "1/3",
+              "5": "1/3"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "2/3"
+          }
+        ],
+        "C": [
+          {
+            "dual": {
+              "1": "1",
+              "3": "1/2",
+              "6": "1/2"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "-1"
+          },
+          {
+            "dual": {
+              "0": "1",
+              "2": "1/2",
+              "7": "1/2"
+            },
+            "point": [
+              "2",
+              "0",
+              "0",
+              "1",
+              "2/3",
+              "1"
+            ],
+            "value": "1"
+          }
+        ]
+      },
+      "ratios": {
+        "A": "1",
+        "B": "3/2",
+        "C": "1"
+      },
+      "status": "identified"
+    },
+    "parameters": {
+      "exact": [
+        "offset"
+      ],
+      "inner": {
+        "offset": [
+          {
+            "closed": [
+              true,
+              true
+            ],
+            "ends": [
+              "-2",
+              "2"
+            ]
+          }
+        ]
+      },
+      "outer": {
+        "offset": [
+          {
+            "closed": [
+              true,
+              true
+            ],
+            "ends": [
+              "-2",
+              "2"
+            ]
+          }
+        ]
+      }
+    },
+    "ranges": {
+      "clock": [
+        {
+          "closed": [
+            false,
+            false
+          ],
+          "ends": [
+            null,
+            null
+          ]
+        }
+      ],
+      "clock@offset": [
+        {
+          "closed": [
+            true,
+            true
+          ],
+          "ends": [
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "reference": "A",
+    "resolution": {},
+    "status": "forecast"
+  },
+  "plans": [
+    {
+      "add": [],
+      "cost": 0,
+      "fixed": [
+        "clock@offset"
+      ],
+      "motions": 1,
+      "protected": [
+        "clock@offset"
+      ],
+      "sign_alternatives": 3
+    }
+  ],
+  "release": {
+    "combinations": {},
+    "design": {
+      "optimal": [
+        []
+      ],
+      "plans": [
+        {
+          "add": [],
+          "cost": 0,
+          "remaining": 1
+        }
+      ]
+    },
+    "directions": [
+      {
+        "axis": {
+          "y": "1"
+        },
+        "ratios": {
+          "offset": {
+            "denominator": "1",
+            "numerator": "0"
+          }
+        },
+        "response": {
+          "clock": "1"
+        },
+        "source_change": {},
+        "universal": "0"
+      }
+    ],
+    "measured": [
+      "a",
+      "b",
+      "c"
+    ],
+    "shifts": {
+      "offset": {
+        "center": "0",
+        "products": {
+          "clock": "clock@offset"
+        },
+        "radius": "2",
+        "range": [
+          "-2",
+          "2"
+        ]
+      }
+    },
+    "with_probes": [
+      {
+        "axis": {
+          "y": "1"
+        },
+        "ratios": {
+          "offset": {
+            "denominator": "1",
+            "numerator": "0"
+          }
+        },
+        "response": {
+          "clock": "1"
+        },
+        "source_change": {},
+        "universal": "0"
+      }
+    ]
+  },
+  "signs": {
+    "initial": [
+      {
+        "changed": [],
+        "negate": [
+          "x",
+          "y",
+          "universal"
+        ]
+      },
+      {
+        "changed": [
+          "clock"
+        ],
+        "negate": [
+          "y",
+          "offset"
+        ]
+      }
+    ],
+    "optimal": [
+      0
+    ],
+    "with_probes": [
+      {
+        "changed": [],
+        "negate": [
+          "x",
+          "y",
+          "universal"
+        ]
+      },
+      {
+        "changed": [
+          "clock"
+        ],
+        "negate": [
+          "y",
+          "offset"
+        ]
+      }
+    ]
+  },
+  "variables": [
+    "x",
+    "y",
+    "universal",
+    "offset"
+  ]
+}

@@ -25,6 +25,33 @@ EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 
 
 class LeanChecks(unittest.TestCase):
+    def test_sourcefit_proofs(self):
+        import json
+
+        from research.sourcefit_checks import LEAN, lemmas
+
+        for name in LEAN:
+            with self.subTest(case=name):
+                path = EXAMPLES.parent / f"reports/sourcefit/{name}.json"
+                verify(
+                    (EXAMPLES / f"sourcefit/{name}.lean").read_text(),
+                    theorem=synthesis_lean.THEOREM,
+                    also=lemmas(json.loads(path.read_text())),
+                )
+
+    def test_sourcefit_reject_false_product(self):
+        from physics_cas.orbit_lean import LEMMAS, RELEASE_LEMMAS
+
+        text = (EXAMPLES / "sourcefit/separated.lean").read_text()
+        term = "(2 : ℝ) * z2 ≤ (6 : ℝ)"
+        self.assertIn(term, text)
+        with self.assertRaisesRegex(RuntimeError, "failed|unsolved goals|error"):
+            verify(
+                text.replace(term, "(2 : ℝ) * z2 ≤ (5 : ℝ)", 1),
+                theorem=synthesis_lean.THEOREM,
+                also=LEMMAS + RELEASE_LEMMAS,
+            )
+
     def test_remeasure_proofs(self):
         from physics_cas.orbit_lean import BAND_LEMMAS, LEMMAS
         from research.remeasure_checks import LEAN

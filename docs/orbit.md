@@ -167,6 +167,50 @@ scripts/remeasure --replay
 
 После `scripts/setup` команда `scripts/remeasure --verify` проверяет восемь сертификатов Lean и обновляет эталоны. [Исследование 066](../research/066-remeasure.md) разбирает допущения и независимую проверку решения.
 
+## Неизвестные коэффициенты источников
+
+В `coupled` можно разрешить неизвестную добавку к заряду сразу нескольких источников. Например, [файл](../examples/sourcefit/free.toml)
+
+~~~toml
+[release.solar]
+driver = {alpha = "1"}
+sources = {Sun = "1"}
+range = ["-1/10000", "1/10000"]
+~~~
+
+добавляет к солнечному заряду $\delta d_\alpha$. Указывайте **исходный** заряд без этой добавки. `driver` задаёт линейную форму $L_jd$ по именам исходных каналов, `sources` — множители $k_{sj}$. Пропущенные множители равны нулю. Каждая поправка $\delta_j$ общая для всех указанных источников. Её диапазон задают две различные упорядоченные границы. Полный член в заряде равен $k_{sj}\delta_j L_jd$. Его можно сочетать с обычными `coupled.modes`. Обе группы входят в общий предел числа поправок.
+
+~~~sh
+mkdir -p build/sourcefit
+uv run --locked python -m physics_cas orbit examples/sourcefit/separated.toml --json build/sourcefit/demo.json
+uv run --locked python -m physics_cas orbit --resume reports/sourcefit/ordinary.json --read examples/sourcefit/free.toml --json build/sourcefit/open.json
+uv run --locked python -m physics_cas orbit --resume build/sourcefit/open.json --read examples/remeasure/survey.toml --json build/sourcefit/check.json
+~~~
+
+У [первой задачи](../reports/sourcefit/separated.json) ответ `clock@offset` равен 6. Значение `offset` может подойти сколь угодно близко к нулю, но сам ноль исключён. В последней команде [расчёт](../reports/sourcefit/survey.json) ограничивает произведение `optical@solar` гораздо сильнее, чем исходный оптический отклик. Такую цель программа добавляет, когда строка цели пропорциональна `driver` и не содержит других поправок. Имя после `@` относится к физическому коэффициенту в его исходном диапазоне.
+
+| Поле | Смысл |
+|---|---|
+| `release.shifts` | Центр $c_j$, радиус $r_j$ и цели для коэффициента $\delta_j=c_j+r_j u_j$ |
+| `release.directions`, `with_probes` | Базис сдвигов $(d,z)$ при измеренных строках и при всех пробах. Здесь $z_j=u_j L_jd$. Поле `response` даёт изменение линейного отклика, `source_change` — изменение заряда с учётом общего вклада |
+| `release.combinations` | Кандидаты на измеримые комбинации. Например, `Sun#matter+solar` умножает сумму двух вкладов на заряд Солнца |
+| `release.design` | Какие пробы при оставшемся бюджете минимизируют размерность сдвигов, сохраняющих оба множителя каждого показания. При равенстве предпочтительнее меньшая цена |
+| `inverse.parameters`, `intervals.parameters` | Проекции на каждую поправку до проверки целей. Для `release` указаны физические коэффициенты, для `coupled.modes` — нормированные |
+| `inverse.conditional`, `intervals.conditional` | Проекции с одновременным учётом всех проверяемых целей `tested` |
+
+Сдвиг на $s h$ реализуется, если $u'_j=(z_j+s h_{z_j})/L_j(d+s h_d)$ остаётся в $[-1,1]$. При нулевом знаменателе требуется нулевой числитель, тогда допустим любой $u'_j$. [Поиск сдвигов](../physics_cas/orbit_release.py) проверяет структуру модели. Для вывода об однозначности используйте [проекции](../physics_cas/orbit_profile.py). Список `exact` отмечает совпадение `outer` и `inner` на непустом множестве, которое может содержать несколько интервалов. Проекции разных параметров нельзя произвольно комбинировать.
+
+Передайте `release` в исходном файле или один раз через `--read` на ветви без `seed`, `repeat` и `tested`. К уже открытым `exact` или `bands` можно добавлять ещё не прочитанные пробы через `[more]` в том же формате значений, в пределах общего бюджета. Для сравнения вариантов используйте один и тот же родительский отчёт. После `repeat` уточняйте полосы через `narrow`. Шаг `tested` завершает ветвь.
+
+~~~sh
+uv run --locked python -m physics_cas workflow examples/workflow/sourcefit.toml --through plan --json build/sourcefit/prefix.json
+uv run --locked python -m physics_cas workflow examples/workflow/sourcefit.toml --resume build/sourcefit/prefix.json --json build/sourcefit/finished.json
+uv run --locked python -m physics_cas orbit --resume reports/sourcefit/plan.json --read examples/sourcefit/diverse_read.toml --json build/sourcefit/separated-new.json
+scripts/sourcefit --replay
+~~~
+
+[Исследование 067](../research/067-sourcefit.md) объясняет выбор дополнительного источника, сравнение с независимым обращением и границы физической интерпретации. После `scripts/setup` команда `scripts/sourcefit --verify` проверяет девять сертификатов и обновляет эталоны.
+
 ## Пределы проверки
 
 До 10 переменных, 24 наблюдений, 8 целей, 10 проб, 512 допустимых планов, 24 базисных генераторов. Для обычных полиномов степень до 8 и до 256 одночленов. Для обращения — до шести общих поправок. Для `coupled.table` действуют также ограничения `coherence`.

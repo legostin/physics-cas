@@ -16,6 +16,9 @@ BAND_LEMMAS = tuple(
     "OrbitLaw." + name
     for name in ("observed", "secant", "band", "rectangle", "segment", "proxy", "overlap")
 )
+RELEASE_LEMMAS = tuple(
+    "OrbitLaw." + name for name in ("recover", "normalize", "ratioSegment", "release")
+)
 
 
 def expr(f, env):
@@ -76,6 +79,30 @@ class Proof(Base):
 
     def strict(self, a, b):
         self.number(f"{_real(a)} < {_real(b)}")
+
+    def translation(self, p, rows, h, g, values, gains):
+        for k, v in p.charges.items():
+            self.number(f"{_real(g)} + ({lin(v, h)}) = {_real(gains[k])}")
+        for k, v in rows.items():
+            self.number(f"({lin(v, h)}) = {_real(values[k])}")
+
+    def products(self, p):
+        from .contrast import dot
+
+        env = {v: f"x{i}" for i, v in enumerate(p.variables)}
+        factors = {}
+        d = p.variables[: len(p.table.channels) - len(p.drivers)]
+        for name, shift in p.shifts.items():
+            t = sp.Symbol(name)
+            factor = sp.Rational(shift.center) + sp.Rational(shift.radius) * t
+            factors[name] = factor * dot(p.drivers[name], d)
+            for target, product in shift.products.items():
+                f = expr(p.functions[target], env)
+                self.ring(env, f"{expr(factor, env)} * {f} = {expr(p.functions[product], env)}")
+        for k, item in p.combinations.items():
+            value = sum(sp.Rational(c) * factors[j] for j, c in item["weights"].items())
+            lhs = p.sources[item["source"]] * value
+            self.ring(env, f"{expr(lhs, env)} = {expr(p.functions[k], env)}")
 
     def rounded(self, value, upper):
         if value != upper:
@@ -147,6 +174,8 @@ def certificate(report):
     if not proof.claims:
         raise ValueError("Нет найденных преобразований или численных границ для сертификата Lean")
     names = LEMMAS + (BAND_LEMMAS if "intervals" in report else ())
+    if "release" in report:
+        names += RELEASE_LEMMAS
     return (
         "-- Polynomial identities, observation bounds and common-source reconstructions.\n"
         "-- Differentiation, kernel completeness, compilation and plan enumeration are external.\n"

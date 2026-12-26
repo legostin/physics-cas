@@ -3,6 +3,7 @@
 from fractions import Fraction as Q
 from itertools import product
 
+from . import orbit_profile
 from .coherence_fit import span, union
 from .coherence_models import bounds
 from .contrast import dot
@@ -62,7 +63,7 @@ def silent(p, data, goal, proof):
     return None
 
 
-def search(p, data, ref, goals, proof, states=None):
+def search(p, data, ref, goals, proof, states=None, *, profiles=False):
     required = sorted({s for s, a, lo, hi in data.values() if not lo <= 0 <= hi})
     records = []
     inner = {k: [] for k in goals}
@@ -90,7 +91,14 @@ def search(p, data, ref, goals, proof, states=None):
                 continue
             if states is not None:
                 states.append((rec, state))
-            fill(p, rec, state, targets, proof)
+            extra = (
+                orbit_profile.project_modes(p, state[1], rec, proof)
+                if profiles and required
+                else ()
+            )
+            fill(p, rec, state, targets, proof, extra)
+            if profiles and required:
+                orbit_profile.attained(p, rec)
             if zero is not None:
                 for key in active:
                     p0 = span([0, 0], [True, True])
@@ -106,6 +114,8 @@ def search(p, data, ref, goals, proof, states=None):
     result["status"] = "feasible" if exists else "unresolved" if possible else "incompatible"
     result["inner"] = {k: union(v) for k, v in inner.items()}
     result["outer"] = {k: union(v) for k, v in outer_sets.items()}
+    if profiles:
+        result["parameters"] = orbit_profile.collect(p, records, zero=not required)
     return result
 
 
@@ -116,8 +126,14 @@ def infer(p, bands, tested, proof, repeat=None):
     for k, r in p.table.targets.items():
         by_source.setdefault(r.source, {})[k] = form(r) + (Q(0),)
     states = {s: [] for s in by_source}
-    records = {s: search(p, data, s, goals, proof, states[s]) for s, goals in by_source.items()}
+    ref = max(by_source, key=lambda s: sum(k == s for k, *_ in data.values()))
+    records = {
+        s: search(p, data, s, goals, proof, states[s], profiles=bool(p.shifts) and s == ref)
+        for s, goals in by_source.items()
+    }
     out = {"sources": records, "laws": laws(p, data, proof)}
+    if p.shifts:
+        out["parameters"] = records[ref]["parameters"]
     if repeat is not None:
         from .orbit_repeat import design
 
@@ -139,7 +155,11 @@ def infer(p, bands, tested, proof, repeat=None):
         source = max(required, key=required.count) if required else next(iter(records))
         # The two extremes in D provide interior candidates for a joint fit.
         square = (Q(0),) * len(p.table.channels) + (Q(1),)
-        joint = search(p, combined, source, {"D": square} if required else {}, proof)
+        joint = search(
+            p, combined, source, {"D": square} if required else {}, proof, profiles=bool(p.shifts)
+        )
+        if p.shifts:
+            out["conditional"] = joint["parameters"]
         out["joint"] = joint
         out["status"] = {
             "feasible": "retained",

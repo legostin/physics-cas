@@ -2,7 +2,7 @@
 
 import json
 
-from . import lab, orbit_algebra, orbit_bands, orbit_design, orbit_signs
+from . import lab, orbit_algebra, orbit_bands, orbit_design, orbit_release, orbit_signs
 from .coherence import equation, updated
 from .orbit_action import synthesize
 from .orbit_fiber import infer
@@ -27,6 +27,8 @@ def study(spec, *, proof=None):
     out["signs"] = orbit_signs.analyze(p, plans, proof)
     if p.table:
         out["charges"] = {k: str(v) for k, v in p.sources.items()}
+        if p.shifts:
+            out["release"] = orbit_release.analyze(p, spec, proof)
         if len(p.sources) == 2:
             out.update(orbit_design.analyze(p, plans, proof))
         if "exact" in spec:
@@ -44,6 +46,22 @@ def observe(parent, data):
     spec = parent["input"]
     check(isinstance(data, dict))
     if "coupled" in spec:
+        if data.keys() == {"more"}:
+            kind = "exact" if "exact" in spec else "bands"
+            extra = data["more"]
+            check(
+                kind in spec
+                and not {"repeat", "tested"} & spec.keys()
+                and isinstance(extra, dict)
+                and extra
+                and extra.keys() <= parse(spec).table.probes.keys() - spec[kind].keys(),
+                "Добавлять можно только ещё не прочитанные пробы",
+            )
+            return study(spec | {kind: spec[kind] | extra})
+        if "release" in data:
+            check(not {"seed", "tested", "release", "repeat"} & spec.keys())
+            check(data.keys() <= {"release", "bands", "exact"} and not data.keys() & spec.keys())
+            return study(spec | data)
         if "bands" in spec:
             check("tested" not in spec and parent["intervals"]["status"] == "forecast")
             if set(data) == {"tested"}:
@@ -144,6 +162,8 @@ def summary(report):
             )
     if "intervals" in report:
         orbit_bands.summary(report["intervals"])
+    if "release" in report:
+        orbit_release.summary(report["release"], report.get("intervals", report.get("inverse", {})))
     if "generic" in report and "inverse" not in report and "intervals" not in report:
         for r in report["generic"]["proposed"].values():
             print("Связь для общего положения", equation(r))

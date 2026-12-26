@@ -3,6 +3,7 @@
 from fractions import Fraction as Q
 from itertools import product
 
+from . import orbit_profile
 from .calibrate_models import ratio
 from .coherence_fit import interior, project, solve, union
 from .coherence_models import bounds
@@ -111,6 +112,8 @@ def infer(p, data, tested, proof):
             item["model"] = realize(p, ref, point[:-1], point[-1], full)
             if proof:
                 proof.model(p, point[:-1], item["model"], full)
+            if p.shifts:
+                orbit_profile.project_modes(p, rows, item, proof)
             if not opened:
                 item["targets"] = {k: project(rows, axes, v, proof) for k, v in goals.items()}
         return log
@@ -120,9 +123,13 @@ def infer(p, data, tested, proof):
     if not active:
         return report | {"status": "incompatible"}
     report["ranges"] = {k: union([a["targets"][k]["interval"] for a in active]) for k in p.targets}
+    if p.shifts:
+        report["parameters"] = orbit_profile.collect(p, active, exact=True)
     report["resolution"] = resolve(p, ref, readings, ratios, data, report["ranges"], proof)
     if tested:
         report["joint"] = run(tested)
+        if p.shifts:
+            report["conditional"] = orbit_profile.collect(p, report["joint"], exact=True)
         return report | {
             "status": "retained" if any("model" in b for b in report["joint"]) else "refuted"
         }

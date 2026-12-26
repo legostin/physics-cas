@@ -1,0 +1,18 @@
+[release]
+[release.solar]
+range = ["-1/10000", "1/10000"]
+
+[release.solar.driver]
+alpha = "1"
+
+[release.solar.sources]
+Sun = "1"
+
+[release.matter]
+range = ["-1/10000", "1/10000"]
+
+[release.matter.driver]
+q = "1"
+
+[release.matter.sources]
+Sun = "1"

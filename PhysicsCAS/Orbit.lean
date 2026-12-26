@@ -111,4 +111,56 @@ theorem overlap (x y a b r e t : ℝ)
   constructor <;> linarith
 
 
+/-- A mode is completely unconstrained at a zero driver, and unique elsewhere. -/
+theorem recover (x z t : ℝ) (h : |z| ≤ |x|) :
+    z = t*x ↔ x = 0 ∨ (x ≠ 0 ∧ t = z/x) := by
+  by_cases hx : x = 0
+  · rw [hx, abs_zero, abs_nonpos_iff] at h
+    simp [hx, h]
+  · rw [or_iff_right hx, and_iff_right hx, eq_div_iff hx, eq_comm]
+
+/-- One row of a polyhedral system before and after normalizing by a positive driver. -/
+theorem normalize (x a b z : ℝ) (hx : 0 < x) :
+    (a ≤ b ↔ a/x ≤ b*(1/x)) ∧ x*(1/x) = 1 ∧ z*(1/x) = z/x := by
+  rw [mul_one_div, mul_one_div, mul_one_div, div_self hx.ne']
+  simp [div_le_div_iff_of_pos_right hx]
+
+/-- A segment in one sign cone realizes every ratio between its endpoints. -/
+theorem ratioSegment (x y a b r : ℝ) (hx : 0 < x) (hy : 0 < y)
+    (ha : a/x ≤ r) (hb : r ≤ b/y) :
+    ∃ s : ℝ, 0 ≤ s ∧ s ≤ 1 ∧ 0 < (1-s)*x+s*y ∧
+      (1-s)*a+s*b = r*((1-s)*x+s*y) := by
+  rw [div_le_iff₀ hx] at ha
+  rw [le_div_iff₀ hy] at hb
+  by_cases h : a = r*x
+  · exact ⟨0, by norm_num, by norm_num, by simpa using hx, by simpa using h⟩
+  have hlt : a < r*x := lt_of_le_of_ne ha h
+  have d : 0 < r*x-a+(b-r*y) := by linarith
+  let s := (r*x-a)/(r*x-a+(b-r*y))
+  have hs : 0 < s := div_pos (by linarith) d
+  have hu : s ≤ 1 := (div_le_iff₀ d).mpr (by linarith)
+  refine ⟨s, hs.le, hu, add_pos_of_nonneg_of_pos
+    (mul_nonneg (sub_nonneg.mpr hu) hx.le) (mul_pos hs hy), ?_⟩
+  have he : s*(r*x-a+(b-r*y)) = r*x-a := div_mul_cancel₀ _ d.ne'
+  linarith only [he]
+
+/-- The free source coefficient transforms nonlinearly. Every material charge
+is invariant even after an arbitrary source-specific multiple of the product.
+No assertion of admissibility outside the allowed calibration ranges. -/
+theorem release (f r c g q a e d t h u k : ℝ) (ha : a+h*q/55 ≠ 0) :
+    let a' := a+h*q/55
+    let u' := u*a/a'
+    let charge := fun (A E D T U : ℝ) =>
+      g + (-0.00014*f + 0.00082*r + 0.00077*c)*A + 0.00055*r*E +
+      0.0017*(f - 2*r)*D - 0.000014*c*(T*q) + k*(U*A)
+    charge a' (e-54*h*q/3025) (d+7*h*q/4675) (t+h) u' = charge a e d t u ∧
+      ∀ gain : ℝ, u'*(-gain*a') = u*(-gain*a) := by
+  dsimp
+  constructor
+  · rw [div_mul_cancel₀ _ ha]
+    ring
+  · intro gain
+    rw [mul_left_comm, div_mul_cancel₀ _ ha]
+    ring
+
 end OrbitLaw
