@@ -1,0 +1,41 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/anchor
+mode=${1:-}
+if [ "$mode" = --source ] && [ "$#" -eq 3 ]; then
+    exec uv run --locked python -m research.anchor_source "$2" "$3"
+fi
+if [ "$mode" = --open ] && [ "$#" -eq 2 ]; then
+    exec uv run --locked python -m research.anchor_forecast "$2"
+fi
+usage() {
+    echo 'Usage: scripts/anchor [--replay|--verify|--source archive.zip paper.pdf|--open data.toml]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.anchor_checks "$out" --verify
+else
+    uv run --locked python -m research.anchor_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy hit bare survey many escape standard tight middle loose limited distant adam mecm full negative spare broader controls forecast; do
+    record reports/anchor "$name.json"
+done
+record reports/workflow anchor.json
+record reports/anchor transfer.svg
+for name in toy hit survey escape standard tight middle limited distant; do
+    record examples/anchor "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

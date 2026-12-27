@@ -24,6 +24,8 @@ scripts/origin --replay
 
 [Reciprocity](reciprocity.md) cancels unknown symmetric responses between an optical clock signal and composition-dependent gravity. [Study 074](../research/074-reciprocity.md) generates four families with a mixed quadratic coupling. In the two-channel model four Earth and Sun comparisons attain the same worst-case bound as all 56. Allowing an independent electron-mass response removes this bound. A third source restores a test for the example library. [Predictions](../reports/reciprocity/later.json) and the [injected failure](../reports/reciprocity/changed.json) use synthetic measurements.
 
+[Anchor](anchor.md) transfers a bound between experiments without assuming simultaneous observations. [Study 075](../research/075-anchor.md) uses 94 PTB comparisons and 19 MICROSCOPE segments. For a specific discrete geometry the radial force stays positive for up to 140 zero-background coordinates and can change sign at 141. Two example signals meet both sets of stipulated tolerances yet give [opposite prospective contrasts](../reports/anchor/transfer.svg). The energy threshold is conditional on attributing the residuals to a field, a specific clock response and a bound on the satellite filter weights. Allowing three times the reported clock uncertainties removes it. [Transfer rules](../research/075-transfer-plan.md) separate extrapolation of a fixed trend from testing the oscillation alone.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

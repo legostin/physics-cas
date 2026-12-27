@@ -1,0 +1,6 @@
+[segments]
+local = [1, 1, 1]
+
+[energy]
+unit = 1
+fraction = "3/4"

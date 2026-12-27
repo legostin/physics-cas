@@ -1,0 +1,8 @@
+[law]
+lower = 1
+upper = 1
+norm = 1
+
+[clock]
+readings = [[0, 0, 1], [1, 2, 1], [2, 0, 1]]
+multiplier = 0

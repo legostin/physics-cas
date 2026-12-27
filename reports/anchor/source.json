@@ -1,0 +1,164 @@
+{
+  "cases": {
+    "loose": {
+      "checks": [
+        {
+          "lower": "0",
+          "tested": 1,
+          "zero": 1
+        },
+        {
+          "lower": "0",
+          "tested": 94,
+          "zero": 94
+        },
+        {
+          "lower": "0",
+          "tested": 4371,
+          "zero": 4371
+        }
+      ],
+      "multiplier": 3,
+      "rows": 94
+    },
+    "middle": {
+      "checks": [
+        {
+          "lower": "908753/2241600",
+          "tested": 1,
+          "zero": 0
+        },
+        {
+          "lower": "752293/91273000",
+          "tested": 94,
+          "zero": 0
+        },
+        {
+          "lower": "0",
+          "tested": 4371,
+          "zero": 1
+        }
+      ],
+      "multiplier": "19/10",
+      "rows": 94
+    },
+    "standard": {
+      "checks": [
+        {
+          "lower": "5492033/23536800",
+          "tested": 1,
+          "zero": 0
+        },
+        {
+          "lower": "0",
+          "tested": 94,
+          "zero": 1
+        },
+        {
+          "lower": "0",
+          "tested": 4371,
+          "zero": 93
+        }
+      ],
+      "multiplier": 2,
+      "rows": 94
+    },
+    "tight": {
+      "checks": [
+        {
+          "lower": "679589/1176840",
+          "tested": 1,
+          "zero": 0
+        },
+        {
+          "lower": "11705737/115434000",
+          "tested": 94,
+          "zero": 0
+        },
+        {
+          "lower": "4993589/73171800",
+          "tested": 4371,
+          "zero": 0
+        }
+      ],
+      "multiplier": "9/5",
+      "rows": 94
+    }
+  },
+  "decade": {
+    "maximum": "5267031637069719143762997058789299955063/2634225825000000000000000000000000000000",
+    "model": {
+      "background": "6.38",
+      "cos": "7.968",
+      "drift": "0.11865",
+      "offset": "541.566",
+      "period": "130.7",
+      "reference": 58400,
+      "sin": "0.229",
+      "slow": 6000,
+      "slow_center": -127
+    },
+    "passed": 94,
+    "rounded_up": "999730469/500000000",
+    "tightest": 9
+  },
+  "mission": {
+    "date_offset_days": {
+      "s210": 4,
+      "s212": 3,
+      "s218": 4,
+      "s234": 3,
+      "s236": 4,
+      "s238": 4,
+      "s252": 4,
+      "s254": 4,
+      "s256": 3,
+      "s326_1": 4,
+      "s326_2": 4,
+      "s358": 4,
+      "s402": 3,
+      "s404": 4,
+      "s406": 3,
+      "s438": 4,
+      "s442": 3,
+      "s748": 4,
+      "s750": 4
+    },
+    "doi": "https://doi.org/10.1088/1361-6382/ac84be",
+    "gain_min": "49/50",
+    "lower_at_most": -14000,
+    "orbits": 1362,
+    "pad": "1/4",
+    "segments": 19,
+    "sessions": 18,
+    "sha256": "b5616529ea9fa33deed012fcdaa8442f147a6e1940f5ec7d4a60c9f878c58112",
+    "source": "https://arxiv.org/pdf/2209.15488",
+    "tables": [
+      3,
+      5,
+      7,
+      11
+    ]
+  },
+  "ptb": {
+    "doi": "https://doi.org/10.7795/720.20210126",
+    "sha256": "58cfad17eb015df9a4097b3df33ff9ed3ad1f6d32a839cc80e68710703458a17"
+  },
+  "trial": {
+    "maximum": "43969166044990365143394651854392354359228683/22002268750000000000000000000000000000000000",
+    "model": {
+      "background": 380,
+      "cos": "8.1",
+      "drift": "0.12",
+      "offset": "541.7",
+      "period": 131,
+      "reference": 58400,
+      "sin": "0.3",
+      "slow": 100000000,
+      "slow_center": 0
+    },
+    "passed": 94,
+    "rounded_up": "1998392373/1000000000",
+    "tightest": 9
+  }
+}

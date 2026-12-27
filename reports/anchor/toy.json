@@ -1,0 +1,75 @@
+{
+  "clock": {
+    "levels": [
+      {
+        "cover": [
+          {
+            "ids": [
+              0,
+              1,
+              2
+            ],
+            "lower": "2",
+            "minus": [
+              1,
+              2,
+              "2",
+              "1",
+              "1"
+            ],
+            "plus": [
+              0,
+              1,
+              "2",
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "losses": 0,
+        "lower": "2",
+        "removed": [],
+        "slope": "2"
+      }
+    ],
+    "response": "1",
+    "span": [
+      "0",
+      "2"
+    ]
+  },
+  "format": "physics-cas/anchor/1",
+  "input": {
+    "clock": {
+      "multiplier": 0,
+      "readings": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "law": {
+      "lower": 1,
+      "norm": 1,
+      "upper": 1
+    }
+  },
+  "law": {
+    "lower": "1",
+    "norm": "1",
+    "upper": "1"
+  },
+  "status": "forecast"
+}

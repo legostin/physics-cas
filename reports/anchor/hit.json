@@ -1,0 +1,122 @@
+{
+  "clock": {
+    "levels": [
+      {
+        "cover": [
+          {
+            "ids": [
+              0,
+              1,
+              2
+            ],
+            "lower": "2",
+            "minus": [
+              1,
+              2,
+              "2",
+              "1",
+              "1"
+            ],
+            "plus": [
+              0,
+              1,
+              "2",
+              "1",
+              "1"
+            ]
+          }
+        ],
+        "losses": 0,
+        "lower": "2",
+        "removed": [],
+        "slope": "2"
+      }
+    ],
+    "response": "1",
+    "span": [
+      "0",
+      "2"
+    ]
+  },
+  "format": "physics-cas/anchor/1",
+  "input": {
+    "clock": {
+      "multiplier": 0,
+      "readings": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "energy": {
+      "fraction": "3/4",
+      "unit": 1
+    },
+    "law": {
+      "lower": 1,
+      "norm": 1,
+      "upper": 1
+    },
+    "segments": {
+      "local": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "law": {
+    "lower": "1",
+    "norm": "1",
+    "upper": "1"
+  },
+  "status": "refuted",
+  "test": {
+    "budget": "3/4",
+    "floor": "0",
+    "levels": [
+      {
+        "clock_losses": 0,
+        "potential_lower": "0",
+        "slope": "2",
+        "tests": [
+          {
+            "anchor_lower": "1",
+            "anchor_reject": true,
+            "energy_lower": "1",
+            "fraction_lower": "1",
+            "losses": 0,
+            "status": "refuted",
+            "support": [
+              "local"
+            ]
+          }
+        ]
+      }
+    ],
+    "segments": {
+      "local": {
+        "buffer": "1",
+        "distance": "1",
+        "limit": "1",
+        "radius": "0",
+        "size2": "1",
+        "time": "1"
+      }
+    },
+    "status": "refuted",
+    "variation": "1"
+  }
+}

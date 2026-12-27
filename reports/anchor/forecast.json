@@ -1,0 +1,71 @@
+{
+  "centroid": "12:00 UTC",
+  "dates_utc": [
+    "2027-03-09",
+    "2027-05-13",
+    "2027-07-17"
+  ],
+  "end_excluded": true,
+  "inputs": [
+    {
+      "background": 380,
+      "cos": "8.1",
+      "drift": "0.12",
+      "offset": "541.7",
+      "period": 131,
+      "reference": 58400,
+      "sin": "0.3",
+      "slow": 100000000,
+      "slow_center": 0
+    },
+    {
+      "background": "6.38",
+      "cos": "7.968",
+      "drift": "0.11865",
+      "offset": "541.566",
+      "period": "130.7",
+      "reference": 58400,
+      "sin": "0.229",
+      "slow": 6000,
+      "slow_center": -127
+    }
+  ],
+  "label": "PTB Yb+ E3 / Sr, absolute 10^-18",
+  "max_step": 90,
+  "models": [
+    "affine",
+    "long",
+    "decade"
+  ],
+  "plan": {
+    "candidates": 21870,
+    "gap": "30570154307/2000000000",
+    "halfwidth_limit": "30570154307/8000000000",
+    "intervals": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "30952493419/2000000000",
+        "30971155119/2000000000"
+      ],
+      [
+        "-30589403167/2000000000",
+        "-30570154307/2000000000"
+      ]
+    ],
+    "spacing": 65,
+    "status": "separated",
+    "times": [
+      "122947/2",
+      "123077/2",
+      "123207/2"
+    ]
+  },
+  "range": [
+    "2027-02-01",
+    "2028-01-01"
+  ],
+  "window_radius_days": "1/2"
+}

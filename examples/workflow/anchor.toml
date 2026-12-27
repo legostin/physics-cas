@@ -1,0 +1,133 @@
+[[steps]]
+name = "toy"
+run = "anchor"
+file = "../anchor/toy.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "hit"
+observe = "toy"
+file = "../anchor/hit.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "families"
+run = "reciprocity"
+file = "../reciprocity/survey.toml"
+[steps.expect]
+"generator.surviving" = 64
+
+[[steps]]
+name = "bare"
+run = "anchor"
+file = "../anchor/bare.toml"
+[steps.expect]
+"generator.status" = "positive"
+
+[[steps]]
+name = "survey"
+export = "families"
+via = "anchor"
+file = "../anchor/choice.toml"
+[steps.expect]
+"generator.status" = "positive"
+
+[[steps]]
+name = "many"
+run = "anchor"
+file = "../anchor/many.toml"
+[steps.expect]
+"generator.status" = "positive"
+
+[[steps]]
+name = "escape"
+run = "anchor"
+file = "../anchor/escape.toml"
+[steps.expect]
+"generator.status" = "counterexample"
+
+[[steps]]
+name = "standard"
+observe = "survey"
+file = "../anchor/standard.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "tight"
+observe = "survey"
+file = "../anchor/tight.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "middle"
+observe = "survey"
+file = "../anchor/middle.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "loose"
+observe = "survey"
+file = "../anchor/loose.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "limited"
+observe = "survey"
+file = "../anchor/limited.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "distant"
+observe = "survey"
+file = "../anchor/distant.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "adam"
+observe = "survey"
+file = "../anchor/adam.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "mecm"
+observe = "survey"
+file = "../anchor/mecm.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "full"
+observe = "survey"
+file = "../anchor/full.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "negative"
+observe = "survey"
+file = "../anchor/negative.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "spare"
+observe = "survey"
+file = "../anchor/spare.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "broader"
+observe = "survey"
+file = "../anchor/broader.toml"
+[steps.expect]
+status = "unresolved"

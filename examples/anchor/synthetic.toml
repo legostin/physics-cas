@@ -1,0 +1,5 @@
+# Synthetic check of the frozen +15.48 contrast on an arbitrary affine baseline.
+label = "PTB Yb+ E3 / Sr, absolute 10^-18"
+times = ["61473.5", "61538.5", "61603.5"]
+readings = [510, "530.48", 520]
+errors = [3, 3, 3]
