@@ -20,6 +20,8 @@ scripts/origin --replay
 
 [Sweep](sweep.md) tests continuous frequency intervals and freezes a fitted law before evaluating the next readings. In [study 072](../research/072-sweep.md), the selected sinusoid plus drift had a larger maximum standardized error than the linear trend alone on the later observations of all seven overlapping splits. The search recovered an injected 200-day period. The [uniform lower bound](../examples/sweep/long.lean) over periods from 250 to 1,600 days assumes the compiled contrasts. Removing one specific measurement already makes a linear trend fit within twice the reported uncertainties.
 
+[Budget](budget.md) bounds the curvature of a quadratic signal in terms of total field energy. For a diagonal response the bound holds at any frequencies. For general mixing the optimal enhancement factor is $(r+1/r)/2$ where $r$ is the ratio of the largest and smallest positive frequencies. [Study 073](../research/073-budget.md) tests the bound on 94 PTB clock comparisons. The nonzero lower bound at twice the reported uncertainties vanishes on losing one particular reading. At 1.8 times those uncertainties a [Lean certificate](../examples/budget/spare.lean) still rules out a specified energy cap after any two losses, given the aggregated measurements. This does not establish a field detection.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

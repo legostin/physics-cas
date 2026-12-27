@@ -28,6 +28,7 @@ ROOTS = (
     "mirror",
     "tone",
     "sweep",
+    "budget",
     "intensity",
     "amplitude",
     "resilient",
@@ -70,10 +71,10 @@ def submit(step, reports):
     if op == "join":
         require(set(step) <= {"name", "join", "data", "expect", "via"} and isinstance(source, list))
         via = step.get("via", "response")
-        require(via in ("response", "power", "tone"), "Неизвестная операция сравнения")
+        require(via in ("response", "power", "tone", "budget"), "Неизвестная операция сравнения")
         symbols(source)
         data = step["data"]
-        if via == "tone":
+        if via in ("tone", "budget"):
             require(len(source) == 2 and isinstance(data, dict))
             return commands.engine(via).join(reports[source[0]], reports[source[1]], data)
         require(set(data["models"]) == set(source), "Укажите условия для каждой модели")
@@ -135,6 +136,7 @@ def submit(step, reports):
             "mirror",
             "tone",
             "sweep",
+            "budget",
             "intensity",
             "amplitude",
             "resilient",

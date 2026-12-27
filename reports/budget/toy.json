@@ -1,0 +1,473 @@
+{
+  "format": "physics-cas/budget/1",
+  "input": {
+    "losses": 2,
+    "multiplier": 0,
+    "readings": [
+      [
+        0,
+        20,
+        1
+      ],
+      [
+        1,
+        22,
+        1
+      ],
+      [
+        2,
+        22,
+        1
+      ],
+      [
+        3,
+        20,
+        1
+      ],
+      [
+        4,
+        16,
+        1
+      ]
+    ]
+  },
+  "levels": [
+    {
+      "cover": [
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              2
+            ],
+            1,
+            "2",
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        }
+      ],
+      "losses": 0,
+      "lower": "2",
+      "normalized": "2",
+      "removed": []
+    },
+    {
+      "cover": [
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              2
+            ],
+            1,
+            "2",
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              3
+            ],
+            1,
+            "2",
+            "2",
+            "0",
+            "0",
+            "1",
+            "1",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "2",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              2,
+              3
+            ],
+            1,
+            "2",
+            "2",
+            "0",
+            "0",
+            "2",
+            "2",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              1,
+              2,
+              3
+            ],
+            1,
+            "0",
+            "2",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        }
+      ],
+      "losses": 1,
+      "lower": "2",
+      "normalized": "2",
+      "removed": [
+        0
+      ]
+    },
+    {
+      "cover": [
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              2
+            ],
+            1,
+            "2",
+            "0",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              3
+            ],
+            1,
+            "2",
+            "2",
+            "0",
+            "0",
+            "1",
+            "1",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "4"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              1,
+              4
+            ],
+            1,
+            "2",
+            "6",
+            "0",
+            "0",
+            "1",
+            "1",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "2",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              2,
+              3
+            ],
+            1,
+            "2",
+            "2",
+            "0",
+            "0",
+            "2",
+            "2",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "2",
+            "4"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              2,
+              4
+            ],
+            1,
+            "2",
+            "6",
+            "0",
+            "0",
+            "2",
+            "2",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "3",
+            "4"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              0,
+              3,
+              4
+            ],
+            1,
+            "0",
+            "4",
+            "0",
+            "0",
+            "3",
+            "3",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              1,
+              2,
+              3
+            ],
+            1,
+            "0",
+            "2",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              1,
+              2,
+              4
+            ],
+            1,
+            "0",
+            "6",
+            "0",
+            "0",
+            "1",
+            "1",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "2",
+            "3"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              1,
+              3,
+              4
+            ],
+            1,
+            "-2",
+            "4",
+            "0",
+            "0",
+            "2",
+            "2",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "attained": "2",
+          "corner": [
+            "0",
+            "1",
+            "2"
+          ],
+          "location": "endpoint",
+          "lower": "2",
+          "sharp": true,
+          "witness": [
+            [
+              2,
+              3,
+              4
+            ],
+            1,
+            "-2",
+            "4",
+            "0",
+            "0",
+            "1",
+            "1",
+            "2",
+            "2"
+          ]
+        }
+      ],
+      "losses": 2,
+      "lower": "2",
+      "normalized": "2",
+      "removed": [
+        0,
+        1
+      ]
+    }
+  ],
+  "mode": "series",
+  "positive": 10,
+  "status": "forecast"
+}

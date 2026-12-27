@@ -1,0 +1,99 @@
+[[steps]]
+name = "toy"
+run = "budget"
+file = "../budget/toy.toml"
+[steps.expect]
+positive = 10
+
+[[steps]]
+name = "tight"
+run = "budget"
+file = "../budget/tight.toml"
+[steps.expect]
+positive = 7
+
+[[steps]]
+name = "middle"
+run = "budget"
+file = "../budget/middle.toml"
+[steps.expect]
+positive = 2
+
+[[steps]]
+name = "standard"
+run = "budget"
+file = "../budget/standard.toml"
+[steps.expect]
+positive = 1
+
+[[steps]]
+name = "loose"
+run = "budget"
+file = "../budget/loose.toml"
+[steps.expect]
+positive = 0
+
+[[steps]]
+name = "single"
+run = "budget"
+file = "../budget/single.toml"
+[steps.expect]
+positive = 1
+
+[[steps]]
+name = "diagonal"
+observe = "single"
+file = "../budget/diagonal.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "mild"
+observe = "single"
+file = "../budget/mild.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "split"
+observe = "single"
+file = "../budget/split.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "pure"
+observe = "single"
+file = "../budget/pure.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "spare"
+observe = "tight"
+file = "../budget/spare.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "models"
+run = "mirror"
+file = "../mirror/survey.toml"
+[steps.expect]
+selected = 2266
+
+[[steps]]
+name = "catalog"
+join = ["models", "single"]
+via = "budget"
+file = "../budget/field.toml"
+[steps.expect]
+"projection.fractions.1/100.box" = 2266
+
+[[steps]]
+name = "catalogTwo"
+join = ["models", "tight"]
+via = "budget"
+file = "../budget/field.toml"
+[steps.expect]
+"projection.fractions.1/100.box" = 1775
