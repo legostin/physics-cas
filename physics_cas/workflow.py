@@ -29,6 +29,7 @@ ROOTS = (
     "tone",
     "sweep",
     "budget",
+    "reciprocity",
     "intensity",
     "amplitude",
     "resilient",
@@ -137,6 +138,7 @@ def submit(step, reports):
             "tone",
             "sweep",
             "budget",
+            "reciprocity",
             "intensity",
             "amplitude",
             "resilient",
@@ -163,6 +165,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "mirror" and attrs.get("via") == "reciprocity":
+        require(set(attrs) <= {"via", "data"})
+        return commands.engine("reciprocity").generate(parent, attrs.get("data", {}))
     if kind == "levels" and attrs.get("via") == "origin":
         from .origin_levels import from_levels
 

@@ -1,0 +1,163 @@
+{
+  "best": "invisible",
+  "entries": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "fields": [
+    "x",
+    "y"
+  ],
+  "format": "physics-cas/reciprocity/1",
+  "hypotheses": {
+    "invisible": {
+      "calibration": "0",
+      "lower": "0",
+      "nuisance": [
+        "-2",
+        "-2",
+        "-2"
+      ],
+      "pieces": [
+        {
+          "lower": "0",
+          "span": [
+            "0",
+            "0"
+          ],
+          "terms": []
+        }
+      ],
+      "required": [],
+      "signals": [
+        [
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "status": "blind",
+      "tight": true,
+      "upper": "0",
+      "weight": "0"
+    },
+    "separate": {
+      "calibration": "0",
+      "lower": "1",
+      "nuisance": [
+        "-3",
+        "-3",
+        "-1"
+      ],
+      "pieces": [
+        {
+          "lower": "1",
+          "span": [
+            "0",
+            "0"
+          ],
+          "terms": [
+            [
+              "A__q",
+              1,
+              [
+                "1/2"
+              ]
+            ],
+            [
+              "B__p",
+              -1,
+              [
+                "1/2"
+              ]
+            ]
+          ]
+        }
+      ],
+      "required": [
+        "A__q",
+        "B__p"
+      ],
+      "signals": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "2",
+          "1"
+        ]
+      ],
+      "status": "separated",
+      "tight": true,
+      "upper": "1",
+      "weight": "0"
+    }
+  },
+  "input": {
+    "bodies": {
+      "A": {
+        "x": 1
+      },
+      "B": {
+        "y": 1
+      },
+      "O": {}
+    },
+    "fields": [
+      "x",
+      "y"
+    ],
+    "pairs": {
+      "p": [
+        "A",
+        "O"
+      ],
+      "q": [
+        "B",
+        "O"
+      ]
+    },
+    "sources": [
+      "A",
+      "B"
+    ],
+    "targets": {
+      "invisible": {
+        "x": 1,
+        "y": 1
+      },
+      "separate": {
+        "x": 2,
+        "y": 1
+      }
+    }
+  },
+  "lower": "0",
+  "nominal": {
+    "nuisance_rank": 3,
+    "visible": 1
+  },
+  "required": [
+    "A__q",
+    "B__p"
+  ],
+  "rows": 4,
+  "status": "forecast",
+  "symmetric": true,
+  "tight": true,
+  "upper": "0"
+}

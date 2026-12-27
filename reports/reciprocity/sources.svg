@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="655" viewBox="0 0 1184 655" role="img" aria-labelledby="title desc">
+<title id="title">Как связать сигнал часов со свободным падением</title>
+<desc id="desc">Слева веса четырёх сравнений в двух полях тяготения. Справа границы для двух и трёх источников с различным набором откликов.</desc>
+<rect width="1184" height="655" fill="#f8f9f6"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="35" y="37" font-size="16" fill="#06745e" font-weight="700" text-anchor="start">074    /    ДВЕ МОДЫ    •    ПРОВЕРКА ВЗАИМНОСТИ</text>
+<text x="35" y="82" font-size="31" fill="#142f48" font-weight="700" text-anchor="start">Что должно измениться вместе с показаниями часов?</text>
+<text x="35" y="115" font-size="16" fill="#496375" font-weight="400" text-anchor="start">Рассматриваем одну и ту же частотную компоненту. Силу от каждого источника нормируем на его собственное притяжение.</text>
+<path d="M35 141 L1149 141" stroke="#d3dfdc" stroke-width="1"/>
+<path d="M568 173 L568 537" stroke="#d3dfdc" stroke-width="1"/>
+<text x="35" y="183" font-size="22" fill="#142f48" font-weight="700" text-anchor="start">Четыре нужных сравнения</text>
+<text x="35" y="211" font-size="15" fill="#496375" font-weight="400" text-anchor="start">Веса при общей ядерной поправке +10%</text>
+<text x="35" y="248" font-size="14" fill="#496375" font-weight="400" text-anchor="start">Источник</text>
+<text x="143" y="248" font-size="14" fill="#496375" font-weight="400" text-anchor="start">Материалы</text>
+<text x="364" y="248" font-size="14" fill="#496375" font-weight="400" text-anchor="middle">0</text>
+<path d="M364 258 L364 468" stroke="#d3dfdc" stroke-width="1"/>
+<text x="35" y="289" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">Земля</text>
+<text x="143" y="289" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">Be − V</text>
+<rect x="253.551" y="274" width="110.449" height="20" rx="2" fill="#b64428"/>
+<text x="543" y="289" font-size="15" fill="#b64428" font-weight="600" text-anchor="end">−0,283</text>
+<text x="35" y="338" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">Земля</text>
+<text x="143" y="338" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">V − Pt</text>
+<rect x="364.000" y="323" width="87.978" height="20" rx="2" fill="#06745e"/>
+<text x="543" y="338" font-size="15" fill="#06745e" font-weight="600" text-anchor="end">+0,226</text>
+<path d="M35 359 L535 359" stroke="#d3dfdc" stroke-width="1"/>
+<text x="35" y="387" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">Солнце</text>
+<text x="143" y="387" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">Be − V</text>
+<rect x="364.000" y="372" width="106.392" height="20" rx="2" fill="#06745e"/>
+<text x="543" y="387" font-size="15" fill="#06745e" font-weight="600" text-anchor="end">+0,273</text>
+<text x="35" y="436" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">Солнце</text>
+<text x="143" y="436" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">V − Pt</text>
+<rect x="278.819" y="421" width="85.181" height="20" rx="2" fill="#b64428"/>
+<text x="543" y="436" font-size="15" fill="#b64428" font-weight="600" text-anchor="end">−0,218</text>
+<text x="35" y="499" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">Так устраняется вклад дополнительных полей</text>
+<text x="35" y="522" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">с произвольным симметричным откликом.</text>
+<text x="597" y="183" font-size="22" fill="#142f48" font-weight="700" text-anchor="start">Сила самого заметного сигнала</text>
+<text x="597" y="211" font-size="15" fill="#496375" font-weight="400" text-anchor="start">Нижняя граница в тысячных долях амплитуды δα/α</text>
+<text x="597" y="248" font-size="14" fill="#496375" font-weight="400" text-anchor="start">Отношение КХД / α</text>
+<text x="807" y="248" font-size="14" fill="#496375" font-weight="400" text-anchor="middle">0</text>
+<path d="M807 259 L807 459" stroke="#d3dfdc" stroke-width="1"/>
+<text x="597" y="287" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">5 … 7</text>
+<rect x="807.000" y="267" width="142.561" height="13" rx="2" fill="#06745e"/>
+<text x="956.5609311397151" y="279" font-size="14" fill="#06745e" font-weight="600" text-anchor="start">0,594</text>
+<rect x="807.000" y="284" width="65.922" height="13" rx="2" fill="#365d9a"/>
+<text x="879.9221800779633" y="296" font-size="14" fill="#365d9a" font-weight="600" text-anchor="start">0,275</text>
+<text x="597" y="336" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">−7 … −5</text>
+<rect x="807.000" y="316" width="144.645" height="13" rx="2" fill="#06745e"/>
+<text x="958.6445323774227" y="328" font-size="14" fill="#06745e" font-weight="600" text-anchor="start">0,603</text>
+<rect x="807.000" y="333" width="69.804" height="13" rx="2" fill="#365d9a"/>
+<text x="883.804022455405" y="345" font-size="14" fill="#365d9a" font-weight="600" text-anchor="start">0,291</text>
+<text x="597" y="385" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">8,93 … 13,46</text>
+<rect x="807.000" y="365" width="255.392" height="13" rx="2" fill="#06745e"/>
+<text x="1069.3916489500193" y="377" font-size="14" fill="#06745e" font-weight="600" text-anchor="start">1,064</text>
+<rect x="807.000" y="382" width="119.243" height="13" rx="2" fill="#365d9a"/>
+<text x="933.2431882160722" y="394" font-size="14" fill="#365d9a" font-weight="600" text-anchor="start">0,497</text>
+<text x="597" y="434" font-size="16" fill="#142f48" font-weight="400" text-anchor="start">−13,46 … −8,93</text>
+<rect x="807.000" y="414" width="257.475" height="13" rx="2" fill="#06745e"/>
+<text x="1071.475250187727" y="426" font-size="14" fill="#06745e" font-weight="600" text-anchor="start">1,073</text>
+<rect x="807.000" y="431" width="123.125" height="13" rx="2" fill="#365d9a"/>
+<text x="937.1250305935139" y="443" font-size="14" fill="#365d9a" font-weight="600" text-anchor="start">0,513</text>
+<rect x="598.000" y="481" width="18.000" height="12" rx="2" fill="#06745e"/>
+<text x="627" y="493" font-size="15" fill="#06745e" font-weight="600" text-anchor="start">КХД и α, Земля и Солнце</text>
+<rect x="598.000" y="507" width="18.000" height="12" rx="2" fill="#365d9a"/>
+<text x="627" y="519" font-size="15" fill="#365d9a" font-weight="600" text-anchor="start">Плюс масса электрона и третий источник из Be</text>
+<path d="M35 555 L1149 555" stroke="#d3dfdc" stroke-width="1"/>
+<text x="35" y="589" font-size="16" fill="#142f48" font-weight="600" text-anchor="start">При свободном отклике массы электрона два источника допускают нулевой сигнал во всех четырёх семействах.</text>
+<text x="35" y="619" font-size="15" fill="#496375" font-weight="400" text-anchor="start">Третий источник восстанавливает различимость при равной точности. Осуществимость такой точности в лаборатории остаётся открытой.</text>
+</g></svg>

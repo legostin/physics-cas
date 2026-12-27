@@ -1,0 +1,99 @@
+[[steps]]
+name = "toy"
+run = "reciprocity"
+file = "../reciprocity/toy.toml"
+[steps.expect]
+"hypotheses.separate.lower" = "1"
+"hypotheses.invisible.status" = "blind"
+
+[[steps]]
+name = "models"
+run = "mirror"
+file = "../reciprocity/models.toml"
+[steps.expect]
+selected = 182
+
+[[steps]]
+name = "survey"
+export = "models"
+via = "reciprocity"
+[steps.expect]
+"design.minimal" = 4
+rows = 56
+"generator.surviving" = 64
+
+[[steps]]
+name = "null"
+observe = "survey"
+file = "../reciprocity/null.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "bare"
+observe = "survey"
+file = "../reciprocity/bare.toml"
+[steps.expect]
+best = "mixPPP"
+status = "relaxed_fit"
+
+[[steps]]
+name = "injected"
+observe = "survey"
+file = "../reciprocity/injected.toml"
+[steps.expect]
+best = "mixPPP"
+status = "relaxed_fit"
+
+[[steps]]
+name = "missing"
+observe = "survey"
+file = "../reciprocity/missing.toml"
+[steps.expect]
+"nominal.visible" = 0
+
+[[steps]]
+name = "unrestricted"
+export = "models"
+via = "reciprocity"
+file = "../reciprocity/unrestricted.toml"
+[steps.expect]
+"nominal.visible" = 0
+
+[[steps]]
+name = "single"
+run = "reciprocity"
+file = "../reciprocity/single.toml"
+[steps.expect]
+"nominal.visible" = 0
+
+[[steps]]
+name = "electron"
+run = "reciprocity"
+file = "../reciprocity/electron.toml"
+[steps.expect]
+"nominal.visible" = 0
+
+[[steps]]
+name = "third"
+run = "reciprocity"
+file = "../reciprocity/third.toml"
+[steps.expect]
+"design.minimal" = 8
+rows = 84
+
+[[steps]]
+name = "later"
+observe = "injected"
+file = "../reciprocity/later.toml"
+[steps.expect]
+status = "overlap"
+"validation.tested" = 52
+
+[[steps]]
+name = "changed"
+observe = "injected"
+file = "../reciprocity/changed.toml"
+[steps.expect]
+status = "refuted"
+"validation.tested" = 52

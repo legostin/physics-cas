@@ -22,6 +22,8 @@ scripts/origin --replay
 
 [Budget](budget.md) bounds the curvature of a quadratic signal in terms of total field energy. For a diagonal response the bound holds at any frequencies. For general mixing the optimal enhancement factor is $(r+1/r)/2$ where $r$ is the ratio of the largest and smallest positive frequencies. [Study 073](../research/073-budget.md) tests the bound on 94 PTB clock comparisons. The nonzero lower bound at twice the reported uncertainties vanishes on losing one particular reading. At 1.8 times those uncertainties a [Lean certificate](../examples/budget/spare.lean) still rules out a specified energy cap after any two losses, given the aggregated measurements. This does not establish a field detection.
 
+[Reciprocity](reciprocity.md) cancels unknown symmetric responses between an optical clock signal and composition-dependent gravity. [Study 074](../research/074-reciprocity.md) generates four families with a mixed quadratic coupling. In the two-channel model four Earth and Sun comparisons attain the same worst-case bound as all 56. Allowing an independent electron-mass response removes this bound. A third source restores a test for the example library. [Predictions](../reports/reciprocity/later.json) and the [injected failure](../reports/reciprocity/changed.json) use synthetic measurements.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

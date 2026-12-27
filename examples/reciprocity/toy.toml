@@ -1,0 +1,26 @@
+fields = ["x", "y"]
+sources = ["A", "B"]
+
+[bodies]
+
+[bodies.A]
+x = 1
+
+[bodies.B]
+y = 1
+
+[bodies.O]
+
+[pairs]
+p = ["A", "O"]
+q = ["B", "O"]
+
+[targets]
+
+[targets.separate]
+x = 2
+y = 1
+
+[targets.invisible]
+x = 1
+y = 1
