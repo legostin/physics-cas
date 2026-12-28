@@ -32,6 +32,9 @@ def tensor(blocks, lam, signs, angles=(0, 0), phase=(0, 0)):
             for h in range(d):
                 z = 2 * ctx.pi * j / a
                 zz = 2 * ctx.pi * (j * k + h * a) / (a * d)
+                if "shift" in b:
+                    z += 2 * ctx.pi * f(b["shift"][0])
+                    zz += 2 * ctx.pi * f(b["shift"][1])
                 r, du, dv, uu, uv, vv = [f(0)] * 6
                 for t, (i, l, m, o, c) in enumerate(b["waves"]):
                     amp = w * f(c)

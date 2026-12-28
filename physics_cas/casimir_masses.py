@@ -69,7 +69,11 @@ def full(vac, loop, amount, lam):
     # The rotated mixed entry is VV-UU.
     d = min(a["order"], c["order"])
     q = {"order": d, "curvature": (scaled(c, d, lam) - scaled(a, d, lam)).record()}
-    out = [combine(v, e, amount, lam) for v, e in zip(vac, (p, q, m), strict=True)]
+    return joint(vac, (p, q, m), amount, lam)
+
+
+def joint(vac, rotated, amount, lam):
+    out = [combine(v, e, amount, lam) for v, e in zip(vac, rotated, strict=True)]
     (i, x), (j, y), (k, z) = map(split, out)
     o = min(i + k, 2 * j)
     h = relative((x * z * lam.power(i + k - o)) - (y.absolute().power(2) * lam.power(2 * j - o)))
@@ -109,7 +113,7 @@ def necessary(v, c, count, lam):
     return {"delta": d, "factor": rel.record(), "upper": str(edge.hi)}
 
 
-def clock(total, lam, demand):
+def clock(total, lam, demand, difference=None):
     if total["status"] != "minimum":
         return {"test": "open" if total["status"] == "open" else "unstable"}
     if demand is None:
@@ -117,6 +121,9 @@ def clock(total, lam, demand):
     a, _, c = total["entries"]
     d = min(a["order"], c["order"])
     gap = (scaled(a, d, lam) - scaled(c, d, lam)).absolute()
+    if difference is not None:
+        d, diff = split(difference)
+        gap = diff.absolute()
     j = total["det_order"]
     o = min(2 * d, j)
     det = unpack(total["determinant"])
@@ -128,7 +135,8 @@ def clock(total, lam, demand):
     # Avoid losing a factor of the larger diagonal twice on a wide D interval.
     # 4 q² min(A,C) <= max(A,C) is sufficient for the necessary test.
     if test == "open" and demand >= 1:
-        ac = [scaled(v, d, lam) for v in (a, c)]
+        base = min(a["order"], c["order"])
+        ac = [scaled(v, base, lam) for v in (a, c)]
         top = max(t.lo for t in ac)
         low = min(t.hi for t in ac)
         if top > 0 and 4 * demand**2 * low <= top:

@@ -1,0 +1,21 @@
+extra = 10
+winding = 2
+scale = [0, "1/5000"]
+weight = [0, 0]
+sign = 1
+cut = 96
+depth = 5
+pick = [1, 1, 1, 2, 4, 5, 1, -1]
+
+[source]
+mass = "momentum"
+include = true
+winding = 2
+extra = 5
+scale_sq = "1/40000"
+scheme = [10, 1, 4]
+
+[source.signs]
+Y = 1
+L = 1
+C = -1

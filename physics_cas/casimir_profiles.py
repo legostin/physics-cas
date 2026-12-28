@@ -24,19 +24,31 @@ class Block:
     a: Q
     b: Q
     terms: tuple
+    shift: tuple = (Q(0), Q(0))
 
     def record(self):
-        return {
+        row = {
             "scheme": self.group.record(),
             "weight": self.weight,
             "square": [str(self.a), str(self.b)],
             "waves": [[u, v, h, k, str(c)] for u, v, h, k, c in self.terms],
         }
+        if any(self.shift):
+            row["shift"] = list(map(str, self.shift))
+        return row
 
     @classmethod
     def parse(cls, d, limit):
-        check(isinstance(d, dict) and d.keys() == {"scheme", "weight", "square", "waves"})
+        base = {"scheme", "weight", "square", "waves"}
+        check(isinstance(d, dict) and base <= d.keys() <= base | {"shift"})
         g = Group.parse(d["scheme"])
+        offset = d.get("shift", [0, 0])
+        check(isinstance(offset, list) and len(offset) == 2)
+        shift = tuple(map(number, offset))
+        check(
+            all(0 <= q < 1 for q in shift) and tuple(2 * q % 1 for q in shift) in g.nodes(),
+            "Сдвиг должен сохранять обращение углов",
+        )
         p = d["weight"]
         check(type(p) is int and 1 <= p <= 4)
         check(isinstance(d["square"], list) and len(d["square"]) == 2)
@@ -53,7 +65,7 @@ class Block:
             check(not (u or v) or not g.survives((h, k)), "Объём зависит от углов")
             terms.append((u, v, h, k, w))
         check(sum(bool(u or v or h or k) for u, v, h, k, _ in terms) <= 3)
-        return cls(g, p, a, b, tuple(terms))
+        return cls(g, p, a, b, tuple(terms), shift)
 
     def amplitude(self, x):
         return Box(root(self.a - self.b * x.hi).lo, root(self.a - self.b * x.lo).hi)
@@ -62,6 +74,8 @@ class Block:
         return root(self.a).hi * sum(abs(c) for *_, c in self.terms) * r**self.weight
 
     def speed(self, direction):
+        if len(direction) == 4:
+            return max(self.speed(direction[:2]), self.speed(direction[2:]))
         i, j = direction
         return max(Q(abs(i * u + j * v), self.weight) for u, v, *_ in self.terms)
 
@@ -93,28 +107,39 @@ def torus_blocks(data):
     return tuple(blocks)
 
 
-@lru_cache(maxsize=192)
-def powers(block, order):
-    """Fourier convolution with phases represented by two residue classes.
-
-    Keep all four real second-jet entries (value, UU, UV, VV).
-    Odd first derivatives vanish by inversion of the entire finite group.
-    """
+def harmonics(block, order):
+    """Fourier convolution with an optional translated phase group."""
     g = block.group
     n = g.order
     c = defaultdict(Q)
     for u, v, h, k, w in block.terms:
+        offset = 2 * n * (h * block.shift[0] + k * block.shift[1])
+        check(offset.denominator == 1)
         for e in (-1, 1):
-            c[e * u, e * v, e * (h * g.b + k * g.k) % n, e * k % g.b] += w / 2
-    v = {(0, 0, 0, 0): Q(1)}
-    out = []
+            c[
+                e * u, e * v, e * (h * g.b + k * g.k) % n, e * k % g.b, e * int(offset) % (2 * n)
+            ] += w / 2
+    v = {(0, 0, 0, 0, 0): Q(1)}
     for _ in range(order // block.weight):
         z = defaultdict(Q)
-        for (u1, v1, i1, j1), a in v.items():
-            for (u2, v2, i2, j2), b in c.items():
-                z[u1 + u2, v1 + v2, (i1 + i2) % n, (j1 + j2) % g.b] += a * b
+        for (u1, v1, i1, j1, z1), a in v.items():
+            for (u2, v2, i2, j2, z2), b in c.items():
+                z[u1 + u2, v1 + v2, (i1 + i2) % n, (j1 + j2) % g.b, (z1 + z2) % (2 * n)] += a * b
         v = {m: t for m, t in z.items() if t}
-        rows = [(u, w, n * a) for (u, w, i, j), a in v.items() if not (i or j)]
+        survived = defaultdict(Q)
+        for (u, w, i, j, t), value in v.items():
+            if i or j:
+                continue
+            check(t in (0, n))
+            survived[u, w] += n * value if not t else -n * value
+        yield tuple((u, w, a) for (u, w), a in survived.items() if a)
+
+
+@lru_cache(maxsize=192)
+def powers(block, order):
+    """Collect the value and UU, UV, VV derivatives. Inversion kills both gradients."""
+    out = []
+    for rows in harmonics(block, order):
         values = [Q(0)] * 4
         for u, w, a in rows:
             values[0] += a
@@ -125,15 +150,21 @@ def powers(block, order):
     return tuple(out)
 
 
+def bilinear(direction, h11, h12, h22):
+    # For mixed partials, make exact cancellations before any rounding.
+    u, v = direction[:2]
+    a, b = direction[-2:]
+    return h11 * u * a + h12 * (u * b + v * a) + h22 * v * b
+
+
 def traces(blocks, x, direction, order):
     val, curv = {}, {}
     witness = []
-    u, v = direction
     for index, block in enumerate(blocks):
         a = block.amplitude(x)
         for k, (c, h11, h12, h22) in enumerate(powers(block, order), 1):
             d = k * block.weight
-            e = h11 * u**2 + 2 * h12 * u * v + h22 * v**2
+            e = bilinear(direction, h11, h12, h22)
             if e:
                 witness.append((d, index, k, e))
             for table, t in ((val, c), (curv, e)):

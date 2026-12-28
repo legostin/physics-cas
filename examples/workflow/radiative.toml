@@ -1,0 +1,227 @@
+[[steps]]
+name = "demo"
+run = "radiative"
+file = "../radiative/demo.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "findscan0"
+export = "scan0"
+via = "radiative"
+file = "../radiative/findscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "findscan1"
+export = "scan1"
+via = "radiative"
+file = "../radiative/findscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "findflip0"
+export = "flip0"
+via = "radiative"
+file = "../radiative/findflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "findflip1"
+export = "flip1"
+via = "radiative"
+file = "../radiative/findflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "few"
+observe = "findscan0"
+file = "../radiative/few.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "negative"
+observe = "findscan0"
+file = "../radiative/negative.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "wide"
+observe = "findscan0"
+file = "../radiative/wide.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "edge"
+observe = "wide"
+file = "../radiative/edge.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "three"
+observe = "wide"
+file = "../radiative/three.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "four"
+observe = "wide"
+file = "../radiative/four.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "loopThree"
+observe = "three"
+file = "../radiative/loopThree.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "loopFour"
+observe = "four"
+file = "../radiative/loopFour.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "heavyThree"
+observe = "three"
+file = "../radiative/heavyThree.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "heavyFour"
+observe = "four"
+file = "../radiative/heavyFour.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "heavyTen"
+observe = "wide"
+file = "../radiative/heavyTen.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "ten"
+observe = "findscan0"
+file = "../radiative/ten.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "saddle"
+observe = "findscan0"
+file = "../radiative/saddle.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "tilt"
+observe = "findscan0"
+file = "../radiative/tilt.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "align"
+observe = "findscan0"
+file = "../radiative/align.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "coarse"
+observe = "four"
+file = "../radiative/coarse.toml"
+[steps.expect]
+status = "open"

@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="892" viewBox="0 0 1200 892" role="img" aria-labelledby="t d">
+<title id="t">Когда башня мод даёт обе массы</title>
+<desc id="d">У шестнадцати геометрий по четыре стационарных класса фаз. Девять проходят необходимое условие при малом масштабе и пять при большем.</desc>
+<rect width="1200" height="892" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="45" y="52" font-size="32" fill="#15324a" font-weight="700" text-anchor="start">Когда квантовая поправка даёт обе массы</text>
+<text x="46" y="86" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Группа [10, 1, 4]   ·   16 геометрий   ·   4 стационарных класса фаз в каждой   ·   избыток бозонных мод</text>
+<path d="M45 111H1155" fill="none" stroke="#cdd8df" stroke-width="1" />
+<rect x="46.5" y="133" width="27" height="26" fill="#006d63"/>
+<text x="60" y="152" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<text x="84" y="152" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Проходит тест</text>
+<rect x="311.5" y="133" width="27" height="26" fill="#965600"/>
+<text x="325" y="152" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<text x="349" y="152" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Минимум, отказ по часам</text>
+<rect x="664.5" y="133" width="27" height="26" fill="#dce4ec"/>
+<text x="678" y="152" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<text x="702" y="152" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Седло</text>
+<rect x="857.5" y="133" width="27" height="26" fill="#526585"/>
+<text x="871" y="152" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<text x="895" y="152" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Максимум</text>
+<text x="607" y="200" font-size="20" fill="#15324a" font-weight="700" text-anchor="middle">0 &lt; λ ≤ 0,0002</text>
+<text x="498" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">++</text>
+<text x="573" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">+−</text>
+<text x="648" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">−+</text>
+<text x="723" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">−−</text>
+<text x="607" y="797" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">Проходят 9 из 64</text>
+<text x="970" y="200" font-size="20" fill="#15324a" font-weight="700" text-anchor="middle">λ = 0,005</text>
+<text x="861" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">++</text>
+<text x="936" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">+−</text>
+<text x="1011" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">−+</text>
+<text x="1086" y="233" font-size="17" fill="#475f73" font-weight="700" text-anchor="middle">−−</text>
+<text x="970" y="797" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">Проходят 5 из 64</text>
+<text x="46" y="231" font-size="16" fill="#475f73" font-weight="600" text-anchor="start">Всего</text>
+<text x="138" y="231" font-size="16" fill="#475f73" font-weight="600" text-anchor="start">Орбиты</text>
+<text x="270" y="231" font-size="16" fill="#475f73" font-weight="600" text-anchor="start">Две волны</text>
+<path d="M45 245H1155" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="69" y="272" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">15</text>
+<text x="138" y="272" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[5, 1, 2]</text>
+<text x="270" y="272" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 1)</text>
+<rect x="464.5" y="253" width="67" height="26" fill="#526585"/>
+<text x="498" y="272" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="253" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="272" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="253" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="272" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="253" width="67" height="26" fill="#965600"/>
+<text x="723" y="272" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="827.5" y="253" width="67" height="26" fill="#526585"/>
+<text x="861" y="272" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="253" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="272" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="253" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="272" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="253" width="67" height="26" fill="#965600"/>
+<text x="1086" y="272" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="45" y="283" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="304" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">18</text>
+<text x="138" y="304" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">3 + 5</text>
+<text x="270" y="304" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 2)   (−2, 2)</text>
+<rect x="464.5" y="285" width="67" height="26" fill="#526585"/>
+<text x="498" y="304" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="285" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="304" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="285" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="304" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="285" width="67" height="26" fill="#006d63"/>
+<text x="723" y="304" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="827.5" y="285" width="67" height="26" fill="#526585"/>
+<text x="861" y="304" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="285" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="304" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="285" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="304" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="285" width="67" height="26" fill="#006d63"/>
+<text x="1086" y="304" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<text x="69" y="336" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">19</text>
+<text x="138" y="336" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">4 + 5</text>
+<text x="270" y="336" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(1, 1)   (−2, 2)</text>
+<rect x="464.5" y="317" width="67" height="26" fill="#dce4ec"/>
+<text x="498" y="336" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="539.5" y="317" width="67" height="26" fill="#006d63"/>
+<text x="573" y="336" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="317" width="67" height="26" fill="#526585"/>
+<text x="648" y="336" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="689.5" y="317" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="336" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="317" width="67" height="26" fill="#dce4ec"/>
+<text x="861" y="336" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="902.5" y="317" width="67" height="26" fill="#006d63"/>
+<text x="936" y="336" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="977.5" y="317" width="67" height="26" fill="#526585"/>
+<text x="1011" y="336" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="1052.5" y="317" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="336" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="45" y="347" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="368" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">19</text>
+<text x="138" y="368" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">4 + 5</text>
+<text x="270" y="368" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 2)   (−2, 2)</text>
+<rect x="464.5" y="349" width="67" height="26" fill="#dce4ec"/>
+<text x="498" y="368" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="539.5" y="349" width="67" height="26" fill="#006d63"/>
+<text x="573" y="368" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="349" width="67" height="26" fill="#526585"/>
+<text x="648" y="368" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="689.5" y="349" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="368" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="349" width="67" height="26" fill="#dce4ec"/>
+<text x="861" y="368" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="902.5" y="349" width="67" height="26" fill="#965600"/>
+<text x="936" y="368" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="977.5" y="349" width="67" height="26" fill="#526585"/>
+<text x="1011" y="368" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="1052.5" y="349" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="368" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<text x="69" y="400" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="400" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">5 + 5</text>
+<text x="270" y="400" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 1)</text>
+<rect x="464.5" y="381" width="67" height="26" fill="#526585"/>
+<text x="498" y="400" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="381" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="400" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="381" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="400" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="381" width="67" height="26" fill="#965600"/>
+<text x="723" y="400" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="827.5" y="381" width="67" height="26" fill="#526585"/>
+<text x="861" y="400" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="381" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="400" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="381" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="400" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="381" width="67" height="26" fill="#965600"/>
+<text x="1086" y="400" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="45" y="411" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="432" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="432" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">5 + 5</text>
+<text x="270" y="432" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 2)</text>
+<rect x="464.5" y="413" width="67" height="26" fill="#526585"/>
+<text x="498" y="432" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="413" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="432" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="413" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="432" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="413" width="67" height="26" fill="#965600"/>
+<text x="723" y="432" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="827.5" y="413" width="67" height="26" fill="#526585"/>
+<text x="861" y="432" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="413" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="432" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="413" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="432" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="413" width="67" height="26" fill="#965600"/>
+<text x="1086" y="432" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<text x="69" y="464" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="464" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">5 + 5</text>
+<text x="270" y="464" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 2)   (−2, 2)</text>
+<rect x="464.5" y="445" width="67" height="26" fill="#526585"/>
+<text x="498" y="464" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="445" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="464" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="445" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="464" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="445" width="67" height="26" fill="#965600"/>
+<text x="723" y="464" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="827.5" y="445" width="67" height="26" fill="#526585"/>
+<text x="861" y="464" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="445" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="464" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="445" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="464" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="445" width="67" height="26" fill="#965600"/>
+<text x="1086" y="464" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="45" y="475" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="496" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="496" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 4]</text>
+<text x="270" y="496" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(1, 0)   (0, 1)</text>
+<rect x="464.5" y="477" width="67" height="26" fill="#dce4ec"/>
+<text x="498" y="496" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="539.5" y="477" width="67" height="26" fill="#006d63"/>
+<text x="573" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="477" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="496" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="477" width="67" height="26" fill="#526585"/>
+<text x="723" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="827.5" y="477" width="67" height="26" fill="#dce4ec"/>
+<text x="861" y="496" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="902.5" y="477" width="67" height="26" fill="#965600"/>
+<text x="936" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="977.5" y="477" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="496" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="477" width="67" height="26" fill="#526585"/>
+<text x="1086" y="496" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<text x="69" y="528" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="528" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 8]</text>
+<text x="270" y="528" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(1, 0)   (0, 2)</text>
+<rect x="464.5" y="509" width="67" height="26" fill="#526585"/>
+<text x="498" y="528" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="509" width="67" height="26" fill="#006d63"/>
+<text x="573" y="528" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="509" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="528" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="509" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="528" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="509" width="67" height="26" fill="#526585"/>
+<text x="861" y="528" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="509" width="67" height="26" fill="#006d63"/>
+<text x="936" y="528" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="977.5" y="509" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="528" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="509" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="528" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="45" y="539" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="560" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="560" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[5, 2, 4]</text>
+<text x="270" y="560" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 1)</text>
+<rect x="464.5" y="541" width="67" height="26" fill="#526585"/>
+<text x="498" y="560" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="541" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="560" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="541" width="67" height="26" fill="#006d63"/>
+<text x="648" y="560" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="689.5" y="541" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="560" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="541" width="67" height="26" fill="#526585"/>
+<text x="861" y="560" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="541" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="560" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="541" width="67" height="26" fill="#006d63"/>
+<text x="1011" y="560" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="1052.5" y="541" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="560" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<text x="69" y="592" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="592" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 2]</text>
+<text x="270" y="592" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 1)</text>
+<rect x="464.5" y="573" width="67" height="26" fill="#526585"/>
+<text x="498" y="592" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="573" width="67" height="26" fill="#006d63"/>
+<text x="573" y="592" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="573" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="592" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="573" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="592" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="573" width="67" height="26" fill="#526585"/>
+<text x="861" y="592" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="573" width="67" height="26" fill="#006d63"/>
+<text x="936" y="592" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="977.5" y="573" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="592" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="573" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="592" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="45" y="603" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="624" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="624" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 7]</text>
+<text x="270" y="624" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 1)</text>
+<rect x="464.5" y="605" width="67" height="26" fill="#965600"/>
+<text x="498" y="624" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="539.5" y="605" width="67" height="26" fill="#526585"/>
+<text x="573" y="624" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="614.5" y="605" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="624" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="605" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="624" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="605" width="67" height="26" fill="#965600"/>
+<text x="861" y="624" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="902.5" y="605" width="67" height="26" fill="#526585"/>
+<text x="936" y="624" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="977.5" y="605" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="624" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="605" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="624" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<text x="69" y="656" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="656" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[5, 2, 3]</text>
+<text x="270" y="656" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 2)</text>
+<rect x="464.5" y="637" width="67" height="26" fill="#dce4ec"/>
+<text x="498" y="656" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="539.5" y="637" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="656" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="637" width="67" height="26" fill="#526585"/>
+<text x="648" y="656" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="689.5" y="637" width="67" height="26" fill="#006d63"/>
+<text x="723" y="656" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="827.5" y="637" width="67" height="26" fill="#dce4ec"/>
+<text x="861" y="656" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="902.5" y="637" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="656" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="637" width="67" height="26" fill="#526585"/>
+<text x="1011" y="656" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="1052.5" y="637" width="67" height="26" fill="#965600"/>
+<text x="1086" y="656" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="45" y="667" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="688" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="688" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 4]</text>
+<text x="270" y="688" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 0)   (0, 2)</text>
+<rect x="464.5" y="669" width="67" height="26" fill="#dce4ec"/>
+<text x="498" y="688" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="539.5" y="669" width="67" height="26" fill="#006d63"/>
+<text x="573" y="688" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">✓</text>
+<rect x="614.5" y="669" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="688" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="669" width="67" height="26" fill="#526585"/>
+<text x="723" y="688" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="827.5" y="669" width="67" height="26" fill="#dce4ec"/>
+<text x="861" y="688" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="902.5" y="669" width="67" height="26" fill="#965600"/>
+<text x="936" y="688" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="977.5" y="669" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="688" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="669" width="67" height="26" fill="#526585"/>
+<text x="1086" y="688" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<text x="69" y="720" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="720" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[10, 1, 8]</text>
+<text x="270" y="720" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(1, 2)   (−2, 1)</text>
+<rect x="464.5" y="701" width="67" height="26" fill="#526585"/>
+<text x="498" y="720" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="701" width="67" height="26" fill="#965600"/>
+<text x="573" y="720" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="614.5" y="701" width="67" height="26" fill="#dce4ec"/>
+<text x="648" y="720" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="689.5" y="701" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="720" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="701" width="67" height="26" fill="#526585"/>
+<text x="861" y="720" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="701" width="67" height="26" fill="#965600"/>
+<text x="936" y="720" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="977.5" y="701" width="67" height="26" fill="#dce4ec"/>
+<text x="1011" y="720" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="1052.5" y="701" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="720" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="45" y="731" width="390" height="30" fill="#ecf1f4"/>
+<text x="69" y="752" font-size="17" fill="#15324a" font-weight="600" text-anchor="middle">20</text>
+<text x="138" y="752" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">[5, 2, 4]</text>
+<text x="270" y="752" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">(2, 1)   (−1, 2)</text>
+<rect x="464.5" y="733" width="67" height="26" fill="#526585"/>
+<text x="498" y="752" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="539.5" y="733" width="67" height="26" fill="#dce4ec"/>
+<text x="573" y="752" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="614.5" y="733" width="67" height="26" fill="#965600"/>
+<text x="648" y="752" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="689.5" y="733" width="67" height="26" fill="#dce4ec"/>
+<text x="723" y="752" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="827.5" y="733" width="67" height="26" fill="#526585"/>
+<text x="861" y="752" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">М</text>
+<rect x="902.5" y="733" width="67" height="26" fill="#dce4ec"/>
+<text x="936" y="752" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<rect x="977.5" y="733" width="67" height="26" fill="#965600"/>
+<text x="1011" y="752" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Ч</text>
+<rect x="1052.5" y="733" width="67" height="26" fill="#dce4ec"/>
+<text x="1086" y="752" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">С</text>
+<path d="M45 816H1155" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="46" y="846" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Волны указаны в координатах U и V. Знаки задают сдвиги по базису двойственной решётки фаз.</text>
+<text x="46" y="873" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Проверены минимум и необходимая иерархия масс для малых колебаний. Подгонка траекторий сюда не входит.</text>
+</g></svg>

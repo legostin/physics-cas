@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим radiative](docs/radiative.md) ищет геометрии, в которых квантовая
+поправка сама задаёт две массы. [Исследование 091](research/091-radiative.md)
+классифицирует [все стационарные сдвиги](reports/radiative/selection.svg)
+в библиотеке двух волн и проверяет необходимое условие часов.
+
 [Режим casimir](docs/casimir.md) проверяет, как полная башня внутренних
 импульсов меняет массы лёгких полей. [Исследование 090](research/090-casimir.md)
 разбирает [все фазы добавочной пятёрки](reports/casimir/phases.svg) и получает
@@ -771,6 +776,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как искать геометрию с квантовым источником масс
+
+~~~sh
+uv run --locked python -m physics_cas radiative examples/radiative/demo.toml
+uv run --locked python -m physics_cas radiative --replay reports/radiative/findscan0.json
+uv run --locked python -m physics_cas radiative --resume reports/radiative/wide.json --read examples/radiative/three.toml
+scripts/radiative --replay
+~~~
+
+[Исследование 091](research/091-radiative.md) находит минимальную конструкцию
+в заданном классе и проверяет, даёт ли петля положительные массы и требуемую
+иерархию частот малых колебаний.
 
 ## Как проверить квантовую поправку к вакууму
 

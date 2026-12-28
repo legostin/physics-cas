@@ -56,6 +56,8 @@ scripts/origin --replay
 
 [Casimir](casimir.md) computes interval bounds on the one-loop Hessian for a full tower of periodic massless modes. [Study 090](../research/090-casimir.md) excludes [every stationary offset](../reports/casimir/phases.svg) of the five additional radii at equal scales for one uncompensated scalar under the earlier clock assumptions. The resulting mass bounds apply only to this model and spectrum.
 
+[Radiative](radiative.md) searches a library of two orthogonal waves for isometric completions with one-loop masses. [Study 091](../research/091-radiative.md) classifies [all stationary offsets](../reports/radiative/selection.svg) within four specified searches. Eighteen circles suffice for a local minimum passing a necessary small-oscillation clock test. Full trajectories and transverse stabilization require additional tests.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
