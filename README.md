@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим virial](docs/virial.md) ищет тройки измерений, по которым можно
+предсказать знак отклонения другого прибора без знания фаз.
+[Исследование 086](research/086-virial.md) связывает оптические часы
+и [контраст свободного падения](reports/virial/sign.svg) при заданной энергии.
+
 [Режим segment](docs/segment.md) проверяет сразу весь диапазон начальных скоростей.
 [Исследование 085](research/085-segment.md) показывает, как две модели дают
 одинаковые три показания после калибровки, и находит [четыре измерения](reports/segment/design.svg),
@@ -745,6 +750,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как перенести знак между приборами
+
+~~~sh
+uv run --locked python -m physics_cas virial examples/virial/demo.toml
+uv run --locked python -m physics_cas virial --replay reports/virial/strip.json
+uv run --locked python -m physics_cas virial --resume reports/virial/strip.json --read examples/virial/tight.toml
+scripts/virial --replay
+~~~
+
+[Исследование 086](research/086-virial.md) выводит условие на знак
+отклонения в свободном падении по трём окнам часов. В примере второго прибора
+используются синтетические показания.
 
 ## Как различить семейства траекторий
 

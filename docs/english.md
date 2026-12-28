@@ -46,6 +46,8 @@ scripts/origin --replay
 
 [Segment](segment.md) covers a continuum of initial states, finds sparse measurements and verifies both a sufficient accuracy and an indistinguishable pair at larger errors. In [study 085](../research/085-segment.md), varying one velocity makes the original triple ambiguous. [Four other dates](../reports/segment/design.svg) separate the two specified families provided the instruments reach the required precision.
 
+[Virial](virial.md) extracts a signed prediction for a second instrument without fitting phases. [Study 086](../research/086-virial.md) proves a curvature bound from energy, allows independent affine backgrounds and checks different exposure profiles with a common centroid. [Two triples](../reports/virial/source.json) force a sign with matched exposures. They share two clock measurements. No synchronized differential acceleration data are claimed.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

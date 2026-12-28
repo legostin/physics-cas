@@ -1,0 +1,175 @@
+[[steps]]
+name = "negative"
+run = "virial"
+file = "../virial/negative.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "positive"
+run = "virial"
+file = "../virial/positive.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "raised"
+run = "virial"
+file = "../virial/raised.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "demo"
+run = "virial"
+file = "../virial/demo.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "minus"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "plus"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "strip"
+export = "minus"
+via = "virial"
+file = "../virial/strip.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "mirror"
+export = "plus"
+via = "virial"
+file = "../virial/mirror.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "mean"
+export = "minus"
+via = "virial"
+file = "../virial/mean.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "reverse"
+export = "plus"
+via = "virial"
+file = "../virial/reverse.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "wide"
+export = "minus"
+via = "virial"
+file = "../virial/wide.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "weak"
+export = "minus"
+via = "virial"
+file = "../virial/weak.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "light"
+export = "minus"
+via = "virial"
+file = "../virial/light.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "heavy"
+export = "minus"
+via = "virial"
+file = "../virial/heavy.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "limited"
+export = "minus"
+via = "virial"
+file = "../virial/limited.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "future"
+export = "minus"
+via = "virial"
+file = "../virial/future.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "other"
+export = "plus"
+via = "virial"
+file = "../virial/other.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "tight"
+observe = "strip"
+file = "../virial/tight.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "loose"
+observe = "strip"
+file = "../virial/loose.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "signed"
+observe = "strip"
+file = "../virial/signed.toml"
+[steps.expect]
+status = "refuted"

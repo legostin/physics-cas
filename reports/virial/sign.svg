@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Знак контраста свободного падения по тройке измерений часов</title>
+<desc id="d">Измерений свободного падения здесь нет. Горизонтальные стрелки дают условные границы знака. Пример 20 ГэВ лежит вне основной области проверки.</desc>
+<rect width="1200" height="720" fill="#fcfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="44" y="48" font-size="30" fill="#132e47" font-weight="700" text-anchor="start">Какой знак должен иметь контраст свободного падения</text>
+<text x="45" y="81" font-size="17" fill="#486276" font-weight="400" text-anchor="start">Тройка r009, r011, r033  ·  прогноз при допуске часов k = 2 и доле энергии до 1%  ·  измерений η здесь нет</text>
+<path d="M44 105H1156" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="45" y="148" font-size="22" fill="#132e47" font-weight="700" text-anchor="start">Условия для 10¹⁸ C(η)</text>
+<text x="730" y="148" font-size="22" fill="#132e47" font-weight="700" text-anchor="start">Область проверки</text>
+<text x="45" y="178" font-size="16" fill="#486276" font-weight="400" text-anchor="start">Стрелка указывает допустимую сторону границы.</text>
+<text x="730" y="178" font-size="16" fill="#486276" font-weight="400" text-anchor="start">В области движения вокруг нуля</text>
+<path d="M122 209V531" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="122" y="555" font-size="16" fill="#486276" font-weight="400" text-anchor="middle">−0,02</text>
+<path d="M247 209V531" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="247" y="555" font-size="16" fill="#486276" font-weight="400" text-anchor="middle">−0,01</text>
+<path d="M372 209V531" stroke="#486276" stroke-width="2" fill="none"/>
+<text x="372" y="555" font-size="16" fill="#486276" font-weight="400" text-anchor="middle">0</text>
+<path d="M497 209V531" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="497" y="555" font-size="16" fill="#486276" font-weight="400" text-anchor="middle">+0,01</text>
+<path d="M622 209V531" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="622" y="555" font-size="16" fill="#486276" font-weight="400" text-anchor="middle">+0,02</text>
+<text x="46" y="228" font-size="17" fill="#132e47" font-weight="600" text-anchor="start">Квадратичная модель</text>
+<path d="M194 263H74" stroke="#06766b" stroke-width="5" fill="none"/>
+<path d="M74 255l-12 8 12 8Z" stroke="#06766b" stroke-width="1" fill="#06766b"/>
+<circle cx="194" cy="263" r="6" fill="#06766b"/>
+<text x="206" y="269" font-size="17" fill="#06766b" font-weight="700" text-anchor="start">≤ −0,01423</text>
+<path d="M608 263H670" stroke="#225b99" stroke-width="5" fill="none"/>
+<path d="M670 255l12 8 -12 8Z" stroke="#225b99" stroke-width="1" fill="#225b99"/>
+<circle cx="608" cy="263" r="6" fill="#225b99"/>
+<text x="596" y="269" font-size="17" fill="#225b99" font-weight="700" text-anchor="end">≥ +0,01890</text>
+<text x="46" y="336" font-size="17" fill="#132e47" font-weight="600" text-anchor="start">Периодическая, те же веса</text>
+<path d="M194 371H74" stroke="#06766b" stroke-width="5" fill="none"/>
+<path d="M74 363l-12 8 12 8Z" stroke="#06766b" stroke-width="1" fill="#06766b"/>
+<circle cx="194" cy="371" r="6" fill="#06766b"/>
+<text x="206" y="377" font-size="17" fill="#06766b" font-weight="700" text-anchor="start">≤ −0,01421</text>
+<path d="M608 371H670" stroke="#225b99" stroke-width="5" fill="none"/>
+<path d="M670 363l12 8 -12 8Z" stroke="#225b99" stroke-width="1" fill="#225b99"/>
+<circle cx="608" cy="371" r="6" fill="#225b99"/>
+<text x="596" y="377" font-size="17" fill="#225b99" font-weight="700" text-anchor="end">≥ +0,01887</text>
+<text x="46" y="444" font-size="17" fill="#132e47" font-weight="600" text-anchor="start">Только общий центр времени</text>
+<path d="M248 479H74" stroke="#06766b" stroke-width="5" fill="none"/>
+<path d="M74 471l-12 8 12 8Z" stroke="#06766b" stroke-width="1" fill="#06766b"/>
+<circle cx="248" cy="479" r="6" fill="#06766b"/>
+<text x="260" y="485" font-size="17" fill="#06766b" font-weight="700" text-anchor="start">≤ −0,00993</text>
+<path d="M537 479H670" stroke="#225b99" stroke-width="5" fill="none"/>
+<path d="M670 471l12 8 -12 8Z" stroke="#225b99" stroke-width="1" fill="#225b99"/>
+<circle cx="537" cy="479" r="6" fill="#225b99"/>
+<text x="525" y="485" font-size="17" fill="#225b99" font-weight="700" text-anchor="end">≥ +0,01319</text>
+<text x="47" y="597" font-size="17" fill="#06766b" font-weight="700" text-anchor="start">D от −7 до −5</text>
+<text x="672" y="597" font-size="17" fill="#225b99" font-weight="700" text-anchor="end">D от +5 до +7</text>
+<path d="M944 222H1106V509L944 362Z" stroke="#06766b" stroke-width="1" fill="#d9f0eb"/>
+<path d="M788 222V534" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="788" y="559" font-size="15" fill="#486276" font-weight="400" text-anchor="middle">10⁻⁶</text>
+<path d="M874 222V534" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="874" y="559" font-size="15" fill="#486276" font-weight="400" text-anchor="middle">10⁻⁵</text>
+<path d="M960 222V534" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="960" y="559" font-size="15" fill="#486276" font-weight="400" text-anchor="middle">10⁻⁴</text>
+<path d="M1046 222V534" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="1046" y="559" font-size="15" fill="#486276" font-weight="400" text-anchor="middle">10⁻³</text>
+<path d="M1132 222V534" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="1132" y="559" font-size="15" fill="#486276" font-weight="400" text-anchor="middle">10⁻²</text>
+<path d="M788 534H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="540" font-size="15" fill="#486276" font-weight="400" text-anchor="end">0,1</text>
+<path d="M788 482H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="488" font-size="15" fill="#486276" font-weight="400" text-anchor="end">1</text>
+<path d="M788 430H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="436" font-size="15" fill="#486276" font-weight="400" text-anchor="end">10</text>
+<path d="M788 378H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="384" font-size="15" fill="#486276" font-weight="400" text-anchor="end">10²</text>
+<path d="M788 326H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="332" font-size="15" fill="#486276" font-weight="400" text-anchor="end">10³</text>
+<path d="M788 274H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="280" font-size="15" fill="#486276" font-weight="400" text-anchor="end">10⁴</text>
+<path d="M788 222H1132" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="773" y="228" font-size="15" fill="#486276" font-weight="400" text-anchor="end">10⁵</text>
+<text x="730" y="211" font-size="15" fill="#486276" font-weight="400" text-anchor="start">H, МэВ</text>
+<text x="1135" y="584" font-size="20" fill="#486276" font-weight="400" text-anchor="start">λ</text>
+<text x="1004" y="250" font-size="16" fill="#06766b" font-weight="700" text-anchor="start">Проверено</text>
+<circle cx="830" cy="258" r="6" fill="#a04125"/>
+<text x="840" y="249" font-size="15" fill="#a04125" font-weight="700" text-anchor="start">20 ГэВ</text>
+<circle cx="945" cy="362" r="6" fill="#06766b"/>
+<text x="955" y="353" font-size="15" fill="#06766b" font-weight="700" text-anchor="start">200 МэВ</text>
+<circle cx="1029" cy="438" r="6" fill="#06766b"/>
+<text x="1039" y="429" font-size="15" fill="#06766b" font-weight="700" text-anchor="start">7 МэВ</text>
+<text x="730" y="613" font-size="15" fill="#486276" font-weight="400" text-anchor="start">Оба масштаба логарифмические.</text>
+<path d="M44 638H1156" stroke="#ccdae1" stroke-width="1" fill="none"/>
+<text x="44" y="675" font-size="19" fill="#132e47" font-weight="600" text-anchor="start">Если k увеличить до 2,081, основная периодическая модель уже не даёт гарантии знака.</text>
+<text x="44" y="702" font-size="16" fill="#486276" font-weight="400" text-anchor="start">Условная граница по одному тесту. Область за пределами проверки остаётся открытой.</text>
+</g></svg>

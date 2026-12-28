@@ -40,6 +40,7 @@ ROOTS = (
     "vacuum",
     "evolve",
     "segment",
+    "virial",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -166,6 +167,7 @@ def submit(step, reports):
             "vacuum",
             "evolve",
             "segment",
+            "virial",
             "intensity",
             "amplitude",
             "resilient",
@@ -195,6 +197,9 @@ def submit(step, reports):
     if kind == "evolve" and attrs.get("via") == "segment":
         require(set(attrs) == {"via", "data"})
         return commands.engine("segment").generate(parent, attrs["data"])
+    if kind == "vacuum" and attrs.get("via") == "virial":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("virial").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])
