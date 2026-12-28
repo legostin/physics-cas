@@ -28,6 +28,8 @@ scripts/origin --replay
 
 [Holdout](holdout.md) tests frozen predictions on later data. [Study 076](../research/076-holdout.md) rules out both full extrapolations on the PTB Sr4 series. A common flat background still admits both oscillating shapes and a constant at every time inside the measurement windows. The raw data audit uses the two Zenodo archives and the original PTB data.
 
+[Hierarchy](hierarchy.md) combines amplitude and curvature constraints without scanning phases or periods. [Study 077](../research/077-hierarchy.md) tests four response profiles against 98 PTB comparisons. With a common calibration, twice the published uncertainties and the assumed 1% energy cap, even the strongest purely mixed profile needs a period of at least 6,220 days. [Allowing separate offsets](../reports/hierarchy/frontier.svg) relaxes that bound to 3,666 days. One missing observation can remove the exclusion.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

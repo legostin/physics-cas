@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1224" height="676" viewBox="0 0 1224 676" role="img" aria-labelledby="title desc">
+<title id="title">Зависимость требуемой амплитуды от сдвига калибровки</title>
+<desc id="desc">Пределы двух откликов при доле до одного процента и периодах до 6000 суток. При слабом отклике амплитуды недостаточно при любом сдвиге.</desc>
+<rect width="1224" height="676" fill="#fbfcfc"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="39.00" y="39.00" font-size="16" font-weight="700" fill="#445e70" text-anchor="start">PHYSICS CAS     /     077     •     94 сравнения Sr1 и 4 кампании Sr4</text>
+<text x="39.00" y="82.00" font-size="33" font-weight="700" fill="#132f43" text-anchor="start">Сколько сигнала остаётся после поправки калибровки?</text>
+<text x="39.00" y="116.00" font-size="18" font-weight="400" fill="#445e70" text-anchor="start">Одна прямая для обеих серий. Допуск ±2u с учётом округления. Обе оси в единицах 10⁻¹⁸ отношения частот.</text>
+<text x="42.00" y="159.00" font-size="17" font-weight="700" fill="#132f43" text-anchor="start">Амплитуда</text>
+<path d="M90.00 531.00 L777.80 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="536.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">0</text>
+<path d="M90.00 479.00 L777.80 479.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="484.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">2</text>
+<path d="M90.00 427.00 L777.80 427.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="432.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">4</text>
+<path d="M90.00 375.00 L777.80 375.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="380.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">6</text>
+<path d="M90.00 323.00 L777.80 323.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="328.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">8</text>
+<path d="M90.00 271.00 L777.80 271.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="276.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">10</text>
+<path d="M90.00 219.00 L777.80 219.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="224.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">12</text>
+<path d="M90.00 167.00 L777.80 167.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="75.00" y="172.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="end">14</text>
+<path d="M90.00 167.00 L90.00 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="90.00" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">0</text>
+<path d="M162.40 167.00 L162.40 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="162.40" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">20</text>
+<path d="M234.80 167.00 L234.80 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="234.80" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">40</text>
+<path d="M307.20 167.00 L307.20 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="307.20" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">60</text>
+<path d="M379.60 167.00 L379.60 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="379.60" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">80</text>
+<path d="M452.00 167.00 L452.00 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="452.00" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">100</text>
+<path d="M524.40 167.00 L524.40 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="524.40" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">120</text>
+<path d="M596.80 167.00 L596.80 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="596.80" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">140</text>
+<path d="M669.20 167.00 L669.20 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="669.20" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">160</text>
+<path d="M741.60 167.00 L741.60 531.00" stroke="#d7e3e6" stroke-width="1" fill="none" stroke-linecap="round" />
+<text x="741.60" y="557.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="middle">180</text>
+<path d="M90.00 238.02 L777.80 238.02" stroke="#00735c" stroke-width="2.8" fill="none" stroke-linecap="round" />
+<path d="M90.00 439.18 L777.80 439.18" stroke="#bb431b" stroke-width="2.8" fill="none" stroke-linecap="round" />
+<path d="M133.17 238.02 L133.17 531.00" stroke="#445e70" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-dasharray="5 6"/>
+<polyline stroke="#244f99" stroke-width="4" fill="none" points="90.00,216.13 466.98,407.29 678.63,421.57 777.80,421.57"/>
+<circle cx="90.00" cy="216.13" r="5.5" fill="#244f99" stroke="white" stroke-width="1.5"/>
+<circle cx="466.98" cy="407.29" r="5.5" fill="#244f99" stroke="white" stroke-width="1.5"/>
+<circle cx="678.63" cy="421.57" r="5.5" fill="#244f99" stroke="white" stroke-width="1.5"/>
+<circle cx="133.17" cy="238.02" r="5.5" fill="#00735c" stroke="white" stroke-width="1.5"/>
+<text x="95.00" y="203.13" font-size="17" font-weight="700" fill="#244f99" text-anchor="start">12,11</text>
+<text x="141.17" y="521.00" font-size="16" font-weight="700" fill="#132f43" text-anchor="start">11,93</text>
+<text x="734.36" y="409.57" font-size="17" font-weight="700" fill="#244f99" text-anchor="middle">4,21</text>
+<text x="430.00" y="596.00" font-size="18" font-weight="700" fill="#132f43" text-anchor="middle">Допустимая разность калибровок</text>
+<path d="M822.00 194.00 L852.00 194.00" stroke="#244f99" stroke-width="4" fill="none" stroke-linecap="round" />
+<text x="866.00" y="200.00" font-size="20" font-weight="700" fill="#244f99" text-anchor="start">Требуют часы</text>
+<text x="823.00" y="232.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">Минимум после удаления</text>
+<text x="823.00" y="258.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">сдвига и общего дрейфа.</text>
+<path d="M822.00 316.00 L852.00 316.00" stroke="#00735c" stroke-width="4" fill="none" stroke-linecap="round" />
+<text x="866.00" y="322.00" font-size="20" font-weight="700" fill="#00735c" text-anchor="start">Сильный отклик</text>
+<text x="823.00" y="354.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">Предел 11,27. Конфликт при</text>
+<text x="823.00" y="380.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">сдвиге меньше 11,93.</text>
+<path d="M822.00 438.00 L852.00 438.00" stroke="#bb431b" stroke-width="4" fill="none" stroke-linecap="round" />
+<text x="866.00" y="444.00" font-size="20" font-weight="700" fill="#bb431b" text-anchor="start">Слабый отклик</text>
+<text x="823.00" y="476.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">Предел 3,53. Ниже минимума</text>
+<text x="823.00" y="502.00" font-size="18" font-weight="400" fill="#132f43" text-anchor="start">даже при свободном сдвиге.</text>
+<text x="40.00" y="648.00" font-size="16" font-weight="400" fill="#445e70" text-anchor="start">Условия пределов     •     доля энергии до 1%     •     периоды до 6 000 суток     •     чистый смешанный отклик     •     без потерь</text>
+</g>
+</svg>

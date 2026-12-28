@@ -1,0 +1,132 @@
+-- Composed exclusions and calibration lower bounds after application of measurement gates.
+-- Instrument and model compilation, existence of calibration witnesses and input data are external.
+import PhysicsCAS.Hierarchy
+
+namespace Generated
+set_option maxHeartbeats 2500000
+set_option linter.unusedVariables false
+
+def claim0 : Prop :=
+  ∀ (f : ℝ → ℝ) (d M : ℝ), HierarchyLaw.Envelope f d M →
+    HierarchyLaw.Contrast f (308563859/25000000 : ℝ) (0 : ℝ) (228/5 : ℝ) (467/10 : ℝ) →
+    HierarchyLaw.Contrast f (48909/500000 : ℝ) (0 : ℝ) (-392/5 : ℝ) (-777/10 : ℝ) →
+    HierarchyLaw.Contrast f (880495703/25000000 : ℝ) (0 : ℝ) (3497/10 : ℝ) (3509/10 : ℝ) →
+    (240896143593/62200000000 : ℝ) ≤ M
+
+private theorem check0 : claim0 := by
+  unfold claim0
+  intro f d M  env c0 c1 c2
+  rcases le_total 0 d with hd|hd
+  · linarith only [hd, (HierarchyLaw.pair env c0).1 hd, (HierarchyLaw.pair env c1).1 hd]
+  · linarith only [hd, (HierarchyLaw.pair env c2).2 hd]
+
+def claim1 : Prop :=
+  ∀ (f : ℝ → ℝ) (W : ℝ), BudgetLaw.Smooth f W →
+      BudgetLaw.Window f (308563859/25000000 : ℝ) (101570901/25000000 : ℝ) (0 : ℝ) (9/10 : ℝ) (93/2 : ℝ) (467/10 : ℝ) (711/10 : ℝ) (717/10 : ℝ) →
+      (4629205979/388972500000 : ℝ) ≤ W
+
+private theorem check1 : claim1 := by
+  unfold claim1
+  intro f W s c0
+  exact BudgetLaw.across s c0 (by norm_num [BudgetLaw.Box, BudgetLaw.Ends, BudgetLaw.Test])
+
+def claim2 : Prop :=
+  0 ≤ (240896143593/62200000000 : ℝ)
+
+private theorem check2 : claim2 := by
+  unfold claim2
+  norm_num
+
+def claim3 : Prop :=
+  ∀ (ι : Type) [Fintype ι] (x v : ℝ → ι → ℝ) (s : ι → ℝ) (H : ι → ι → ℝ) (a c r m d : ℝ),
+    (∀ t i, HasDerivAt (fun z => x z i) (v t i) t) →
+    (∀ t i, HasDerivAt (fun z => v z i) (-s i*x t i) t) →
+    0 < a →
+    a ≤ c →
+    1 ≤ r →
+    r*a ≤ (1 : ℝ)*c →
+    2*Real.pi ≤ a*(6000 : ℝ) →
+    (∀ i, a^2 ≤ s i ∧ s i ≤ (r*a)^2) →
+    BudgetLaw.Bounded H (14/25 : ℝ) →
+    (∀ t, BudgetLaw.norm2 (v t)+BudgetLaw.stored s (x t) ≤ (110094888281644538051874664757721227092167060071854197/137139156911745855712890625000000000000000000000000000000 : ℝ)) →
+    (∀ t, HierarchyLaw.Split H (x t) a c (14/25 : ℝ) (110094888281644538051874664757721227092167060071854197/137139156911745855712890625000000000000000000000000000000 : ℝ) (0 : ℝ)) →
+    HierarchyLaw.Contrast (BudgetLaw.reading H x m d) (308563859/25000000 : ℝ) (0 : ℝ) (228/5 : ℝ) (467/10 : ℝ) →
+    HierarchyLaw.Contrast (BudgetLaw.reading H x m d) (48909/500000 : ℝ) (0 : ℝ) (-392/5 : ℝ) (-777/10 : ℝ) →
+    HierarchyLaw.Contrast (BudgetLaw.reading H x m d) (880495703/25000000 : ℝ) (0 : ℝ) (3497/10 : ℝ) (3509/10 : ℝ) →
+    BudgetLaw.Window (BudgetLaw.reading H x m d) (308563859/25000000 : ℝ) (101570901/25000000 : ℝ) (0 : ℝ) (9/10 : ℝ) (93/2 : ℝ) (467/10 : ℝ) (711/10 : ℝ) (717/10 : ℝ) →
+    False
+
+private theorem check3 : claim3 := by
+  unfold claim3
+  intro ι instI x v s H a c r m d  hx hv ha hc hr hb ht hs hn hw hf p0 p1 p2 q0
+  have am : ∀ y, HierarchyLaw.Envelope (BudgetLaw.reading H x m d) d y → (240896143593/62200000000 : ℝ) ≤ y :=
+    fun y env => check0 _ d y  env p0 p1 p2
+  have bend : ∀ y, BudgetLaw.Smooth (BudgetLaw.reading H x m d) y → (4629205979/388972500000 : ℝ) ≤ y :=
+    fun y smooth => check1 _ y  smooth q0
+  exact HierarchyLaw.turn (k := (12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)) (by norm_num) (by norm_num) (by norm_num)
+    (by norm_num) (by norm_num) (by norm_num) (by norm_num) m d hx hv
+    ha hc hr hb (by norm_num) ht hs hn hw hf am bend
+
+def claim4 : Prop :=
+  1 ≤ (12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ) ∧ ((12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)=1 ∨ (1+(12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)^2)*(110094888281644538051874664757721227092167060071854197/244891351628117599487304687500000000000000000000000000000 : ℝ) ≤ 2*(12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)*(4629205979/388972500000 : ℝ))
+
+private theorem check4 : claim4 := by
+  unfold claim4
+  norm_num
+
+def claim5 : Prop :=
+  (110094888281644538051874664757721227092167060071854197/244891351628117599487304687500000000000000000000000000000 : ℝ)*(1500003229931617559/250000000000000 : ℝ)^2*((1 : ℝ)+(0 : ℝ)*(12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)) ≤ 8*3.14159265358979323846^2*(240896143593/62200000000 : ℝ)*(12951405088203685660669060020890073949665057162116419485121930324888398438551199457/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)
+
+private theorem check5 : claim5 := by
+  unfold claim5
+  norm_num
+
+def claim6 : Prop :=
+  1 ≤ (7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ) ∧ ((7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)=1 ∨ (1+(7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)^2)*(110094888281644538051874664757721227092167060071854197/137139156911745855712890625000000000000000000000000000000 : ℝ) ≤ 2*(7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)*(4629205979/388972500000 : ℝ))
+
+private theorem check6 : claim6 := by
+  unfold claim6
+  norm_num
+
+def claim7 : Prop :=
+  (110094888281644538051874664757721227092167060071854197/137139156911745855712890625000000000000000000000000000000 : ℝ)*(419836594490960831/125000000000000 : ℝ)^2*((1 : ℝ)+(0 : ℝ)*(7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)) ≤ 8*3.14159265358979323846^2*(240896143593/62200000000 : ℝ)*(7247113187785569829343870367589174683080322957388052671599598571085846365021153741/244707908183611314727901817356986971457759724421710323671900000000000000000000000 : ℝ)
+
+private theorem check7 : claim7 := by
+  unfold claim7
+  norm_num
+
+def claim8 : Prop :=
+  ∀ (f : ℝ → ℝ) (d J : ℝ), 0 ≤ J → HierarchyLaw.Envelope f d (3972625339481891667912848621412852217054745926051579178606342039721347730299858749600879196364085831147359333231820800000000000000000000000/1025746434021614229546764032853410474222255148206997442428598001286826797323589047549946386491793833044209290645393240619958963411221886839 : ℝ) →
+    HierarchyLaw.Contrast f (308563859/25000000 : ℝ) (0 : ℝ) (228/5 : ℝ) (467/10 : ℝ) →
+    HierarchyLaw.Contrast f (48909/500000 : ℝ) (0 : ℝ) (-392/5 : ℝ) (-777/10 : ℝ) →
+    HierarchyLaw.Contrast f (880495703/25000000 : ℝ) (0 : ℝ) (3497/10 : ℝ) (3509/10 : ℝ) →
+    False
+
+private theorem check8 : claim8 := by
+  unfold claim8
+  intro f d J hj env c0 c1 c2
+  rcases le_total 0 d with hd|hd
+  · linarith only [hj, hd, (HierarchyLaw.pair env c0).1 hd, (HierarchyLaw.pair env c1).1 hd]
+  · linarith only [hj, hd, (HierarchyLaw.pair env c2).2 hd]
+
+theorem constraints : (((claim0 ∧ claim1) ∧ (claim2 ∧ claim3)) ∧ ((claim4 ∧ claim5) ∧ (claim6 ∧ (claim7 ∧ claim8)))) :=
+  ⟨⟨⟨check0, check1⟩, ⟨check2, check3⟩⟩, ⟨⟨check4, check5⟩, ⟨check6, ⟨check7, check8⟩⟩⟩⟩
+
+end Generated
+#print axioms Generated.constraints
+#print axioms HierarchyLaw.pair
+#print axioms HierarchyLaw.nonnegative
+#print axioms HierarchyLaw.scale
+#print axioms HierarchyLaw.cross
+#print axioms HierarchyLaw.expand
+#print axioms HierarchyLaw.amplitude
+#print axioms HierarchyLaw.ratio
+#print axioms HierarchyLaw.necessary
+#print axioms HierarchyLaw.oscillator
+#print axioms HierarchyLaw.combined
+#print axioms HierarchyLaw.blocks
+#print axioms HierarchyLaw.turn
+#print axioms HierarchyLaw.flat
+#print axioms HierarchyLaw.zero
+#print axioms BudgetLaw.harmonicFamily
+#print axioms BudgetLaw.across

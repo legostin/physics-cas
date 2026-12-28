@@ -1,0 +1,208 @@
+[[steps]]
+name = "toy"
+run = "hierarchy"
+file = "../hierarchy/toy.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "weak"
+observe = "toy"
+file = "../hierarchy/weak.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "shift"
+run = "hierarchy"
+file = "../hierarchy/shift.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "laterSource"
+run = "holdout"
+file = "../holdout/frozen.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "laterData"
+observe = "laterSource"
+file = "../holdout/ptb.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "later"
+export = "laterData"
+via = "hierarchy"
+file = "../hierarchy/later.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "families"
+run = "reciprocity"
+file = "../reciprocity/survey.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "old"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/old.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "standard"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/standard.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "pooled"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/pooled.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "missing"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/missing.toml"
+[steps.expect]
+status = "unresolved"
+"levels.0.status" = "refuted"
+"levels.1.status" = "unresolved"
+
+[[steps]]
+name = "free"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/free.toml"
+[steps.expect]
+status = "unresolved"
+"levels.0.models.mixPNN.status" = "refuted"
+"levels.0.models.mixPPP.status" = "unresolved"
+
+[[steps]]
+name = "ten"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/ten.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "twelve"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/twelve.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "plus"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/plus.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "loose"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/loose.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "slight"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/slight.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "before"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/before.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "after"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/after.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "keep"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/keep.toml"
+[steps.expect]
+status = "unresolved"
+"levels.0.models.mixPNN.status" = "refuted"
+"levels.0.models.mixPPP.status" = "unresolved"
+
+[[steps]]
+name = "lose"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/lose.toml"
+[steps.expect]
+status = "unresolved"
+"levels.0.models.mixPNN.status" = "unresolved"
+
+[[steps]]
+name = "tight"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/tight.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "band"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/band.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "wider"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/wider.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "leak"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/leak.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "broken"
+export = "families"
+via = "hierarchy"
+file = "../hierarchy/broken.toml"
+[steps.expect]
+status = "unresolved"

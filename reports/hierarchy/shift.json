@@ -1,0 +1,220 @@
+{
+  "calibration": {
+    "31250000000000000000000000000000000000000/24674011002723396547044705332232836057929": {
+      "drift": "2",
+      "minimum": "184240110027233965470447053322328360579290/24674011002723396547044705332232836057929",
+      "offsets": {
+        "north": "129946044010893586188178821328931344231716/24674011002723396547044705332232836057929",
+        "south": "314186154038127551658625874651259704811006/24674011002723396547044705332232836057929"
+      },
+      "sides": {
+        "negative": {
+          "minimum": null,
+          "status": "impossible",
+          "steps": [
+            {
+              "credit": "1",
+              "drift": "0",
+              "ids": [
+                1,
+                2
+              ],
+              "lower": "6",
+              "original_gap": "12",
+              "support": [
+                [
+                  5,
+                  "1"
+                ]
+              ]
+            },
+            {
+              "credit": "0",
+              "drift": "0",
+              "ids": [
+                0,
+                1
+              ],
+              "lower": "2",
+              "original_gap": "4",
+              "support": [
+                [
+                  0,
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        "positive": {
+          "drift": "2",
+          "minimum": "184240110027233965470447053322328360579290/24674011002723396547044705332232836057929",
+          "status": "attained",
+          "steps": [
+            {
+              "credit": "1",
+              "drift": "2",
+              "ids": [
+                0,
+                1,
+                2
+              ],
+              "lower": "5",
+              "original_gap": "10",
+              "support": [
+                [
+                  5,
+                  "1/2"
+                ],
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "credit": "1",
+              "drift": "2",
+              "ids": [
+                0,
+                1,
+                2
+              ],
+              "lower": "31250000000000000000000000000000000000000/24674011002723396547044705332232836057929",
+              "original_gap": "10",
+              "support": [
+                [
+                  5,
+                  "1/2"
+                ],
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "status": "attained"
+    }
+  },
+  "format": "physics-cas/hierarchy/1",
+  "input": {
+    "data": {
+      "multiplier": 0,
+      "series": {
+        "north": {
+          "end": [
+            2,
+            2,
+            8,
+            1
+          ],
+          "start": [
+            0,
+            0,
+            4,
+            1
+          ]
+        },
+        "south": {
+          "peak": [
+            1,
+            1,
+            16,
+            1
+          ]
+        }
+      }
+    },
+    "jump": 10,
+    "law": {
+      "fraction": 1,
+      "gain": 1,
+      "period": 10
+    }
+  },
+  "levels": [
+    {
+      "amplitude": {
+        "drift": "2",
+        "lower": "0",
+        "offsets": {
+          "north": "4",
+          "south": "14"
+        },
+        "removed": [],
+        "sides": {
+          "negative": {
+            "cover": [
+              {
+                "credit": "0",
+                "drift": "0",
+                "ids": [
+                  0,
+                  1
+                ],
+                "lower": "2",
+                "original_gap": "4",
+                "support": [
+                  [
+                    0,
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "drift": "0",
+            "lower": "2",
+            "removed": []
+          },
+          "positive": {
+            "cover": [],
+            "drift": "2",
+            "lower": "0",
+            "removed": []
+          }
+        }
+      },
+      "curvature": {
+        "cover": [],
+        "losses": 0,
+        "lower": "0",
+        "removed": []
+      },
+      "losses": 0,
+      "models": {
+        "law": {
+          "amplitude_cap": "31250000000000000000000000000000000000000/24674011002723396547044705332232836057929",
+          "curvature_ratio": "1",
+          "energy": "1",
+          "energy_lower": "0",
+          "fraction_lower": "0",
+          "leak_lower": "0",
+          "norm": "1",
+          "period_lower": "0",
+          "spread_lower": "1",
+          "status": "unresolved"
+        }
+      },
+      "status": "unresolved"
+    }
+  ],
+  "mode": "series",
+  "rows": [
+    [
+      "north",
+      "end"
+    ],
+    [
+      "north",
+      "start"
+    ],
+    [
+      "south",
+      "peak"
+    ]
+  ],
+  "status": "unresolved"
+}

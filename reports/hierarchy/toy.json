@@ -1,0 +1,122 @@
+{
+  "format": "physics-cas/hierarchy/1",
+  "input": {
+    "data": {
+      "multiplier": 0,
+      "series": {
+        "north": {
+          "end": [
+            2,
+            2,
+            8,
+            1
+          ],
+          "start": [
+            0,
+            0,
+            4,
+            1
+          ]
+        },
+        "south": {
+          "peak": [
+            1,
+            1,
+            16,
+            1
+          ]
+        }
+      }
+    },
+    "jump": 0
+  },
+  "levels": [
+    {
+      "amplitude": {
+        "drift": "2",
+        "lower": "5",
+        "offsets": {
+          "north": "9",
+          "south": "9"
+        },
+        "removed": [],
+        "sides": {
+          "negative": {
+            "cover": [
+              {
+                "credit": "1",
+                "drift": "0",
+                "ids": [
+                  1,
+                  2
+                ],
+                "lower": "6",
+                "original_gap": "12",
+                "support": [
+                  [
+                    5,
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "drift": "0",
+            "lower": "6",
+            "removed": []
+          },
+          "positive": {
+            "cover": [
+              {
+                "credit": "1",
+                "drift": "2",
+                "ids": [
+                  0,
+                  1,
+                  2
+                ],
+                "lower": "5",
+                "original_gap": "10",
+                "support": [
+                  [
+                    5,
+                    "1/2"
+                  ],
+                  [
+                    4,
+                    "1/2"
+                  ]
+                ]
+              }
+            ],
+            "drift": "2",
+            "lower": "5",
+            "removed": []
+          }
+        }
+      },
+      "curvature": {
+        "cover": [],
+        "losses": 0,
+        "lower": "0",
+        "removed": []
+      },
+      "losses": 0
+    }
+  ],
+  "mode": "series",
+  "rows": [
+    [
+      "north",
+      "end"
+    ],
+    [
+      "north",
+      "start"
+    ],
+    [
+      "south",
+      "peak"
+    ]
+  ],
+  "status": "forecast"
+}

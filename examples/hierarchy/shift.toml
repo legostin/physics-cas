@@ -1,0 +1,18 @@
+jump = 10
+
+[data]
+multiplier = 0
+
+[data.series]
+
+[data.series.north]
+start = [0, 0, 4, 1]
+end = [2, 2, 8, 1]
+
+[data.series.south]
+peak = [1, 1, 16, 1]
+
+[law]
+gain = 1
+fraction = 1
+period = 10
