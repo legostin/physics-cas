@@ -58,6 +58,8 @@ scripts/origin --replay
 
 [Radiative](radiative.md) searches a library of two orthogonal waves for isometric completions with one-loop masses. [Study 091](../research/091-radiative.md) classifies [all stationary offsets](../reports/radiative/selection.svg) within four specified searches. Eighteen circles suffice for a local minimum passing a necessary small-oscillation clock test. Full trajectories and transverse stabilization require additional tests.
 
+[Exposure](exposure.md) uses finite clock windows and an energy cap to test nonlinear motion without fitting initial conditions. [Study 092](../research/092-exposure.md) combines 128 bounds on motion with 384 bounds on stabilizing other stationary phases. The [upper limits on the gravitational action coefficient](../reports/exposure/bounds.svg) are conditional on the chosen torus, spectrum, matter potential and energy budget.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

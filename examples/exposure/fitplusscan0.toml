@@ -1,0 +1,10 @@
+scale = [0, "1/200"]
+gravity = "66743/1000000000000000"
+response = "8990909627454849/1000000000000000"
+mass_ev = 3000000000
+matter_ev = 20000000000
+kernel = "free"
+scope = "all"
+cut = 192
+stop = 10
+step_ev = 1000

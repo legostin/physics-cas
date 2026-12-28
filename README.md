@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим exposure](docs/exposure.md) связывает нелинейное движение с окнами
+измерений часов. [Исследование 092](research/092-exposure.md) выводит
+[границы шкалы гравитации](reports/exposure/bounds.svg) в модели тора
+по амплитуде сигнала и требованию устойчивости.
+
 [Режим radiative](docs/radiative.md) ищет геометрии, в которых квантовая
 поправка сама задаёт две массы. [Исследование 091](research/091-radiative.md)
 классифицирует [все стационарные сдвиги](reports/radiative/selection.svg)
@@ -776,6 +781,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как ограничить шкалу гравитации по часам
+
+~~~sh
+uv run --locked python -m physics_cas exposure examples/exposure/demo.toml
+uv run --locked python -m physics_cas exposure --replay reports/exposure/fitplusscan0.json
+uv run --locked python -m physics_cas exposure --resume reports/exposure/free.json --read examples/exposure/uniform.toml
+scripts/exposure --replay
+~~~
+
+[Исследование 092](research/092-exposure.md) охватывает все стационарные
+фазы заданной библиотеки. Отдельно показана роль допущений о квантовом
+спектре, доле энергии полей и временных весах измерений.
 
 ## Как искать геометрию с квантовым источником масс
 

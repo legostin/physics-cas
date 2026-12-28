@@ -1,0 +1,7 @@
+extra = 10
+winding = 2
+scale = [0, "1/200"]
+weight = [0, 1]
+sign = 1
+cut = 192
+depth = 6

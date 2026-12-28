@@ -1,0 +1,274 @@
+[[steps]]
+name = "demo"
+run = "exposure"
+file = "../exposure/demo.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/minusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/plusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/minusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/plusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/minusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/plusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/minusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan0"
+export = "minusscan0"
+via = "exposure"
+file = "../exposure/fitminusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusscan1"
+export = "plusscan1"
+via = "exposure"
+file = "../exposure/fitplusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan1"
+export = "minusscan1"
+via = "exposure"
+file = "../exposure/fitminusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip0"
+export = "plusflip0"
+via = "exposure"
+file = "../exposure/fitplusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip0"
+export = "minusflip0"
+via = "exposure"
+file = "../exposure/fitminusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip1"
+export = "plusflip1"
+via = "exposure"
+file = "../exposure/fitplusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip1"
+export = "minusflip1"
+via = "exposure"
+file = "../exposure/fitminusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "zero"
+observe = "visible"
+file = "../exposure/zero.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "free"
+observe = "zero"
+file = "../exposure/free.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "uniform"
+observe = "free"
+file = "../exposure/uniform.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "loose"
+observe = "demo"
+file = "../exposure/loose.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "small"
+observe = "fitplusscan0"
+file = "../exposure/small.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "allLight"
+observe = "small"
+file = "../exposure/allLight.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "passes"
+observe = "fitplusscan0"
+file = "../exposure/passes.toml"
+[steps.expect]
+status = "excluded"

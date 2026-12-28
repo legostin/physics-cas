@@ -46,6 +46,7 @@ ROOTS = (
     "torus",
     "casimir",
     "radiative",
+    "exposure",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -178,6 +179,7 @@ def submit(step, reports):
             "torus",
             "casimir",
             "radiative",
+            "exposure",
             "intensity",
             "amplitude",
             "resilient",
@@ -222,6 +224,9 @@ def submit(step, reports):
     if kind == "torus" and attrs.get("via") == "radiative":
         require(set(attrs) == {"via", "data"})
         return commands.engine("radiative").generate(parent, attrs["data"])
+    if kind == "radiative" and attrs.get("via") == "exposure":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("exposure").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])
