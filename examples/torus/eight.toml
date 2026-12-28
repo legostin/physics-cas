@@ -1,0 +1,11 @@
+mass = "momentum"
+include = true
+winding = 2
+extra = 5
+scale_sq = "1/40000"
+scheme = [8, 1, 3]
+
+[signs]
+Y = 1
+L = 1
+C = -1

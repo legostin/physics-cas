@@ -52,6 +52,8 @@ scripts/origin --replay
 
 [Assay](assay.md) designs pairs of mixtures and derives upper bounds on their discrimination power. [Study 088](../research/088-assay.md) finds [71 of 351 triples](../reports/assay/materials.svg) that can determine the sign of a shared coupling in an affine matter model with four uncertain nuclear coefficients. Element-specific offsets of about 4.37 × 10⁻⁶ can hide the difference for every mixture of the six elements. Measurement examples are synthetic.
 
+[Torus](torus.md) searches for a common geometric origin of periodic mass and gauge responses. [Study 089](../research/089-torus.md) constructs constant-volume profiles with [ten active and five additional radii](../reports/torus/radii.svg) and derives an integer-exponent criterion. This is a kinematic construction. An allowed cubic term can spoil the vacuum hierarchy and a finite ordinary potential cannot enforce the curved surface at all velocities.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

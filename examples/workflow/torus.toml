@@ -1,0 +1,244 @@
+[[steps]]
+name = "demo"
+run = "torus"
+file = "../torus/demo.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "common"
+run = "torus"
+file = "../torus/common.toml"
+[steps.expect]
+status = "common"
+
+[[steps]]
+name = "eight"
+run = "torus"
+file = "../torus/eight.toml"
+[steps.expect]
+status = "gauge"
+
+[[steps]]
+name = "odd"
+run = "torus"
+file = "../torus/odd.toml"
+[steps.expect]
+status = "gauge"
+
+[[steps]]
+name = "coprime"
+run = "torus"
+file = "../torus/coprime.toml"
+[steps.expect]
+status = "gauge"
+
+[[steps]]
+name = "shared"
+run = "torus"
+file = "../torus/shared.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "first"
+run = "torus"
+file = "../torus/first.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "none"
+run = "torus"
+file = "../torus/none.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcweak"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcweak.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srclast"
+export = "seed"
+via = "shield"
+file = "../vacuum/srclast.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "soft"
+export = "srcweak"
+via = "vacuum"
+file = "../vacuum/soft.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "final"
+export = "srclast"
+via = "vacuum"
+file = "../vacuum/final.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "soft0"
+export = "soft"
+via = "torus"
+file = "../torus/soft0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "soft1"
+export = "soft"
+via = "torus"
+file = "../torus/soft1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "final0"
+export = "final"
+via = "torus"
+file = "../torus/final0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "final1"
+export = "final"
+via = "torus"
+file = "../torus/final1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "four"
+observe = "demo"
+file = "../torus/four.toml"
+[steps.expect]
+status = "dimension"
+
+[[steps]]
+name = "short"
+observe = "demo"
+file = "../torus/short.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "loose"
+observe = "demo"
+file = "../torus/loose.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "over"
+observe = "demo"
+file = "../torus/over.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "heavy"
+observe = "scan0"
+file = "../torus/heavy.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "base"
+observe = "scan0"
+file = "../torus/base.toml"
+[steps.expect]
+status = "embedded"

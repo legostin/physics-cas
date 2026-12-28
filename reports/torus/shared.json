@@ -1,0 +1,183 @@
+{
+  "copies": 8,
+  "format": "physics-cas/torus/1",
+  "input": {
+    "extra": 8,
+    "include": true,
+    "mass": "momentum",
+    "scale_sq": "1/40000",
+    "scheme": [
+      4,
+      2,
+      2
+    ],
+    "signs": {
+      "C": -1,
+      "L": 1,
+      "Y": 1
+    },
+    "winding": 2
+  },
+  "kinetic": {
+    "active": "1/1600000000",
+    "active_power": {
+      "harmonic": [
+        4,
+        0
+      ],
+      "indices": [
+        4,
+        0
+      ],
+      "order": 4
+    },
+    "deficit": "39999/1600000000",
+    "extra": {
+      "power": {
+        "harmonic": [
+          2,
+          -2
+        ],
+        "indices": [
+          2,
+          -1
+        ],
+        "order": 3
+      },
+      "shifts": [
+        0,
+        0,
+        2,
+        2,
+        4,
+        4,
+        6,
+        6
+      ],
+      "size": 8,
+      "slope": 2,
+      "squares": [
+        "39999/6400000000",
+        "39999/25600000000"
+      ],
+      "wind": [
+        1,
+        2
+      ]
+    },
+    "minimum": 13,
+    "options": 4,
+    "status": "filled",
+    "target": "1/40000",
+    "tested": 20,
+    "total": 16
+  },
+  "missing": [],
+  "phases": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1/2"
+    ],
+    [
+      "1/4",
+      "1/4"
+    ],
+    [
+      "1/4",
+      "3/4"
+    ],
+    [
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "0"
+    ],
+    [
+      "3/4",
+      "3/4"
+    ],
+    [
+      "3/4",
+      "1/4"
+    ]
+  ],
+  "products": {
+    "cyclotomic": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "distinct": [
+      8,
+      16
+    ],
+    "integer": {
+      "kernels": [
+        2,
+        2
+      ],
+      "kind": "half",
+      "positive": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "product": 4
+    },
+    "masks": {
+      "-1": {
+        "count": 4,
+        "subset": [
+          0,
+          4,
+          5
+        ]
+      },
+      "1": {
+        "count": 4,
+        "subset": [
+          0,
+          1,
+          4
+        ]
+      }
+    },
+    "searched": 128
+  },
+  "sectors": {
+    "C": [
+      0,
+      4,
+      5
+    ],
+    "L": [
+      0,
+      1,
+      4
+    ],
+    "Y": [
+      0,
+      1,
+      4
+    ]
+  },
+  "signs": {
+    "C": -1,
+    "L": 1,
+    "Y": 1
+  },
+  "status": "embedded"
+}

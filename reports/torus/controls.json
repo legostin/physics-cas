@@ -1,0 +1,146 @@
+{
+  "numeric": {
+    "absolute_tolerance": "1e-80",
+    "angles": 3,
+    "digits": 100
+  },
+  "profiles": {
+    "base": 381,
+    "demo": 381,
+    "final0": 381,
+    "final1": 381,
+    "first": 531,
+    "flip0": 381,
+    "flip1": 381,
+    "heavy": 381,
+    "loose": 381,
+    "none": 228,
+    "scan0": 381,
+    "scan1": 381,
+    "shared": 378,
+    "soft0": 381,
+    "soft1": 381
+  },
+  "through_10": {
+    "groups": 86,
+    "subsets_both_policies": 46602
+  },
+  "through_24": {
+    "all": 491,
+    "degree_at_least_four": 243,
+    "five_extra": 8,
+    "five_extra_both": [
+      [
+        5,
+        2,
+        2
+      ],
+      [
+        5,
+        2,
+        3
+      ],
+      [
+        10,
+        1,
+        4
+      ],
+      [
+        10,
+        1,
+        6
+      ],
+      [
+        10,
+        2,
+        4
+      ],
+      [
+        10,
+        2,
+        6
+      ]
+    ],
+    "one_sign": [
+      {
+        "scheme": [
+          4,
+          4,
+          1
+        ],
+        "sign": -1
+      },
+      {
+        "scheme": [
+          4,
+          4,
+          3
+        ],
+        "sign": -1
+      },
+      {
+        "scheme": [
+          8,
+          2,
+          3
+        ],
+        "sign": -1
+      },
+      {
+        "scheme": [
+          8,
+          2,
+          5
+        ],
+        "sign": -1
+      },
+      {
+        "scheme": [
+          16,
+          1,
+          4
+        ],
+        "sign": 1
+      },
+      {
+        "scheme": [
+          16,
+          1,
+          6
+        ],
+        "sign": 1
+      },
+      {
+        "scheme": [
+          16,
+          1,
+          10
+        ],
+        "sign": 1
+      },
+      {
+        "scheme": [
+          16,
+          1,
+          12
+        ],
+        "sign": 1
+      }
+    ],
+    "outcomes": {
+      "both": 98,
+      "conjugate": 96,
+      "odd": 41,
+      "one": 8
+    }
+  },
+  "through_40": {
+    "kinds": {
+      "conjugate": 489,
+      "coprime": 24,
+      "half": 591,
+      "odd": 237
+    },
+    "lattice_tests": 1341
+  }
+}
