@@ -12,7 +12,9 @@ from .mixing_bounds import hardest, scenario
 from .mixing_cover import Cut, balance, check, refine, split, verify
 
 
-def propose(table, jump, energy, speed, u, v, samples=129):
+def propose_weights(
+    table, jump, energy, speed, u, v, samples=129, *, extra=(), rate=0, directions=None
+):
     """Maximize a sampled lower bound on contrast minus quadrature response.
 
     At each iteration add the most adverse rank-one matrix found by eigensolving.
@@ -21,10 +23,20 @@ def propose(table, jump, energy, speed, u, v, samples=129):
     import numpy as np
     from scipy.optimize import linprog
 
+    # Only the originating series sees the affine nuisance and group jumps.
+    # The receiving series has an independent free level, even if a name
+    # happens to be the same in both.
+    source = len(table)
+    table = [*table, *extra]
     size = len(table)
     t = np.array([float(r.t) for r in table])
     signs = np.array([r.side for r in table])
-    bounds = np.array([float(r.side * r.y - speed * r.width) for r in table])
+    bounds = np.array(
+        [
+            float(r.side * r.y - (speed if j < source else rate) * r.width)
+            for j, r in enumerate(table)
+        ]
+    )
     a, b = math.tau * float(u), math.tau * float(v)
     zero = np.zeros((size, 2))
     basis = lambda f: np.array([np.cos(f * t), np.sin(f * t)]).T / f
@@ -35,11 +47,21 @@ def propose(table, jump, energy, speed, u, v, samples=129):
         return np.einsum("ik,il->ikl", x, y) * (float(energy) / 2)
 
     # Reversing q absorbs the other sign of the off-diagonal coefficient.
-    theta = np.linspace(0, math.pi, samples)[:, None, None, None]
-    mats = np.cos(theta) * (outer(x, x) - outer(y, y)) + np.sin(theta) * (outer(x, y) + outer(y, x))
-    keys = sorted({r.group for r in table})
-    groups = np.array([[r.group == g for r in table] for g in keys]) * signs
-    equal = [np.ones(size), signs, t * signs]
+    if directions is None:
+        theta = np.linspace(0, math.pi, samples)[:, None, None, None]
+        m, h = np.cos(theta), np.sin(theta)
+    else:
+        m, h = np.array([(a / r, b / r) for a, b, r in directions]).T[:, :, None, None, None]
+    mats = m * (outer(x, x) - outer(y, y)) + h * (outer(x, y) + outer(y, x))
+    keys = sorted({r.group for r in table[:source]})
+    groups = (
+        np.array([[j < source and r.group == g for j, r in enumerate(table)] for g in keys]) * signs
+    )
+    raw = signs.copy()
+    raw[source:] = 0
+    equal = [np.ones(size), raw, t * raw]
+    if extra:
+        equal.append(signs - raw)
     if jump is None:
         equal.extend(groups[:-1])
     k = len(keys) if jump else 0
@@ -73,12 +95,19 @@ def propose(table, jump, energy, speed, u, v, samples=129):
             break
         p = vectors[i, :, -1]
         add(signs * np.einsum("i,kij,j->k", p, mats[i], p))
-    support = [j for j in range(size) if abs(w[j]) > 1e-8]
+    return w
+
+
+def propose(table, jump, energy, speed, u, v, samples=129):
+    w = propose_weights(table, jump, energy, speed, u, v, samples)
+    if w is None:
+        return None
+    support = [j for j, c in enumerate(w) if abs(c) > 1e-8]
     if len(support) < 2:
         return None
     lo = min(support, key=lambda i: table[i].t)
     hi = max(support, key=lambda i: table[i].t)
-    if t[lo] == t[hi]:
+    if table[lo].t == table[hi].t:
         return None
     rounded = [round(float(x) * 10**8) for x in w]
     weights = balance(table, rounded, lo, hi)

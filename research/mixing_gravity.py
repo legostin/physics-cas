@@ -12,7 +12,11 @@ from .mixing_inputs import RESPONSE, ROOT, trial
 
 
 def mission(name):
-    w = Wave.load(trial(name)["wave"])
+    return mission_wave(trial(name)["wave"])
+
+
+def mission_wave(wave):
+    w = Wave.load(wave)
     norm = (norm2(w.p) + norm2(w.q)) / RESPONSE
     meta = json.loads((ROOT / "reports/anchor/source.json").read_text())["mission"]
     q, a, d, h = list(coefficients())[-1]

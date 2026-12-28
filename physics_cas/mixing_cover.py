@@ -138,6 +138,10 @@ def positive(a, b, c, d, e, f, g, h, i, j):
 
 
 def covers_vertex(left, right, U, V, C, n):
+    return supports(left, right, U, V, C, polygon(n))
+
+
+def supports(left, right, U, V, C, directions):
     a, b, c = U
     d, e, f = V
     g, h, i, j = C
@@ -154,7 +158,7 @@ def covers_vertex(left, right, U, V, C, n):
             -i * q,
             -j * q,
         )
-        for p, q, r in polygon(n)
+        for p, q, r in directions
     )
 
 
@@ -170,8 +174,12 @@ class Cut:
     @classmethod
     def make(cls, rows, weights, speed, jump, energy):
         y = cost(rows, weights, speed, jump)
-        check(y > 0 and energy > 0)
-        times = tuple(r.t for r in rows)
+        return cls.from_bound(tuple(r.t for r in rows), weights, y, energy)
+
+    @classmethod
+    def from_bound(cls, times, weights, y, energy):
+        """Enclose a linear functional after eliminating any nuisance parameters."""
+        check(y > 0 and energy > 0 and len(times) == len(weights))
         total = sum(map(abs, weights))
         trig_error = Q(5 * total, UNIT)
         moment = sum(abs(w) * t * t for w, t in zip(weights, times, strict=True))

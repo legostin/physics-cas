@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">Насколько длинный период нужен для переноса между часами</title>
+<desc id="desc">У каждой строки слева красная граница исключения, справа один проверенный пример. Для совместимости во всём окне исключены периоды до 9700 суток, есть пример при 9725,61 суток.</desc>
+<rect width="1200" height="670" fill="#fcfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="53" fill="#132d42" font-size="30" font-weight="700" text-anchor="start">Какой период нужен двум часам для общего сигнала?</text>
+<text x="43.00" y="92" fill="#435c70" font-size="18" font-weight="400" text-anchor="start">102 измерения E3/Sr при k = 2  ·  11 измерений E3/E2 с требованием не уступить постоянному уровню</text>
+<path d="M44.00 139 L78.00 139" stroke="#b04925" stroke-width="6"/>
+<text x="91.00" y="145" fill="#b04925" font-size="17" font-weight="600" text-anchor="start">Исключено включительно</text>
+<path d="M399.00 139 L435.00 139" stroke="#435c70" stroke-width="3"/>
+<text x="449.00" y="145" fill="#435c70" font-size="17" font-weight="400" text-anchor="start">Остаётся проверить</text>
+<circle cx="743" cy="139" r="6" fill="#006f6b"/>
+<text x="761.00" y="145" fill="#006f6b" font-size="17" font-weight="600" text-anchor="start">Пример после подбора по обоим рядам</text>
+<path d="M275.00 190 L275.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="275.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">8400</text>
+<path d="M373.00 190 L373.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="373.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">8600</text>
+<path d="M471.00 190 L471.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="471.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">8800</text>
+<path d="M569.00 190 L569.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="569.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">9000</text>
+<path d="M667.00 190 L667.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="667.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">9200</text>
+<path d="M765.00 190 L765.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="765.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">9400</text>
+<path d="M863.00 190 L863.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="863.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">9600</text>
+<path d="M961.00 190 L961.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="961.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">9800</text>
+<path d="M1059.00 190 L1059.00 472" stroke="#d4dce1" stroke-width="1"/>
+<text x="1059.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">10000</text>
+<text x="1127.00" y="497" fill="#435c70" font-size="16" font-weight="400" text-anchor="middle">сутки</text>
+<text x="44.00" y="240" fill="#132d42" font-size="19" font-weight="650" text-anchor="start">Где-то в окне</text>
+<path d="M275.00 234 L446.50 234" stroke="#b04925" stroke-width="6"/>
+<path d="M446.50 234 L513.51 234" stroke="#435c70" stroke-width="3"/>
+<path d="M446.50 224 L446.50 244" stroke="#b04925" stroke-width="3"/>
+<text x="440.50" y="219" fill="#b04925" font-size="18" font-weight="700" text-anchor="end">8750</text>
+<circle cx="513.51" cy="234" r="7" fill="#006f6b" stroke="white" stroke-width="2"/>
+<text x="522.51" y="219" fill="#006f6b" font-size="18" font-weight="700" text-anchor="start">8886,74</text>
+<text x="44.00" y="335" fill="#132d42" font-size="19" font-weight="650" text-anchor="start">В центре</text>
+<path d="M275.00 329 L716.00 329" stroke="#b04925" stroke-width="6"/>
+<path d="M716.00 329 L756.78 329" stroke="#435c70" stroke-width="3"/>
+<path d="M716.00 319 L716.00 339" stroke="#b04925" stroke-width="3"/>
+<text x="710.00" y="314" fill="#b04925" font-size="18" font-weight="700" text-anchor="end">9300</text>
+<circle cx="756.78" cy="329" r="7" fill="#006f6b" stroke="white" stroke-width="2"/>
+<text x="765.78" y="314" fill="#006f6b" font-size="18" font-weight="700" text-anchor="start">9383,23</text>
+<text x="44.00" y="430" fill="#132d42" font-size="19" font-weight="650" text-anchor="start">Во всём окне</text>
+<path d="M275.00 424 L912.00 424" stroke="#b04925" stroke-width="6"/>
+<path d="M912.00 424 L924.55 424" stroke="#435c70" stroke-width="3"/>
+<path d="M912.00 414 L912.00 434" stroke="#b04925" stroke-width="3"/>
+<text x="906.00" y="409" fill="#b04925" font-size="18" font-weight="700" text-anchor="end">9700</text>
+<circle cx="924.55" cy="424" r="7" fill="#006f6b" stroke="white" stroke-width="2"/>
+<text x="933.55" y="409" fill="#006f6b" font-size="18" font-weight="700" text-anchor="start">9725,61</text>
+<rect x="40" y="529" width="1120" height="111" rx="8" fill="#edf1f4"/>
+<text x="62.00" y="563" fill="#132d42" font-size="19" font-weight="700" text-anchor="start">Короткие периоды исключены для всех фаз и углов смешивания в заданной модели.</text>
+<text x="62.00" y="593" fill="#435c70" font-size="16" font-weight="400" text-anchor="start">Условие относится к более медленной из двух мод при доле энергии до 1 %. Слева шкала обрезана.</text>
+<text x="62.00" y="618" fill="#435c70" font-size="16" font-weight="400" text-anchor="start">Точка подтверждает один набор параметров. Между границами могут оставаться разрывы.</text>
+</g></svg>

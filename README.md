@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим predict](docs/predict.md) проверяет, что целое семейство моделей
+обязано показать в другом приборе. В [исследовании 081](research/081-predict.md)
+он исключает короткие периоды и использует оставшуюся область для поиска
+[проверяемого примера](reports/predict/curve.svg).
+
 [Режим relay](docs/relay.md) переносит предсказание в другой прибор и
 вычисляет, при каких коэффициентах отклика оно проходит проверку.
 В [исследовании 080](research/080-relay.md) обе траектории проходят
@@ -720,6 +725,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить все допустимые фазы и углы
+
+~~~sh
+mkdir -p build/predict
+uv run --locked python -m physics_cas predict examples/predict/size_base.toml --json build/predict/request.json
+uv run --locked python -m physics_cas predict --resume build/predict/request.json --read examples/predict/size_proof.toml
+scripts/predict --replay
+~~~
+
+[Исследование 081](research/081-predict.md) сопоставляет два измерительных ряда,
+вычисляет [границы периода](reports/predict/curve.svg) и проверяет примеры
+после подбора по обоим рядам.
 
 ## Как проверить перенос на другие часы
 

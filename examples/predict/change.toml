@@ -1,0 +1,6 @@
+sampling = "some"
+
+[target]
+first = ["-40", "1/2"]
+last = ["585", "1/2"]
+maximum = "3"

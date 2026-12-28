@@ -36,6 +36,8 @@ scripts/origin --replay
 
 [Relay](relay.md) transfers fixed waveforms to other instruments. In [study 080](../research/080-relay.md), both frozen predictions and the null pass two additional PTB series. On E3/E2 any nonzero nonnegative mixture needs a wider tolerance than the constant control with a common level. [Response curves](../reports/relay/ranges.svg), sign changes and deletion checks are exploratory.
 
+[Predict](predict.md) checks implications across an entire two-mode family. In [study 081](../research/081-predict.md) every source-compatible pair with periods up to 7910 days has the wrong ordering on the active E3/E2 measurements. For full windows and fixed response, matching the constant control is excluded through 9700 days. A refit works at 9725.607 days. [Bounds and examples](../reports/predict/curve.svg) are exploratory.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

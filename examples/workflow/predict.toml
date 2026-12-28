@@ -1,0 +1,232 @@
+[[steps]]
+name = "frozen"
+run = "relay"
+file = "../relay/frozen.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "opened"
+observe = "frozen"
+file = "../relay/standard.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "order_base"
+export = "opened"
+via = "predict"
+file = "../predict/compare.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "order"
+observe = "order_base"
+file = "../predict/order_proof.toml"
+[steps.expect]
+status = "implied"
+
+[[steps]]
+name = "origin"
+run = "mixing"
+file = "../predict/source.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "size_base"
+export = "origin"
+via = "predict"
+file = "../predict/change.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "size"
+observe = "size_base"
+file = "../predict/size_proof.toml"
+[steps.expect]
+status = "implied"
+
+[[steps]]
+name = "fixed_base"
+run = "predict"
+file = "../predict/fixed_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "fixed"
+observe = "fixed_base"
+file = "../predict/fixed_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "some_base"
+run = "predict"
+file = "../predict/some_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "some"
+observe = "some_base"
+file = "../predict/some_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "centers_base"
+run = "predict"
+file = "../predict/centers_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "centers"
+observe = "centers_base"
+file = "../predict/centers_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "entire_base"
+run = "predict"
+file = "../predict/entire_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "entire"
+observe = "entire_base"
+file = "../predict/entire_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "joint_base"
+run = "predict"
+file = "../predict/joint_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "joint"
+observe = "joint_base"
+file = "../predict/joint_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "wider_base"
+run = "predict"
+file = "../predict/wider_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "wider"
+observe = "wider_base"
+file = "../predict/wider_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "jump_base"
+run = "predict"
+file = "../predict/jump_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "jump"
+observe = "jump_base"
+file = "../predict/jump_proof.toml"
+[steps.expect]
+status = "incompatible"
+
+[[steps]]
+name = "short_base"
+run = "predict"
+file = "../predict/short_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "short"
+observe = "short_base"
+file = "../predict/short_wave.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "mid_base"
+run = "predict"
+file = "../predict/mid_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "mid"
+observe = "mid_base"
+file = "../predict/mid_wave.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "fast_base"
+run = "predict"
+file = "../predict/fast_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "fast"
+observe = "fast_base"
+file = "../predict/fast_wave.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "long_base"
+run = "predict"
+file = "../predict/long_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "long"
+observe = "long_base"
+file = "../predict/long_wave.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "drop_base"
+run = "predict"
+file = "../predict/drop_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "drop"
+observe = "drop_base"
+file = "../predict/drop_wave.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "first_base"
+run = "predict"
+file = "../predict/first_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "first"
+observe = "first_base"
+file = "../predict/first_wave.toml"
+[steps.expect]
+status = "counterexample"

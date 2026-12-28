@@ -75,7 +75,7 @@ def integral(n):
     ]
 
 
-def minors(cut, box, n, energy):
+def minors(cut, box, n, energy, *, sector=None):
     a, b, c, d = box
     du, dv = (b - a) ** 2, (d - c) ** 2
     z = 2 * cut.bound * TAU_LO**2 / energy
@@ -95,7 +95,9 @@ def minors(cut, box, n, energy):
         A, B, C, D, E, F, G, H, I, J = [entry(i, j) for i in range(4) for j in range(i, 4)]
         L = floor((z * u * u - slack1) * UNIT**2)
         R = floor((z * v * v - slack2) * UNIT**2)
-        for x, y, h in integral(n):
+        if sector is not None:
+            check(L > 0 and R > 0)
+        for x, y, h in integral(n) if sector is None else sector:
             confirm(
                 R * h + x * A,
                 y * B,

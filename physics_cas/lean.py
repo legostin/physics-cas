@@ -306,6 +306,7 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
                 "PhysicsCAS.Alignment",
                 "PhysicsCAS.Mixing",
                 "PhysicsCAS.Relay",
+                "PhysicsCAS.Predict",
                 "PhysicsCAS.Sweep",
                 "PhysicsCAS.Intensity",
                 "PhysicsCAS.Amplitude",
