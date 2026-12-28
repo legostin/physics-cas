@@ -1,0 +1,8 @@
+windows = [[0, "0.0001", 1, -1, "clock"], [0, "0.0001", 1, 1, "clock"], [1, "0.0001", 3, -1, "clock"], [1, "0.0001", 3, 1, "clock"]]
+sampling = "free"
+baseline = [-21, 1]
+direction = "lower"
+pivot = 1
+limit = 256
+spread = 0
+bands = [{ period = ["0.999", "1.001"], amplitude = 10, drive = "0.01", error = "0.01", origin = 0 }]

@@ -1,0 +1,94 @@
+{
+  "by": "phase",
+  "far": {
+    "amplitude": "10",
+    "duration": "4999/5000",
+    "indices": [
+      3,
+      0
+    ],
+    "jump": "0",
+    "margin": "14979/5000",
+    "slope": "-21"
+  },
+  "format": "physics-cas/phase/1",
+  "input": {
+    "bands": [
+      {
+        "amplitude": 10,
+        "drive": "0.01",
+        "error": "0.01",
+        "origin": 0,
+        "period": [
+          "0.999",
+          "1.001"
+        ]
+      }
+    ],
+    "baseline": [
+      -21,
+      2
+    ],
+    "direction": "lower",
+    "limit": 256,
+    "pivot": 1,
+    "sampling": "free",
+    "spread": 0,
+    "windows": [
+      [
+        0,
+        "0.0001",
+        1,
+        -1,
+        "clock"
+      ],
+      [
+        0,
+        "0.0001",
+        1,
+        1,
+        "clock"
+      ],
+      [
+        1,
+        "0.0001",
+        3,
+        -1,
+        "clock"
+      ],
+      [
+        1,
+        "0.0001",
+        3,
+        1,
+        "clock"
+      ]
+    ]
+  },
+  "status": "open",
+  "tests": [
+    {
+      "band": {
+        "amplitude": "10",
+        "drive": "1/100",
+        "error": "1/100",
+        "origin": "0",
+        "period": [
+          "999/1000",
+          "1001/1000"
+        ]
+      },
+      "cells": [],
+      "status": "open",
+      "unresolved": {
+        "box": [
+          "1000/1001",
+          "5951860375/5957812224",
+          "0",
+          "1/268435456"
+        ],
+        "path": "000000000000000000000000000000000000000000000000"
+      }
+    }
+  ]
+}

@@ -21,7 +21,7 @@ def digest(rows):
     return hashlib.sha256(lab.encode(rows).encode()).hexdigest()
 
 
-def audit(raw):
+def compile_bounds(raw, labels, windows):
     check(len(raw) == 94 and load("order_base") == source(raw, "order")[0])
     series = observations(raw, "all", 102)
     check(
@@ -35,7 +35,7 @@ def audit(raw):
     ref = index["r009"][4]
     out = []
     selected = set()
-    for label, r in zip(LABELS, WINDOWS, strict=True):
+    for label, r in zip(labels, windows, strict=True):
         t, l, h, a, b, g, k = index[label]
         check(t == (l + h) / 2)
         s = r[3]
@@ -46,7 +46,7 @@ def audit(raw):
         check(s * weak <= s * value)
         out.append(Row(t - 58280, (h - l) / 2, weak, s, g).record())
         selected.add(label)
-    check(out == WINDOWS)
+    check(out == windows)
     return {
         "archive": SOURCE,
         "sha256": HASH,
@@ -56,6 +56,10 @@ def audit(raw):
         "conditions": len(out),
         "contrast_sha256": digest(out),
     }
+
+
+def audit(raw):
+    return compile_bounds(raw, LABELS, WINDOWS)
 
 
 if __name__ == "__main__":

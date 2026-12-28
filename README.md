@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим phase](docs/phase.md) проверяет произвольное усреднение внутри окон.
+В [исследовании 095](research/095-phase.md) сохраняется
+[ограничение на линейный тренд](reports/phase/windows.svg).
+
 [Режим drift](docs/drift.md) ограничивает общий линейный тренд для всех
 начальных состояний. В [исследовании 094](research/094-drift.md)
 [проверены непрерывные полосы частот](reports/drift/trend.svg).
@@ -789,6 +793,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как учесть неизвестное время работы часов
+
+~~~sh
+uv run --locked python -m physics_cas phase examples/phase/demo.toml
+uv run --locked python -m physics_cas phase --replay reports/phase/lower.json
+uv run --locked python -m physics_cas phase --resume reports/phase/demo.json --read examples/phase/up.toml
+scripts/phase --replay
+~~~
+
+[Исследование 095](research/095-phase.md) разрешает каждой строке своё
+распределение времени измерения. Для пяти выбранных геометрий даже
+в этих условиях необходим положительный линейный фон.
 
 ## Как проверить необходимость тренда
 

@@ -1,0 +1,156 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "allFive"
+export = "heavy"
+via = "drift"
+file = "../drift/allFive.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "demo"
+run = "phase"
+file = "../phase/demo.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "lower"
+export = "allFive"
+via = "phase"
+file = "../phase/lower.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "up"
+observe = "demo"
+file = "../phase/up.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "exact"
+observe = "demo"
+file = "../phase/exact.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "wide"
+observe = "demo"
+file = "../phase/wide.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "few"
+observe = "lower"
+file = "../phase/few.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "common"
+observe = "lower"
+file = "../phase/common.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "upper"
+observe = "lower"
+file = "../phase/upper.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "tighter"
+observe = "upper"
+file = "../phase/tighter.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "reduced"
+observe = "lower"
+file = "../phase/reduced.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "early"
+observe = "lower"
+file = "../phase/early.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "large"
+observe = "lower"
+file = "../phase/large.toml"
+[steps.expect]
+status = "open"

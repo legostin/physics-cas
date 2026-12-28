@@ -199,7 +199,8 @@ def describe(s, t, c, K, radii, curve):
     return info | {"slow": slow, "status": "bounded"}
 
 
-def physical(spec, rows, loose, slopes, short, split):
+def regions(spec, short, split, C):
+    """Common barrier estimates for a supplied lower bound on curvature."""
     src = spec["source"]
     samples, t, _, _ = exposure.setup(src)
     ids = spec["picks"]
@@ -214,14 +215,6 @@ def physical(spec, rows, loose, slopes, short, split):
     check(0 < mass.lo <= mass.hi <= 10**20)
     sign = src["source"]["sign"]
     G, H, M = map(Q, (src["gravity"], src["matter_ev"], src["mass_ev"]))
-    C, indices = curvature(rows)
-    out = {
-        "curvature": str(C),
-        "endpoints": list(indices),
-        "signal": str(t.signal),
-        "budget": str(t.energy),
-        "cases": [],
-    }
     for code in ids:
         model = which[tuple(code)]
         n = model["dimension"]
@@ -233,7 +226,6 @@ def physical(spec, rows, loose, slopes, short, split):
         test = replace(t, height=K.lo, weight=(H / mass.lo) ** 4 / abs(g), uniform=False)
         s = compile_spectrum(model, t.scale.power(2), sign, src["cut"], src["stop"])
         item = {"id": code, "dimension": n, "count": g}
-        out["cases"].append(item)
         if (
             s["status"] != "bounded"
             or s["d"] != 4
@@ -242,6 +234,7 @@ def physical(spec, rows, loose, slopes, short, split):
             or s["absorbed"]
         ):
             item.update(status="open", by="spectrum")
+            yield item, test, s
             continue
         c = estimates(s, t.scale.hi, Q(1, 8), Q(5, 2), Q(1, 4)) or estimates(
             s, t.scale.hi, Q(1, 10), Q(9, 5), Q(1, 8)
@@ -249,6 +242,7 @@ def physical(spec, rows, loose, slopes, short, split):
         p = partition(c, test, 4) if c else None
         if not p:
             item.update(status="open", by="split")
+            yield item, test, s
             continue
         high_box = high(c, test, 4, False, p)
         cap = min(t.scale.hi, Q(p["cross"][1]))
@@ -259,6 +253,20 @@ def physical(spec, rows, loose, slopes, short, split):
             high_amplitude=high_box["amplitude"],
             well=[str(c["kx"]), str(c["ky"])],
         )
+        yield item, test, s
+
+
+def physical(spec, rows, loose, slopes, short, split):
+    C, indices = curvature(rows)
+    records = list(regions(spec, short, split, C))
+    t = records[0][1]
+    out = {
+        "curvature": str(C),
+        "endpoints": list(indices),
+        "signal": str(t.signal),
+        "budget": str(t.energy),
+        "cases": [v[0] for v in records],
+    }
     if any(item["status"] == "open" for item in out["cases"]):
         return out | {"status": "open", "by": "dynamics"}
     high_limit = max(Q(r["high_amplitude"]) for r in out["cases"])

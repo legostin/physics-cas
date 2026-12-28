@@ -64,6 +64,8 @@ scripts/origin --replay
 
 [Drift](drift.md) bounds the affine background over continuous frequency bands. [Study 094](../research/094-drift.md) treats all allowed initial states of five torus geometries. For a common calibration and an every-instant tolerance, a fit needs a [positive trend](../reports/drift/trend.svg) strictly between 10 and 30 in units of 10⁻²¹ per day. Geometry S fails even for arbitrary positive averages. The model does not explain the trend.
 
+[Phase](phase.md) bounds a common slope with arbitrary nonnegative exposure in each observation window. [Study 095](../research/095-phase.md) tests the five geometries from 093. Even with unknown timing they need a [positive drift](../reports/phase/windows.svg). The necessary interval is (1.4, 50) for a shared calibration or (1, 60) for an offset spread up to 10⁻¹⁸, in units of 10⁻²¹ per day.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
