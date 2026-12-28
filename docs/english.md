@@ -42,6 +42,8 @@ scripts/origin --replay
 
 [Vacuum](vacuum.md) tests a common exponential mass source. [Study 083](../research/083-vacuum.md) rules out [all 35 minimal groups](../reports/vacuum/stability.svg) within a stated parameter range. For two skew eight-sector groups the origin is a saddle at every positive scale in this model. Ten-sector alternatives predict a frequency hierarchy and pass one necessary curvature test. The assumed potential is not derived from QCD.
 
+[Evolve](evolve.md) bounds nonlinear trajectories and propagates them to other clocks and free fall. In [study 084](../research/084-evolve.md) a ten-sector potential passes all 102 E3/Sr windows under the stated assumptions. A constant requires less tolerance in both additional clock series. A [three-date test](../reports/evolve/prediction.svg) distinguishes fixed trajectories. Its predictions are sensitive to the initial state.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

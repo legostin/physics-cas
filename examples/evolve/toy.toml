@@ -1,0 +1,14 @@
+horizon = 4
+padding = "1/100"
+
+[potential]
+
+[potential.finite]
+modes = [[1, 0, 1], [0, 1, 4]]
+budget = 6
+radius_sq = 1000000
+
+[initial]
+reference = 0
+p = [1, 0]
+q = [0, 1]

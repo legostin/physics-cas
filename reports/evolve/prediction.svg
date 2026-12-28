@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+<title id="title">Как отличить модели с общим источником двух масс</title>
+<desc id="desc">Вычисленные интервалы контраста трёх измерений часов для двух групп и прямой. Справа приведён прогноз разности ускорений за те же трое суток. Наблюдений здесь нет.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="48" y="46" font-size="15" fill="#007965" font-weight="700" text-anchor="start">PHYSICS CAS    /    084   ·   ПРОГНОЗ ДЛЯ ФИКСИРОВАННЫХ ТРАЕКТОРИЙ</text>
+<text x="48" y="100" font-size="36" fill="#142f42" font-weight="700" text-anchor="start">Два способа проверить одну модель</text>
+<text x="48" y="137" font-size="19" fill="#516774" font-weight="400" text-anchor="start">Три измерения в 2027 году с интервалом 32 суток. Результаты рассчитаны до получения данных.</text>
+<path d="M48 166L1152 166" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="48" y="208" font-size="24" fill="#142f42" font-weight="700" text-anchor="start">Часы  ·  Yb⁺ E3 / Sr</text>
+<text x="48" y="241" font-size="16" fill="#516774" font-weight="400" text-anchor="start">Второе показание минус полусумма первого и третьего</text>
+<text x="48" y="264" font-size="16" fill="#516774" font-weight="400" text-anchor="start">в абсолютных единицах 10⁻¹⁸</text>
+<path d="M681 183L681 553" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<path d="M223 283L223 452" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="223" y="477" font-size="15" fill="#516774" font-weight="400" text-anchor="middle">−8</text>
+<path d="M311 283L311 452" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="311" y="477" font-size="15" fill="#516774" font-weight="400" text-anchor="middle">−6</text>
+<path d="M399 283L399 452" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="399" y="477" font-size="15" fill="#516774" font-weight="400" text-anchor="middle">−4</text>
+<path d="M487 283L487 452" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="487" y="477" font-size="15" fill="#516774" font-weight="400" text-anchor="middle">−2</text>
+<path d="M575 283L575 452" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<text x="575" y="477" font-size="15" fill="#516774" font-weight="400" text-anchor="middle">0</text>
+<text x="48" y="316" font-size="16" fill="#245998" font-weight="700" text-anchor="start">200 МэВ, 20 ГэВ</text>
+<rect x="219" y="300" width="90" height="20" rx="3" fill="#245998" opacity="0.19"/>
+<path d="M219 301L219 319" fill="none" stroke="#245998" stroke-width="2"/>
+<path d="M309 301L309 319" fill="none" stroke="#245998" stroke-width="2"/>
+<path d="M262 310L266 310" fill="none" stroke="#245998" stroke-width="20"/>
+<text x="321" y="315" font-size="15" fill="#245998" font-weight="600" text-anchor="start">−7,10 … −7,05</text>
+<text x="48" y="375" font-size="16" fill="#007965" font-weight="700" text-anchor="start">7 МэВ</text>
+<rect x="321" y="359" width="89" height="20" rx="3" fill="#007965" opacity="0.19"/>
+<path d="M321 360L321 378" fill="none" stroke="#007965" stroke-width="2"/>
+<path d="M410 360L410 378" fill="none" stroke="#007965" stroke-width="2"/>
+<path d="M364 369L367 369" fill="none" stroke="#007965" stroke-width="20"/>
+<text x="422" y="374" font-size="15" fill="#007965" font-weight="600" text-anchor="start">−4,77 … −4,76</text>
+<text x="48" y="434" font-size="16" fill="#516774" font-weight="700" text-anchor="start">Прямая</text>
+<rect x="531" y="418" width="88" height="20" rx="3" fill="#516774" opacity="0.19"/>
+<path d="M531 419L531 437" fill="none" stroke="#516774" stroke-width="2"/>
+<path d="M619 419L619 437" fill="none" stroke="#516774" stroke-width="2"/>
+<path d="M574 428L576 428" fill="none" stroke="#516774" stroke-width="20"/>
+<text x="519" y="433" font-size="15" fill="#516774" font-weight="600" text-anchor="end">0</text>
+<text x="48" y="514" font-size="16" fill="#516774" font-weight="400" text-anchor="start">Яркая метка — прогноз. Полоса включает ошибку ±0,50</text>
+<text x="48" y="537" font-size="16" fill="#516774" font-weight="400" text-anchor="start">у каждого из трёх показаний. Линейный дрейф сокращается.</text>
+<text x="711" y="208" font-size="24" fill="#142f42" font-weight="700" text-anchor="start">Свободное падение</text>
+<text x="711" y="241" font-size="16" fill="#516774" font-weight="400" text-anchor="start">Пара TA6V и PtRh в поле Земли</text>
+<text x="711" y="264" font-size="16" fill="#516774" font-weight="400" text-anchor="start">Параметр Этвёша η в единицах 10⁻¹⁸</text>
+<text x="861" y="310" font-size="16" fill="#516774" font-weight="600" text-anchor="middle">23 окт.</text>
+<text x="969" y="310" font-size="16" fill="#516774" font-weight="600" text-anchor="middle">24 ноя.</text>
+<text x="1077" y="310" font-size="16" fill="#516774" font-weight="600" text-anchor="middle">26 дек.</text>
+<path d="M711 320L1151 320" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<circle cx="717" cy="339" r="5" stroke="white" stroke-width="2" fill="#007965"/>
+<text x="731" y="344" font-size="16" fill="#007965" font-weight="700" text-anchor="start">7 МэВ</text>
+<text x="861" y="344" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">0,876</text>
+<text x="969" y="344" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">0,802</text>
+<text x="1077" y="344" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">0,706</text>
+<path d="M711 360L1151 360" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<circle cx="717" cy="379" r="5" stroke="white" stroke-width="2" fill="#245998"/>
+<text x="731" y="384" font-size="16" fill="#245998" font-weight="700" text-anchor="start">200 МэВ</text>
+<text x="861" y="384" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,849</text>
+<text x="969" y="384" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,757</text>
+<text x="1077" y="384" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,631</text>
+<path d="M711 400L1151 400" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<circle cx="717" cy="419" r="5" stroke="white" stroke-width="2" fill="#245998"/>
+<text x="731" y="424" font-size="16" fill="#245998" font-weight="700" text-anchor="start">20 ГэВ</text>
+<text x="861" y="424" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,863</text>
+<text x="969" y="424" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,770</text>
+<text x="1077" y="424" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">1,644</text>
+<path d="M711 440L1151 440" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<circle cx="717" cy="459" r="5" stroke="white" stroke-width="2" fill="#a84121"/>
+<text x="731" y="464" font-size="16" fill="#a84121" font-weight="700" text-anchor="start">D = +5</text>
+<text x="861" y="464" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">2,478</text>
+<text x="969" y="464" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">2,305</text>
+<text x="1077" y="464" font-size="17" fill="#142f42" font-weight="500" text-anchor="middle">2,186</text>
+<text x="711" y="514" font-size="16" fill="#516774" font-weight="400" text-anchor="start">Даны середины расчётных интервалов.</text>
+<text x="711" y="537" font-size="15" fill="#516774" font-weight="400" text-anchor="start">В последней строке взят другой знак связи при 200 МэВ.</text>
+<rect x="48" y="573" width="1104" height="109" rx="6" fill="#e5efec"/>
+<text x="68" y="609" font-size="21" fill="#142f42" font-weight="700" text-anchor="start">23.10.2027  ·  24.11.2027  ·  26.12.2027</text>
+<text x="1130" y="609" font-size="17" fill="#007965" font-weight="700" text-anchor="end">21 870 вариантов расписания</text>
+<text x="68" y="641" font-size="17" fill="#142f42" font-weight="400" text-anchor="start">Зазор между прогнозами часов до ошибок прибора составляет 2,284 × 10⁻¹⁸.</text>
+<text x="68" y="665" font-size="15" fill="#516774" font-weight="400" text-anchor="start">Для каждого окна задан центр в полдень UTC и длительность до суток. Другие траектории могут дать иной результат.</text>
+</g></svg>

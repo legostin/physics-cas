@@ -4,6 +4,8 @@ Richard Lange, Nils Huntemann, Johannes M. Rahm, Christian Sanner, Han Shao, Bur
 
 [The original ZIP](lange2021.zip) is reproduced without modification under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The original `Data/README.txt` includes author affiliations and funding information. The same license applies to the derived measurement tables in [examples/relay](../../examples/relay/). We converted values and uncertainties to fractional units of $10^{-18}$, assigned row identifiers and added assumed time windows. These transformations and the analysis are our own. No endorsement by the original authors is implied.
 
+The same derived rows and attribution apply to the inputs [direct](../../examples/evolve/direct.toml) and [reflected](../../examples/evolve/reflected.toml) and their copies in the corresponding reports.
+
 SHA-256 `3f38135ebfab1375391195c282aa1980a76657ba9125b59e6e1cb85695a400e6`
 
 The original acknowledgement refers to the experimental project.

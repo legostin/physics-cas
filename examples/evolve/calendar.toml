@@ -1,0 +1,8 @@
+first = "122875/2"
+days = 334
+step = 90
+radius = "1/2"
+
+[families]
+light = ["low"]
+large = ["base", "high"]

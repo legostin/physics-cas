@@ -1,0 +1,189 @@
+[[steps]]
+name = "toy"
+run = "evolve"
+file = "../evolve/toy.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "coarse"
+run = "evolve"
+file = "../evolve/coarse.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "example"
+observe = "toy"
+file = "../evolve/record.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "minus"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "plus"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "base"
+export = "minus"
+via = "evolve"
+file = "../evolve/base.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "high"
+export = "minus"
+via = "evolve"
+file = "../evolve/high.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "low"
+export = "minus"
+via = "evolve"
+file = "../evolve/low.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "flip"
+export = "plus"
+via = "evolve"
+file = "../evolve/flip.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "outside"
+export = "minus"
+via = "evolve"
+file = "../evolve/outside.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "up"
+export = "minus"
+via = "evolve"
+file = "../evolve/up.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "down"
+export = "minus"
+via = "evolve"
+file = "../evolve/down.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "near"
+export = "minus"
+via = "evolve"
+file = "../evolve/near.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "edge"
+export = "minus"
+via = "evolve"
+file = "../evolve/edge.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "center"
+export = "minus"
+via = "evolve"
+file = "../evolve/center.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "baseClocks"
+observe = "base"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "highClocks"
+observe = "high"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "lowClocks"
+observe = "low"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "flipClocks"
+observe = "flip"
+file = "../evolve/reflected.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "edgeClocks"
+observe = "edge"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "nearClocks"
+observe = "near"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "forecast"
+join = ['low', 'base', 'high']
+via = "evolve"
+file = "../evolve/calendar.toml"
+[steps.expect]
+status = "separated"

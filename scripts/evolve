@@ -1,0 +1,39 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/evolve
+mode=${1:-}
+if [ "$mode" = --source ] && [ "$#" -eq 2 ]; then
+    mkdir -p "$out"
+    exec uv run --locked python -m research.evolve_source "$2" "$out" --compare
+fi
+usage() {
+    echo 'Usage: scripts/evolve [--replay|--verify|--source ptb.zip]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.evolve_checks "$out" --verify
+else
+    uv run --locked python -m research.evolve_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy example coarse base high low flip outside up down near edge center baseClocks highClocks lowClocks flipClocks edgeClocks nearClocks forecast controls; do
+    record reports/evolve "$name.json"
+done
+record reports/workflow evolve.json
+record reports/evolve prediction.svg
+for name in toy example coarse base high low flip outside up down near edge center baseClocks highClocks lowClocks flipClocks edgeClocks nearClocks forecast; do
+    record examples/evolve "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi
