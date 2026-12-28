@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="704" viewBox="0 0 1260 704" role="img" aria-labelledby="title desc">
+<title id="title">Четыре сравнения часов PTB и прогнозы из исследования 075</title>
+<desc id="desc">Слева прогнозы целиком при допуске двух неопределённостей. Справа совместимые формы с одинаковым постоянным фоном 586 при одной неопределённости.</desc>
+<rect width="1260" height="704" fill="#f7f9fa"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="40" y="40" font-size="16" font-weight="700" fill="#415c6b" text-anchor="start">PHYSICS CAS     /     076      •      PTB     /     Yb⁺ (E3) и Sr4</text>
+<text x="40" y="84" font-size="34" font-weight="700" fill="#122c40" text-anchor="start">Что именно не выдержало проверки на новых часах?</text>
+<text x="40" y="117" font-size="19" font-weight="400" fill="#415c6b" text-anchor="start">По вертикали отложено отклонение отношения частот от 1,4959916185449 в единицах 10⁻¹⁸.</text>
+<rect x="38" y="149" width="582" height="471" rx="12" fill="#fff" stroke="#d3dfe6"/>
+<text x="62" y="186" font-size="25" font-weight="700" fill="#122c40" text-anchor="start">Полный прогноз</text>
+<text x="62" y="214" font-size="17" font-weight="400" fill="#415c6b" text-anchor="start">Все параметры зафиксированы. Допуск ±2u.</text>
+<path d="M111.00 509.00 L588.00 509.00" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="514.0" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">500</text>
+<path d="M111.00 471.57 L588.00 471.57" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="476.57142857142856" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">550</text>
+<path d="M111.00 434.14 L588.00 434.14" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="439.14285714285717" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">600</text>
+<path d="M111.00 396.71 L588.00 396.71" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="401.7142857142857" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">650</text>
+<path d="M111.00 359.29 L588.00 359.29" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="364.28571428571433" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">700</text>
+<path d="M111.00 321.86 L588.00 321.86" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="326.8571428571429" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">750</text>
+<path d="M111.00 284.43 L588.00 284.43" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="289.42857142857144" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">800</text>
+<path d="M111.00 247.00 L588.00 247.00" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="98" y="252.0" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">850</text>
+<path d="M166.00 481.19 L166.00 406.56" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M158.00 481.19 L174.00 481.19" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M158.00 406.56 L174.00 406.56" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="166" cy="443.87" r="5" fill="#007966"/>
+<text x="166" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C0</text>
+<text x="166" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">04.2023</text>
+<path d="M130.00 479.17 L130.00 479.17" stroke="#5d6977" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="130" cy="479.17" r="3.5" fill="#5d6977"/>
+<path d="M148.00 356.94 L148.00 356.79" stroke="#85508f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="148" cy="356.94" r="3.5" fill="#85508f"/>
+<path d="M184.00 332.07 L184.00 331.38" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M202.00 329.87 L202.00 329.85" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="202" cy="329.87" r="3.5" fill="#34569d"/>
+<path d="M288.00 456.11 L288.00 431.78" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M280.00 456.11 L296.00 456.11" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M280.00 431.78 L296.00 431.78" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="288" cy="443.95" r="5" fill="#007966"/>
+<text x="288" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C1</text>
+<text x="288" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">03.2024</text>
+<path d="M252.00 479.17 L252.00 479.17" stroke="#5d6977" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="252" cy="479.17" r="3.5" fill="#5d6977"/>
+<path d="M270.00 334.46 L270.00 333.07" stroke="#85508f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M306.00 295.96 L306.00 294.84" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M324.00 306.52 L324.00 302.80" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M410.00 459.26 L410.00 433.13" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M402.00 459.26 L418.00 459.26" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M402.00 433.13 L418.00 433.13" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="410" cy="446.19" r="5" fill="#007966"/>
+<text x="410" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C2</text>
+<text x="410" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">10.2024</text>
+<path d="M374.00 479.17 L374.00 479.17" stroke="#5d6977" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="374" cy="479.17" r="3.5" fill="#5d6977"/>
+<path d="M392.00 318.98 L392.00 317.89" stroke="#85508f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M428.00 286.27 L428.00 281.00" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M446.00 283.92 L446.00 282.13" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M532.00 452.30 L532.00 431.56" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M524.00 452.30 L540.00 452.30" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M524.00 431.56 L540.00 431.56" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="532" cy="441.93" r="5" fill="#007966"/>
+<text x="532" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C3</text>
+<text x="532" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">02.2025</text>
+<path d="M496.00 479.17 L496.00 479.17" stroke="#5d6977" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="496" cy="479.17" r="3.5" fill="#5d6977"/>
+<path d="M514.00 308.76 L514.00 308.18" stroke="#85508f" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M550.00 271.48 L550.00 268.47" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M568.00 272.74 L568.00 271.55" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="62" y="600" font-size="18" font-weight="700" fill="#122c40" text-anchor="start">Все четыре прогноза исключены на серии.</text>
+<rect x="640" y="149" width="582" height="471" rx="12" fill="#fff" stroke="#d3dfe6"/>
+<text x="664" y="186" font-size="25" font-weight="700" fill="#122c40" text-anchor="start">После замены фона</text>
+<text x="664" y="214" font-size="17" font-weight="400" fill="#415c6b" text-anchor="start">Общий уровень 586, без дрейфа. Допуск ±1u.</text>
+<path d="M713.00 509.00 L1190.00 509.00" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="514.0" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">550</text>
+<path d="M713.00 471.57 L1190.00 471.57" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="476.57142857142856" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">560</text>
+<path d="M713.00 434.14 L1190.00 434.14" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="439.14285714285717" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">570</text>
+<path d="M713.00 396.71 L1190.00 396.71" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="401.7142857142857" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">580</text>
+<path d="M713.00 359.29 L1190.00 359.29" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="364.28571428571433" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">590</text>
+<path d="M713.00 321.86 L1190.00 321.86" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="326.8571428571429" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">600</text>
+<path d="M713.00 284.43 L1190.00 284.43" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="289.42857142857144" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">610</text>
+<path d="M713.00 247.00 L1190.00 247.00" stroke="#d3dfe6" stroke-width="1" fill="none" stroke-linecap="round"/>
+<text x="700" y="252.0" font-size="15" font-weight="400" fill="#415c6b" text-anchor="end">620</text>
+<path d="M768.00 463.90 L768.00 277.13" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M760.00 463.90 L776.00 463.90" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M760.00 277.13 L776.00 277.13" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="768" cy="370.51" r="5" fill="#007966"/>
+<text x="768" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C0</text>
+<text x="768" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">04.2023</text>
+<path d="M726.00 374.26 L738.00 374.26" stroke="#5d6977" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M786.00 390.80 L786.00 388.28" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M804.00 371.73 L804.00 370.95" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M890.00 401.39 L890.00 340.38" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M882.00 401.39 L898.00 401.39" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M882.00 340.38 L898.00 340.38" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="890" cy="370.89" r="5" fill="#007966"/>
+<text x="890" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C1</text>
+<text x="890" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">03.2024</text>
+<path d="M848.00 374.26 L860.00 374.26" stroke="#5d6977" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M908.00 357.11 L908.00 343.97" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M926.00 390.95 L926.00 380.78" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1012.00 414.87 L1012.00 349.37" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M1004.00 414.87 L1020.00 414.87" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M1004.00 349.37 L1020.00 349.37" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="1012" cy="382.12" r="5" fill="#007966"/>
+<text x="1012" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C2</text>
+<text x="1012" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">10.2024</text>
+<path d="M970.00 374.26 L982.00 374.26" stroke="#5d6977" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M1030.00 395.34 L1030.00 375.74" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1048.00 378.77 L1048.00 363.17" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1134.00 386.80 L1134.00 334.77" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M1126.00 386.80 L1142.00 386.80" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M1126.00 334.77 L1142.00 334.77" stroke="#007966" stroke-width="2" fill="none" stroke-linecap="round"/>
+<circle cx="1134" cy="360.78" r="5" fill="#007966"/>
+<text x="1134" y="540" font-size="17" font-weight="700" fill="#122c40" text-anchor="middle">C3</text>
+<text x="1134" y="563" font-size="14" font-weight="400" fill="#415c6b" text-anchor="middle">02.2025</text>
+<path d="M1092.00 374.26 L1104.00 374.26" stroke="#5d6977" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M1152.00 384.28 L1152.00 372.83" stroke="#b84817" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M1170.00 381.94 L1170.00 372.43" stroke="#34569d" stroke-width="7" fill="none" stroke-linecap="round"/>
+<text x="664" y="600" font-size="18" font-weight="700" fill="#007966" text-anchor="start">Все три формы допускают этот фон.</text>
+<circle cx="45" cy="651.00" r="5" fill="#007966"/>
+<text x="60" y="657" font-size="17" font-weight="400" fill="#122c40" text-anchor="start">измерение</text>
+<circle cx="255" cy="651.00" r="5" fill="#5d6977"/>
+<text x="270" y="657" font-size="17" font-weight="400" fill="#122c40" text-anchor="start">постоянная</text>
+<circle cx="480" cy="651.00" r="5" fill="#85508f"/>
+<text x="495" y="657" font-size="17" font-weight="400" fill="#122c40" text-anchor="start">прямая</text>
+<circle cx="654" cy="651.00" r="5" fill="#b84817"/>
+<text x="669" y="657" font-size="17" font-weight="400" fill="#122c40" text-anchor="start">long</text>
+<circle cx="810" cy="651.00" r="5" fill="#34569d"/>
+<text x="825" y="657" font-size="17" font-weight="400" fill="#122c40" text-anchor="start">decade</text>
+<text x="40" y="687" font-size="15" font-weight="400" fill="#415c6b" text-anchor="start">Цветные отрезки у моделей охватывают всё окно кампании. u — полная стандартная неопределённость. Шкалы различаются.</text>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+[series]
+
+[series.NPL_E3_PTB_Sr3]
+rocit20 = [59630, 59676, 590, 560, 5]
+
+[series.NPL_E3_SYRTE_Sr2]
+rocit21 = [59630, 59676, 660, 480, 5]
+
+[series.PTB_E3_NPL_Sr1]
+rocit22 = [59630, 59676, 510, 250, 5]
+
+[series.PTB_E3_SYRTE_Sr2]
+rocit23 = [59630, 59676, 940, 150, 5]

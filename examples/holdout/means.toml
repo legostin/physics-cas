@@ -1,0 +1,7 @@
+[series]
+
+[series.PTB_E3_Sr4]
+weighted = [60059, 60727, "588.1", "6.5", "0.05"]
+
+[series.PTB_E3_Sr3_new]
+laserTwo = [60919, 61041, 570, 15, "0.5"]

@@ -1,0 +1,38 @@
+primary = 2
+levels = [1, 2, 3]
+
+[models]
+
+[models.long]
+reference = 58400
+period = 131
+slow = 100000000
+offset = "541.7"
+drift = "0.12"
+cos = "8.1"
+sin = "0.3"
+slow_center = 0
+
+[models.decade]
+reference = 58400
+period = "130.7"
+slow = 6000
+offset = "541.566"
+drift = "0.11865"
+cos = "7.968"
+sin = "0.229"
+slow_center = -127
+
+[models.affine]
+reference = 58400
+offset = "7538457635769/13924604000"
+drift = "612139/6278000"
+
+[models.constant]
+reference = 58400
+offset = "3482219657/6450375"
+drift = "0"
+
+[scale]
+base = "14959916185449/10000000000000"
+unit = "1/1000000000000000000"

@@ -1,0 +1,30 @@
+{
+  "format": "physics-cas/holdout/1",
+  "input": {
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "flat": {
+        "drift": 0,
+        "offset": 0,
+        "reference": 0
+      },
+      "pulse": {
+        "cos": 4,
+        "drift": 0,
+        "offset": 0,
+        "period": 4,
+        "reference": 0,
+        "sin": 0,
+        "slow": 8,
+        "slow_center": 0
+      }
+    },
+    "primary": 2
+  },
+  "rules_sha256": "0410eed16617ac77bc18e080af9c25e04c6ac10dc072971df0620c3c252cc5b4",
+  "status": "forecast"
+}

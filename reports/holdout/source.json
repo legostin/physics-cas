@@ -1,0 +1,140 @@
+{
+  "archives": {
+    "march": {
+      "NPL_YbE3-NPL_Sr1": {
+        "adev_1s": 3260,
+        "birge": "1.09",
+        "correction": "11/390625000000000000",
+        "days": 19,
+        "files": 19,
+        "first": "60016.515451",
+        "last": "60034.454016",
+        "mean": "19995655791598088929250826299525001175785171/35525055770085438221540110855000000000000",
+        "name": "marchEight",
+        "noise_upper": "17767/5",
+        "reference": "642121496772645118522185/429228004229872992467107",
+        "site": "5.2",
+        "valid_seconds": 910415
+      },
+      "NPL_YbE3-PTB_Sr3_CombKnoten": {
+        "files": 15,
+        "omitted": "no_published_total"
+      },
+      "PTB_Yb_CombKnoten-NPL_Sr1": {
+        "adev_1s": 1090,
+        "birge": "2.15",
+        "correction": "243/200000000000000000",
+        "days": 29,
+        "files": 35,
+        "first": "60018.485729",
+        "last": "60063.999988",
+        "mean": "3035057585252185278829115297201879599399197/5417200795784381063328864025600000000000",
+        "name": "marchTen",
+        "noise_upper": "4687/2",
+        "reference": "642121496772645118522185/429228004229872992467107",
+        "site": "5.1",
+        "valid_seconds": 631040
+      },
+      "PTB_Yb_CombKnoten-PTB_Sr3_CombKnoten": {
+        "adev_1s": 1020,
+        "birge": "1.97",
+        "correction": "0",
+        "days": 36,
+        "files": 36,
+        "first": "60009.749965",
+        "last": "60064.000000",
+        "mean": "1060653278989400931322472025712586481683579769/1667250336830095664639983720100000000000000",
+        "name": "uncorrected",
+        "noise_upper": "2555547097/1000000",
+        "reference": "642121496772645118522185/429228004229872992467107",
+        "site": "4.8",
+        "valid_seconds": 1553720
+      }
+    },
+    "rocit": {
+      "NPL-Yb+(E3)-NPL-Sr1": {
+        "adev_1s": 6360,
+        "birge": "1.05",
+        "correction": "281/10000000000000000000",
+        "days": 20,
+        "files": 20,
+        "first": "59647.726586",
+        "last": "59670.347188",
+        "mean": "1257669164671197184435753451957286247966423/2397748111878863623325625000000000000000",
+        "name": "rocitSeven",
+        "noise_upper": "6678",
+        "reference": "6421214967726451199999999999/4292280042298729900000000000",
+        "site": "5.2",
+        "valid_seconds": 715032
+      },
+      "PTB_Yb_CombKnoten-PTB_Sr3_CombKnoten": {
+        "adev_1s": 1090,
+        "birge": "1.90",
+        "correction": "0",
+        "days": 24,
+        "files": 24,
+        "first": "59638.335370",
+        "last": "59674.999988",
+        "mean": "21760545751391445687166477033161668677977803210087301427/33028370603231589439312500000000000000000000000000000",
+        "name": "rocitEight",
+        "noise_upper": "2071",
+        "reference": "3210607483863225000000000001/2146140021149365000000000000",
+        "site": "4.8",
+        "valid_seconds": 1231173
+      },
+      "PTB_Yb_CombKnoten-SYRTE_Sr2": {
+        "adev_1s": 2210,
+        "birge": "5.33",
+        "correction": "3043/500000000000000000",
+        "days": 31,
+        "files": 31,
+        "first": "59638.540162",
+        "last": "59670.718484",
+        "mean": "99996240005983006208446412835897249086168968997/111536291890146246137250000000000000000000000",
+        "name": "rocitNine",
+        "noise_upper": "117793/10",
+        "reference": "3210607483863225000000000001/2146140021149365000000000000",
+        "site": "5.4",
+        "valid_seconds": 1039413
+      }
+    }
+  },
+  "files": {
+    "2402.16807.pdf": {
+      "sha256": "d5f64d9a0b7bd80d0a52029e451f2b23cdcbb8d2c0241e3975a51c94671d6fb0",
+      "source": "https://arxiv.org/pdf/2402.16807"
+    },
+    "2505.06763.pdf": {
+      "sha256": "ec4fbc6cd9daf9339ffd30a64fa6143a9d1e245d0eee70a0243eaa7d639516fa",
+      "source": "https://arxiv.org/pdf/2505.06763"
+    },
+    "2604.27963.pdf": {
+      "sha256": "40288680230a89d7ba014e2ac3f1a5af8d0d33699e6f4b7e5a682d4cd1dc4676",
+      "source": "https://arxiv.org/pdf/2604.27963"
+    },
+    "2608.01916.pdf": {
+      "sha256": "7120023d86298f74b86661154a6db58ff8d2e2aa071e133d1035fbe8ee87f0b6",
+      "source": "https://arxiv.org/pdf/2608.01916"
+    },
+    "2612.18825.pdf": {
+      "sha256": "27cd6359be940063d2665fdf7b53c1cf677cbae6cc1b9c110739f4cbc601fe87",
+      "source": "https://arxiv.org/pdf/2612.18825"
+    },
+    "march.zip": {
+      "sha256": "1da17551f7a4920d5c1cd3df82d19ff28fc5afbadbd8390810af77393aed4989",
+      "source": "https://zenodo.org/api/records/16539534/files/March%202023%20campaign%20results.zip/content"
+    },
+    "rocit.zip": {
+      "sha256": "6168e24a0c29ce0929e9651460f11ea77f151176e1ba3d0fe3428e1e08bd56bd",
+      "source": "https://zenodo.org/api/records/17107693/files/ROCIT%20campaign%20results.zip/content"
+    },
+    "schwarz.pdf": {
+      "sha256": "1b08fc0641d518442aa7ffb0df68cbc32f8dcec4dd67eab781a11ce668fbc378",
+      "source": "https://www.ptb.de/cms/fileadmin/internet/fachabteilungen/abteilung_4/4.3_quantenoptik_und_laengeneinheit/Doktorhuete/2020-2023/Dissertationen/Thesis_Roman_Schwarz.pdf"
+    }
+  },
+  "forecast": "a6170eb2b6047f23804baaba8035f7b03fff43cb8ff74239e8db1915d7239174",
+  "frozen": "de917e7ff3735e08f2ee725507e47121006e6592",
+  "ptb": "58cfad17eb015df9a4097b3df33ff9ed3ad1f6d32a839cc80e68710703458a17",
+  "rules": "4ec7e928e614eea6b68f9e2baae2edf725b813216ae397b52617133501f9b874"
+}

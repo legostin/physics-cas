@@ -1,0 +1,2108 @@
+{
+  "format": "physics-cas/holdout/1",
+  "input": {
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "affine": {
+        "drift": "612139/6278000",
+        "offset": "7538457635769/13924604000",
+        "reference": 58400
+      },
+      "constant": {
+        "drift": "0",
+        "offset": "3482219657/6450375",
+        "reference": 58400
+      },
+      "decade": {
+        "cos": "7.968",
+        "drift": "0.11865",
+        "offset": "541.566",
+        "period": "130.7",
+        "reference": 58400,
+        "sin": "0.229",
+        "slow": 6000,
+        "slow_center": -127
+      },
+      "long": {
+        "cos": "8.1",
+        "drift": "0.12",
+        "offset": "541.7",
+        "period": 131,
+        "reference": 58400,
+        "sin": "0.3",
+        "slow": 100000000,
+        "slow_center": 0
+      }
+    },
+    "primary": 2,
+    "scale": {
+      "base": "14959916185449/10000000000000",
+      "unit": "1/1000000000000000000"
+    },
+    "series": {
+      "PTB_E3_SYRTE_Sr2": {
+        "rocitNine": [
+          59638,
+          59671,
+          897,
+          32,
+          "0.5"
+        ]
+      },
+      "PTB_E3_Sr3_old": {
+        "hausser": [
+          60370,
+          60401,
+          615,
+          9,
+          "0.5"
+        ],
+        "laserOne": [
+          60735,
+          60857,
+          632,
+          8,
+          "0.5"
+        ],
+        "rocitEight": [
+          59638,
+          59675,
+          659,
+          8,
+          "0.5"
+        ],
+        "schwarz": [
+          59215,
+          59580,
+          658,
+          22,
+          "0.5"
+        ],
+        "uncorrected": [
+          60009,
+          60065,
+          "636.2",
+          "6.4",
+          "0.05"
+        ]
+      }
+    }
+  },
+  "models": {
+    "affine": {
+      "rejected": [
+        "PTB_E3_SYRTE_Sr2",
+        "PTB_E3_Sr3_old"
+      ],
+      "required": [
+        "1901431850939/111396832000",
+        "1901431850939/111396832000"
+      ],
+      "series": {
+        "PTB_E3_SYRTE_Sr2": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "2773694934389/13924604000",
+                  "shift": "812161753843/3481151000",
+                  "status": "possible",
+                  "upper": "744719819271/2784920800"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "2328107606389/13924604000",
+                  "shift": "812161753843/3481151000",
+                  "status": "possible",
+                  "upper": "833837284871/2784920800"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "1882520278389/13924604000",
+                  "shift": "812161753843/3481151000",
+                  "status": "possible",
+                  "upper": "922954750471/2784920800"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "3219282262389/445587328000",
+              "3219282262389/445587328000"
+            ],
+            "rows": {
+              "rocitNine": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59671",
+                    "9264125223611/13924604000",
+                    "9264125223611/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "1843864064329/2784920800",
+                    "1843864064329/2784920800"
+                  ],
+                  "outer": [
+                    "1843864064329/2784920800",
+                    "9264125223611/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "2773694934389/13924604000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "2328107606389/13924604000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "1882520278389/13924604000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "1843864064329/2784920800",
+                  "9264125223611/13924604000"
+                ],
+                "required": [
+                  "3219282262389/445587328000",
+                  "3219282262389/445587328000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "separated": [
+              "rocitNine"
+            ],
+            "status": "insufficient"
+          }
+        },
+        "PTB_E3_Sr3_old": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "35582367/313900",
+                  "lower": "-211601218819/13924604000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "hausser",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-99935267/2096852000",
+                    "upper": "-30400637/1197528500"
+                  },
+                  "status": "refuted",
+                  "upper": "-1790035018939/13924604000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "30559967/313900",
+                  "lower": "-322998050819/13924604000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-474010101/6654680000",
+                    "upper": "-3719137/1197528500"
+                  },
+                  "status": "refuted",
+                  "upper": "-1678638186939/13924604000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "25537567/313900",
+                  "lower": "-434394882819/13924604000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-574458101/6654680000",
+                    "upper": "22962363/1197528500"
+                  },
+                  "status": "refuted",
+                  "upper": "-1567241354939/13924604000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "1901431850939/111396832000",
+              "1901431850939/111396832000"
+            ],
+            "rows": {
+              "hausser": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60401",
+                    "10255263964071/13924604000",
+                    "10255263964071/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "60370",
+                    "10213174510709/13924604000",
+                    "10213174510709/13924604000"
+                  ],
+                  "outer": [
+                    "10213174510709/13924604000",
+                    "10255263964071/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1517259312709/13924604000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "1391937876709/13924604000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "1266616440709/13924604000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "10213174510709/13924604000",
+                  "10255263964071/13924604000"
+                ],
+                "required": [
+                  "1642580748709/125321436000",
+                  "1642580748709/125321436000"
+                ]
+              },
+              "laserOne": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60857",
+                    "10874386245783/13924604000",
+                    "10874386245783/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "60735",
+                    "10708743880939/13924604000",
+                    "10708743880939/13924604000"
+                  ],
+                  "outer": [
+                    "10708743880939/13924604000",
+                    "10874386245783/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1790035018939/13924604000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "1678638186939/13924604000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "1567241354939/13924604000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "10708743880939/13924604000",
+                  "10874386245783/13924604000"
+                ],
+                "required": [
+                  "1901431850939/111396832000",
+                  "1901431850939/111396832000"
+                ]
+              },
+              "rocitEight": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59675",
+                    "9269556120819/13924604000",
+                    "9269556120819/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "1843864064329/2784920800",
+                    "1843864064329/2784920800"
+                  ],
+                  "outer": [
+                    "1843864064329/2784920800",
+                    "9269556120819/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "2": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "3": {
+                    "gap": "0",
+                    "status": "possible"
+                  }
+                },
+                "native": [
+                  "1843864064329/2784920800",
+                  "9269556120819/13924604000"
+                ],
+                "required": [
+                  "7208796729/22279366400",
+                  "7208796729/22279366400"
+                ]
+              },
+              "schwarz": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59580",
+                    "9140572312129/13924604000",
+                    "9140572312129/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "59215",
+                    "8645002941899/13924604000",
+                    "8645002941899/13924604000"
+                  ],
+                  "outer": [
+                    "8645002941899/13924604000",
+                    "9140572312129/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "2": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "3": {
+                    "gap": "0",
+                    "status": "possible"
+                  }
+                },
+                "native": [
+                  "8645002941899/13924604000",
+                  "9140572312129/13924604000"
+                ],
+                "required": [
+                  "14854817871/306341288000",
+                  "14854817871/306341288000"
+                ]
+              },
+              "uncorrected": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60065",
+                    "9799068598599/13924604000",
+                    "9799068598599/13924604000"
+                  ],
+                  "minimum_sample": [
+                    "60009",
+                    "9723036037687/13924604000",
+                    "9723036037687/13924604000"
+                  ],
+                  "outer": [
+                    "9723036037687/13924604000",
+                    "9799068598599/13924604000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "774389277087/13924604000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "685271811487/13924604000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "596154345887/13924604000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "9723036037687/13924604000",
+                  "9799068598599/13924604000"
+                ],
+                "required": [
+                  "863506742687/89117465600",
+                  "863506742687/89117465600"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "rocitEight",
+                    "hausser",
+                    "-26/763",
+                    null
+                  ],
+                  [
+                    "laserOne",
+                    "hausser",
+                    null,
+                    "-1/334"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "drift": "-9/763",
+                "offset": "1002739/1526",
+                "status": "possible"
+              },
+              "3": {
+                "cells": 1,
+                "drift": "0",
+                "offset": "1277/2",
+                "status": "possible"
+              }
+            },
+            "separated": [
+              "schwarz",
+              "rocitEight",
+              "uncorrected",
+              "hausser",
+              "laserOne"
+            ],
+            "status": "possible",
+            "uniform": {
+              "offsets": {
+                "3": [
+                  "1269/2",
+                  "1285/2"
+                ]
+              },
+              "shapes": {
+                "hausser": [
+                  "0",
+                  "0"
+                ],
+                "laserOne": [
+                  "0",
+                  "0"
+                ],
+                "rocitEight": [
+                  "0",
+                  "0"
+                ],
+                "schwarz": [
+                  "0",
+                  "0"
+                ],
+                "uncorrected": [
+                  "0",
+                  "0"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "status": "refuted"
+    },
+    "constant": {
+      "rejected": [
+        "PTB_E3_SYRTE_Sr2",
+        "PTB_E3_Sr3_old"
+      ],
+      "required": [
+        "2484745597/165129600",
+        "2484745597/165129600"
+      ],
+      "series": {
+        "PTB_E3_SYRTE_Sr2": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "4188259061/12900750",
+                  "shift": "2303766718/6450375",
+                  "status": "possible",
+                  "upper": "5026807811/12900750"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "3775435061/12900750",
+                  "shift": "2303766718/6450375",
+                  "status": "possible",
+                  "upper": "5439631811/12900750"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "3362611061/12900750",
+                  "shift": "2303766718/6450375",
+                  "status": "possible",
+                  "upper": "5852455811/12900750"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "4601083061/412824000",
+              "4601083061/412824000"
+            ],
+            "rows": {
+              "rocitNine": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59638",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "4188259061/12900750",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "3775435061/12900750",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "3362611061/12900750",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "4601083061/412824000",
+                  "4601083061/412824000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "separated": [
+              "rocitNine"
+            ],
+            "status": "insufficient"
+          }
+        },
+        "PTB_E3_Sr3_old": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "hausser"
+                  ],
+                  "gap": "26",
+                  "lower": "1427498561/12900750",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "hausser",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-1/334",
+                    "upper": "-26/763"
+                  },
+                  "status": "refuted",
+                  "upper": "1092079061/12900750"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "schwarz",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "hausser"
+                  ],
+                  "gap": "9",
+                  "lower": "1324292561/12900750",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "uncorrected",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-671/13400",
+                    "upper": "-9/763"
+                  },
+                  "status": "refuted",
+                  "upper": "1208185811/12900750"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "schwarz",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "hausser"
+                  ],
+                  "lower": "1221086561/12900750",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "uncorrected",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-959/13400",
+                    "upper": "8/695"
+                  },
+                  "shift": "1272689561/12900750",
+                  "status": "possible",
+                  "upper": "1324292561/12900750"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "schwarz",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "2484745597/165129600",
+              "2484745597/165129600"
+            ],
+            "rows": {
+              "hausser": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60370",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "60370",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "846964811/12900750",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "730858061/12900750",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "614751311/12900750",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "963071561/116106750",
+                  "963071561/116106750"
+                ]
+              },
+              "laserOne": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60735",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "60735",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1079178311/12900750",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "975972311/12900750",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "872766311/12900750",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "1182384311/103206000",
+                  "1182384311/103206000"
+                ]
+              },
+              "rocitEight": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59638",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1427498561/12900750",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "1324292561/12900750",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "1221086561/12900750",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "1530704561/103206000",
+                  "1530704561/103206000"
+                ]
+              },
+              "schwarz": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "59215",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "59215",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1233987311/12900750",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "950170811/12900750",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "666354311/12900750",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "1517803811/283816500",
+                  "1517803811/283816500"
+                ]
+              },
+              "uncorrected": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "60009",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "minimum_sample": [
+                    "60009",
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ],
+                  "outer": [
+                    "3482219657/6450375",
+                    "3482219657/6450375"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "2319615997/25801500",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "2154486397/25801500",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "1989356797/25801500",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "3482219657/6450375",
+                  "3482219657/6450375"
+                ],
+                "required": [
+                  "2484745597/165129600",
+                  "2484745597/165129600"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "rocitEight",
+                    "hausser",
+                    "-26/763",
+                    null
+                  ],
+                  [
+                    "laserOne",
+                    "hausser",
+                    null,
+                    "-1/334"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "drift": "-9/763",
+                "offset": "1002739/1526",
+                "status": "possible"
+              },
+              "3": {
+                "cells": 1,
+                "drift": "0",
+                "offset": "1277/2",
+                "status": "possible"
+              }
+            },
+            "separated": [
+              "schwarz",
+              "rocitEight",
+              "uncorrected",
+              "hausser",
+              "laserOne"
+            ],
+            "status": "possible",
+            "uniform": {
+              "offsets": {
+                "3": [
+                  "1269/2",
+                  "1285/2"
+                ]
+              },
+              "shapes": {
+                "hausser": [
+                  "0",
+                  "0"
+                ],
+                "laserOne": [
+                  "0",
+                  "0"
+                ],
+                "rocitEight": [
+                  "0",
+                  "0"
+                ],
+                "schwarz": [
+                  "0",
+                  "0"
+                ],
+                "uncorrected": [
+                  "0",
+                  "0"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "status": "refuted"
+    },
+    "decade": {
+      "rejected": [
+        "PTB_E3_SYRTE_Sr2",
+        "PTB_E3_Sr3_old"
+      ],
+      "required": [
+        "653730687514157088021133635532511/28888939754422272000000000000000",
+        "181032795255611/8000000000000"
+      ],
+      "series": {
+        "PTB_E3_SYRTE_Sr2": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "17282121936020702080031489036911/100308818591744000000000000000",
+                  "shift": "414434288281917/2000000000000",
+                  "status": "possible",
+                  "upper": "24289291905448646449169204211089/100308818591744000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "14072239741084894080031489036911/100308818591744000000000000000",
+                  "shift": "414434288281917/2000000000000",
+                  "status": "possible",
+                  "upper": "27499174100384454449169204211089/100308818591744000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "10862357546149086080031489036911/100308818591744000000000000000",
+                  "shift": "414434288281917/2000000000000",
+                  "status": "possible",
+                  "upper": "30709056295320262449169204211089/100308818591744000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "20492004130956510080031489036911/3209882194935808000000000000000",
+              "204289159038579/32000000000000"
+            ],
+            "rows": {
+              "rocitNine": {
+                "forward": {
+                  "cells": 22,
+                  "maximum_sample": [
+                    "59671",
+                    "692210840961421/1000000000000",
+                    "692210840967799/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "171838717687571/250000000000",
+                    "343677435378331/500000000000"
+                  ],
+                  "outer": [
+                    "68947754975577401550830795788911/100308818591744000000000000000",
+                    "69434851736541985919968510963089/100308818591744000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "17282121936020702080031489036911/100308818591744000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "14072239741084894080031489036911/100308818591744000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "10862357546149086080031489036911/100308818591744000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "68947754975577401550830795788911/100308818591744000000000000000",
+                  "69434851736541985919968510963089/100308818591744000000000000000"
+                ],
+                "required": [
+                  "20492004130956510080031489036911/3209882194935808000000000000000",
+                  "204289159038579/32000000000000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "separated": [
+              "rocitNine"
+            ],
+            "status": "insufficient"
+          }
+        },
+        "PTB_E3_Sr3_old": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "471918916026058575148718160083227/3611117469302784000000000000000",
+                  "lower": "-38230707933419060218103868862321/902779367325696000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-241761923676647238413361415980773/3827784517460951040000000000000000",
+                    "upper": "-1235397205386992696369484178303/68882065726950604800000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-624841747759734816021133635532511/3611117469302784000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "414141036517214031148718160083227/3611117469302784000000000000000",
+                  "lower": "-45452942872024628218103868862321/902779367325696000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-5651694399726260045535121056241/72222349386055680000000000000000",
+                    "upper": "299327719066690503630515821697/68882065726950604800000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-595952808005312544021133635532511/3611117469302784000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "356363157008369487148718160083227/3611117469302784000000000000000",
+                  "lower": "-52675177810630196218103868862321/902779367325696000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-357317682694336326413361415980773/3827784517460951040000000000000000",
+                    "upper": "1834052643520373703630515821697/68882065726950604800000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-567063868250890272021133635532511/3611117469302784000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "653730687514157088021133635532511/28888939754422272000000000000000",
+              "181032795255611/8000000000000"
+            ],
+            "rows": {
+              "hausser": {
+                "forward": {
+                  "cells": 22,
+                  "maximum_sample": [
+                    "60401",
+                    "780643690622497/1000000000000",
+                    "6245149525031/8000000000"
+                  ],
+                  "minimum_sample": [
+                    "60370",
+                    "30842484512111/40000000000",
+                    "771062112809153/1000000000000"
+                  ],
+                  "outer": [
+                    "696098965867213031776998710645351/902779367325696000000000000000",
+                    "704749017630422756343025967754649/902779367325696000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "132313250972315879776998710645351/902779367325696000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "124188236666384615776998710645351/902779367325696000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "116063222360453351776998710645351/902779367325696000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "696098965867213031776998710645351/902779367325696000000000000000",
+                  "704749017630422756343025967754649/902779367325696000000000000000"
+                ],
+                "required": [
+                  "140438265278247143776998710645351/8125014305931264000000000000000",
+                  "17284679201017/1000000000000"
+                ]
+              },
+              "laserOne": {
+                "forward": {
+                  "cells": 49,
+                  "maximum_sample": [
+                    "31142985/512",
+                    "83607320733259/100000000000",
+                    "104509150917371/125000000000"
+                  ],
+                  "minimum_sample": [
+                    "248814541/4096",
+                    "813532795249233/1000000000000",
+                    "813532795255611/1000000000000"
+                  ],
+                  "outer": [
+                    "2937762486848167968021133635532511/3611117469302784000000000000000",
+                    "3019158566564818180249801216051489/3611117469302784000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "624841747759734816021133635532511/3611117469302784000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "595952808005312544021133635532511/3611117469302784000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "567063868250890272021133635532511/3611117469302784000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "2937762486848167968021133635532511/3611117469302784000000000000000",
+                  "3019158566564818180249801216051489/3611117469302784000000000000000"
+                ],
+                "required": [
+                  "653730687514157088021133635532511/28888939754422272000000000000000",
+                  "181032795255611/8000000000000"
+                ]
+              },
+              "rocitEight": {
+                "forward": {
+                  "cells": 22,
+                  "maximum_sample": [
+                    "59675",
+                    "692847785740743/1000000000000",
+                    "692847785747121/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "59638",
+                    "171838717687571/250000000000",
+                    "343677435378331/500000000000"
+                  ],
+                  "outer": [
+                    "620529794635187899235109950017679/902779367325696000000000000000",
+                    "625488686378784308218103868862321/902779367325696000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "17924566945285819235109950017679/902779367325696000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "10702332006680251235109950017679/902779367325696000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "3480097068074683235109950017679/902779367325696000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "620529794635187899235109950017679/902779367325696000000000000000",
+                  "625488686378784308218103868862321/902779367325696000000000000000"
+                ],
+                "required": [
+                  "25146801883891387235109950017679/7222234938605568000000000000000",
+                  "13927435378331/4000000000000"
+                ]
+              },
+              "schwarz": {
+                "forward": {
+                  "cells": 48,
+                  "maximum_sample": [
+                    "59580",
+                    "21348605068941/31250000000",
+                    "68315536221249/100000000000"
+                  ],
+                  "minimum_sample": [
+                    "1941062665/32768",
+                    "318725917200503/500000000000",
+                    "79681479300923/125000000000"
+                  ],
+                  "outer": [
+                    "1473224608949889167759488175549399/2311115180353781760000000000000",
+                    "6315402915357314298107456228971561/9244460721415127040000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "2": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "3": {
+                    "gap": "0",
+                    "status": "possible"
+                  }
+                },
+                "native": [
+                  "1473224608949889167759488175549399/2311115180353781760000000000000",
+                  "6315402915357314298107456228971561/9244460721415127040000000000000"
+                ],
+                "required": [
+                  "0",
+                  "0"
+                ]
+              },
+              "uncorrected": {
+                "forward": {
+                  "cells": 27,
+                  "maximum_sample": [
+                    "60065",
+                    "73935121780697/100000000000",
+                    "184837804453337/250000000000"
+                  ],
+                  "minimum_sample": [
+                    "60009",
+                    "733146626177653/1000000000000",
+                    "733146626184031/1000000000000"
+                  ],
+                  "outer": [
+                    "5909550419032193993058747121937/8060530065408000000000000000",
+                    "5959562723705728277234646286063/8060530065408000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "729450772497742793058747121937/8060530065408000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "677863380079131593058747121937/8060530065408000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "626275987660520393058747121937/8060530065408000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "5909550419032193993058747121937/8060530065408000000000000000",
+                  "5959562723705728277234646286063/8060530065408000000000000000"
+                ],
+                "required": [
+                  "781038164916353993058747121937/51587392418611200000000000000",
+                  "96896626184031/6400000000000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 8,
+                "forbidden": [
+                  [
+                    "rocitEight",
+                    "hausser",
+                    "-31363434680211619876536703/1008353419315200000000000000",
+                    null
+                  ],
+                  [
+                    "laserOne",
+                    "hausser",
+                    null,
+                    "-34349106292975820550878521/1215671984352000000000000000"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "drift": "-475257706841/69500000000000",
+                "offset": "90518985184481273/139000000000000",
+                "status": "possible"
+              },
+              "3": {
+                "cells": 1,
+                "drift": "0",
+                "offset": "160155168931263/250000000000",
+                "status": "possible"
+              }
+            },
+            "separated": [
+              "schwarz",
+              "rocitEight",
+              "uncorrected",
+              "hausser",
+              "laserOne"
+            ],
+            "status": "possible",
+            "uniform": {
+              "offsets": {
+                "3": [
+                  "573807780428982141603147165118321/902779367325696000000000000000",
+                  "578537995359765658223374032245351/902779367325696000000000000000"
+                ]
+              },
+              "shapes": {
+                "hausser": [
+                  "-3831745686286694047001289354649/902779367325696000000000000000",
+                  "1497748146994021776625967754649/902779367325696000000000000000"
+                ],
+                "laserOne": [
+                  "-24627113601847218928098758707489/3611117469302784000000000000000",
+                  "25588262920167846776409444403489/3611117469302784000000000000000"
+                ],
+                "rocitEight": [
+                  "-994271860828029603147165118321/902779367325696000000000000000",
+                  "2741318854294522103868862321/902779367325696000000000000000"
+                ],
+                "schwarz": [
+                  "-9596525909049266613286545413161/2311115180353781760000000000000",
+                  "33999297450282480735148674667561/9244460721415127040000000000000"
+                ],
+                "uncorrected": [
+                  "1877840387135984359113457937/8060530065408000000000000000",
+                  "17418155114638642925600014063/8060530065408000000000000000"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "status": "refuted"
+    },
+    "long": {
+      "rejected": [
+        "PTB_E3_SYRTE_Sr2",
+        "PTB_E3_Sr3_old"
+      ],
+      "required": [
+        "68961755122586770226676134463187821963/2879138037760000000000000000000000000",
+        "95808890586949/4000000000000"
+      ],
+      "series": {
+        "PTB_E3_SYRTE_Sr2": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "15561611241382460436874475643754780467/89973063680000000000000000000000000",
+                  "shift": "419820776104471/2000000000000",
+                  "status": "possible",
+                  "upper": "22210950181252131178838804356245219533/89973063680000000000000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "12682473203622460436874475643754780467/89973063680000000000000000000000000",
+                  "shift": "419820776104471/2000000000000",
+                  "status": "possible",
+                  "upper": "25090088219012131178838804356245219533/89973063680000000000000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitNine",
+                    "rocitNine"
+                  ],
+                  "lower": "9803335165862460436874475643754780467/89973063680000000000000000000000000",
+                  "shift": "419820776104471/2000000000000",
+                  "status": "possible",
+                  "upper": "27969226256772131178838804356245219533/89973063680000000000000000000000000"
+                },
+                "rejected": [
+                  "rocitNine"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "18440749279142460436874475643754780467/2879138037760000000000000000000000000",
+              "204958557372301/32000000000000"
+            ],
+            "rows": {
+              "rocitNine": {
+                "forward": {
+                  "cells": 28,
+                  "maximum_sample": [
+                    "59671",
+                    "691541442627699/1000000000000",
+                    "86442680329273/125000000000"
+                  ],
+                  "minimum_sample": [
+                    "122140109/2048",
+                    "136527556252269/200000000000",
+                    "68263778126783/100000000000"
+                  ],
+                  "outer": [
+                    "61419012509307868821161195643754780467/89973063680000000000000000000000000",
+                    "62220102309977539563125524356245219533/89973063680000000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "15561611241382460436874475643754780467/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "12682473203622460436874475643754780467/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "9803335165862460436874475643754780467/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "61419012509307868821161195643754780467/89973063680000000000000000000000000",
+                  "62220102309977539563125524356245219533/89973063680000000000000000000000000"
+                ],
+                "required": [
+                  "18440749279142460436874475643754780467/2879138037760000000000000000000000000",
+                  "204958557372301/32000000000000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "separated": [
+              "rocitNine"
+            ],
+            "status": "insufficient"
+          }
+        },
+        "PTB_E3_Sr3_old": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "50596701133464629482013245046476323191/359892254720000000000000000000000000",
+                  "lower": "-3871478987840535186165722354177874693/89973063680000000000000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "hausser",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-1194314808483385674230994467400383061/24040802615296000000000000000000000000",
+                    "upper": "-195867087778726631722386094577469099/6864944758784000000000000000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-66082617084826770226676134463187821963/359892254720000000000000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "44838425057944629482013245046476323191/359892254720000000000000000000000000",
+                  "lower": "-4591263497280535186165722354177874693/89973063680000000000000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-588686814109079930203608206670258053/7197845094400000000000000000000000000",
+                    "upper": "-42912879522726631722386094577469099/6864944758784000000000000000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-63203479047066770226676134463187821963/359892254720000000000000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "rocitEight",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "rocitEight",
+                    "laserOne"
+                  ],
+                  "gap": "39080148982424629482013245046476323191/359892254720000000000000000000000000",
+                  "lower": "-5311048006720535186165722354177874693/89973063680000000000000000000000000",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "rocitEight",
+                      "laserOne"
+                    ],
+                    "from_upper": [
+                      "rocitEight",
+                      "hausser"
+                    ],
+                    "lower": "-36958677223301236300791234953523676809/381485790003200000000000000000000000000",
+                    "upper": "1009553474617186864932237664426889/62981144576000000000000000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "-60324341009306770226676134463187821963/359892254720000000000000000000000000"
+                },
+                "rejected": [
+                  "hausser",
+                  "laserOne",
+                  "uncorrected"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "68961755122586770226676134463187821963/2879138037760000000000000000000000000",
+              "95808890586949/4000000000000"
+            ],
+            "rows": {
+              "hausser": {
+                "forward": {
+                  "cells": 30,
+                  "maximum_sample": [
+                    "123642503/2048",
+                    "393043730630247/500000000000",
+                    "786087461266979/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "60401",
+                    "39042941864407/50000000000",
+                    "390429418647313/500000000000"
+                  ],
+                  "outer": [
+                    "70256261844328601503389583299952565683/89973063680000000000000000000000000",
+                    "70726697258711412273588336700047434317/89973063680000000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "14068083576168601503389583299952565683/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "13258326003048601503389583299952565683/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "12448568429928601503389583299952565683/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "70256261844328601503389583299952565683/89973063680000000000000000000000000",
+                  "70726697258711412273588336700047434317/89973063680000000000000000000000000"
+                ],
+                "required": [
+                  "4959280383096200501129861099984188561/269919191040000000000000000000000000",
+                  "27559806215771/1500000000000"
+                ]
+              },
+              "laserOne": {
+                "forward": {
+                  "cells": 36,
+                  "maximum_sample": [
+                    "60857",
+                    "418265753982239/500000000000",
+                    "209132876992741/250000000000"
+                  ],
+                  "minimum_sample": [
+                    "249109415/4096",
+                    "824117781167413/1000000000000",
+                    "412058890586949/500000000000"
+                  ],
+                  "outer": [
+                    "296593606232986770226676134463187821963/359892254720000000000000000000000000",
+                    "301061210734188934384713305536812178037/359892254720000000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "66082617084826770226676134463187821963/359892254720000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "63203479047066770226676134463187821963/359892254720000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "60324341009306770226676134463187821963/359892254720000000000000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "296593606232986770226676134463187821963/359892254720000000000000000000000000",
+                  "301061210734188934384713305536812178037/359892254720000000000000000000000000"
+                ],
+                "required": [
+                  "68961755122586770226676134463187821963/2879138037760000000000000000000000000",
+                  "95808890586949/4000000000000"
+                ]
+              },
+              "rocitEight": {
+                "forward": {
+                  "cells": 29,
+                  "maximum_sample": [
+                    "59675",
+                    "693529310778193/1000000000000",
+                    "693529310784679/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "15267513/256",
+                    "170659445376491/250000000000",
+                    "13652755630249/20000000000"
+                  ],
+                  "outer": [
+                    "61419012517305924520980517645822125307/89973063680000000000000000000000000",
+                    "62398956911680535186165722354177874693/89973063680000000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "1361992510905924520980517645822125307/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "642208001465924520980517645822125307/89973063680000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "0",
+                    "status": "possible"
+                  }
+                },
+                "native": [
+                  "61419012517305924520980517645822125307/89973063680000000000000000000000000",
+                  "62398956911680535186165722354177874693/89973063680000000000000000000000000"
+                ],
+                "required": [
+                  "2081777020345924520980517645822125307/719784509440000000000000000000000000",
+                  "462755630249/160000000000"
+                ]
+              },
+              "schwarz": {
+                "forward": {
+                  "cells": 44,
+                  "maximum_sample": [
+                    "59580",
+                    "345702534151487/500000000000",
+                    "691405068309459/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "1941364155/32768",
+                    "127095556228517/200000000000",
+                    "63547778114907/100000000000"
+                  ],
+                  "outer": [
+                    "585481040321800496663827326532203145187/921324172083200000000000000000000000",
+                    "637008202401001248418150734267796854813/921324172083200000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "2": {
+                    "gap": "0",
+                    "status": "possible"
+                  },
+                  "3": {
+                    "gap": "0",
+                    "status": "possible"
+                  }
+                },
+                "native": [
+                  "585481040321800496663827326532203145187/921324172083200000000000000000000000",
+                  "637008202401001248418150734267796854813/921324172083200000000000000000000000"
+                ],
+                "required": [
+                  "0",
+                  "0"
+                ]
+              },
+              "uncorrected": {
+                "forward": {
+                  "cells": 35,
+                  "maximum_sample": [
+                    "60065",
+                    "147838262011241/200000000000",
+                    "739191310062691/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "30736249/512",
+                    "729797781516833/1000000000000",
+                    "729797781523319/1000000000000"
+                  ],
+                  "outer": [
+                    "4103883889419110002517085350361785347/5623316480000000000000000000000000",
+                    "4156706678200256537238434649638214653/5623316480000000000000000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "490059553547110002517085350361785347/5623316480000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "454070328075110002517085350361785347/5623316480000000000000000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "418081102603110002517085350361785347/5623316480000000000000000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "4103883889419110002517085350361785347/5623316480000000000000000000000000",
+                  "4156706678200256537238434649638214653/5623316480000000000000000000000000"
+                ],
+                "required": [
+                  "526048779019110002517085350361785347/35989225472000000000000000000000000",
+                  "93547781523319/6400000000000"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 4,
+                "forbidden": [
+                  [
+                    "rocitEight",
+                    "hausser",
+                    "-295968053618057060031525823033/8305924000000000000000000000000",
+                    null
+                  ],
+                  [
+                    "laserOne",
+                    "hausser",
+                    null,
+                    "-273624792324371799923153076431/8340246000000000000000000000000"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "drift": "-9209526516433/726000000000000",
+                "offset": "159682355561161319/242000000000000",
+                "status": "possible"
+              },
+              "3": {
+                "cells": 1,
+                "drift": "0",
+                "offset": "1279131851927181/2000000000000",
+                "status": "possible"
+              }
+            },
+            "separated": [
+              "schwarz",
+              "rocitEight",
+              "uncorrected",
+              "hausser",
+              "laserOne"
+            ],
+            "status": "possible"
+          }
+        }
+      },
+      "status": "refuted"
+    }
+  },
+  "rules_sha256": "bcd6d602b7eae07acb183878db936c4df384b50fa2b4ab5e008a2eb9e8cf7763",
+  "status": "refuted"
+}

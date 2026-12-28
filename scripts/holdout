@@ -1,0 +1,38 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/holdout
+mode=${1:-}
+if [ "$mode" = --source ] && [ "$#" -eq 3 ]; then
+    exec uv run --locked python -m research.holdout_source "$2" "$3" "$out"
+fi
+usage() {
+    echo 'Usage: scripts/holdout [--replay|--verify|--source directory ptb.zip]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.holdout_checks "$out" --verify
+else
+    uv run --locked python -m research.holdout_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy drift fault frozen means ptb network suspect alternative satellite daily faults controls; do
+    record reports/holdout "$name.json"
+done
+record reports/workflow holdout.json
+record reports/holdout comparison.svg
+for name in frozen drift fault ptb means network daily; do
+    record examples/holdout "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

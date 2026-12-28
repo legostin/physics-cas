@@ -1,0 +1,1258 @@
+{
+  "format": "physics-cas/holdout/1",
+  "input": {
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "flat": {
+        "drift": 0,
+        "offset": 0,
+        "reference": 0
+      },
+      "pulse": {
+        "cos": 4,
+        "drift": 0,
+        "offset": 0,
+        "period": 4,
+        "reference": 0,
+        "sin": 0,
+        "slow": 8,
+        "slow_center": 0
+      }
+    },
+    "primary": 2,
+    "series": {
+      "sensor": {
+        "t0": [
+          0,
+          0,
+          24,
+          "0.1"
+        ],
+        "t1": [
+          1,
+          1,
+          18,
+          "0.1"
+        ],
+        "t2": [
+          2,
+          2,
+          16,
+          "0.1"
+        ],
+        "t3": [
+          3,
+          3,
+          14,
+          "0.1"
+        ],
+        "t4": [
+          4,
+          4,
+          8,
+          "0.1"
+        ],
+        "t5": [
+          5,
+          5,
+          10,
+          "0.1"
+        ],
+        "t6": [
+          6,
+          6,
+          10,
+          "0.1"
+        ],
+        "t7": [
+          7,
+          7,
+          6,
+          "0.1"
+        ],
+        "t8": [
+          8,
+          8,
+          8,
+          "0.1"
+        ]
+      }
+    }
+  },
+  "models": {
+    "flat": {
+      "rejected": [
+        "sensor"
+      ],
+      "required": [
+        "240",
+        "240"
+      ],
+      "series": {
+        "sensor": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t7"
+                  ],
+                  "gap": "89/5",
+                  "lower": "239/10",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t4",
+                      "t5"
+                    ],
+                    "from_upper": [
+                      "t0",
+                      "t1"
+                    ],
+                    "lower": "9/5",
+                    "upper": "-29/5"
+                  },
+                  "status": "refuted",
+                  "upper": "61/10"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t7"
+                  ],
+                  "gap": "88/5",
+                  "lower": "119/5",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t4",
+                      "t5"
+                    ],
+                    "from_upper": [
+                      "t0",
+                      "t1"
+                    ],
+                    "lower": "8/5",
+                    "upper": "-28/5"
+                  },
+                  "status": "refuted",
+                  "upper": "31/5"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t7"
+                  ],
+                  "gap": "87/5",
+                  "lower": "237/10",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t4",
+                      "t5"
+                    ],
+                    "from_upper": [
+                      "t0",
+                      "t1"
+                    ],
+                    "lower": "7/5",
+                    "upper": "-27/5"
+                  },
+                  "status": "refuted",
+                  "upper": "63/10"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "240",
+              "240"
+            ],
+            "rows": {
+              "t0": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "239/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "119/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "237/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "240",
+                  "240"
+                ]
+              },
+              "t1": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "1",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "179/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "89/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "177/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "180",
+                  "180"
+                ]
+              },
+              "t2": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "159/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "79/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "157/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "160",
+                  "160"
+                ]
+              },
+              "t3": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "3",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "3",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "139/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "69/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "137/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "140",
+                  "140"
+                ]
+              },
+              "t4": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "4",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "4",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "79/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "39/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "77/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "80",
+                  "80"
+                ]
+              },
+              "t5": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "5",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "5",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "99/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "49/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "97/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "100",
+                  "100"
+                ]
+              },
+              "t6": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "6",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "6",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "99/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "49/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "97/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "100",
+                  "100"
+                ]
+              },
+              "t7": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "7",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "7",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "59/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "29/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "57/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "60",
+                  "60"
+                ]
+              },
+              "t8": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "8",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "8",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "79/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "39/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "77/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "80",
+                  "80"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t7",
+                    "-89/35",
+                    null
+                  ],
+                  [
+                    "t8",
+                    "t4",
+                    null,
+                    "-1/20"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t7",
+                    "-88/35",
+                    null
+                  ],
+                  [
+                    "t8",
+                    "t4",
+                    null,
+                    "-1/10"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "3": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t7",
+                    "-87/35",
+                    null
+                  ],
+                  [
+                    "t8",
+                    "t4",
+                    null,
+                    "-3/20"
+                  ]
+                ],
+                "status": "refuted"
+              }
+            },
+            "separated": [
+              "t0",
+              "t1",
+              "t2",
+              "t3",
+              "t4",
+              "t5",
+              "t6",
+              "t7",
+              "t8"
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "status": "refuted"
+    },
+    "pulse": {
+      "rejected": [
+        "sensor"
+      ],
+      "required": [
+        "200",
+        "200"
+      ],
+      "series": {
+        "sensor": {
+          "full": {
+            "levels": {
+              "1": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t8"
+                  ],
+                  "gap": "79/5",
+                  "lower": "199/10",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t5",
+                      "t6"
+                    ],
+                    "from_upper": [
+                      "t6",
+                      "t7"
+                    ],
+                    "lower": "-200000000801/1000000000000",
+                    "upper": "-3799999999199/1000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "41/10"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "2": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t8"
+                  ],
+                  "gap": "78/5",
+                  "lower": "99/5",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t5",
+                      "t6"
+                    ],
+                    "from_upper": [
+                      "t6",
+                      "t7"
+                    ],
+                    "lower": "-400000000801/1000000000000",
+                    "upper": "-3599999999199/1000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "21/5"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              },
+              "3": {
+                "calibration": {
+                  "binding": [
+                    "t0",
+                    "t8"
+                  ],
+                  "gap": "77/5",
+                  "lower": "197/10",
+                  "necessary_drift": {
+                    "from_lower": [
+                      "t5",
+                      "t6"
+                    ],
+                    "from_upper": [
+                      "t6",
+                      "t7"
+                    ],
+                    "lower": "-600000000801/1000000000000",
+                    "upper": "-3399999999199/1000000000000"
+                  },
+                  "status": "refuted",
+                  "upper": "43/10"
+                },
+                "rejected": [
+                  "t0",
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8"
+                ],
+                "status": "refuted",
+                "unresolved": []
+              }
+            },
+            "required": [
+              "200",
+              "200"
+            ],
+            "rows": {
+              "t0": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "0",
+                    "4",
+                    "4"
+                  ],
+                  "minimum_sample": [
+                    "0",
+                    "4",
+                    "4"
+                  ],
+                  "outer": [
+                    "4",
+                    "4"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "199/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "99/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "197/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "4",
+                  "4"
+                ],
+                "required": [
+                  "200",
+                  "200"
+                ]
+              },
+              "t1": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "1",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "1",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "outer": [
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "17899999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "17799999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "17699999999199/1000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "-801/1000000000000",
+                  "801/1000000000000"
+                ],
+                "required": [
+                  "17999999999199/100000000000",
+                  "18000000000801/100000000000"
+                ]
+              },
+              "t2": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "159/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "79/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "157/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "160",
+                  "160"
+                ]
+              },
+              "t3": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "3",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "3",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "outer": [
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "13899999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "13799999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "13699999999199/1000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "-801/1000000000000",
+                  "801/1000000000000"
+                ],
+                "required": [
+                  "13999999999199/100000000000",
+                  "14000000000801/100000000000"
+                ]
+              },
+              "t4": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "4",
+                    "-4",
+                    "-4"
+                  ],
+                  "minimum_sample": [
+                    "4",
+                    "-4",
+                    "-4"
+                  ],
+                  "outer": [
+                    "-4",
+                    "-4"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "119/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "59/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "117/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "-4",
+                  "-4"
+                ],
+                "required": [
+                  "120",
+                  "120"
+                ]
+              },
+              "t5": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "5",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "5",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "outer": [
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "9899999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "9799999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "9699999999199/1000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "-801/1000000000000",
+                  "801/1000000000000"
+                ],
+                "required": [
+                  "9999999999199/100000000000",
+                  "10000000000801/100000000000"
+                ]
+              },
+              "t6": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "6",
+                    "0",
+                    "0"
+                  ],
+                  "minimum_sample": [
+                    "6",
+                    "0",
+                    "0"
+                  ],
+                  "outer": [
+                    "0",
+                    "0"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "99/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "49/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "97/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "0",
+                  "0"
+                ],
+                "required": [
+                  "100",
+                  "100"
+                ]
+              },
+              "t7": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "7",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "minimum_sample": [
+                    "7",
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ],
+                  "outer": [
+                    "-801/1000000000000",
+                    "801/1000000000000"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "5899999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "5799999999199/1000000000000",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "5699999999199/1000000000000",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "-801/1000000000000",
+                  "801/1000000000000"
+                ],
+                "required": [
+                  "5999999999199/100000000000",
+                  "6000000000801/100000000000"
+                ]
+              },
+              "t8": {
+                "forward": {
+                  "cells": 1,
+                  "maximum_sample": [
+                    "8",
+                    "4",
+                    "4"
+                  ],
+                  "minimum_sample": [
+                    "8",
+                    "4",
+                    "4"
+                  ],
+                  "outer": [
+                    "4",
+                    "4"
+                  ]
+                },
+                "levels": {
+                  "1": {
+                    "gap": "39/10",
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "gap": "19/5",
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "gap": "37/10",
+                    "status": "refuted"
+                  }
+                },
+                "native": [
+                  "4",
+                  "4"
+                ],
+                "required": [
+                  "40",
+                  "40"
+                ]
+              }
+            },
+            "status": "refuted"
+          },
+          "shape": {
+            "levels": {
+              "1": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t8",
+                    "-79/40",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t8",
+                    "-29/10",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t0",
+                    null,
+                    "-17/10"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "2": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t8",
+                    "-39/20",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t8",
+                    "-14/5",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t0",
+                    null,
+                    "-26/15"
+                  ]
+                ],
+                "status": "refuted"
+              },
+              "3": {
+                "cells": 1,
+                "forbidden": [
+                  [
+                    "t0",
+                    "t8",
+                    "-77/40",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t8",
+                    "-27/10",
+                    null
+                  ],
+                  [
+                    "t6",
+                    "t0",
+                    null,
+                    "-53/30"
+                  ]
+                ],
+                "status": "refuted"
+              }
+            },
+            "separated": [
+              "t0",
+              "t1",
+              "t2",
+              "t3",
+              "t4",
+              "t5",
+              "t6",
+              "t7",
+              "t8"
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "status": "refuted"
+    }
+  },
+  "rules_sha256": "0410eed16617ac77bc18e080af9c25e04c6ac10dc072971df0620c3c252cc5b4",
+  "status": "refuted"
+}

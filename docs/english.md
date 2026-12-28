@@ -26,6 +26,8 @@ scripts/origin --replay
 
 [Anchor](anchor.md) transfers a bound between experiments without assuming simultaneous observations. [Study 075](../research/075-anchor.md) uses 94 PTB comparisons and 19 MICROSCOPE segments. For a specific discrete geometry the radial force stays positive for up to 140 zero-background coordinates and can change sign at 141. Two example signals meet both sets of stipulated tolerances yet give [opposite prospective contrasts](../reports/anchor/transfer.svg). The energy threshold is conditional on attributing the residuals to a field, a specific clock response and a bound on the satellite filter weights. Allowing three times the reported clock uncertainties removes it. [Transfer rules](../research/075-transfer-plan.md) separate extrapolation of a fixed trend from testing the oscillation alone.
 
+[Holdout](holdout.md) tests frozen predictions on later data. [Study 076](../research/076-holdout.md) rules out both full extrapolations on the PTB Sr4 series. A common flat background still admits both oscillating shapes and a constant at every time inside the measurement windows. The raw data audit uses the two Zenodo archives and the original PTB data.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -1,0 +1,88 @@
+[[steps]]
+name = "toy"
+run = "holdout"
+file = "../holdout/toy.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "drift"
+observe = "toy"
+file = "../holdout/drift.toml"
+[steps.expect]
+status = "refuted"
+"models.pulse.series.sensor.shape.status" = "possible"
+"models.flat.series.sensor.shape.status" = "refuted"
+
+[[steps]]
+name = "fault"
+observe = "toy"
+file = "../holdout/fault.toml"
+[steps.expect]
+"models.pulse.series.sensor.shape.status" = "refuted"
+
+[[steps]]
+name = "frozen"
+run = "holdout"
+file = "../holdout/frozen.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "means"
+observe = "frozen"
+file = "../holdout/means.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "ptb"
+observe = "frozen"
+file = "../holdout/ptb.toml"
+[steps.expect]
+status = "refuted"
+"models.long.series.PTB_E3_Sr4.full.levels.2.calibration.status" = "refuted"
+"models.decade.series.PTB_E3_Sr4.shape.status" = "possible"
+
+[[steps]]
+name = "network"
+observe = "frozen"
+file = "../holdout/network.toml"
+[steps.expect]
+"models.constant.status" = "possible"
+"models.long.status" = "refuted"
+
+[[steps]]
+name = "suspect"
+observe = "frozen"
+file = "../holdout/suspect.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "alternative"
+observe = "frozen"
+file = "../holdout/alternative.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "satellite"
+observe = "frozen"
+file = "../holdout/satellite.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "daily"
+observe = "frozen"
+file = "../holdout/daily.toml"
+[steps.expect]
+"models.decade.series.NPLlocal.shape.status" = "possible"
+
+[[steps]]
+name = "faults"
+observe = "frozen"
+file = "../holdout/faults.toml"
+[steps.expect]
+status = "refuted"

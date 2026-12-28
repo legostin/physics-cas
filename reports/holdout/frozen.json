@@ -1,0 +1,49 @@
+{
+  "format": "physics-cas/holdout/1",
+  "input": {
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "affine": {
+        "drift": "612139/6278000",
+        "offset": "7538457635769/13924604000",
+        "reference": 58400
+      },
+      "constant": {
+        "drift": "0",
+        "offset": "3482219657/6450375",
+        "reference": 58400
+      },
+      "decade": {
+        "cos": "7.968",
+        "drift": "0.11865",
+        "offset": "541.566",
+        "period": "130.7",
+        "reference": 58400,
+        "sin": "0.229",
+        "slow": 6000,
+        "slow_center": -127
+      },
+      "long": {
+        "cos": "8.1",
+        "drift": "0.12",
+        "offset": "541.7",
+        "period": 131,
+        "reference": 58400,
+        "sin": "0.3",
+        "slow": 100000000,
+        "slow_center": 0
+      }
+    },
+    "primary": 2,
+    "scale": {
+      "base": "14959916185449/10000000000000",
+      "unit": "1/1000000000000000000"
+    }
+  },
+  "rules_sha256": "bcd6d602b7eae07acb183878db936c4df384b50fa2b4ab5e008a2eb9e8cf7763",
+  "status": "forecast"
+}

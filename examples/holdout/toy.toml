@@ -1,0 +1,19 @@
+levels = [1, 2, 3]
+primary = 2
+
+[models]
+
+[models.pulse]
+reference = 0
+offset = 0
+drift = 0
+period = 4
+cos = 4
+sin = 0
+slow = 8
+slow_center = 0
+
+[models.flat]
+reference = 0
+offset = 0
+drift = 0
