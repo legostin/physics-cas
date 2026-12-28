@@ -1,0 +1,40 @@
+{
+  "format": "physics-cas/relay/1",
+  "input": {
+    "gates": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "source": {
+        "drift": 1,
+        "fast": 4,
+        "offset": 4,
+        "p": [
+          1,
+          0
+        ],
+        "q": [
+          2,
+          0
+        ],
+        "reference": 0,
+        "slow": 8,
+        "tangent": 0
+      }
+    },
+    "primary": 2,
+    "profiles": {
+      "first": {
+        "x": 3,
+        "y": -2
+      },
+      "other": {
+        "x": 3,
+        "y": 2
+      }
+    }
+  },
+  "status": "forecast"
+}

@@ -1,0 +1,1575 @@
+{
+  "channels": {
+    "x": {
+      "after_opening": {
+        "adverse": [],
+        "nonnegative": {
+          "branches": [
+            {
+              "drift": "0",
+              "dual": [],
+              "lower": "0",
+              "offset": "10",
+              "sign": 0,
+              "upper": "0",
+              "weights": {
+                "source": "3"
+              }
+            }
+          ],
+          "required": [
+            "0",
+            "0"
+          ]
+        },
+        "nonnegative_affine": {
+          "branches": [
+            {
+              "drift": "-3",
+              "dual": [],
+              "lower": "0",
+              "offset": "16",
+              "sign": -1,
+              "upper": "0",
+              "weights": {
+                "source": "0"
+              }
+            },
+            {
+              "drift": "0",
+              "dual": [],
+              "lower": "0",
+              "offset": "10",
+              "sign": 1,
+              "upper": "0",
+              "weights": {
+                "source": "3"
+              }
+            }
+          ],
+          "required": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "models": {
+        "source": {
+          "fixed": {
+            "3": {
+              "affine": {
+                "branches": [
+                  {
+                    "dual": [],
+                    "lower": "0",
+                    "sign": -1,
+                    "slope": "0"
+                  },
+                  {
+                    "dual": [],
+                    "lower": "0",
+                    "sign": 1,
+                    "slope": "0"
+                  }
+                ],
+                "gates": {
+                  "1": "possible",
+                  "2": "possible",
+                  "3": "possible"
+                },
+                "level_at_upper": "10",
+                "required": [
+                  "0",
+                  "0"
+                ],
+                "slope": "0"
+              },
+              "every": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "9",
+                        "11"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "9",
+                        "11"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "8",
+                        "12"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "8",
+                        "12"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "7",
+                        "13"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "7",
+                        "13"
+                      ]
+                    },
+                    "status": "possible"
+                  }
+                },
+                "level_at_upper": "10",
+                "required": [
+                  "0",
+                  "0"
+                ]
+              },
+              "range_error": "0",
+              "some": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "9",
+                        "11"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "9",
+                        "11"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "8",
+                        "12"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "8",
+                        "12"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "7",
+                        "13"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "7",
+                        "13"
+                      ]
+                    },
+                    "status": "possible"
+                  }
+                },
+                "level_at_upper": "10",
+                "required": [
+                  "0",
+                  "0"
+                ]
+              }
+            }
+          },
+          "inferred": {
+            "extrema": {
+              "end": [
+                "-2",
+                "-2",
+                "-2",
+                "-2"
+              ],
+              "mid": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "start": [
+                "2",
+                "2",
+                "2",
+                "2"
+              ]
+            },
+            "negative": {
+              "inner": {
+                "best": {
+                  "magnitude": "0",
+                  "required": "6"
+                },
+                "empty": true,
+                "high_pair": [
+                  "start",
+                  "end"
+                ],
+                "low_pair": null,
+                "maximum": "-2",
+                "minimum": "0",
+                "segments": [
+                  [
+                    "0",
+                    "6",
+                    "2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ]
+                ]
+              },
+              "outer": {
+                "best": {
+                  "magnitude": "0",
+                  "required": "6"
+                },
+                "empty": true,
+                "high_pair": [
+                  "start",
+                  "end"
+                ],
+                "low_pair": null,
+                "maximum": "-2",
+                "minimum": "0",
+                "segments": [
+                  [
+                    "0",
+                    "6",
+                    "2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ]
+                ]
+              }
+            },
+            "positive": {
+              "inner": {
+                "best": {
+                  "magnitude": "3",
+                  "required": "0"
+                },
+                "empty": false,
+                "high_pair": [
+                  "end",
+                  "start"
+                ],
+                "low_pair": [
+                  "start",
+                  "end"
+                ],
+                "maximum": "4",
+                "minimum": "2",
+                "segments": [
+                  [
+                    "0",
+                    "6",
+                    "-2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ],
+                  [
+                    "3",
+                    "-6",
+                    "2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ]
+                ]
+              },
+              "outer": {
+                "best": {
+                  "magnitude": "3",
+                  "required": "0"
+                },
+                "empty": false,
+                "high_pair": [
+                  "end",
+                  "start"
+                ],
+                "low_pair": [
+                  "start",
+                  "end"
+                ],
+                "maximum": "4",
+                "minimum": "2",
+                "segments": [
+                  [
+                    "0",
+                    "6",
+                    "-2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ],
+                  [
+                    "3",
+                    "-6",
+                    "2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "null": {
+        "affine": {
+          "branches": [
+            {
+              "dual": [],
+              "lower": "0",
+              "sign": -1,
+              "slope": "-3"
+            },
+            {
+              "dual": [
+                [
+                  "start",
+                  0,
+                  "1/2"
+                ],
+                [
+                  "end",
+                  1,
+                  "1/2"
+                ]
+              ],
+              "lower": "6",
+              "sign": 1,
+              "slope": "0"
+            }
+          ],
+          "gates": {
+            "1": "possible",
+            "2": "possible",
+            "3": "possible"
+          },
+          "level_at_upper": "16",
+          "required": [
+            "0",
+            "0"
+          ],
+          "slope": "-3"
+        },
+        "every": {
+          "gates": {
+            "1": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "10",
+                "offset": [
+                  "15",
+                  "5"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "10",
+                "offset": [
+                  "15",
+                  "5"
+                ]
+              },
+              "status": "refuted"
+            },
+            "2": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "8",
+                "offset": [
+                  "14",
+                  "6"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "8",
+                "offset": [
+                  "14",
+                  "6"
+                ]
+              },
+              "status": "refuted"
+            },
+            "3": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "6",
+                "offset": [
+                  "13",
+                  "7"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "6",
+                "offset": [
+                  "13",
+                  "7"
+                ]
+              },
+              "status": "refuted"
+            }
+          },
+          "level_at_upper": "10",
+          "required": [
+            "6",
+            "6"
+          ]
+        },
+        "range_error": "0",
+        "some": {
+          "gates": {
+            "1": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "10",
+                "offset": [
+                  "15",
+                  "5"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "10",
+                "offset": [
+                  "15",
+                  "5"
+                ]
+              },
+              "status": "refuted"
+            },
+            "2": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "8",
+                "offset": [
+                  "14",
+                  "6"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "8",
+                "offset": [
+                  "14",
+                  "6"
+                ]
+              },
+              "status": "refuted"
+            },
+            "3": {
+              "inner": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "6",
+                "offset": [
+                  "13",
+                  "7"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "start",
+                  "end"
+                ],
+                "gap": "6",
+                "offset": [
+                  "13",
+                  "7"
+                ]
+              },
+              "status": "refuted"
+            }
+          },
+          "level_at_upper": "10",
+          "required": [
+            "6",
+            "6"
+          ]
+        }
+      },
+      "profiles": {
+        "first": "3",
+        "other": "3"
+      }
+    },
+    "y": {
+      "after_opening": {
+        "adverse": [
+          {
+            "base": "4",
+            "pair": [
+              "end",
+              "start"
+            ],
+            "slopes": {
+              "source": "2"
+            }
+          }
+        ],
+        "nonnegative": {
+          "branches": [
+            {
+              "drift": "0",
+              "dual": [
+                [
+                  "start",
+                  1,
+                  "1/2"
+                ],
+                [
+                  "end",
+                  0,
+                  "1/2"
+                ]
+              ],
+              "lower": "4",
+              "offset": "-2",
+              "sign": 0,
+              "upper": "4",
+              "weights": {
+                "source": "0"
+              }
+            }
+          ],
+          "required": [
+            "4",
+            "4"
+          ]
+        },
+        "nonnegative_affine": {
+          "branches": [
+            {
+              "drift": "0",
+              "dual": [
+                [
+                  "start",
+                  1,
+                  "1/2"
+                ],
+                [
+                  "end",
+                  0,
+                  "1/2"
+                ]
+              ],
+              "lower": "4",
+              "offset": "-2",
+              "sign": -1,
+              "upper": "4",
+              "weights": {
+                "source": "0"
+              }
+            },
+            {
+              "drift": "2",
+              "dual": [],
+              "lower": "0",
+              "offset": "-6",
+              "sign": 1,
+              "upper": "0",
+              "weights": {
+                "source": "0"
+              }
+            }
+          ],
+          "required": [
+            "0",
+            "0"
+          ]
+        }
+      },
+      "models": {
+        "source": {
+          "fixed": {
+            "-2": {
+              "affine": {
+                "branches": [
+                  {
+                    "dual": [],
+                    "lower": "0",
+                    "sign": -1,
+                    "slope": "0"
+                  },
+                  {
+                    "dual": [],
+                    "lower": "0",
+                    "sign": 1,
+                    "slope": "0"
+                  }
+                ],
+                "gates": {
+                  "1": "possible",
+                  "2": "possible",
+                  "3": "possible"
+                },
+                "level_at_upper": "-2",
+                "required": [
+                  "0",
+                  "0"
+                ],
+                "slope": "0"
+              },
+              "every": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-3",
+                        "-1"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-3",
+                        "-1"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-4",
+                        "0"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-4",
+                        "0"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-5",
+                        "1"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-5",
+                        "1"
+                      ]
+                    },
+                    "status": "possible"
+                  }
+                },
+                "level_at_upper": "-2",
+                "required": [
+                  "0",
+                  "0"
+                ]
+              },
+              "range_error": "0",
+              "some": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-3",
+                        "-1"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-3",
+                        "-1"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-4",
+                        "0"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-4",
+                        "0"
+                      ]
+                    },
+                    "status": "possible"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-5",
+                        "1"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "start",
+                        "end"
+                      ],
+                      "gap": "0",
+                      "offset": [
+                        "-5",
+                        "1"
+                      ]
+                    },
+                    "status": "possible"
+                  }
+                },
+                "level_at_upper": "-2",
+                "required": [
+                  "0",
+                  "0"
+                ]
+              }
+            },
+            "2": {
+              "affine": {
+                "branches": [
+                  {
+                    "dual": [
+                      [
+                        "start",
+                        1,
+                        "1/2"
+                      ],
+                      [
+                        "end",
+                        0,
+                        "1/2"
+                      ]
+                    ],
+                    "lower": "8",
+                    "sign": -1,
+                    "slope": "0"
+                  },
+                  {
+                    "dual": [],
+                    "lower": "0",
+                    "sign": 1,
+                    "slope": "4"
+                  }
+                ],
+                "gates": {
+                  "1": "possible",
+                  "2": "possible",
+                  "3": "possible"
+                },
+                "level_at_upper": "-10",
+                "required": [
+                  "0",
+                  "0"
+                ],
+                "slope": "4"
+              },
+              "every": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "14",
+                      "offset": [
+                        "5",
+                        "-9"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "14",
+                      "offset": [
+                        "5",
+                        "-9"
+                      ]
+                    },
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "12",
+                      "offset": [
+                        "4",
+                        "-8"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "12",
+                      "offset": [
+                        "4",
+                        "-8"
+                      ]
+                    },
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "10",
+                      "offset": [
+                        "3",
+                        "-7"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "10",
+                      "offset": [
+                        "3",
+                        "-7"
+                      ]
+                    },
+                    "status": "refuted"
+                  }
+                },
+                "level_at_upper": "-2",
+                "required": [
+                  "8",
+                  "8"
+                ]
+              },
+              "range_error": "0",
+              "some": {
+                "gates": {
+                  "1": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "14",
+                      "offset": [
+                        "5",
+                        "-9"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "14",
+                      "offset": [
+                        "5",
+                        "-9"
+                      ]
+                    },
+                    "status": "refuted"
+                  },
+                  "2": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "12",
+                      "offset": [
+                        "4",
+                        "-8"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "12",
+                      "offset": [
+                        "4",
+                        "-8"
+                      ]
+                    },
+                    "status": "refuted"
+                  },
+                  "3": {
+                    "inner": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "10",
+                      "offset": [
+                        "3",
+                        "-7"
+                      ]
+                    },
+                    "outer": {
+                      "active": [
+                        "end",
+                        "start"
+                      ],
+                      "gap": "10",
+                      "offset": [
+                        "3",
+                        "-7"
+                      ]
+                    },
+                    "status": "refuted"
+                  }
+                },
+                "level_at_upper": "-2",
+                "required": [
+                  "8",
+                  "8"
+                ]
+              }
+            }
+          },
+          "inferred": {
+            "extrema": {
+              "end": [
+                "-2",
+                "-2",
+                "-2",
+                "-2"
+              ],
+              "mid": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "start": [
+                "2",
+                "2",
+                "2",
+                "2"
+              ]
+            },
+            "negative": {
+              "inner": {
+                "best": {
+                  "magnitude": "2",
+                  "required": "0"
+                },
+                "empty": false,
+                "high_pair": [
+                  "start",
+                  "end"
+                ],
+                "low_pair": [
+                  "end",
+                  "start"
+                ],
+                "maximum": "3",
+                "minimum": "1",
+                "segments": [
+                  [
+                    "0",
+                    "4",
+                    "-2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ],
+                  [
+                    "2",
+                    "-4",
+                    "2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ]
+                ]
+              },
+              "outer": {
+                "best": {
+                  "magnitude": "2",
+                  "required": "0"
+                },
+                "empty": false,
+                "high_pair": [
+                  "start",
+                  "end"
+                ],
+                "low_pair": [
+                  "end",
+                  "start"
+                ],
+                "maximum": "3",
+                "minimum": "1",
+                "segments": [
+                  [
+                    "0",
+                    "4",
+                    "-2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ],
+                  [
+                    "2",
+                    "-4",
+                    "2",
+                    [
+                      "start",
+                      "end"
+                    ]
+                  ]
+                ]
+              }
+            },
+            "positive": {
+              "inner": {
+                "best": {
+                  "magnitude": "0",
+                  "required": "4"
+                },
+                "empty": true,
+                "high_pair": [
+                  "end",
+                  "start"
+                ],
+                "low_pair": null,
+                "maximum": "-1",
+                "minimum": "0",
+                "segments": [
+                  [
+                    "0",
+                    "4",
+                    "2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ]
+                ]
+              },
+              "outer": {
+                "best": {
+                  "magnitude": "0",
+                  "required": "4"
+                },
+                "empty": true,
+                "high_pair": [
+                  "end",
+                  "start"
+                ],
+                "low_pair": null,
+                "maximum": "-1",
+                "minimum": "0",
+                "segments": [
+                  [
+                    "0",
+                    "4",
+                    "2",
+                    [
+                      "end",
+                      "start"
+                    ]
+                  ]
+                ]
+              }
+            }
+          }
+        }
+      },
+      "null": {
+        "affine": {
+          "branches": [
+            {
+              "dual": [
+                [
+                  "start",
+                  1,
+                  "1/2"
+                ],
+                [
+                  "end",
+                  0,
+                  "1/2"
+                ]
+              ],
+              "lower": "4",
+              "sign": -1,
+              "slope": "0"
+            },
+            {
+              "dual": [],
+              "lower": "0",
+              "sign": 1,
+              "slope": "2"
+            }
+          ],
+          "gates": {
+            "1": "possible",
+            "2": "possible",
+            "3": "possible"
+          },
+          "level_at_upper": "-6",
+          "required": [
+            "0",
+            "0"
+          ],
+          "slope": "2"
+        },
+        "every": {
+          "gates": {
+            "1": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "6",
+                "offset": [
+                  "1",
+                  "-5"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "6",
+                "offset": [
+                  "1",
+                  "-5"
+                ]
+              },
+              "status": "refuted"
+            },
+            "2": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "4",
+                "offset": [
+                  "0",
+                  "-4"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "4",
+                "offset": [
+                  "0",
+                  "-4"
+                ]
+              },
+              "status": "refuted"
+            },
+            "3": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "2",
+                "offset": [
+                  "-1",
+                  "-3"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "2",
+                "offset": [
+                  "-1",
+                  "-3"
+                ]
+              },
+              "status": "refuted"
+            }
+          },
+          "level_at_upper": "-2",
+          "required": [
+            "4",
+            "4"
+          ]
+        },
+        "range_error": "0",
+        "some": {
+          "gates": {
+            "1": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "6",
+                "offset": [
+                  "1",
+                  "-5"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "6",
+                "offset": [
+                  "1",
+                  "-5"
+                ]
+              },
+              "status": "refuted"
+            },
+            "2": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "4",
+                "offset": [
+                  "0",
+                  "-4"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "4",
+                "offset": [
+                  "0",
+                  "-4"
+                ]
+              },
+              "status": "refuted"
+            },
+            "3": {
+              "inner": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "2",
+                "offset": [
+                  "-1",
+                  "-3"
+                ]
+              },
+              "outer": {
+                "active": [
+                  "end",
+                  "start"
+                ],
+                "gap": "2",
+                "offset": [
+                  "-1",
+                  "-3"
+                ]
+              },
+              "status": "refuted"
+            }
+          },
+          "level_at_upper": "-2",
+          "required": [
+            "4",
+            "4"
+          ]
+        }
+      },
+      "profiles": {
+        "first": "-2",
+        "other": "2"
+      }
+    }
+  },
+  "format": "physics-cas/relay/1",
+  "input": {
+    "gates": [
+      1,
+      2,
+      3
+    ],
+    "models": {
+      "source": {
+        "drift": 1,
+        "fast": 4,
+        "offset": 4,
+        "p": [
+          1,
+          0
+        ],
+        "q": [
+          2,
+          0
+        ],
+        "reference": 0,
+        "slow": 8,
+        "tangent": 0
+      }
+    },
+    "observations": {
+      "x": {
+        "end": [
+          4,
+          4,
+          4,
+          1
+        ],
+        "mid": [
+          2,
+          2,
+          10,
+          1
+        ],
+        "start": [
+          0,
+          0,
+          16,
+          1
+        ]
+      },
+      "y": {
+        "end": [
+          4,
+          4,
+          2,
+          1
+        ],
+        "mid": [
+          2,
+          2,
+          -2,
+          1
+        ],
+        "start": [
+          0,
+          0,
+          -6,
+          1
+        ]
+      }
+    },
+    "primary": 2,
+    "profiles": {
+      "first": {
+        "x": 3,
+        "y": -2
+      },
+      "other": {
+        "x": 3,
+        "y": 2
+      }
+    }
+  },
+  "joint": {
+    "source": {
+      "first": "possible",
+      "other": "refuted"
+    }
+  },
+  "null": "refuted",
+  "status": "possible"
+}

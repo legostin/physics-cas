@@ -34,6 +34,7 @@ ROOTS = (
     "hierarchy",
     "alignment",
     "mixing",
+    "relay",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -149,6 +150,7 @@ def submit(step, reports):
             "hierarchy",
             "alignment",
             "mixing",
+            "relay",
             "intensity",
             "amplitude",
             "resilient",
@@ -175,6 +177,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "mixing" and attrs.get("via") == "relay":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("relay").generate(parent, attrs["data"])
     if kind in ("reciprocity", "alignment", "hierarchy") and attrs.get("via") == "mixing":
         require(set(attrs) == {"via", "data"})
         return commands.engine("mixing").generate(parent, attrs["data"])

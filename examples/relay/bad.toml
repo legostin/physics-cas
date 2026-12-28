@@ -1,0 +1,11 @@
+[observations]
+
+[observations.x]
+start = [0, 0, 16, 1]
+mid = [2, 2, 10, 1]
+end = [4, 4, 4, 1]
+
+[observations.y]
+start = [0, 0, 7, 1]
+mid = [2, 2, -2, 1]
+end = [4, 4, 2, 1]

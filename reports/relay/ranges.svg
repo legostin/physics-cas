@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="752" viewBox="0 0 1200 752" role="img" aria-labelledby="title desc">
+<title id="title">Проверка переноса волны из E3/Sr в E3/E2</title>
+<desc id="desc">Минимальный множитель ошибок растёт с положительным откликом у A и B. Предсказанное значение проходит порог 2. Постоянный уровень проходит с запасом. Отрицательные отклики проверены после открытия измерений.</desc>
+<rect width="1200" height="752" fill="#fafbf9"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="44.00" y="48.00" font-size="31" fill="#152f43" font-weight="700" text-anchor="start">Перенос сигнала между атомными часами</text>
+<text x="45.00" y="83.00" font-size="19" fill="#485c70" font-weight="400" text-anchor="start">E3/E2   ·   11 измерений   ·   Окна ±0,5 суток   ·   Один общий уровень без наклона</text>
+<text x="46.00" y="133.00" font-size="19" fill="#152f43" font-weight="700" text-anchor="start">Достаточный множитель неопределённостей k</text>
+<rect x="80.0" y="185.0" width="405" height="375" fill="#eef1f4"/>
+<path d="M80.00 560.00L800.00 560.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="68.00" y="565.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">1,00</text>
+<path d="M80.00 485.00L800.00 485.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="68.00" y="490.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">1,25</text>
+<path d="M80.00 410.00L800.00 410.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="68.00" y="415.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">1,50</text>
+<path d="M80.00 335.00L800.00 335.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="68.00" y="340.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">1,75</text>
+<path d="M80.00 260.00L800.00 260.00" stroke="#152f43" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="68.00" y="265.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">2,00</text>
+<path d="M80.00 185.00L800.00 185.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="68.00" y="190.00" font-size="15" fill="#485c70" font-weight="400" text-anchor="end">2,25</text>
+<path d="M185.00 185.00L185.00 560.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="185.00" y="586.00" font-size="16" fill="#152f43" font-weight="400" text-anchor="middle">−1,0</text>
+<path d="M335.00 185.00L335.00 560.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="335.00" y="586.00" font-size="16" fill="#152f43" font-weight="400" text-anchor="middle">−0,5</text>
+<path d="M485.00 185.00L485.00 560.00" stroke="#485c70" stroke-width="1" stroke-dasharray="none"/>
+<text x="485.00" y="586.00" font-size="16" fill="#152f43" font-weight="400" text-anchor="middle">0,0</text>
+<path d="M635.00 185.00L635.00 560.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="635.00" y="586.00" font-size="16" fill="#152f43" font-weight="400" text-anchor="middle">0,5</text>
+<path d="M785.00 185.00L785.00 560.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="785.00" y="586.00" font-size="16" fill="#152f43" font-weight="400" text-anchor="middle">1,0</text>
+<path d="M716.90 185.00L716.90 560.00" stroke="#485c70" stroke-width="1.5" stroke-dasharray="4 5"/>
+<path d="M80.00 441.93L800.00 441.93" stroke="#485c70" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="716.90" y="170.00" font-size="16" fill="#152f43" font-weight="700" text-anchor="middle">Прогноз  +0,773</text>
+<text x="440.00" y="627.00" font-size="18" fill="#152f43" font-weight="700" text-anchor="middle">Коэффициент отклика c</text>
+<polyline points="485.00,441.93 411.76,473.45 115.97,403.65 80.00,373.09" fill="none" stroke="#ad4927" stroke-width="3.7" stroke-dasharray="10 7" stroke-linejoin="round"/>
+<polyline points="485.00,441.93 505.19,433.52 800.00,206.64" fill="none" stroke="#ad4927" stroke-width="3.7" stroke-dasharray="10 7" stroke-linejoin="round"/>
+<polyline points="485.00,441.93 297.61,524.05 200.36,541.34 166.38,540.92 80.22,522.82 80.00,522.66" fill="none" stroke="#006f6b" stroke-width="3.7" stroke-dasharray="none" stroke-linejoin="round"/>
+<polyline points="485.00,441.93 504.70,433.71 800.00,203.70" fill="none" stroke="#006f6b" stroke-width="3.7" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="411.76" cy="473.45" r="6" fill="#ad4927" stroke="white" stroke-width="2"/>
+<text x="411.76" y="498.45" font-size="16" fill="#ad4927" font-weight="700" text-anchor="middle">1,289</text>
+<circle cx="200.36" cy="541.34" r="6" fill="#006f6b" stroke="white" stroke-width="2"/>
+<text x="200.36" y="525.34" font-size="16" fill="#006f6b" font-weight="700" text-anchor="middle">1,062</text>
+<circle cx="485.00" cy="441.93" r="6" fill="#152f43" stroke="white" stroke-width="2"/>
+<path d="M837.00 154.00L837.00 625.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="870.00" y="188.00" font-size="21" fill="#152f43" font-weight="700" text-anchor="start">Задано до проверки</text>
+<text x="870.00" y="225.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">Порог</text>
+<text x="1146.00" y="225.00" font-size="19" fill="#152f43" font-weight="700" text-anchor="end">2,000</text>
+<text x="870.00" y="266.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">Контроль  c = 0</text>
+<text x="1146.00" y="266.00" font-size="19" fill="#152f43" font-weight="700" text-anchor="end">1,394</text>
+<path d="M870.00 304.00L917.00 304.00" stroke="#ad4927" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="930.00" y="310.00" font-size="18" fill="#ad4927" font-weight="700" text-anchor="start">Сигнал A</text>
+<text x="1146.00" y="310.00" font-size="19" fill="#ad4927" font-weight="700" text-anchor="end">1,965</text>
+<path d="M870.00 344.00L917.00 344.00" stroke="#006f6b" stroke-width="4" stroke-dasharray="none"/>
+<text x="930.00" y="350.00" font-size="18" fill="#006f6b" font-weight="700" text-anchor="start">Сигнал B</text>
+<text x="1146.00" y="350.00" font-size="19" fill="#006f6b" font-weight="700" text-anchor="end">1,972</text>
+<path d="M868.00 387.00L1150.00 387.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="870.00" y="428.00" font-size="21" fill="#152f43" font-weight="700" text-anchor="start">После проверки</text>
+<text x="870.00" y="467.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">При c &gt; 0 обеим формам</text>
+<text x="870.00" y="495.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">нужен больший допуск,</text>
+<text x="870.00" y="523.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">чем константе.</text>
+<text x="870.00" y="551.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">Слева от нуля знак</text>
+<text x="870.00" y="579.00" font-size="18" fill="#485c70" font-weight="400" text-anchor="start">противоречит модели.</text>
+<path d="M44.00 656.00L1156.00 656.00" stroke="#cad4da" stroke-width="1" stroke-dasharray="none"/>
+<text x="45.00" y="691.00" font-size="18" fill="#152f43" font-weight="400" text-anchor="start">Чем ниже кривая, тем меньше нужен допуск. В каждом окне можно выбрать один момент.</text>
+<text x="45.00" y="722.00" font-size="17" fill="#485c70" font-weight="400" text-anchor="start">Серая область показывает смену знака. Поиск по c проведён после открытия архива Lange et al.</text>
+</g>
+</svg>

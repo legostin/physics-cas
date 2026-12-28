@@ -1,0 +1,12 @@
+primary = 2
+gates = [1, 2, 3]
+
+[profiles]
+
+[profiles.first]
+x = 3
+y = -2
+
+[profiles.other]
+x = 3
+y = 2

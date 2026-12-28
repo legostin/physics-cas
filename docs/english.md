@@ -34,6 +34,8 @@ scripts/origin --replay
 
 [Mixing](mixing.md) checks continuous mass and phase ranges for two free modes with arbitrary mixing. [Study 079](../research/079-mixing.md) rules out both periods at or below 6,250 days under a specified energy cap, common calibration and deterministic gates. Two refitted trajectories pass 102 E3/Sr windows. An unconstrained Fourier fit also passes. A [frozen protocol](../research/079-transfer-plan.md) transfers the two trajectories to E3/E2 and E3/Cs.
 
+[Relay](relay.md) transfers fixed waveforms to other instruments. In [study 080](../research/080-relay.md), both frozen predictions and the null pass two additional PTB series. On E3/E2 any nonzero nonnegative mixture needs a wider tolerance than the constant control with a common level. [Response curves](../reports/relay/ranges.svg), sign changes and deletion checks are exploratory.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

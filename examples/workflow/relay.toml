@@ -1,0 +1,63 @@
+[[steps]]
+name = "toy"
+run = "mixing"
+file = "../mixing/toy.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "links"
+export = "toy"
+via = "relay"
+file = "../relay/links.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "good"
+observe = "links"
+file = "../relay/good.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "bad"
+observe = "links"
+file = "../relay/bad.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "frozen"
+run = "relay"
+file = "../relay/frozen.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "standard"
+observe = "frozen"
+file = "../relay/standard.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "dates"
+observe = "frozen"
+file = "../relay/dates.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "five"
+observe = "frozen"
+file = "../relay/five.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "month"
+observe = "frozen"
+file = "../relay/month.toml"
+[steps.expect]
+status = "possible"
