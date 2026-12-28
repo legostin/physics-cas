@@ -1,0 +1,58 @@
+{
+  "format": "physics-cas/alignment/1",
+  "input": {
+    "degree": 2,
+    "latent": [
+      "a",
+      "b"
+    ],
+    "outputs": {
+      "gap": "a-b",
+      "ratio": "4*a*b",
+      "width": "a+b"
+    }
+  },
+  "mode": "polynomial",
+  "relations": [
+    {
+      "degree": 1,
+      "inherited": 0,
+      "latent_terms": 4,
+      "monomials": 4,
+      "new": [],
+      "rank": 4
+    },
+    {
+      "degree": 2,
+      "inherited": 0,
+      "latent_terms": 9,
+      "monomials": 10,
+      "new": [
+        [
+          [
+            1,
+            [
+              "gap",
+              "gap"
+            ]
+          ],
+          [
+            1,
+            [
+              "ratio"
+            ]
+          ],
+          [
+            -1,
+            [
+              "width",
+              "width"
+            ]
+          ]
+        ]
+      ],
+      "rank": 9
+    }
+  ],
+  "status": "forecast"
+}

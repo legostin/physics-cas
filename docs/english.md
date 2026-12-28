@@ -30,6 +30,8 @@ scripts/origin --replay
 
 [Hierarchy](hierarchy.md) combines amplitude and curvature constraints without scanning phases or periods. [Study 077](../research/077-hierarchy.md) tests four response profiles against 98 PTB comparisons. With a common calibration, twice the published uncertainties and the assumed 1% energy cap, even the strongest purely mixed profile needs a period of at least 6,220 days. [Allowing separate offsets](../reports/hierarchy/frontier.svg) relaxes that bound to 3,666 days. One missing observation can remove the exclusion.
 
+[Alignment](alignment.md) discovers polynomial identities among readouts, predicts a missing complex amplitude and constructs compatible real quadratic responses. [Study 078](../research/078-alignment.md) finds a cubic constraint linking two second harmonics and a sum line in clock and free-fall signals. It handles a 3:1 frequency collision separately. [Joint source bounds](../reports/alignment/sources.svg) test spectator cancellations for Earth and Sun. All spectra are synthetic.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

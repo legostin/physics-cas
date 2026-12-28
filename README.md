@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим alignment](docs/alignment.md) выводит тождества между спектральными
+линиями, предсказывает скрытую амплитуду и восстанавливает параметры
+согласованных моделей. [Исследование 078](research/078-alignment.md) связывает
+показания часов с разностью ускорений двух сплавов на искусственных спектрах.
 [Режим hierarchy](docs/hierarchy.md) проверяет целые семейства полей
 по энергии, амплитуде и кривизне сигнала. [Опыт с 98 сравнениями](research/077-hierarchy.md)
 показывает, как [расхождение калибровок](reports/hierarchy/frontier.svg) меняет вывод.
@@ -706,6 +710,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как вывести связь из модели и проверить её прогноз
+
+~~~sh
+uv run --locked python -m physics_cas alignment examples/alignment/simple.toml
+uv run --locked python -m physics_cas alignment examples/alignment/noise.toml --json build/lines.json
+uv run --locked python -m physics_cas alignment --resume build/lines.json --read examples/alignment/reject.toml
+scripts/alignment --replay
+~~~
+
+[Поиск](docs/alignment.md) исключает следствия уже найденных тождеств.
+[Границы для двух источников](reports/alignment/sources.svg) показывают,
+когда одинаковая ориентация дополнительных полей скрывает их вклад.
 
 ## Как проверить сразу все частоты и фазы
 

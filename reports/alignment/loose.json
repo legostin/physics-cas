@@ -1,0 +1,163 @@
+{
+  "format": "physics-cas/alignment/1",
+  "hypothesis": "commuting",
+  "input": {
+    "frequencies": [
+      1,
+      4
+    ],
+    "readings": {
+      "Xa": [
+        "0",
+        "6",
+        "1/2"
+      ],
+      "Xb": [
+        "-9",
+        "12",
+        "1/2"
+      ],
+      "Xc": [
+        "24",
+        "8",
+        "1/2"
+      ],
+      "Ya": [
+        "0",
+        "32",
+        "1/2"
+      ],
+      "Yb": [
+        "12",
+        "-16",
+        "1/2"
+      ],
+      "Yc": [
+        51,
+        17,
+        "1/2"
+      ]
+    },
+    "resolution": "1/10"
+  },
+  "layout": {
+    "frequencies": {
+      "a": "2",
+      "b": "8",
+      "c": "5",
+      "difference": "3"
+    },
+    "overlap": false,
+    "resolved": true,
+    "separation": "1"
+  },
+  "library": {
+    "aligned": [
+      {
+        "degree": 1,
+        "inherited": 0,
+        "latent_terms": 9,
+        "monomials": 7,
+        "new": [],
+        "rank": 7
+      },
+      {
+        "degree": 2,
+        "inherited": 0,
+        "latent_terms": 39,
+        "monomials": 28,
+        "new": [],
+        "rank": 28
+      },
+      {
+        "degree": 3,
+        "inherited": 0,
+        "latent_terms": 123,
+        "monomials": 84,
+        "new": [
+          [
+            [
+              2,
+              [
+                "Xa",
+                "Xb",
+                "Yc"
+              ]
+            ],
+            [
+              -1,
+              [
+                "Xa",
+                "Xc",
+                "Yb"
+              ]
+            ],
+            [
+              -1,
+              [
+                "Xb",
+                "Xc",
+                "Ya"
+              ]
+            ]
+          ]
+        ],
+        "rank": 83
+      },
+      {
+        "degree": 4,
+        "inherited": 7,
+        "latent_terms": 308,
+        "monomials": 210,
+        "new": [],
+        "rank": 203
+      }
+    ],
+    "perturbed": [
+      {
+        "degree": 1,
+        "inherited": 0,
+        "latent_terms": 10,
+        "monomials": 7,
+        "new": [],
+        "rank": 7
+      },
+      {
+        "degree": 2,
+        "inherited": 0,
+        "latent_terms": 49,
+        "monomials": 28,
+        "new": [],
+        "rank": 28
+      },
+      {
+        "degree": 3,
+        "inherited": 0,
+        "latent_terms": 172,
+        "monomials": 84,
+        "new": [],
+        "rank": 84
+      },
+      {
+        "degree": 4,
+        "inherited": 0,
+        "latent_terms": 480,
+        "monomials": 210,
+        "new": [],
+        "rank": 210
+      }
+    ]
+  },
+  "mode": "spectral",
+  "observation": {
+    "missing": [],
+    "residual": [
+      "324",
+      "468",
+      "1255548336100691464059/500000000000000000"
+    ],
+    "status": "unresolved",
+    "test": "cubic"
+  },
+  "status": "unresolved"
+}

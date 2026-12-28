@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="757" viewBox="0 0 1200 757" role="img" aria-labelledby="title desc">
+<title id="title">Когда оба источника могут пропустить одну и ту же связь?</title>
+<desc id="desc">В первом профиле отношение коэффициентов одинаково для Земли и Солнца. В двух других профилях допустимые интервалы не пересекаются.</desc>
+<rect width="1200" height="757" fill="#fafcfc"/>
+<g font-family="Arial,DejaVu Sans,sans-serif">
+<text x="42.00" y="38" font-size="16" font-weight="700" fill="#435e73" text-anchor="start">PHYSICS CAS   /   078    •    Свободное падение TA6V и PtRh</text>
+<text x="40.00" y="86" font-size="34" font-weight="700" fill="#132f43" text-anchor="start">Когда дополнительный вклад исчезает у обоих источников?</text>
+<text x="42.00" y="125" font-size="21" font-weight="400" fill="#435e73" text-anchor="start">Для взаимного сокращения нужен один и тот же коэффициент ρ в уравнении c₁ + ρ c₂ = 0.</text>
+<text x="42.00" y="155" font-size="18" font-weight="400" fill="#435e73" text-anchor="start">Полосы показывают весь диапазон ρ при принятых неопределённостях. У каждой строки своя шкала.</text>
+<path d="M42.00 187L1158.00 187" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="42.00" y="243" font-size="25" font-weight="700" fill="#132f43" text-anchor="start">mixPPN</text>
+<text x="42.00" y="276" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Возможен общий ноль</text>
+<path d="M354.00 215L354.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="354.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,27</text>
+<path d="M485.00 215L485.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="485.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,28</text>
+<path d="M616.00 215L616.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="616.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,29</text>
+<path d="M747.00 215L747.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="747.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,30</text>
+<path d="M878.00 215L878.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="878.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,31</text>
+<path d="M1009.00 215L1009.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="1009.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,32</text>
+<path d="M1140.00 215L1140.00 296" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="1140.00" y="324" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0,33</text>
+<text x="311.00" y="239" font-size="18" font-weight="700" fill="#235bab" text-anchor="end">Земля</text>
+<rect x="511.87" y="224" width="441.97" height="18" rx="2" fill="#235bab"/>
+<text x="311.00" y="285" font-size="18" font-weight="700" fill="#af4319" text-anchor="end">Солнце</text>
+<rect x="511.87" y="270" width="441.97" height="18" rx="2" fill="#af4319"/>
+<path d="M559.86 210L559.86 298" stroke="#132f43" stroke-width="2" stroke-linecap="round"/>
+<text x="566.86" y="212" font-size="16" font-weight="700" fill="#132f43" text-anchor="start">2/7</text>
+<path d="M42.00 350L1158.00 350" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="42.00" y="406" font-size="25" font-weight="700" fill="#132f43" text-anchor="start">mixPNP</text>
+<text x="42.00" y="439" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Диапазоны разделены</text>
+<path d="M354.00 378L354.00 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="354.00" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0</text>
+<path d="M511.20 378L511.20 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="511.20" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">1 500</text>
+<path d="M668.40 378L668.40 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="668.40" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">3 000</text>
+<path d="M825.60 378L825.60 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="825.60" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">4 500</text>
+<path d="M982.80 378L982.80 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="982.80" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">6 000</text>
+<path d="M1140.00 378L1140.00 459" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="1140.00" y="487" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">7 500</text>
+<text x="311.00" y="402" font-size="18" font-weight="700" fill="#235bab" text-anchor="end">Земля</text>
+<rect x="510.15" y="387" width="68.25" height="18" rx="2" fill="#235bab"/>
+<text x="311.00" y="448" font-size="18" font-weight="700" fill="#af4319" text-anchor="end">Солнце</text>
+<rect x="860.33" y="433" width="221.21" height="18" rx="2" fill="#af4319"/>
+<path d="M42.00 513L1158.00 513" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="42.00" y="569" font-size="25" font-weight="700" fill="#132f43" text-anchor="start">mixPNN</text>
+<text x="42.00" y="602" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Диапазоны разделены</text>
+<path d="M354.00 541L354.00 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="354.00" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">0</text>
+<path d="M511.20 541L511.20 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="511.20" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">5 000</text>
+<path d="M668.40 541L668.40 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="668.40" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">10 000</text>
+<path d="M825.60 541L825.60 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="825.60" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">15 000</text>
+<path d="M982.80 541L982.80 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="982.80" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">20 000</text>
+<path d="M1140.00 541L1140.00 622" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="1140.00" y="650" font-size="16" font-weight="400" fill="#435e73" text-anchor="middle">25 000</text>
+<text x="311.00" y="565" font-size="18" font-weight="700" fill="#235bab" text-anchor="end">Земля</text>
+<rect x="506.25" y="550" width="80.31" height="18" rx="2" fill="#235bab"/>
+<text x="311.00" y="611" font-size="18" font-weight="700" fill="#af4319" text-anchor="end">Солнце</text>
+<rect x="847.67" y="596" width="260.32" height="18" rx="2" fill="#af4319"/>
+<path d="M42.00 679L1158.00 679" stroke="#d9e3e8" stroke-width="1" stroke-linecap="round"/>
+<text x="42.00" y="711" font-size="18" font-weight="700" fill="#132f43" text-anchor="start">Верхняя строка допускает сокращение при c₁ = −2 и c₂ = 7. В двух нижних общий ноль требует c₁ = c₂ = 0.</text>
+<text x="42.00" y="738" font-size="16" font-weight="400" fill="#435e73" text-anchor="start">Здесь c₁ и c₂ — целые суммы произведений ориентаций. Спектральные сигналы в исследовании искусственные.</text>
+</g>
+</svg>

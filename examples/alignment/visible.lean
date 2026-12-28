@@ -1,0 +1,88 @@
+-- Exact polynomial and complex error bounds. Readout extraction, geometry compilation,
+-- the rank search and the continuous coefficient enclosures remain external.
+import PhysicsCAS.Alignment
+open scoped ComplexConjugate
+
+namespace Generated
+set_option maxHeartbeats 2500000
+set_option linter.unusedVariables false
+
+def claim0 : Prop :=
+  ∀ p0 p1 p2 p3 p4 p5 : ℂ, (2:ℂ)*((1:ℂ)*p0^2*p2^1)*((-1:ℂ)*p1^2*p2^1)*((2:ℂ)*p0^1*p1^1*p3^1*p5^1) + (-1:ℂ)*((1:ℂ)*p0^2*p2^1)*((2:ℂ)*p0^1*p1^1*p3^1)*((-1:ℂ)*p1^2*p2^1*p5^1 + (1:ℂ)*p1^2*p4^1) + (-1:ℂ)*((-1:ℂ)*p1^2*p2^1)*((2:ℂ)*p0^1*p1^1*p3^1)*((1:ℂ)*p0^2*p2^1*p5^1 + (1:ℂ)*p0^2*p4^1) = 0
+
+private theorem check0 : claim0 := by
+  unfold claim0
+  intro p0 p1 p2 p3 p4 p5
+  ring
+
+def claim1 : Prop :=
+  ∀ Xa Xb Xc Ya Yb Yc : ℂ,
+    AlignmentLaw.Near Xa (⟨(0 : ℝ), (-48/25 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    AlignmentLaw.Near Xb (⟨(72/25 : ℝ), (-96/25 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    AlignmentLaw.Near Xc (⟨(42/25 : ℝ), (14/25 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    AlignmentLaw.Near Ya (⟨(0 : ℝ), (46845073612405407308484683027465039777534480523922955820895283735992422227205882495300482702765486047170900050063310647/159662255968819986069089477187114177383483080301041422446546316362670831984195698327931198126714042613520567587708643025 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    AlignmentLaw.Near Yb (⟨(14791439384774883080738158915739120336563808306840563974308952186292291858922349256937951661413133511589499302671108969453/3654491636619657458914714700060613393444168282446059224887615685634465709860479317283758534900343642042804102563108940350 : ℝ), (-29582878769549766161476317831478240673127616613681127948617904372584583717844698513875903322826267023178998605342217938906/5481737454929486188372072050090920090166252423669088837331423528451698564790718975925637802350515463064206153844663410525 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    AlignmentLaw.Near Yc (⟨(39408757788653855470826748831895456516635955082162104541786581983083002956701789435337417999648322951424961809868162746/37290730985914872029741986735312381565756819208633257396812404955453731733270197115140393213268812673906164311868458575 : ℝ), (39408757788653855470826748831895456516635955082162104541786581983083002956701789435337417999648322951424961809868162746/111872192957744616089225960205937144697270457625899772190437214866361195199810591345421179639806438021718492935605375725 : ℝ)⟩ : ℂ) (0 : ℝ) →
+    ((((Xa * Xc) * Yb) - ((((2:ℂ) * Xa) * Xb) * Yc)) + ((Xb * Xc) * Ya)) ≠ 0
+
+private theorem check1 : claim1 := by
+  unfold claim1
+  intro Xa Xb Xc Ya Yb Yc hXa hXb hXc hYa hYb hYc
+  have r0 : AlignmentLaw.Near (Xa * Xc) (⟨(672/625 : ℝ), (-2016/625 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply hXa hXc (AlignmentLaw.ceiling (u := (48/25 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (885437744847146213/500000000000000000 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r1 : AlignmentLaw.Near ((Xa * Xc) * Yb) (⟨(-2129967271407583163626294883866433328465188396185041212300489114826090027684818292999065039243491225668887899584639691601232/163146948063377565130121191966991669350186084037770501111054271680110076333057112378739220308051055448339468864424506265625 : ℝ), (-236663030156398129291810542651825925385020932909449023588943234980676669742757588111007226582610136185431988842737743511248/12549765235644428086932399382076282257706621849059269316234943975393082794850547106056863100619311957564574528032654328125 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply r0 hYb (AlignmentLaw.ceiling (u := (1700040470106520729/500000000000000000 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (6745780651841319973/1000000000000000000 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r2 : AlignmentLaw.Near ((2:ℂ) * Xa) (⟨(0 : ℝ), (-96/25 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply (AlignmentLaw.point (2:ℂ)) hXa (AlignmentLaw.ceiling (u := (2 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (48/25 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r3 : AlignmentLaw.Near (((2:ℂ) * Xa) * Xb) (⟨(-9216/625 : ℝ), (-6912/625 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply r2 hXb (AlignmentLaw.ceiling (u := (96/25 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (24/5 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r4 : AlignmentLaw.Near ((((2:ℂ) * Xa) * Xb) * Yc) (⟨(-272393333835175449014354487926061395442987721527904466592828854667069716436722768577052233213569208240249336029808740900352/23306706866196795018588741709570238478598012005395785873007753097158582333293873196962745758293007921191352694917786609375 : ℝ), (-30265925981686161001594943102895710604776413503100496288092094963007746270746974286339137023729912026694370669978748988928/1792823605092061155276057054582326036815231692722752759462134853627583256407221015150980442945615993937796361147522046875 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply r3 hYc (AlignmentLaw.ceiling (u := (2304/125 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (1113962559195721001/1000000000000000000 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r5 : AlignmentLaw.Near (((Xa * Xc) * Yb) - ((((2:ℂ) * Xa) * Xb) * Yc)) (⟨(-223213934561355020525813468384003560364274345489709946150687132156602012627758912959699406748506767987142547375978505298768/163146948063377565130121191966991669350186084037770501111054271680110076333057112378739220308051055448339468864424506265625 : ℝ), (-24801548284595002280645940931555951151586038387745549572298570239622445847528768106633267416500751998571394152886500588752/12549765235644428086932399382076282257706621849059269316234943975393082794850547106056863100619311957564574528032654328125 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.subtract r1 r4 (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r6 : AlignmentLaw.Near (Xb * Xc) (⟨(4368/625 : ℝ), (-3024/625 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply hXb hXc (AlignmentLaw.ceiling (u := (24/5 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (885437744847146213/500000000000000000 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r7 : AlignmentLaw.Near ((Xb * Xc) * Ya) (⟨(2248563533395459550807264785318321909321655065148301879402973619327636266905882359774423169732743330264203202403038911056/1583950952071626845923506718126132712137728971240490302049070598836020158573370023094555536971369470372227853052665109375 : ℝ), (749521177798486516935754928439440636440551688382767293134324539775878755635294119924807723244247776754734400801012970352/365527142785760041366963088798338318185629762593959300472862445885235421209239236098743585454931416239744889165999640625 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.multiply r6 hYa (AlignmentLaw.ceiling (u := (1700040470106520729/200000000000000000 : ℝ)) (by norm_num) (by norm_num)) (AlignmentLaw.ceiling (u := (58680210082405019/200000000000000000 : ℝ)) (by norm_num) (by norm_num)) (by apply Complex.ext <;> norm_num) (by norm_num)
+  have r8 : AlignmentLaw.Near ((((Xa * Xc) * Yb) - ((((2:ℂ) * Xa) * Xb) * Yc)) + ((Xb * Xc) * Ya)) (⟨(1917282143629100161676526743721964867624257421843462269215805859233033797382164593615126796335038864016087422065029152/37290730985914872029741986735312381565756819208633257396812404955453731733270197115140393213268812673906164311868458575 : ℝ), (639094047876366720558842247907321622541419140614487423071935286411011265794054864538375598778346288005362474021676384/8605553304441893545325073861995164976713112125069213245418247297412399630754660872724706126138956770901422533508105825 : ℝ)⟩ : ℂ) (0 : ℝ) :=
+    AlignmentLaw.merge r5 r7 (by apply Complex.ext <;> norm_num) (by norm_num)
+  exact AlignmentLaw.away r8 (by norm_num)
+
+theorem constraints : (claim0 ∧ claim1) :=
+  ⟨check0, check1⟩
+
+end Generated
+#print axioms Generated.constraints
+#print axioms AlignmentLaw.aligned
+#print axioms AlignmentLaw.diagnose
+#print axioms AlignmentLaw.commutator
+#print axioms AlignmentLaw.rotate
+#print axioms AlignmentLaw.orthogonal
+#print axioms AlignmentLaw.geometry
+#print axioms AlignmentLaw.spectator
+#print axioms AlignmentLaw.collision
+#print axioms AlignmentLaw.phase
+#print axioms AlignmentLaw.resonance
+#print axioms AlignmentLaw.transfer
+#print axioms AlignmentLaw.point
+#print axioms AlignmentLaw.merge
+#print axioms AlignmentLaw.subtract
+#print axioms AlignmentLaw.reflect
+#print axioms AlignmentLaw.ceiling
+#print axioms AlignmentLaw.multiply
+#print axioms AlignmentLaw.away
+#print axioms AlignmentLaw.sensitive
+#print axioms AlignmentLaw.mixing
+#print axioms AlignmentLaw.gap
+#print axioms AlignmentLaw.correlation
+#print axioms AlignmentLaw.neighbours
+#print axioms AlignmentLaw.lattice
+#print axioms AlignmentLaw.two
+#print axioms AlignmentLaw.forecast
+#print axioms AlignmentLaw.phaseLock
+#print axioms AlignmentLaw.negative
+#print axioms AlignmentLaw.direction
+#print axioms AlignmentLaw.nonreal
+#print axioms AlignmentLaw.wrongSign
+#print axioms AlignmentLaw.sectionFive
+#print axioms AlignmentLaw.sectionSix

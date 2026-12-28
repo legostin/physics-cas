@@ -1,0 +1,204 @@
+[[steps]]
+name = "pairing"
+run = "reciprocity"
+file = "../reciprocity/survey.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "source"
+run = "anchor"
+file = "../anchor/survey.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "simple"
+run = "alignment"
+file = "../alignment/simple.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "blind"
+run = "alignment"
+file = "../alignment/blind.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "hit"
+observe = "blind"
+file = "../alignment/hit.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "change"
+observe = "blind"
+file = "../alignment/change.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "noise"
+run = "alignment"
+file = "../alignment/noise.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "reject"
+observe = "noise"
+file = "../alignment/reject.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "loose"
+run = "alignment"
+file = "../alignment/loose.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "merged"
+run = "alignment"
+file = "../alignment/merged.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "pretend"
+run = "alignment"
+file = "../alignment/pretend.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "detuned"
+run = "alignment"
+file = "../alignment/detuned.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "fault"
+run = "alignment"
+file = "../alignment/fault.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "geometry"
+export = "pairing"
+via = "alignment"
+file = "../alignment/geometry.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "earth"
+export = "source"
+via = "alignment"
+file = "../alignment/earth.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "direct"
+run = "alignment"
+file = "../alignment/direct.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "returned"
+observe = "direct"
+file = "../alignment/returned.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "one"
+run = "alignment"
+file = "../alignment/one.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "masked"
+run = "alignment"
+file = "../alignment/masked.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "unmixed"
+run = "alignment"
+file = "../alignment/unmixed.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "maximal"
+run = "alignment"
+file = "../alignment/maximal.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "fine"
+run = "alignment"
+file = "../alignment/fine.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "coarse"
+run = "alignment"
+file = "../alignment/coarse.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "hidden"
+run = "alignment"
+file = "../alignment/hidden.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "visible"
+run = "alignment"
+file = "../alignment/visible.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "same"
+run = "alignment"
+file = "../alignment/same.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "phase"
+run = "alignment"
+file = "../alignment/phase.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "sign"
+run = "alignment"
+file = "../alignment/sign.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "off"
+run = "alignment"
+file = "../alignment/off.toml"
+[steps.expect]
+status = "possible"

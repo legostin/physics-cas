@@ -32,6 +32,7 @@ ROOTS = (
     "anchor",
     "holdout",
     "hierarchy",
+    "alignment",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -145,6 +146,7 @@ def submit(step, reports):
             "anchor",
             "holdout",
             "hierarchy",
+            "alignment",
             "intensity",
             "amplitude",
             "resilient",
@@ -171,6 +173,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind in ("reciprocity", "anchor", "hierarchy") and attrs.get("via") == "alignment":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("alignment").generate(parent, attrs["data"])
     if kind in ("reciprocity", "holdout") and attrs.get("via") == "hierarchy":
         require(set(attrs) == {"via", "data"})
         return commands.engine("hierarchy").generate(parent, attrs["data"])

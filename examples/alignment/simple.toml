@@ -1,0 +1,7 @@
+latent = ["a", "b"]
+degree = 2
+
+[outputs]
+width = "a+b"
+gap = "a-b"
+ratio = "4*a*b"

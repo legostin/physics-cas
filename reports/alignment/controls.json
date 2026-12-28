@@ -1,0 +1,118 @@
+{
+  "direct": {
+    "Yc": [
+      "254013885672553205045887738651022885241678364720905599922615673310052146687/9645923095600278536197597250306329824129857868630260552433448395988286257975",
+      "254013885672553205045887738651022885241678364720905599922615673310052146687/28937769286800835608592791750918989472389573605890781657300345187964858773925",
+      "0"
+    ]
+  },
+  "law": [
+    [
+      2,
+      [
+        "Xa",
+        "Xb",
+        "Yc"
+      ]
+    ],
+    [
+      -1,
+      [
+        "Xa",
+        "Xc",
+        "Yb"
+      ]
+    ],
+    [
+      -1,
+      [
+        "Xb",
+        "Xc",
+        "Ya"
+      ]
+    ]
+  ],
+  "prediction": {
+    "Yc": [
+      "48",
+      "16",
+      "179465612263292682101/68664062500000000000"
+    ]
+  },
+  "profiles": {
+    "mixPNN": {
+      "first": {
+        "Earth": 4843,
+        "Sun": 15703
+      },
+      "joint": "244054347787381584044318949949191841511849640437132739901531699359914878703749815780281275413401305600/186668514846873903981306875443899487361837832151851310467860569713179630323016451473365588785639766998495527"
+    },
+    "mixPNP": {
+      "first": {
+        "Earth": 1490,
+        "Sun": 4832
+      },
+      "joint": "244054347787381584044318949949191841511849640437132739901531699359914878703749815780281275413401305600/186668514846873903981306875443899487361837832151851310467860569713179630323016451473365588785639766998495527"
+    },
+    "mixPPN": {
+      "first": {
+        "Earth": 7,
+        "Sun": 7
+      },
+      "joint": null
+    }
+  },
+  "ranks": {
+    "aligned": [
+      7,
+      28,
+      83,
+      203
+    ],
+    "perturbed": [
+      7,
+      28,
+      84,
+      210
+    ]
+  },
+  "resynthesized": [
+    "hidden",
+    "hit",
+    "masked",
+    "merged",
+    "off",
+    "returned",
+    "same",
+    "unmixed"
+  ],
+  "tests": {
+    "blind": "forecast",
+    "change": "refuted",
+    "coarse": "unresolved",
+    "detuned": "unresolved",
+    "direct": "forecast",
+    "earth": "forecast",
+    "fault": "refuted",
+    "fine": "refuted",
+    "geometry": "forecast",
+    "hidden": "possible",
+    "hit": "possible",
+    "loose": "unresolved",
+    "masked": "possible",
+    "maximal": "refuted",
+    "merged": "possible",
+    "noise": "forecast",
+    "off": "possible",
+    "one": "refuted",
+    "phase": "refuted",
+    "pretend": "refuted",
+    "reject": "refuted",
+    "returned": "possible",
+    "same": "possible",
+    "sign": "refuted",
+    "simple": "forecast",
+    "unmixed": "possible",
+    "visible": "refuted"
+  }
+}
