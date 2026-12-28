@@ -98,10 +98,18 @@ def energy(model, w, delta, x, y):
     }
 
 
-def certify(model, initial, horizon, padding):
+def certify(model, initial, horizon, padding, *, local=None):
+    """Use the positive reference spectrum even for a different local Hessian.
+
+    local may describe a signed potential with the constant removed. The
+    caller supplies its absolute energy origin and checks the final budget.
+    """
     horizon, padding = Q(horizon), Q(padding)
     check(horizon > 0 and padding > 0)
     shape, w, swap, s = reference(model, initial)
+    separate = local is not None
+    if separate:
+        model = local
     base = reference_matrix(w, swap, s)
     delta = [up((p - v).absolute().hi) for p, v in zip(model.matrix, base, strict=True)]
     start = envelope(w, swap, s, Q(0))
@@ -125,6 +133,12 @@ def certify(model, initial, horizon, padding):
     distance = r1 + r2
     periodic = up(x * y * (x * x + y * y) / (6 * p2))
     harmonic = up((x + y) * distance)
+    if separate:
+        # Keep the growing slow residual out of the fast coordinate
+        # except for the known rotation. Dropping its divisor is safe.
+        du, dv = up(r1 + abs(s) * r2), up(r2 + abs(s) * r1)
+        dx, dy = (dv, du) if swap else (du, dv)
+        harmonic = up(y * dx + x * dy)
     r = {
         "reference": shape,
         "swap": swap,
@@ -137,6 +151,8 @@ def certify(model, initial, horizon, padding):
         "energy": e,
         "distance": str(distance),
     }
+    if separate:
+        r["axis_error"] = list(map(str, (dx, dy)))
     if distance >= padding:
         return r | {"status": "open"}
     return r | {

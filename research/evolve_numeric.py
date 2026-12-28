@@ -16,15 +16,7 @@ from .evolve_inputs import FLOW, NAMES
 from .vacuum_audit import nodes
 
 
-def direct(m, init, H=3600):
-    run = certify(m, init, Q(H), Q("1/1000"))
-    w = Wave.load(run["reference"])
-    s = float(Q(run["reference"]["tangent"]))
-    U = np.array([[1, -s], [s, 1]]) / np.hypot(1, s)
-    if run["swap"]:
-        U = U[::-1]
-    pp, qq = np.array([w.p, w.q], float).T
-    om = 2 * np.pi / np.array([w.slow, w.fast], float)
+def spectrum(m):
     B = float(m.radius_sq) ** 0.5
     pts = nodes(m.details["scheme"])
     n = len(pts)
@@ -47,6 +39,19 @@ def direct(m, init, H=3600):
     K = (W.T * c) @ W
     truth = np.array([float(v.lo) for v in m.matrix])
     np.testing.assert_allclose([K[0, 0], K[0, 1], K[1, 1]], truth, rtol=2e-13, atol=1e-28)
+    return B, W, c
+
+
+def direct(m, init, H=3600):
+    run = certify(m, init, Q(H), Q("1/1000"))
+    w = Wave.load(run["reference"])
+    s = float(Q(run["reference"]["tangent"]))
+    U = np.array([[1, -s], [s, 1]]) / np.hypot(1, s)
+    if run["swap"]:
+        U = U[::-1]
+    pp, qq = np.array([w.p, w.q], float).T
+    om = 2 * np.pi / np.array([w.slow, w.fast], float)
+    B, W, c = spectrum(m)
 
     def fun(t, y):
         return np.r_[y[2:], -B * ((W.T * c) @ np.sin(W @ y[:2] / B))]

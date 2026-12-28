@@ -112,6 +112,12 @@ def guard(spec, ends):
     if trap["status"] == "open":
         return out
     x, y = map(Q, trap["limits"])
+    return out | estimates(lower, corner, upper, scale, x, y)
+
+
+def estimates(lower, corner, upper, scale, x, y):
+    """Curvature and readout bounds in a supplied rectangle."""
+    E = lower.budget.hi
     p = lower.radius_sq
     # After division by J and multiplication by P_min²/P², every
     # nonnegative term is a multiple of v^n with v=lambda², n>=-1
@@ -133,7 +139,7 @@ def guard(spec, ends):
     dy = up(2 * y * (y * y + 3 * x * x) / (3 * p))
     bound = up(E + 2 * quartic + dx * ax + dy * ay)
     # product bounds |u_1 u_2 - z|. clock bounds |z''|.
-    return out | {
+    return {
         "force": list(map(str, (fx, fy))),
         "weighted_force": list(map(str, (ax, ay))),
         "quartic": str(quartic),

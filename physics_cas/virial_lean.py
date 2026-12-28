@@ -56,7 +56,7 @@ def fourth(x, y, d, p):
     return "(" + "+".join(terms) + f")/(12*{p})"
 
 
-def guard(proof, g):
+def guard(proof, g, *, offset=None):
     E, R = map(rat, (g["energy"], g["response"]))
     claim(proof, [f"0 < {E}", f"0 < {R}"])
     t = g["well"]
@@ -111,6 +111,7 @@ def guard(proof, g):
     ax, ay = map(rat, g["weighted_force"])
     ux, uy = map(rat, g["gradient"])
     w, m = map(rat, (g["quartic"], g["curvature"]))
+    constant = "" if offset is None else "+" + rat(offset)
     v = rat(g["variation"])
     claim(
         proof,
@@ -118,7 +119,7 @@ def guard(proof, g):
             f"{fourth(x, y, d, p)} ≤ {w}",
             f"2*{x}*({x}^2+3*{y}^2)/(3*{p}) ≤ {ux}",
             f"2*{y}*({y}^2+3*{x}^2)/(3*{p}) ≤ {uy}",
-            f"{E}+2*{w}+{ux}*{ax}+{uy}*{ay} ≤ {m}",
+            f"{E}+2*{w}+{ux}*{ax}+{uy}*{ay}{constant} ≤ {m}",
             f"{E}+{x}*{fy}+{y}*{fx} ≤ {rat(g['clock'])}",
         ],
     )

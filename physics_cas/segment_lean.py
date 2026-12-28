@@ -32,7 +32,7 @@ LEMMAS = evolve_lean.LEMMAS + tuple(
 )
 
 
-def line(proof, z):
+def line(proof, z, *, local=None):
     source = z["input"]
     pad = source.get("padding", source["source"]["padding"])
     evolve_lean.orbit(
@@ -42,6 +42,7 @@ def line(proof, z):
             "potential": z["potential"],
             "orbit": z["guard"],
         },
+        local=local,
     )
     g = z["guard"]["reference"]
     checks = []

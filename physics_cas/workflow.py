@@ -41,6 +41,7 @@ ROOTS = (
     "evolve",
     "segment",
     "virial",
+    "saddle",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -168,6 +169,7 @@ def submit(step, reports):
             "evolve",
             "segment",
             "virial",
+            "saddle",
             "intensity",
             "amplitude",
             "resilient",
@@ -194,6 +196,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "segment" and attrs.get("via") == "saddle":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("saddle").generate(parent, attrs["data"])
     if kind == "evolve" and attrs.get("via") == "segment":
         require(set(attrs) == {"via", "data"})
         return commands.engine("segment").generate(parent, attrs["data"])

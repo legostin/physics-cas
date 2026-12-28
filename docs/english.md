@@ -48,6 +48,8 @@ scripts/origin --replay
 
 [Virial](virial.md) extracts a signed prediction for a second instrument without fitting phases. [Study 086](../research/086-virial.md) proves a curvature bound from energy, allows independent affine backgrounds and checks different exposure profiles with a common centroid. [Two triples](../reports/virial/source.json) force a sign with matched exposures. They share two clock measurements. No synchronized differential acceleration data are claimed.
 
+[Saddle](saddle.md) searches for alternative initial states in a fixed periodic potential. [Study 087](../research/087-saddle.md) finds [opposite signs](../reports/saddle/ambiguity.svg) of a differential acceleration contrast with paired clock predictions differing by less than 8.47 × 10⁻²² over 13,000 days. The low potential path connects configurations. No dynamical transition or simultaneous detection is claimed.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

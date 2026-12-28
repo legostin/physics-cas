@@ -45,7 +45,7 @@ def claim(proof, checks):
         proof.checked.add(z)
 
 
-def orbit(proof, z):
+def orbit(proof, z, *, local=None):
     r = z["orbit"]
     p = z["potential"]
     init = z["input"]
@@ -61,7 +61,8 @@ def orbit(proof, z):
         f"0 < {rat(p['radius_sq'])}",
         f"max ({rat(b[0])}^2) ({rat(b[1])}^2) < {rat(a[0])}*{rat(c[0])}",
     ]
-    for (lo, hi), v, d in zip(p["matrix"], bases, r["mass_error"], strict=True):
+    target = p["matrix"] if local is None else local
+    for (lo, hi), v, d in zip(target, bases, r["mass_error"], strict=True):
         check.extend([f"{rat(hi)}-{rat(v.lo)} ≤ {rat(d)}", f"{rat(v.hi)}-{rat(lo)} ≤ {rat(d)}"])
     claim(proof, check)
     a, b, c = map(rat, r["mass_error"])
@@ -89,7 +90,7 @@ def orbit(proof, z):
     e = r["energy"]
     lo, hi = map(rat, e["range"])
     left, right = map(rat, p["budget"])
-    extra = power if p["signed"] else "0"
+    extra = power if p["signed"] or local is not None else "0"
     claim(
         proof,
         [
@@ -125,10 +126,16 @@ def orbit(proof, z):
     for case, period, limit in ((i, w.slow, a), (j, w.fast, b)):
         checks.append(f"{case}*{rat(T)}*min ({rat(T)}/2) ({rat(period)}/{rat(TAU_LO)}) ≤ {limit}")
     if r["status"] == "bounded":
+        motion = f"({x}+{y})*{d}"
+        if local is not None:
+            dx, dy = map(rat, r["axis_error"])
+            du, dv = (dy, dx) if r["swap"] else (dx, dy)
+            checks.extend([f"{a}+{rat(abs(s))}*{b} ≤ {du}", f"{b}+{rat(abs(s))}*{a} ≤ {dv}"])
+            motion = f"{y}*{dx}+{x}*{dy}"
         checks.extend(
             [
                 f"{d} < {rat(pad)}",
-                f"({x}+{y})*{d}+{x}*{y}*({x}^2+{y}^2)/(6*{P}) ≤ {rat(r['total_error'])}",
+                f"{motion}+{x}*{y}*({x}^2+{y}^2)/(6*{P}) ≤ {rat(r['total_error'])}",
             ]
         )
     else:
