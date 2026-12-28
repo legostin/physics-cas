@@ -1,0 +1,192 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "demo"
+run = "pendulum"
+file = "../pendulum/demo.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlysingle"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlysingle.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlydualA"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlydualA.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlydualB"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlydualB.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlysquare"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlysquare.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlydouble"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlydouble.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "allsingle"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/allsingle.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualA"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualA.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualB"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualB.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "allsquare"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/allsquare.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldouble"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldouble.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "noMatter"
+observe = "demo"
+file = "../pendulum/noMatter.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "linear"
+observe = "demo"
+file = "../pendulum/linear.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "large"
+observe = "demo"
+file = "../pendulum/large.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "tight"
+observe = "demo"
+file = "../pendulum/tight.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "away"
+observe = "demo"
+file = "../pendulum/away.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "flat"
+observe = "demo"
+file = "../pendulum/flat.toml"
+[steps.expect]
+status = "bounded"

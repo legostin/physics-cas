@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Проверка динамики на более поздних часах</title>
+<desc id="d">Пять ранних решений пропускают все восемь новых окон. Повторный подбор позволяет согласовать четыре из пяти моделей со всеми окнами.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="58" y="48" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">PHYSICS CAS    /    093     •     ГЕОМЕТРИЯ И ЧАСЫ</text>
+<text x="58" y="101" font-size="35" fill="#15324a" font-weight="700" text-anchor="start">Подбор по 94 окнам не предсказал следующие восемь</text>
+<text x="58" y="142" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">Часы Yb⁺ E3 / Sr    ·    допуск k = 2    ·    требуем попадания в каждый момент внутри окна</text>
+<path d="M58 174H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="208" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">Геометрия</text>
+<text x="245" y="208" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">Ранний подбор</text>
+<text x="685" y="208" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">Выше допуска¹</text>
+<text x="793" y="208" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">Подбор заново</text>
+<text x="1140" y="208" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">Запас²</text>
+<text x="58" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">n / m</text>
+<text x="245" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">ранние</text>
+<text x="378" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">поздние</text>
+<text x="685" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="end">минимум, 10⁻¹⁸</text>
+<text x="793" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">все окна</text>
+<text x="1140" y="235" font-size="16" fill="#475f73" font-weight="400" text-anchor="end">10⁻¹⁸</text>
+<path d="M735 190V531" fill="none" stroke="#cdd8df" stroke-width="2" />
+<path d="M58 248H706 M765 248H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="280" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">S</text>
+<text x="99" y="280" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">20 / 4</text>
+<text x="245" y="280" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">94 / 94</text>
+<text x="378" y="280" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">0 / 8</text>
+<rect x="472" y="264" width="128.3" height="15" fill="#e7a697"/>
+<text x="685" y="280" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">54,59</text>
+<text x="793" y="280" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">97 / 102</text>
+<text x="1140" y="280" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">-2,37</text>
+<path d="M58 302H706 M765 302H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="334" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">A</text>
+<text x="99" y="334" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">20 / 8</text>
+<text x="245" y="334" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">94 / 94</text>
+<text x="378" y="334" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">0 / 8</text>
+<rect x="472" y="318" width="114.04" height="15" fill="#e7a697"/>
+<text x="685" y="334" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">48,52</text>
+<text x="793" y="334" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">102 / 102</text>
+<text x="1140" y="334" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">+0,43</text>
+<path d="M58 356H706 M765 356H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="388" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">B</text>
+<text x="99" y="388" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">20 / 8</text>
+<text x="245" y="388" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">94 / 94</text>
+<text x="378" y="388" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">0 / 8</text>
+<rect x="472" y="372" width="114.04" height="15" fill="#e7a697"/>
+<text x="685" y="388" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">48,52</text>
+<text x="793" y="388" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">102 / 102</text>
+<text x="1140" y="388" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">+0,43</text>
+<path d="M58 410H706 M765 410H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="442" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">C</text>
+<text x="99" y="442" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">19 / 8</text>
+<text x="245" y="442" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">94 / 94</text>
+<text x="378" y="442" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">0 / 8</text>
+<rect x="472" y="426" width="107.2" height="15" fill="#e7a697"/>
+<text x="685" y="442" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">45,61</text>
+<text x="793" y="442" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">102 / 102</text>
+<text x="1140" y="442" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">+0,79</text>
+<path d="M58 464H706 M765 464H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="496" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">D</text>
+<text x="99" y="496" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">19 / 16</text>
+<text x="245" y="496" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">94 / 94</text>
+<text x="378" y="496" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="start">0 / 8</text>
+<rect x="472" y="480" width="62.42" height="15" fill="#e7a697"/>
+<text x="685" y="496" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">26,56</text>
+<text x="793" y="496" font-size="20" fill="#006d63" font-weight="700" text-anchor="start">102 / 102</text>
+<text x="1140" y="496" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">+1,23</text>
+<path d="M58 529H1142" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="58" y="569" font-size="18" fill="#15324a" font-weight="400" text-anchor="start">¹ Нижняя граница превышения во всех поздних окнах, даже при смене фазы быстрого колебания.</text>
+<text x="58" y="602" font-size="18" fill="#15324a" font-weight="400" text-anchor="start">² Нижняя оценка запаса до ближайшей границы после подбора по всей серии. Округлено вниз.</text>
+<text x="58" y="645" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">n — число окружностей, m — гармоника быстрой моды. Для каждого варианта выбрано одно решение.</text>
+<text x="58" y="679" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Ретроспективный тест. Геометрии и критерий уже изучались на полной серии.</text>
+</g></svg>

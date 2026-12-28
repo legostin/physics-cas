@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим pendulum](docs/pendulum.md) ищет масштаб поля и проверяет нелинейное
+движение. [Исследование 093](research/093-pendulum.md) сравнивает
+[прогноз на поздние часы с подгонкой на всей серии](reports/pendulum/plot.svg).
+
 [Режим exposure](docs/exposure.md) связывает нелинейное движение с окнами
 измерений часов. [Исследование 092](research/092-exposure.md) выводит
 [границы шкалы гравитации](reports/exposure/bounds.svg) в модели тора
@@ -781,6 +785,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить нелинейное движение по часам
+
+~~~sh
+uv run --locked python -m physics_cas pendulum examples/pendulum/demo.toml
+uv run --locked python -m physics_cas pendulum --replay reports/pendulum/alldouble.json
+uv run --locked python -m physics_cas pendulum --resume reports/pendulum/demo.json --read examples/pendulum/flat.toml
+scripts/pendulum --replay
+~~~
+
+[Исследование 093](research/093-pendulum.md) проверяет пять геометрий
+из 092. Изменение наклона фона сильно влияет на результат. Для ранних
+подгонок доказано превышение поздних допусков при любой быстрой фазе.
 
 ## Как ограничить шкалу гравитации по часам
 

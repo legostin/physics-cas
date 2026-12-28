@@ -6,6 +6,8 @@ Richard Lange, Nils Huntemann, Johannes M. Rahm, Christian Sanner, Han Shao, Bur
 
 The same derived rows and attribution apply to the inputs [direct](../../examples/evolve/direct.toml) and [reflected](../../examples/evolve/reflected.toml), and their copies in the [evolve](../../reports/evolve/) and [segment](../../reports/segment/) reports.
 
+Study 093 reuses the derived rows under CC BY 4.0 in [pendulum inputs](../../examples/pendulum/), [reports](../../reports/pendulum/) and the [workflow record](../../reports/workflow/pendulum.json). All additional model parameters, comparisons and conclusions are from Physics CAS.
+
 SHA-256 `3f38135ebfab1375391195c282aa1980a76657ba9125b59e6e1cb85695a400e6`
 
 The original acknowledgement refers to the experimental project.

@@ -60,6 +60,8 @@ scripts/origin --replay
 
 [Exposure](exposure.md) uses finite clock windows and an energy cap to test nonlinear motion without fitting initial conditions. [Study 092](../research/092-exposure.md) combines 128 bounds on motion with 384 bounds on stabilizing other stationary phases. The [upper limits on the gravitational action coefficient](../reports/exposure/bounds.svg) are conditional on the chosen torus, spectrum, matter potential and energy budget.
 
+[Pendulum](pendulum.md) brackets a field scale and bounds the nonlinear trajectory. [Study 093](../research/093-pendulum.md) tests five torus geometries at an assumed electron mass scale. Four full-series fits pass 102 windows, but all five early fits [miss every later window](../reports/pendulum/plot.svg). The split is retrospective. A constant needs a smaller tolerance on both additional clock series.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
