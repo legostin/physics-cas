@@ -37,6 +37,7 @@ ROOTS = (
     "relay",
     "predict",
     "shield",
+    "vacuum",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -155,6 +156,7 @@ def submit(step, reports):
             "relay",
             "predict",
             "shield",
+            "vacuum",
             "intensity",
             "amplitude",
             "resilient",
@@ -181,6 +183,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "shield" and attrs.get("via") == "vacuum":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("vacuum").generate(parent, attrs["data"])
     if kind in ("reciprocity", "predict", "mixing") and attrs.get("via") == "shield":
         require(set(attrs) == {"via", "data"})
         return commands.engine("shield").generate(parent, attrs["data"])

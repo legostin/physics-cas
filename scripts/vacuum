@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/vacuum
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/vacuum [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.vacuum_checks "$out" --verify
+else
+    uv run --locked python -m research.vacuum_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in toy wrong full other weak last scan flip soft final aligned skew reverse wide small controls; do
+    record reports/vacuum "$name.json"
+done
+record reports/workflow vacuum.json
+record reports/vacuum stability.svg
+for name in toy wrong full other weak last scan flip soft final aligned skew reverse wide small; do
+    record examples/vacuum "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

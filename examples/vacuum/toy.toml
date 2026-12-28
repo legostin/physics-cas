@@ -1,0 +1,10 @@
+coupling = [-7, -5]
+limit = "1/200"
+
+[source]
+degree = 3
+scheme = [10, 1, 4]
+
+[source.hessians]
+gravity = [1, 0, 1]
+gauge = [0, 1, 0]

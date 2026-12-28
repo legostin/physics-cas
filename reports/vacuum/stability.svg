@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+<title id="t">Одна шкала вакуумной энергии и два поля</title>
+<desc id="d">При минимальном числе секторов все 35 групп исключены. При сокращении до третьей степени и бюджете в десять секторов две группы на каждый знак связи проходят проверку кривизны.</desc>
+<rect width="1200" height="720" fill="#fcfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42" y="56" font-size="32" fill="#152f40" font-weight="700" text-anchor="start">Какие схемы выдерживают проверку?</text>
+<path d="M47 94l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<text x="76" y="107" font-size="18" fill="#485e71" font-weight="400" text-anchor="start">Седло</text>
+<rect x="228" y="94" width="14" height="14" fill="#425993"/>
+<text x="257" y="107" font-size="18" fill="#485e71" font-weight="400" text-anchor="start">Недостаточная кривизна сигнала</text>
+<circle cx="695" cy="101" r="8" fill="#006960"/>
+<text x="717" y="107" font-size="18" fill="#485e71" font-weight="400" text-anchor="start">Проходит необходимый тест</text>
+<path d="M42 137L1158 137" stroke="#d6dfe4"/>
+<path d="M615 162L615 601" stroke="#d6dfe4"/>
+<text x="42" y="184" font-size="21" fill="#152f40" font-weight="700" text-anchor="start">Минимум секторов для каждой степени</text>
+<text x="42" y="215" font-size="16" fill="#485e71" font-weight="400" text-anchor="start">35 групп   ·   0 &lt; λ ≤ 0,01   ·   5 ≤ |D| ≤ 7</text>
+<text x="42" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="start">Степень</text>
+<text x="145" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="start">Секторы</text>
+<text x="267" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="start">Один знак на группу</text>
+<path d="M42 277L574 277" stroke="#d6dfe4"/>
+<text x="77" y="298" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">1</text>
+<text x="183" y="298" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">2</text>
+<path d="M269 286l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M42 309L574 309" stroke="#d6dfe4"/>
+<text x="77" y="330" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">2</text>
+<text x="183" y="330" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">5</text>
+<path d="M269 318l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 318l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M42 341L574 341" stroke="#d6dfe4"/>
+<text x="77" y="362" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">3</text>
+<text x="183" y="362" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">8</text>
+<path d="M269 350l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 350l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<rect x="337" y="350" width="14" height="14" fill="#425993"/>
+<path d="M42 373L574 373" stroke="#d6dfe4"/>
+<text x="77" y="394" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">4</text>
+<text x="183" y="394" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">13</text>
+<path d="M269 382l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 382l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M42 405L574 405" stroke="#d6dfe4"/>
+<text x="77" y="426" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">5</text>
+<text x="183" y="426" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">18</text>
+<path d="M269 414l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 414l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M337 414l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M371 414l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<rect x="405" y="414" width="14" height="14" fill="#425993"/>
+<path d="M42 437L574 437" stroke="#d6dfe4"/>
+<text x="77" y="458" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">6</text>
+<text x="183" y="458" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">25</text>
+<path d="M269 446l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 446l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M42 469L574 469" stroke="#d6dfe4"/>
+<text x="77" y="490" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">7</text>
+<text x="183" y="490" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">32</text>
+<path d="M269 478l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 478l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M337 478l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M371 478l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<rect x="405" y="478" width="14" height="14" fill="#425993"/>
+<rect x="439" y="478" width="14" height="14" fill="#425993"/>
+<rect x="473" y="478" width="14" height="14" fill="#425993"/>
+<path d="M42 501L574 501" stroke="#d6dfe4"/>
+<text x="77" y="522" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">8</text>
+<text x="183" y="522" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">41</text>
+<path d="M269 510l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 510l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M42 533L574 533" stroke="#d6dfe4"/>
+<text x="77" y="554" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">9</text>
+<text x="183" y="554" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">50</text>
+<path d="M269 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M337 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M371 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M405 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M439 542l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<rect x="473" y="542" width="14" height="14" fill="#425993"/>
+<rect x="507" y="542" width="14" height="14" fill="#425993"/>
+<rect x="541" y="542" width="14" height="14" fill="#425993"/>
+<path d="M42 565L574 565" stroke="#d6dfe4"/>
+<text x="77" y="586" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">10</text>
+<text x="183" y="586" font-size="17" fill="#152f40" font-weight="500" text-anchor="middle">61</text>
+<path d="M269 574l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M303 574l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<text x="652" y="184" font-size="21" fill="#152f40" font-weight="700" text-anchor="start">Сокращение до третьей степени</text>
+<text x="652" y="215" font-size="16" fill="#485e71" font-weight="400" text-anchor="start">До 10 секторов   ·   0 &lt; λ ≤ 0,005</text>
+<text x="652" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="start">Группа сдвигов</text>
+<text x="912" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="middle">−7 ≤ D ≤ −5</text>
+<text x="1082" y="262" font-size="15" fill="#485e71" font-weight="600" text-anchor="middle">5 ≤ D ≤ 7</text>
+<path d="M652 277L1158 277" stroke="#d6dfe4"/>
+<text x="652" y="300" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[4, 2, 2]</text>
+<rect x="905" y="288" width="14" height="14" fill="#425993"/>
+<rect x="1075" y="288" width="14" height="14" fill="#425993"/>
+<path d="M652 313L1158 313" stroke="#d6dfe4"/>
+<text x="652" y="336" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[8, 1, 3]</text>
+<path d="M905 324l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M1075 324l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M652 349L1158 349" stroke="#d6dfe4"/>
+<text x="652" y="372" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[8, 1, 5]</text>
+<path d="M905 360l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M1075 360l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M652 385L1158 385" stroke="#d6dfe4"/>
+<text x="652" y="408" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[5, 2, 2]</text>
+<path d="M905 396l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<circle cx="1082" cy="403" r="8" fill="#006960"/>
+<path d="M652 421L1158 421" stroke="#d6dfe4"/>
+<text x="652" y="444" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[5, 2, 3]</text>
+<path d="M905 432l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<circle cx="1082" cy="439" r="8" fill="#006960"/>
+<path d="M652 457L1158 457" stroke="#d6dfe4"/>
+<text x="652" y="480" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[10, 1, 3]</text>
+<rect x="905" y="468" width="14" height="14" fill="#425993"/>
+<rect x="1075" y="468" width="14" height="14" fill="#425993"/>
+<path d="M652 493L1158 493" stroke="#d6dfe4"/>
+<text x="652" y="516" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[10, 1, 4]</text>
+<circle cx="912" cy="511" r="8" fill="#006960"/>
+<path d="M1075 504l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M652 529L1158 529" stroke="#d6dfe4"/>
+<text x="652" y="552" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[10, 1, 6]</text>
+<circle cx="912" cy="547" r="8" fill="#006960"/>
+<path d="M1075 540l14 14m0 -14l-14 14" stroke="#a44422" stroke-width="4"/>
+<path d="M652 565L1158 565" stroke="#d6dfe4"/>
+<text x="652" y="588" font-size="17" fill="#152f40" font-weight="400" text-anchor="start">[10, 1, 7]</text>
+<rect x="905" y="576" width="14" height="14" fill="#425993"/>
+<rect x="1075" y="576" width="14" height="14" fill="#425993"/>
+<path d="M42 622L1158 622" stroke="#d6dfe4"/>
+<text x="42" y="657" font-size="20" fill="#006960" font-weight="700" text-anchor="start">У прошедших схем одна частота более чем в 64 раза выше другой.</text>
+<text x="42" y="692" font-size="17" fill="#485e71" font-weight="400" text-anchor="start">Проверка использует три окна E3/Sr, две гармонические моды и до 1% локальной плотности энергии.</text>
+</g></svg>

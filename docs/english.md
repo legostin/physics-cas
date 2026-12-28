@@ -40,6 +40,8 @@ scripts/origin --replay
 
 [Shield](shield.md) synthesizes periodic interactions with specified local Hessians. [Study 082](../research/082-shield.md) finds [three minimal eight-sector translation groups](../reports/shield/copies.svg) cancelling arbitrary common matter terms through cubic order. If the leading residual alone supplies the mass matrix, one group fails the clock curvature test at a 1% local energy share. This conditional test does not establish radiative stability.
 
+[Vacuum](vacuum.md) tests a common exponential mass source. [Study 083](../research/083-vacuum.md) rules out [all 35 minimal groups](../reports/vacuum/stability.svg) within a stated parameter range. For two skew eight-sector groups the origin is a saddle at every positive scale in this model. Ten-sector alternatives predict a frequency hierarchy and pass one necessary curvature test. The assumed potential is not derived from QCD.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

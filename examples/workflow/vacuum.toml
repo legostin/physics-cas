@@ -1,0 +1,192 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcweak"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcweak.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srclast"
+export = "seed"
+via = "shield"
+file = "../vacuum/srclast.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcskew"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcskew.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcreverse"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcreverse.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "toy"
+run = "vacuum"
+file = "../vacuum/toy.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "wrong"
+run = "vacuum"
+file = "../vacuum/wrong.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "full"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/full.toml"
+[steps.expect]
+status = "refuted"
+"counts.saddle" = 27
+"counts.clock" = 8
+
+[[steps]]
+name = "other"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/other.toml"
+[steps.expect]
+status = "refuted"
+"counts.saddle" = 27
+"counts.clock" = 8
+
+[[steps]]
+name = "weak"
+export = "srcweak"
+via = "vacuum"
+file = "../vacuum/weak.toml"
+[steps.expect]
+status = "refuted"
+"counts.saddle" = 27
+"counts.clock" = 8
+
+[[steps]]
+name = "last"
+export = "srclast"
+via = "vacuum"
+file = "../vacuum/last.toml"
+[steps.expect]
+status = "refuted"
+"counts.saddle" = 27
+"counts.clock" = 8
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "soft"
+export = "srcweak"
+via = "vacuum"
+file = "../vacuum/soft.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "final"
+export = "srclast"
+via = "vacuum"
+file = "../vacuum/final.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "aligned"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/aligned.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "skew"
+export = "srcskew"
+via = "vacuum"
+file = "../vacuum/skew.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "reverse"
+export = "srcreverse"
+via = "vacuum"
+file = "../vacuum/reverse.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "wide"
+observe = "scan"
+file = "../vacuum/wide.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+
+[[steps]]
+name = "small"
+observe = "scan"
+file = "../vacuum/small.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
