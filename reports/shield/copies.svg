@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title desc">
+<title id="title">Сколько копий нужно и что меняет их расположение</title>
+<desc id="desc">Для двух независимых углов сокращение степеней с первой по третью требует хотя бы восьми копий. Из трёх минимальных групп одну отвергает проверка кривизны, если масса даётся первым оставшимся членом.</desc>
+<rect width="1200" height="750" fill="#fcfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="45" y="50" font-size="32" fill="#172f43" font-weight="700" text-anchor="start">Что меняет симметрия скрытых копий?</text>
+<text x="46" y="88" font-size="18" fill="#506476" font-weight="400" text-anchor="start">Два исходных поля   ·   Один видимый сектор и его копии   ·   Равные вклады в вакуумную энергию</text>
+<text x="45" y="143" font-size="21" fill="#172f43" font-weight="700" text-anchor="start">Минимальное число секторов</text>
+<text x="45" y="174" font-size="16" fill="#506476" font-weight="400" text-anchor="start">Сумма одинакова при любом значении полей</text>
+<text x="45" y="198" font-size="16" fill="#506476" font-weight="400" text-anchor="start">для полиномов до указанной степени.</text>
+<path d="M74 584.0L523 584.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="589.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">0</text>
+<path d="M74 530.0L523 530.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="535.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">10</text>
+<path d="M74 476.0L523 476.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="481.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">20</text>
+<path d="M74 422.0L523 422.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="427.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">30</text>
+<path d="M74 368.0L523 368.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="373.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">40</text>
+<path d="M74 314.0L523 314.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="319.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">50</text>
+<path d="M74 260.0L523 260.0" stroke="#d6dfe3" stroke-width="1"/>
+<text x="64" y="265.0" font-size="14" fill="#506476" font-weight="400" text-anchor="end">60</text>
+<path d="M100 584L100 573.2" stroke="#48687f" stroke-width="19"/>
+<text x="100" y="563.2" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">2</text>
+<text x="100" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">1</text>
+<path d="M144 584L144 557.0" stroke="#48687f" stroke-width="19"/>
+<text x="144" y="547.0" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">5</text>
+<text x="144" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">2</text>
+<path d="M188 584L188 540.8" stroke="#006d69" stroke-width="19"/>
+<text x="188" y="530.8" font-size="17" fill="#006d69" font-weight="700" text-anchor="middle">8</text>
+<text x="188" y="612" font-size="16" fill="#006d69" font-weight="700" text-anchor="middle">3</text>
+<path d="M232 584L232 513.8" stroke="#48687f" stroke-width="19"/>
+<text x="232" y="503.79999999999995" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">13</text>
+<text x="232" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">4</text>
+<path d="M276 584L276 486.8" stroke="#48687f" stroke-width="19"/>
+<text x="276" y="476.8" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">18</text>
+<text x="276" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">5</text>
+<path d="M320 584L320 449.0" stroke="#48687f" stroke-width="19"/>
+<text x="320" y="439.0" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">25</text>
+<text x="320" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">6</text>
+<path d="M364 584L364 411.2" stroke="#48687f" stroke-width="19"/>
+<text x="364" y="401.2" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">32</text>
+<text x="364" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">7</text>
+<path d="M408 584L408 362.6" stroke="#48687f" stroke-width="19"/>
+<text x="408" y="352.6" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">41</text>
+<text x="408" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">8</text>
+<path d="M452 584L452 314.0" stroke="#48687f" stroke-width="19"/>
+<text x="452" y="304.0" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">50</text>
+<text x="452" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">9</text>
+<path d="M496 584L496 254.59999999999997" stroke="#48687f" stroke-width="19"/>
+<text x="496" y="244.59999999999997" font-size="17" fill="#48687f" font-weight="700" text-anchor="middle">61</text>
+<text x="496" y="612" font-size="16" fill="#48687f" font-weight="400" text-anchor="middle">10</text>
+<text x="298" y="652" font-size="17" fill="#172f43" font-weight="500" text-anchor="middle">Степень полинома</text>
+<path d="M553 132L553 665" stroke="#d6dfe3" stroke-width="1"/>
+<text x="589" y="143" font-size="21" fill="#172f43" font-weight="700" text-anchor="start">Три варианта для восьми секторов</text>
+<text x="589" y="174" font-size="16" fill="#506476" font-weight="400" text-anchor="start">Фазы в долях оборота. Оранжевый указывает</text>
+<text x="589" y="198" font-size="16" fill="#506476" font-weight="400" text-anchor="start">на видимый сектор в начале координат.</text>
+<path d="M612 263L612 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M612 399L748 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M629 263L629 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 382L748 382" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M646 263L646 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 365L748 365" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M663 263L663 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 348L748 348" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M680 263L680 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 331L748 331" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M697 263L697 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 314L748 314" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M714 263L714 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 297L748 297" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M731 263L731 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M612 280L748 280" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M748 263L748 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M612 263L748 263" stroke="#92a5af" stroke-width="1"/>
+<circle cx="612.0" cy="399.0" r="6.5" fill="#a64324" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="612.0" cy="331.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="646.0" cy="365.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="646.0" cy="297.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="680.0" cy="331.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="680.0" cy="399.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="714.0" cy="297.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="714.0" cy="365.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<text x="680" y="241" font-size="17" fill="#172f43" font-weight="650" text-anchor="middle">Группа 1</text>
+<text x="680" y="436" font-size="16" fill="#a64324" font-weight="700" text-anchor="middle">Исключена</text>
+<text x="680" y="462" font-size="15" fill="#506476" font-weight="400" text-anchor="middle">Оси заданы</text>
+<path d="M801 263L801 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M801 399L937 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M818 263L818 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 382L937 382" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M835 263L835 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 365L937 365" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M852 263L852 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 348L937 348" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M869 263L869 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 331L937 331" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M886 263L886 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 314L937 314" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M903 263L903 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 297L937 297" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M920 263L920 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M801 280L937 280" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M937 263L937 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M801 263L937 263" stroke="#92a5af" stroke-width="1"/>
+<circle cx="801.0" cy="399.0" r="6.5" fill="#a64324" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="818.0" cy="348.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="835.0" cy="297.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="852.0" cy="382.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="869.0" cy="331.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="886.0" cy="280.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="903.0" cy="365.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="920.0" cy="314.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<text x="869" y="241" font-size="17" fill="#172f43" font-weight="650" text-anchor="middle">Группа 2</text>
+<text x="869" y="436" font-size="16" fill="#006d69" font-weight="700" text-anchor="middle">Вопрос открыт</text>
+<text x="869" y="462" font-size="15" fill="#506476" font-weight="400" text-anchor="middle">Оси свободны</text>
+<path d="M990 263L990 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M990 399L1126 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M1007 263L1007 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 382L1126 382" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1024 263L1024 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 365L1126 365" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1041 263L1041 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 348L1126 348" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1058 263L1058 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 331L1126 331" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1075 263L1075 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 314L1126 314" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1092 263L1092 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 297L1126 297" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1109 263L1109 399" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M990 280L1126 280" stroke="#d6dfe3" stroke-width="1"/>
+<path d="M1126 263L1126 399" stroke="#92a5af" stroke-width="1"/>
+<path d="M990 263L1126 263" stroke="#92a5af" stroke-width="1"/>
+<circle cx="990.0" cy="399.0" r="6.5" fill="#a64324" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1007.0" cy="314.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1024.0" cy="365.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1041.0" cy="280.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1058.0" cy="331.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1075.0" cy="382.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1092.0" cy="297.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<circle cx="1109.0" cy="348.0" r="6.5" fill="#006d69" stroke="#fcfcfa" stroke-width="1.5"/>
+<text x="1058" y="241" font-size="17" fill="#172f43" font-weight="650" text-anchor="middle">Группа 3</text>
+<text x="1058" y="436" font-size="16" fill="#006d69" font-weight="700" text-anchor="middle">Вопрос открыт</text>
+<text x="1058" y="462" font-size="15" fill="#506476" font-weight="400" text-anchor="middle">Оси свободны</text>
+<path d="M589 492L1146 492" stroke="#d6dfe3" stroke-width="1"/>
+<text x="589" y="530" font-size="19" fill="#172f43" font-weight="700" text-anchor="start">Если массу задаёт только четвёртая степень</text>
+<text x="589" y="566" font-size="17" fill="#506476" font-weight="400" text-anchor="start">У первой группы максимальная кривизна сигнала</text>
+<text x="589" y="593" font-size="17" fill="#506476" font-weight="400" text-anchor="start">в 16 раз меньше, чем требуют три окна E3/Sr.</text>
+<text x="589" y="633" font-size="17" fill="#506476" font-weight="400" text-anchor="start">Для двух других групп данный тест оставляет</text>
+<text x="589" y="660" font-size="17" fill="#506476" font-weight="400" text-anchor="start">возможность согласия с часами.</text>
+<path d="M45 691L1150 691" stroke="#d6dfe3" stroke-width="1"/>
+<text x="45" y="725" font-size="16" fill="#506476" font-weight="400" text-anchor="start">Локальная доля энергии до 1 %   ·   Гармоническое движение   ·   Условная проверка без обнаружения полей</text>
+</g></svg>

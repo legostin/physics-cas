@@ -1,0 +1,5 @@
+degree = 2
+profile = "mixPPP"
+
+[probe]
+ratio = 40

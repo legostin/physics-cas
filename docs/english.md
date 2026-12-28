@@ -38,6 +38,8 @@ scripts/origin --replay
 
 [Predict](predict.md) checks implications across an entire two-mode family. In [study 081](../research/081-predict.md) every source-compatible pair with periods up to 7910 days has the wrong ordering on the active E3/E2 measurements. For full windows and fixed response, matching the constant control is excluded through 9700 days. A refit works at 9725.607 days. [Bounds and examples](../reports/predict/curve.svg) are exploratory.
 
+[Shield](shield.md) synthesizes periodic interactions with specified local Hessians. [Study 082](../research/082-shield.md) finds [three minimal eight-sector translation groups](../reports/shield/copies.svg) cancelling arbitrary common matter terms through cubic order. If the leading residual alone supplies the mass matrix, one group fails the clock curvature test at a 1% local energy share. This conditional test does not establish radiative stability.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

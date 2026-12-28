@@ -1,0 +1,5 @@
+degree = 3
+
+[hessians]
+gravity = [1, 0, 1]
+gauge = [0, 1, 0]

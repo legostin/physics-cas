@@ -1,0 +1,7 @@
+degree = 2
+radius = 2
+modes = [[1, 0], [1, -1], [1, 2]]
+
+[hessians]
+gravity = [1, 0, 1]
+gauge = [0, 1, 0]
