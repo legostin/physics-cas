@@ -1,0 +1,139 @@
+[[steps]]
+name = "demo"
+run = "assay"
+file = "../assay/demo.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "touch"
+run = "assay"
+file = "../assay/touch.toml"
+[steps.expect]
+status = "overlap"
+
+[[steps]]
+name = "noBe"
+run = "assay"
+file = "../assay/noBe.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "three"
+run = "assay"
+file = "../assay/three.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "coulomb"
+run = "assay"
+file = "../assay/coulomb.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "larger"
+run = "assay"
+file = "../assay/larger.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "area"
+run = "assay"
+file = "../assay/area.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "ten"
+run = "assay"
+file = "../assay/ten.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "wide"
+run = "assay"
+file = "../assay/wide.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "fixed"
+run = "assay"
+file = "../assay/fixed.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "fixedWide"
+run = "assay"
+file = "../assay/fixedWide.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "forty"
+run = "assay"
+file = "../assay/forty.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "one"
+observe = "wide"
+file = "../assay/one.toml"
+[steps.expect]
+status = "both"
+
+[[steps]]
+name = "second"
+observe = "wide"
+file = "../assay/second.toml"
+[steps.expect]
+status = "both"
+
+[[steps]]
+name = "joint"
+observe = "wide"
+file = "../assay/joint.toml"
+[steps.expect]
+status = "left"
+
+[[steps]]
+name = "flip"
+observe = "wide"
+file = "../assay/flip.toml"
+[steps.expect]
+status = "left"
+
+[[steps]]
+name = "direct"
+observe = "wide"
+file = "../assay/direct.toml"
+[steps.expect]
+status = "right"
+
+[[steps]]
+name = "silent"
+observe = "wide"
+file = "../assay/silent.toml"
+[steps.expect]
+status = "silent"
+
+[[steps]]
+name = "null"
+observe = "wide"
+file = "../assay/null.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "loose"
+observe = "wide"
+file = "../assay/loose.toml"
+[steps.expect]
+status = "both"

@@ -50,6 +50,8 @@ scripts/origin --replay
 
 [Saddle](saddle.md) searches for alternative initial states in a fixed periodic potential. [Study 087](../research/087-saddle.md) finds [opposite signs](../reports/saddle/ambiguity.svg) of a differential acceleration contrast with paired clock predictions differing by less than 8.47 × 10⁻²² over 13,000 days. The low potential path connects configurations. No dynamical transition or simultaneous detection is claimed.
 
+[Assay](assay.md) designs pairs of mixtures and derives upper bounds on their discrimination power. [Study 088](../research/088-assay.md) finds [71 of 351 triples](../reports/assay/materials.svg) that can determine the sign of a shared coupling in an affine matter model with four uncertain nuclear coefficients. Element-specific offsets of about 4.37 × 10⁻⁶ can hide the difference for every mixture of the six elements. Measurement examples are synthetic.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

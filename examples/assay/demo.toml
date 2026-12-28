@@ -1,0 +1,10 @@
+parameters = ["x"]
+left = [[-2, -1]]
+right = [[1, 2]]
+reference = ["P", "O"]
+rounding = [2, 5]
+
+[basis]
+P = [1, 0]
+O = [0, 0]
+M = ["1/2", 1]
