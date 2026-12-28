@@ -1,0 +1,127 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "demo"
+run = "drift"
+file = "../drift/demo.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "allFive"
+export = "heavy"
+via = "drift"
+file = "../drift/allFive.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "unresolved"
+observe = "demo"
+file = "../drift/unresolved.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "box"
+observe = "demo"
+file = "../drift/box.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "few"
+observe = "allFive"
+file = "../drift/few.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "calibrated"
+observe = "allFive"
+file = "../drift/calibrated.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "large"
+observe = "allFive"
+file = "../drift/large.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "without"
+observe = "allFive"
+file = "../drift/without.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "centers"
+observe = "allFive"
+file = "../drift/centers.toml"
+[steps.expect]
+status = "open"

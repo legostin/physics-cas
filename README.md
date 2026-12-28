@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим drift](docs/drift.md) ограничивает общий линейный тренд для всех
+начальных состояний. В [исследовании 094](research/094-drift.md)
+[проверены непрерывные полосы частот](reports/drift/trend.svg).
+
 [Режим pendulum](docs/pendulum.md) ищет масштаб поля и проверяет нелинейное
 движение. [Исследование 093](research/093-pendulum.md) сравнивает
 [прогноз на поздние часы с подгонкой на всей серии](reports/pendulum/plot.svg).
@@ -785,6 +789,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить необходимость тренда
+
+~~~sh
+uv run --locked python -m physics_cas drift examples/drift/demo.toml
+uv run --locked python -m physics_cas drift --replay reports/drift/allFive.json
+uv run --locked python -m physics_cas drift --resume reports/drift/demo.json --read examples/drift/unresolved.toml
+scripts/drift --replay
+~~~
+
+[Исследование 094](research/094-drift.md) проверяет пять геометрий
+из 093. При общей калибровке и требовании на каждый момент окна четырём
+нужен положительный тренд, пятая исключена даже при свободном усреднении.
 
 ## Как проверить нелинейное движение по часам
 

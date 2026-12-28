@@ -1,0 +1,143 @@
+{
+  "format": "physics-cas/drift/1",
+  "input": {
+    "anchors": [
+      0
+    ],
+    "baseline": [
+      1,
+      3
+    ],
+    "limit": 128,
+    "oscillators": [
+      {
+        "amplitude": "0.1",
+        "period": [
+          1,
+          2
+        ],
+        "residual": 1
+      }
+    ],
+    "sampling": "every",
+    "spread": 0,
+    "step": 1,
+    "windows": [
+      [
+        0,
+        0,
+        1,
+        -1,
+        "a"
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        "a"
+      ],
+      [
+        1,
+        0,
+        3,
+        -1,
+        "a"
+      ],
+      [
+        1,
+        0,
+        3,
+        1,
+        "a"
+      ]
+    ]
+  },
+  "necessary_open_interval": [
+    "1",
+    "3"
+  ],
+  "points": [
+    [
+      0,
+      "0",
+      "1",
+      -1,
+      0,
+      "0"
+    ],
+    [
+      1,
+      "0",
+      "1",
+      1,
+      0,
+      "0"
+    ],
+    [
+      2,
+      "1",
+      "3",
+      -1,
+      0,
+      "1"
+    ],
+    [
+      3,
+      "1",
+      "3",
+      1,
+      0,
+      "1"
+    ]
+  ],
+  "status": "bounded",
+  "tests": [
+    {
+      "band": {
+        "amplitude": "0.1",
+        "period": [
+          1,
+          2
+        ],
+        "residual": 1
+      },
+      "cuts": [
+        {
+          "amplitude_test": {
+            "centers": [
+              "1",
+              "0"
+            ],
+            "margin": "4/5",
+            "pair": [
+              3,
+              0
+            ]
+          },
+          "cells": [],
+          "side": 1,
+          "slope": "1",
+          "status": "excluded"
+        },
+        {
+          "amplitude_test": {
+            "centers": [
+              "0",
+              "1"
+            ],
+            "margin": "4/5",
+            "pair": [
+              1,
+              2
+            ]
+          },
+          "cells": [],
+          "side": -1,
+          "slope": "3",
+          "status": "excluded"
+        }
+      ]
+    }
+  ]
+}

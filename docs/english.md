@@ -62,6 +62,8 @@ scripts/origin --replay
 
 [Pendulum](pendulum.md) brackets a field scale and bounds the nonlinear trajectory. [Study 093](../research/093-pendulum.md) tests five torus geometries at an assumed electron mass scale. Four full-series fits pass 102 windows, but all five early fits [miss every later window](../reports/pendulum/plot.svg). The split is retrospective. A constant needs a smaller tolerance on both additional clock series.
 
+[Drift](drift.md) bounds the affine background over continuous frequency bands. [Study 094](../research/094-drift.md) treats all allowed initial states of five torus geometries. For a common calibration and an every-instant tolerance, a fit needs a [positive trend](../reports/drift/trend.svg) strictly between 10 and 30 in units of 10⁻²¹ per day. Geometry S fails even for arbitrary positive averages. The model does not explain the trend.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

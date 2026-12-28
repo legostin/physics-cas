@@ -48,6 +48,7 @@ ROOTS = (
     "radiative",
     "exposure",
     "pendulum",
+    "drift",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -182,6 +183,7 @@ def submit(step, reports):
             "radiative",
             "exposure",
             "pendulum",
+            "drift",
             "intensity",
             "amplitude",
             "resilient",
@@ -232,6 +234,9 @@ def submit(step, reports):
     if kind == "exposure" and attrs.get("via") == "pendulum":
         require(set(attrs) == {"via", "data"})
         return commands.engine("pendulum").generate(parent, attrs["data"])
+    if kind == "exposure" and attrs.get("via") == "drift":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("drift").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])
