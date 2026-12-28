@@ -1,0 +1,253 @@
+[[steps]]
+name = "toy"
+run = "mixing"
+file = "../mixing/toy.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "demo"
+observe = "toy"
+file = "../mixing/good.toml"
+[steps.expect]
+status = "all"
+
+[[steps]]
+name = "changed"
+observe = "toy"
+file = "../mixing/bad.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "small"
+run = "mixing"
+file = "../mixing/small.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "free"
+run = "mixing"
+file = "../mixing/free.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "calibration_base"
+run = "mixing"
+file = "../mixing/calibration.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "calibration"
+observe = "calibration_base"
+file = "../mixing/calibration_proof.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "period_base"
+run = "mixing"
+file = "../mixing/period.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "period"
+observe = "period_base"
+file = "../mixing/period_proof.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "tolerance_base"
+run = "mixing"
+file = "../mixing/tolerance.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "tolerance"
+observe = "tolerance_base"
+file = "../mixing/tolerance_proof.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "a"
+run = "mixing"
+file = "../mixing/a.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "a_more"
+observe = "a"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "all"
+
+[[steps]]
+name = "b"
+run = "mixing"
+file = "../mixing/b.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "b_more"
+observe = "b"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "all"
+
+[[steps]]
+name = "wide"
+run = "mixing"
+file = "../mixing/wide.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "wide_more"
+observe = "wide"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "all"
+
+[[steps]]
+name = "early"
+run = "mixing"
+file = "../mixing/early.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "early_more"
+observe = "early"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "jump"
+run = "mixing"
+file = "../mixing/jump.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "jump_more"
+observe = "jump"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "loose"
+run = "mixing"
+file = "../mixing/loose.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "loose_more"
+observe = "loose"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "full"
+run = "mixing"
+file = "../mixing/full.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "full_more"
+observe = "full"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "north"
+run = "mixing"
+file = "../mixing/north.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "north_more"
+observe = "north"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "south"
+run = "mixing"
+file = "../mixing/south.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "south_more"
+observe = "south"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "mild"
+run = "mixing"
+file = "../mixing/mild.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "mild_more"
+observe = "mild"
+file = "../mixing/check.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "blind"
+run = "alignment"
+file = "../alignment/blind.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "hit"
+observe = "blind"
+file = "../alignment/hit.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "peaks"
+export = "hit"
+via = "mixing"
+file = "../mixing/amplitudes.toml"
+[steps.expect]
+status = "refuted"
+
+[[steps]]
+name = "unmixed"
+run = "alignment"
+file = "../alignment/unmixed.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "weak"
+export = "unmixed"
+via = "mixing"
+file = "../mixing/amplitudes.toml"
+[steps.expect]
+status = "unresolved"

@@ -32,6 +32,8 @@ scripts/origin --replay
 
 [Alignment](alignment.md) discovers polynomial identities among readouts, predicts a missing complex amplitude and constructs compatible real quadratic responses. [Study 078](../research/078-alignment.md) finds a cubic constraint linking two second harmonics and a sum line in clock and free-fall signals. It handles a 3:1 frequency collision separately. [Joint source bounds](../reports/alignment/sources.svg) test spectator cancellations for Earth and Sun. All spectra are synthetic.
 
+[Mixing](mixing.md) checks continuous mass and phase ranges for two free modes with arbitrary mixing. [Study 079](../research/079-mixing.md) rules out both periods at or below 6,250 days under a specified energy cap, common calibration and deterministic gates. Two refitted trajectories pass 102 E3/Sr windows. An unconstrained Fourier fit also passes. A [frozen protocol](../research/079-transfer-plan.md) transfers the two trajectories to E3/E2 and E3/Cs.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

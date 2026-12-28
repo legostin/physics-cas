@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим mixing](docs/mixing.md) проверяет все углы смешивания двух полей
+при ограниченной энергии и умеет искать проходящие траектории.
+[Исследование 079](research/079-mixing.md) сопоставляет их со 102 окнами
+измерений часов и фиксирует прогноз для двух других отношений частот.
+
 [Режим alignment](docs/alignment.md) выводит тождества между спектральными
 линиями, предсказывает скрытую амплитуду и восстанавливает параметры
 согласованных моделей. [Исследование 078](research/078-alignment.md) связывает
@@ -710,6 +715,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как ограничить все углы смешивания
+
+~~~sh
+uv run --locked python -m physics_cas mixing examples/mixing/period.toml --json build/period-base.json
+uv run --locked python -m physics_cas mixing --resume build/period-base.json --read examples/mixing/period_proof.toml
+uv run --locked python -m physics_cas mixing --replay reports/mixing/a_more.json
+scripts/mixing --replay
+~~~
+
+[Две траектории](research/079-mixing.md) проходят измерения E3/Sr.
+Для проверки физической связи мы [зафиксировали их предсказания](research/079-transfer-plan.md)
+для E3/E2 и E3/Cs.
 
 ## Как вывести связь из модели и проверить её прогноз
 

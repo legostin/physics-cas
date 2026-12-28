@@ -1,0 +1,7 @@
+scale = 1
+rate = "1/1000"
+
+[law]
+gain = 1
+fraction = "1/100"
+period = 1000

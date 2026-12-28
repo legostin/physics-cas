@@ -1,0 +1,76 @@
+{
+  "format": "physics-cas/mixing/1",
+  "input": {
+    "data": {
+      "observations": {
+        "multiplier": 1,
+        "series": {
+          "lab": {
+            "a": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "b": [
+              1,
+              1,
+              10,
+              1
+            ],
+            "c": [
+              2,
+              2,
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "select": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ]
+    },
+    "jump": "free",
+    "law": {
+      "fraction": 1,
+      "gain": 1,
+      "period": 1
+    },
+    "turn": [
+      0,
+      1,
+      2
+    ]
+  },
+  "mode": "cover",
+  "models": {
+    "model": {
+      "by": "speed",
+      "energy": "1",
+      "norm": "1",
+      "speed": "12500000000000000000/157079632679489661923",
+      "status": "refuted"
+    }
+  },
+  "status": "refuted",
+  "turn": {
+    "a": "1",
+    "b": "1",
+    "curvature": "16",
+    "gap": "8",
+    "p": "8",
+    "q": "8"
+  }
+}

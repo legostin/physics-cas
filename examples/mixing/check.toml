@@ -1,0 +1,14 @@
+[data]
+multiplier = 2
+
+[data.series]
+
+[data.series.NPL_E3_NPL_Sr1]
+rocitSeven = [59647, 59671, 525, 36, "0.5"]
+marchEight = [60016, 60035, 563, 23, "0.5"]
+
+[data.series.PTB_E3_NPL_Sr1]
+marchTen = [60018, 60064, 560, 22, "0.5"]
+
+[data.series.Srnew]
+laserTwo = [60919, 61041, 570, 15, "0.5"]

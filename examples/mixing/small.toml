@@ -1,0 +1,20 @@
+turn = [0, 1, 2]
+jump = "free"
+
+[data]
+select = [[0, -1], [1, 1], [2, -1]]
+
+[data.observations]
+multiplier = 1
+
+[data.observations.series]
+
+[data.observations.series.lab]
+a = [0, 0, 0, 1]
+b = [1, 1, 10, 1]
+c = [2, 2, 0, 1]
+
+[law]
+gain = 1
+period = 1
+fraction = 1

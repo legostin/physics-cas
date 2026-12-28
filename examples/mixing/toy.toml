@@ -1,0 +1,16 @@
+jump = 0
+
+[wave]
+reference = 0
+offset = 4
+drift = 1
+slow = 8
+fast = 4
+tangent = 0
+p = [1, 0]
+q = [2, 0]
+
+[law]
+period = 10
+gain = 11
+fraction = 1

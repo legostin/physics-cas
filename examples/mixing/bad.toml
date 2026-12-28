@@ -1,0 +1,7 @@
+[data]
+multiplier = 1
+
+[data.series]
+
+[data.series.sensor]
+test = [0, 0, 8, 1]

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="744" viewBox="0 0 1200 744" role="img" aria-labelledby="title desc">
+<title id="title">Две моды с неизвестным углом смешивания</title>
+<desc id="desc">Три отдельных границы по 98 окнам и четыре проверки в других сериях. У двух примеров все окна проходят целиком.</desc>
+<rect width="1200" height="744" fill="#f8faf9"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="44.00" y="48" font-size="30" fill="#172e42" font-weight="700" text-anchor="start">Какие параметры допускают 98 окон PTB</text>
+<text x="45.00" y="82" font-size="18" fill="#455d72" font-weight="400" text-anchor="start">Доля энергии до 1%   ·   Один параметр меняется за раз   ·   У каждой строки своя шкала</text>
+<text x="46.00" y="137" font-size="20" fill="#172e42" font-weight="700" text-anchor="start">Предел периода, сутки</text>
+<text x="46.00" y="163" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">k = 2,  J = 0</text>
+<rect x="359.00" y="137" width="372.00" height="12" rx="5" fill="#9f3b35"/>
+<rect x="731.00" y="137" width="200.25" height="12" rx="5" fill="#c5cfd6"/>
+<circle cx="931.25" cy="143" r="9" fill="#006657"/>
+<text x="359.00" y="172" font-size="16" fill="#455d72" font-weight="400" text-anchor="middle">6000</text>
+<text x="731.00" y="124" font-size="17" fill="#9f3b35" font-weight="700" text-anchor="middle">6250</text>
+<text x="931.25" y="124" font-size="17" fill="#006657" font-weight="700" text-anchor="middle">6384,58</text>
+<text x="46.00" y="219" font-size="20" fill="#172e42" font-weight="700" text-anchor="start">Сдвиг калибровки J</text>
+<text x="46.00" y="245" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">k = 2,  T ≤ 6000 суток</text>
+<rect x="359.00" y="219" width="496.00" height="12" rx="5" fill="#9f3b35"/>
+<rect x="855.00" y="219" width="166.54" height="12" rx="5" fill="#c5cfd6"/>
+<circle cx="1021.54" cy="225" r="9" fill="#006657"/>
+<text x="359.00" y="254" font-size="16" fill="#455d72" font-weight="400" text-anchor="middle">0</text>
+<text x="855.00" y="206" font-size="17" fill="#9f3b35" font-weight="700" text-anchor="middle">40</text>
+<text x="1021.54" y="206" font-size="17" fill="#006657" font-weight="700" text-anchor="middle">53,43</text>
+<text x="46.00" y="301" font-size="20" fill="#172e42" font-weight="700" text-anchor="start">Множитель допуска k</text>
+<text x="46.00" y="327" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">J = 0,  T ≤ 6000 суток</text>
+<rect x="359.00" y="301" width="372.00" height="12" rx="5" fill="#9f3b35"/>
+<rect x="731.00" y="301" width="237.58" height="12" rx="5" fill="#c5cfd6"/>
+<circle cx="968.58" cy="307" r="9" fill="#006657"/>
+<text x="359.00" y="336" font-size="16" fill="#455d72" font-weight="400" text-anchor="middle">2</text>
+<text x="731.00" y="288" font-size="17" fill="#9f3b35" font-weight="700" text-anchor="middle">2,003</text>
+<text x="968.58" y="288" font-size="17" fill="#006657" font-weight="700" text-anchor="middle">2,004916</text>
+<rect x="46.00" y="361" width="18.00" height="12" rx="5" fill="#9f3b35"/>
+<text x="74.00" y="373" font-size="16" fill="#9f3b35" font-weight="400" text-anchor="start">Исключено</text>
+<rect x="310.00" y="361" width="18.00" height="12" rx="5" fill="#c5cfd6"/>
+<text x="338.00" y="373" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">Граница пока неизвестна</text>
+<rect x="700.00" y="361" width="18.00" height="12" rx="5" fill="#006657"/>
+<text x="728.00" y="373" font-size="16" fill="#006657" font-weight="400" text-anchor="start">Пример при выборе момента в окне</text>
+<rect x="43.00" y="400" width="1114.00" height="1" rx="5" fill="#cad5d9"/>
+<text x="44.00" y="441" font-size="26" fill="#172e42" font-weight="700" text-anchor="start">Проверка других серий при периоде 7600 суток</text>
+<text x="46.00" y="473" font-size="17" fill="#455d72" font-weight="400" text-anchor="start">У всех четырёх траекторий первые 98 окон проходят целиком. A и B подбирались по всем 102 окнам.</text>
+<text x="143.00" y="516" font-size="17" fill="#172e42" font-weight="700" text-anchor="middle">Модель</text>
+<text x="367.00" y="516" font-size="17" fill="#172e42" font-weight="700" text-anchor="middle">NPL · 2022</text>
+<text x="591.00" y="516" font-size="17" fill="#172e42" font-weight="700" text-anchor="middle">NPL · 2023</text>
+<text x="815.00" y="516" font-size="17" fill="#172e42" font-weight="700" text-anchor="middle">PTB / NPL · 2023</text>
+<text x="1039.00" y="516" font-size="17" fill="#172e42" font-weight="700" text-anchor="middle">Sr3 · 2025</text>
+<text x="143.00" y="549" font-size="18" fill="#172e42" font-weight="700" text-anchor="middle">X</text>
+<rect x="264.00" y="527" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="367.00" y="549" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="488.00" y="527" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="591.00" y="549" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="712.00" y="527" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="815.00" y="549" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="936.00" y="527" width="206.00" height="32" rx="5" fill="#f8e5e0"/>
+<text x="1039.00" y="549" font-size="16" fill="#9f3b35" font-weight="600" text-anchor="middle">зазор 19,81</text>
+<text x="143.00" y="589" font-size="18" fill="#172e42" font-weight="700" text-anchor="middle">Y</text>
+<rect x="264.00" y="567" width="206.00" height="32" rx="5" fill="#f8e5e0"/>
+<text x="367.00" y="589" font-size="16" fill="#9f3b35" font-weight="600" text-anchor="middle">зазор 41,48</text>
+<rect x="488.00" y="567" width="206.00" height="32" rx="5" fill="#f8e5e0"/>
+<text x="591.00" y="589" font-size="16" fill="#9f3b35" font-weight="600" text-anchor="middle">зазор 20,11</text>
+<rect x="712.00" y="567" width="206.00" height="32" rx="5" fill="#f8e5e0"/>
+<text x="815.00" y="589" font-size="16" fill="#9f3b35" font-weight="600" text-anchor="middle">зазор 19,32</text>
+<rect x="936.00" y="567" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="1039.00" y="589" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<text x="143.00" y="629" font-size="18" fill="#172e42" font-weight="700" text-anchor="middle">A</text>
+<rect x="264.00" y="607" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="367.00" y="629" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="488.00" y="607" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="591.00" y="629" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="712.00" y="607" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="815.00" y="629" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="936.00" y="607" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="1039.00" y="629" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<text x="143.00" y="669" font-size="18" fill="#172e42" font-weight="700" text-anchor="middle">B</text>
+<rect x="264.00" y="647" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="367.00" y="669" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="488.00" y="647" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="591.00" y="669" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="712.00" y="647" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="815.00" y="669" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<rect x="936.00" y="647" width="206.00" height="32" rx="5" fill="#ddf0ea"/>
+<text x="1039.00" y="669" font-size="16" fill="#006657" font-weight="600" text-anchor="middle">всё окно</text>
+<text x="45.00" y="720" font-size="16" fill="#455d72" font-weight="400" text-anchor="start">Зазор дан в единицах 10⁻¹⁸ абсолютного отношения E3/Sr. Общая калибровка, k = 2.</text>
+</g>
+</svg>

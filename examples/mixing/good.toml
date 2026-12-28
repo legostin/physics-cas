@@ -1,0 +1,9 @@
+[data]
+multiplier = 1
+
+[data.series]
+
+[data.series.sensor]
+early = [0, 0, 6, 1]
+middle = [2, 2, 6, 1]
+late = [4, 4, 6, 1]

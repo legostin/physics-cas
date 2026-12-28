@@ -1,0 +1,66 @@
+{
+  "energy": [
+    "419458187046297741299759990647958212984793/40000000000000000000000000000000000000000",
+    "1677832748185190965209721377614038148949953/160000000000000000000000000000000000000000"
+  ],
+  "format": "physics-cas/mixing/1",
+  "input": {
+    "data": {
+      "multiplier": 1,
+      "series": {
+        "sensor": {
+          "test": [
+            0,
+            0,
+            8,
+            1
+          ]
+        }
+      }
+    },
+    "jump": 0,
+    "law": {
+      "fraction": 1,
+      "gain": 11,
+      "period": 10
+    },
+    "wave": {
+      "drift": 1,
+      "fast": 4,
+      "offset": 4,
+      "p": [
+        1,
+        0
+      ],
+      "q": [
+        2,
+        0
+      ],
+      "reference": 0,
+      "slow": 8,
+      "tangent": 0
+    }
+  },
+  "jump_used": "0",
+  "mixing": [
+    "0",
+    "1"
+  ],
+  "mode": "wave",
+  "rows": {
+    "sensor": {
+      "test": {
+        "all": "-1",
+        "cells": 1,
+        "gap": "1",
+        "range": [
+          "6",
+          "6"
+        ],
+        "some": "-1",
+        "status": "refuted"
+      }
+    }
+  },
+  "status": "refuted"
+}
