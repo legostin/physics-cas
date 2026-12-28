@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим casimir](docs/casimir.md) проверяет, как полная башня внутренних
+импульсов меняет массы лёгких полей. [Исследование 090](research/090-casimir.md)
+разбирает [все фазы добавочной пятёрки](reports/casimir/phases.svg) и получает
+условную границу на массу первой моды.
+
 [Режим torus](docs/torus.md) ищет общую геометрию для периодических
 массовых и калибровочных откликов. [Исследование 089](research/089-torus.md)
 получает [минимум 15 окружностей](reports/torus/radii.svg) в выбранной модели
@@ -766,6 +771,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить квантовую поправку к вакууму
+
+~~~sh
+uv run --locked python -m physics_cas casimir examples/casimir/demoLoop.toml
+uv run --locked python -m physics_cas casimir --replay reports/casimir/allscan0.json
+uv run --locked python -m physics_cas casimir --resume reports/casimir/fixed.json --read examples/casimir/cancel.toml
+scripts/casimir --replay
+~~~
+
+[Исследование 090](research/090-casimir.md) вычисляет интервалы для
+кривизны энергии Казимира на торе. Отдельно проверяет потерю минимума,
+требование часов и точную компенсацию одинаковых спектров.
 
 ## Как искать геометрию для заданных откликов
 

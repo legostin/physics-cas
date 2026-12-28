@@ -1,0 +1,339 @@
+[[steps]]
+name = "demoLoop"
+run = "casimir"
+file = "../casimir/demoLoop.toml"
+[steps.expect]
+status = "maximum"
+
+[[steps]]
+name = "twoRings"
+run = "casimir"
+file = "../casimir/twoRings.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "late"
+run = "casimir"
+file = "../casimir/late.toml"
+[steps.expect]
+status = "saddle"
+
+[[steps]]
+name = "first"
+run = "torus"
+file = "../torus/first.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcweak"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcweak.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srclast"
+export = "seed"
+via = "shield"
+file = "../vacuum/srclast.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "soft"
+export = "srcweak"
+via = "vacuum"
+file = "../vacuum/soft.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "final"
+export = "srclast"
+via = "vacuum"
+file = "../vacuum/final.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "soft0"
+export = "soft"
+via = "torus"
+file = "../torus/soft0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "soft1"
+export = "soft"
+via = "torus"
+file = "../torus/soft1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "final0"
+export = "final"
+via = "torus"
+file = "../torus/final0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "final1"
+export = "final"
+via = "torus"
+file = "../torus/final1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "heavy"
+observe = "scan0"
+file = "../torus/heavy.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "base"
+observe = "scan0"
+file = "../torus/base.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "allscan0"
+export = "scan0"
+via = "casimir"
+file = "../casimir/allscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allscan1"
+export = "scan1"
+via = "casimir"
+file = "../casimir/allscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allflip0"
+export = "flip0"
+via = "casimir"
+file = "../casimir/allflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allflip1"
+export = "flip1"
+via = "casimir"
+file = "../casimir/allflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allsoft0"
+export = "soft0"
+via = "casimir"
+file = "../casimir/allsoft0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allsoft1"
+export = "soft1"
+via = "casimir"
+file = "../casimir/allsoft1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allfinal0"
+export = "final0"
+via = "casimir"
+file = "../casimir/allfinal0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "allfinal1"
+export = "final1"
+via = "casimir"
+file = "../casimir/allfinal1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "tenMore"
+export = "first"
+via = "casimir"
+file = "../casimir/tenMore.toml"
+[steps.expect]
+status = "saddle"
+
+[[steps]]
+name = "pointBase"
+export = "base"
+via = "casimir"
+file = "../casimir/pointBase.toml"
+[steps.expect]
+status = "maximum"
+
+[[steps]]
+name = "pointHigh"
+export = "heavy"
+via = "casimir"
+file = "../casimir/pointHigh.toml"
+[steps.expect]
+status = "maximum"
+
+[[steps]]
+name = "gravity"
+observe = "allscan0"
+file = "../casimir/gravity.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "negative"
+observe = "allscan0"
+file = "../casimir/negative.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fixed"
+observe = "allscan0"
+file = "../casimir/fixed.toml"
+[steps.expect]
+status = "maximum"
+
+[[steps]]
+name = "cancel"
+observe = "fixed"
+file = "../casimir/cancel.toml"
+[steps.expect]
+status = "passes"
+
+[[steps]]
+name = "coarse"
+observe = "allscan0"
+file = "../casimir/coarse.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "lowerBase"
+observe = "pointBase"
+file = "../casimir/lowerBase.toml"
+[steps.expect]
+status = "passes"
+
+[[steps]]
+name = "upperBase"
+observe = "pointBase"
+file = "../casimir/upperBase.toml"
+[steps.expect]
+status = "saddle"
+
+[[steps]]
+name = "lowerHigh"
+observe = "pointHigh"
+file = "../casimir/lowerHigh.toml"
+[steps.expect]
+status = "passes"
+
+[[steps]]
+name = "upperHigh"
+observe = "pointHigh"
+file = "../casimir/upperHigh.toml"
+[steps.expect]
+status = "saddle"

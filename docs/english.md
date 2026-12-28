@@ -54,6 +54,8 @@ scripts/origin --replay
 
 [Torus](torus.md) searches for a common geometric origin of periodic mass and gauge responses. [Study 089](../research/089-torus.md) constructs constant-volume profiles with [ten active and five additional radii](../reports/torus/radii.svg) and derives an integer-exponent criterion. This is a kinematic construction. An allowed cubic term can spoil the vacuum hierarchy and a finite ordinary potential cannot enforce the curved surface at all velocities.
 
+[Casimir](casimir.md) computes interval bounds on the one-loop Hessian for a full tower of periodic massless modes. [Study 090](../research/090-casimir.md) excludes [every stationary offset](../reports/casimir/phases.svg) of the five additional radii at equal scales for one uncompensated scalar under the earlier clock assumptions. The resulting mass bounds apply only to this model and spectrum.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -1,0 +1,10 @@
+domain = "range"
+cut = 96
+depth = 5
+phases = "fixed"
+
+[sector]
+scheme = [10, 1, 4]
+coupling = [-7, -5]
+ratio = 1
+count = 1
