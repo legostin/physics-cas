@@ -1,0 +1,263 @@
+[[steps]]
+name = "toy"
+run = "segment"
+file = "../segment/toy.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "other"
+run = "segment"
+file = "../segment/other.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "loose"
+run = "segment"
+file = "../segment/loose.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "demo"
+join = ['toy', 'other']
+via = "segment"
+file = "../segment/demo.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "minus"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "plus"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "base"
+export = "minus"
+via = "evolve"
+file = "../evolve/base.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "high"
+export = "minus"
+via = "evolve"
+file = "../evolve/high.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "low"
+export = "minus"
+via = "evolve"
+file = "../evolve/low.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "flip"
+export = "plus"
+via = "evolve"
+file = "../evolve/flip.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "baseClocks"
+observe = "base"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "highClocks"
+observe = "high"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "lowClocks"
+observe = "low"
+file = "../evolve/direct.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "flipClocks"
+observe = "flip"
+file = "../evolve/reflected.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "main"
+export = "baseClocks"
+via = "segment"
+file = "../segment/main.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "light"
+export = "lowClocks"
+via = "segment"
+file = "../segment/light.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "mirror"
+export = "flipClocks"
+via = "segment"
+file = "../segment/mirror.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "heavy"
+export = "highClocks"
+via = "segment"
+file = "../segment/heavy.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "first"
+join = ['main', 'light']
+via = "segment"
+file = "../segment/first.toml"
+[steps.expect]
+status = "alias"
+
+[[steps]]
+name = "twins"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/twins.toml"
+[steps.expect]
+status = "alias"
+
+[[steps]]
+name = "sign"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/sign.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "year"
+join = ['main', 'light']
+via = "segment"
+file = "../segment/year.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "gravity"
+join = ['main', 'light']
+via = "segment"
+file = "../segment/gravity.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "pair"
+join = ['main', 'light']
+via = "segment"
+file = "../segment/pair.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "later"
+join = ['main', 'light']
+via = "segment"
+file = "../segment/later.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "blind"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/blind.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "absolute"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/absolute.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "joint"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/joint.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "drift"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/drift.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "noisy"
+join = ['main', 'mirror']
+via = "segment"
+file = "../segment/noisy.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "close"
+join = ['main', 'heavy']
+via = "segment"
+file = "../segment/close.toml"
+[steps.expect]
+status = "unresolved"

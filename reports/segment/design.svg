@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Проверка прогноза при неизвестной начальной скорости</title>
+<desc id="d">У двух семейств совпадает целый интервал контрастов трёх измерений. Четыре выбранных измерения дают разделение. При смене знака связи меняется знак контраста свободного падения.</desc>
+<rect width="1200" height="720" fill="#fcfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="48" y="46" font-size="15" fill="#057464" font-weight="700" text-anchor="start">PHYSICS CAS   /   085     ·     ПРОВЕРКА ПРОГНОЗА</text>
+<text x="48" y="97" font-size="34" fill="#183146" font-weight="700" text-anchor="start">Когда три измерения дают один и тот же ответ</text>
+<text x="48" y="133" font-size="18" fill="#4e6271" font-weight="400" text-anchor="start">Меняем только начальную скорость медленного поля. Весь проверенный диапазон проходит три ряда часов.</text>
+<path d="M48 161L1152 161" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="48" y="205" font-size="23" fill="#183146" font-weight="700" text-anchor="start">Прежние три даты</text>
+<text x="48" y="234" font-size="16" fill="#4e6271" font-weight="400" text-anchor="start">Достижимые контрасты E3/Sr, 10⁻¹⁸</text>
+<text x="655" y="205" font-size="23" fill="#183146" font-weight="700" text-anchor="start">Новые четыре даты</text>
+<text x="655" y="234" font-size="16" fill="#4e6271" font-weight="400" text-anchor="start">Взвешенная сумма E3/Sr, 10⁻¹⁸</text>
+<path d="M606 181L606 452" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<path d="M170 265L170 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="170" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−8</text>
+<path d="M246 265L246 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="246" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−7</text>
+<path d="M322 265L322 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="322" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−6</text>
+<path d="M399 265L399 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="399" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−5</text>
+<path d="M475 265L475 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="475" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−4</text>
+<path d="M551 265L551 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="551" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−3</text>
+<text x="154" y="292" font-size="16" fill="#057464" font-weight="700" text-anchor="end">7 МэВ</text>
+<path d="M224 287L434 287" fill="none" stroke="#057464" stroke-width="12"/>
+<path d="M224 277L224 297" fill="none" stroke="#057464" stroke-width="2"/>
+<path d="M434 277L434 297" fill="none" stroke="#057464" stroke-width="2"/>
+<text x="154" y="339" font-size="16" fill="#235f9c" font-weight="700" text-anchor="end">200 МэВ</text>
+<path d="M188 334L532 334" fill="none" stroke="#235f9c" stroke-width="12"/>
+<path d="M188 324L188 344" fill="none" stroke="#235f9c" stroke-width="2"/>
+<path d="M532 324L532 344" fill="none" stroke="#235f9c" stroke-width="2"/>
+<path d="M778 265L778 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="778" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,65</text>
+<path d="M849 265L849 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="849" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,66</text>
+<path d="M920 265L920 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="920" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,67</text>
+<path d="M990 265L990 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="990" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,68</text>
+<path d="M1061 265L1061 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="1061" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,69</text>
+<path d="M1132 265L1132 360" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="1132" y="384" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,70</text>
+<text x="762" y="292" font-size="16" fill="#057464" font-weight="700" text-anchor="end">7 МэВ</text>
+<path d="M1028 287L1082 287" fill="none" stroke="#057464" stroke-width="12"/>
+<path d="M1028 277L1028 297" fill="none" stroke="#057464" stroke-width="2"/>
+<path d="M1082 277L1082 297" fill="none" stroke="#057464" stroke-width="2"/>
+<text x="762" y="339" font-size="16" fill="#235f9c" font-weight="700" text-anchor="end">200 МэВ</text>
+<path d="M807 334L856 334" fill="none" stroke="#235f9c" stroke-width="12"/>
+<path d="M807 324L807 344" fill="none" stroke="#235f9c" stroke-width="2"/>
+<path d="M856 324L856 344" fill="none" stroke="#235f9c" stroke-width="2"/>
+<text x="48" y="420" font-size="18" fill="#a34828" font-weight="700" text-anchor="start">Достижимы все значения от −7,29 до −4,54</text>
+<text x="48" y="446" font-size="16" fill="#4e6271" font-weight="400" text-anchor="start">Совпадение возможно даже без шума прибора.</text>
+<text x="655" y="420" font-size="18" fill="#057464" font-weight="700" text-anchor="start">Зазор 0,0243 до учёта ошибки прибора</text>
+<text x="655" y="446" font-size="16" fill="#4e6271" font-weight="600" text-anchor="start">10.02   ·   14.03   ·   25.11   ·   27.12    /    2027</text>
+<path d="M48 475L1152 475" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="48" y="516" font-size="23" fill="#183146" font-weight="700" text-anchor="start">Отдельный тест знака связи</text>
+<text x="48" y="548" font-size="17" fill="#4e6271" font-weight="400" text-anchor="start">Свободное падение TA6V и PtRh при 200 МэВ.</text>
+<text x="48" y="577" font-size="17" fill="#4e6271" font-weight="400" text-anchor="start">Контраст η на тех же трёх датах, 10⁻¹⁸.</text>
+<text x="48" y="610" font-size="16" fill="#4e6271" font-weight="600" text-anchor="start">23 октября   ·   24 ноября   ·   26 декабря 2027</text>
+<path d="M778 514L778 609" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="778" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−0,03</text>
+<path d="M849 514L849 609" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="849" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−0,02</text>
+<path d="M920 514L920 609" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="920" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">−0,01</text>
+<path d="M990 514L990 609" fill="none" stroke="#4e6271" stroke-width="1"/>
+<text x="990" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,00</text>
+<path d="M1061 514L1061 609" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="1061" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,01</text>
+<path d="M1132 514L1132 609" fill="none" stroke="#cdd7de" stroke-width="1"/>
+<text x="1132" y="633" font-size="14" fill="#4e6271" font-weight="400" text-anchor="middle">0,02</text>
+<text x="762" y="541" font-size="16" fill="#235f9c" font-weight="700" text-anchor="end">D = −5</text>
+<path d="M1033 536L1125 536" fill="none" stroke="#235f9c" stroke-width="12"/>
+<path d="M1033 526L1033 546" fill="none" stroke="#235f9c" stroke-width="2"/>
+<path d="M1125 526L1125 546" fill="none" stroke="#235f9c" stroke-width="2"/>
+<text x="762" y="588" font-size="16" fill="#a34828" font-weight="700" text-anchor="end">D = +5</text>
+<path d="M781 583L890 583" fill="none" stroke="#a34828" stroke-width="12"/>
+<path d="M781 573L781 593" fill="none" stroke="#a34828" stroke-width="2"/>
+<path d="M890 573L890 593" fill="none" stroke="#a34828" stroke-width="2"/>
+<rect x="48" y="652" width="1104" height="46" rx="5" fill="#e9f0ee"/>
+<text x="64" y="681" font-size="16" fill="#183146" font-weight="500" text-anchor="start">Расчёт внутри модели. Требуемая чувствительность свободного падения выше достигнутой в использованном опыте.</text>
+</g></svg>

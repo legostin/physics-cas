@@ -1,0 +1,10 @@
+times = ["123403/2", "123467/2", "123531/2"]
+resolution = 12
+
+[instruments]
+
+[instruments.clock]
+kind = "clock"
+radius = "1/2"
+weight = 1
+background = "line"

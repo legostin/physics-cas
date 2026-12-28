@@ -1,0 +1,12 @@
+first = "122875/2"
+step = 1
+count = 3256
+resolution = 12
+
+[instruments]
+
+[instruments.clock]
+kind = "clock"
+radius = "1/2"
+weight = 1
+background = "line"

@@ -1,0 +1,20 @@
+range = [0, 10]
+
+[source]
+horizon = 4
+padding = "1/100"
+
+[source.potential]
+
+[source.potential.finite]
+modes = [[1, 0, 1], [0, 1, 4]]
+budget = 6
+radius_sq = 1000000
+
+[source.initial]
+reference = 0
+p = [1, 0]
+q = [0, 1]
+
+[line]
+q = [0, "1/20"]

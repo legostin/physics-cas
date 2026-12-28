@@ -44,6 +44,8 @@ scripts/origin --replay
 
 [Evolve](evolve.md) bounds nonlinear trajectories and propagates them to other clocks and free fall. In [study 084](../research/084-evolve.md) a ten-sector potential passes all 102 E3/Sr windows under the stated assumptions. A constant requires less tolerance in both additional clock series. A [three-date test](../reports/evolve/prediction.svg) distinguishes fixed trajectories. Its predictions are sensitive to the initial state.
 
+[Segment](segment.md) covers a continuum of initial states, finds sparse measurements and verifies both a sufficient accuracy and an indistinguishable pair at larger errors. In [study 085](../research/085-segment.md), varying one velocity makes the original triple ambiguous. [Four other dates](../reports/segment/design.svg) separate the two specified families provided the instruments reach the required precision.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

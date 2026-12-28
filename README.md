@@ -6,6 +6,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим segment](docs/segment.md) проверяет сразу весь диапазон начальных скоростей.
+[Исследование 085](research/085-segment.md) показывает, как две модели дают
+одинаковые три показания после калибровки, и находит [четыре измерения](reports/segment/design.svg),
+которые их различают при заданной точности.
+
 [Режим evolve](docs/evolve.md) проверяет нелинейное движение полей и ищет
 [даты для различения гипотез](reports/evolve/prediction.svg). В [исследовании 084](research/084-evolve.md)
 от одной функции энергии получены две частоты, оптический сигнал и прогноз свободного падения.
@@ -740,6 +745,18 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как различить семейства траекторий
+
+~~~sh
+uv run --locked python -m physics_cas segment examples/segment/toy.toml
+uv run --locked python -m physics_cas segment --replay reports/segment/first.json
+uv run --locked python -m physics_cas segment --audit reports/segment/year.json
+scripts/segment --replay
+~~~
+
+[Исследование 085](research/085-segment.md) показывает, как учесть свободную
+начальную скорость и неизвестный линейный дрейф при [выборе наблюдений](reports/segment/design.svg).
 
 ## Как проверить движение полей
 

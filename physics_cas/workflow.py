@@ -39,6 +39,7 @@ ROOTS = (
     "shield",
     "vacuum",
     "evolve",
+    "segment",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -83,13 +84,13 @@ def submit(step, reports):
         require(set(step) <= {"name", "join", "data", "expect", "via"} and isinstance(source, list))
         via = step.get("via", "response")
         require(
-            via in ("response", "power", "tone", "budget", "evolve"),
+            via in ("response", "power", "tone", "budget", "evolve", "segment"),
             "Неизвестная операция сравнения",
         )
         symbols(source)
         data = step["data"]
-        if via == "evolve":
-            return commands.engine("evolve").join({k: reports[k] for k in source}, data)
+        if via in ("evolve", "segment"):
+            return commands.engine(via).join({k: reports[k] for k in source}, data)
         if via in ("tone", "budget"):
             require(len(source) == 2 and isinstance(data, dict))
             return commands.engine(via).join(reports[source[0]], reports[source[1]], data)
@@ -164,6 +165,7 @@ def submit(step, reports):
             "shield",
             "vacuum",
             "evolve",
+            "segment",
             "intensity",
             "amplitude",
             "resilient",
@@ -190,6 +192,9 @@ def submit(step, reports):
         follow = api.follow if kind == "scaling" else api.observe
         return follow(parent, data["readings"])
 
+    if kind == "evolve" and attrs.get("via") == "segment":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("segment").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])

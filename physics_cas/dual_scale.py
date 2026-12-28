@@ -29,13 +29,17 @@ def integers(row):
 def master(columns, free, limit=2048):
     """Maximize y·p for p >= 0, Bp=0, Cp<=0, w·p<=1.
 
-    Columns are integers (B, C, w, y), w positive. The small dual basis
+    Columns are integers (B, C, w, y). A zero weight is allowed for
+    constraints satisfied at the origin (y ≤ 0), so the gain is still
+    bounded by max(0, max y/w for w > 0). The small dual basis
     makes a fraction-free tableau useful even with hundreds of observations.
     The returned certificate is checked directly in both directions.
     """
     n = len(columns)
     check(n and 0 <= free <= len(columns[0]) - 2)
-    check(all(len(c) == len(columns[0]) and c[-2] > 0 for c in columns))
+    check(
+        all(len(c) == len(columns[0]) and (c[-2] > 0 or c[-2] == 0 and c[-1] <= 0) for c in columns)
+    )
     rows = [list(v) for v in zip(*columns, strict=True)]
     gain = rows.pop()
     rows = [*rows[:free], *([-v for v in r] for r in rows[:free]), *rows[free:]]
@@ -95,13 +99,17 @@ def master(columns, free, limit=2048):
     return den, z, p
 
 
-def minimize(rows, free):
+def minimize(rows, free, *, domain=()):
     """Minimize k>=0 such that B_i b + C_i x + w_i k >= y_i, x >= 0.
 
     Rows are (B_i, C_i, w_i, y_i). The pairs of signed inequalities need
     not be exact negatives, for instance when a timing error is allowed.
+    Optional pairs (C, y) add hard inequalities C·x ≥ y with y ≤ 0.
     """
     check(rows and all(len(b) == free and w > 0 for b, c, w, y in rows))
+    if domain:
+        check(all(y <= 0 and len(c) == len(rows[0][1]) for c, y in domain))
+        rows = [*rows, *(((0,) * free, c, 0, y) for c, y in domain)]
     units, columns = zip(*(integers((*b, *c, w, y)) for b, c, w, y in rows), strict=True)
     den, z, p = master(columns, free)
     return Fit(

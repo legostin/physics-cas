@@ -1,0 +1,12 @@
+first = -3
+step = "1/2"
+count = 13
+resolution = 4
+
+[instruments]
+
+[instruments.clock]
+kind = "clock"
+background = "line"
+weight = 1
+radius = "1/10"
