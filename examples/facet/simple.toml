@@ -1,0 +1,6 @@
+mode = "anchor"
+prices = ["2.02", "2.5", "2.5", 3]
+scale = 1
+cut = 192
+power = 8
+squares = [1, 2, 2]

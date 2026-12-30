@@ -1,0 +1,197 @@
+[[steps]]
+name = "baseline"
+run = "escape"
+file = "../escape/balanced.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "unsettled"
+observe = "baseline"
+file = "../escape/asymmetric.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "demo"
+run = "facet"
+file = "../facet/demo.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "simple"
+run = "facet"
+file = "../facet/simple.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "blind"
+run = "facet"
+file = "../facet/blind.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "same"
+run = "facet"
+file = "../facet/same.toml"
+[steps.expect]
+status = "none"
+
+[[steps]]
+name = "pair"
+run = "facet"
+file = "../facet/pair.toml"
+[steps.expect]
+status = "none"
+
+[[steps]]
+name = "narrow"
+run = "facet"
+file = "../facet/narrow.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "nineteen"
+run = "facet"
+file = "../facet/nineteen.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "twenty"
+run = "facet"
+file = "../facet/twenty.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "weak"
+run = "facet"
+file = "../facet/weak.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "distinct"
+run = "facet"
+file = "../facet/distinct.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "three"
+run = "facet"
+file = "../facet/three.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "many"
+run = "facet"
+file = "../facet/many.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "tiny"
+run = "facet"
+file = "../facet/tiny.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "standard"
+export = "baseline"
+via = "facet"
+file = "../facet/standard.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "resolve"
+export = "unsettled"
+via = "facet"
+file = "../facet/resolve.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "window"
+observe = "demo"
+file = "../facet/window.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "through"
+observe = "demo"
+file = "../facet/through.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "plus3"
+observe = "demo"
+file = "../facet/plus3.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "plus4"
+observe = "demo"
+file = "../facet/plus4.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "close"
+observe = "demo"
+file = "../facet/close.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "deeper"
+observe = "close"
+file = "../facet/deeper.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "other"
+observe = "deeper"
+file = "../facet/other.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "huge"
+observe = "demo"
+file = "../facet/huge.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "shuffle"
+observe = "demo"
+file = "../facet/shuffle.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "uniformtail"
+observe = "narrow"
+file = "../facet/uniformtail.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "invent"
+observe = "resolve"
+file = "../facet/invent.toml"
+[steps.expect]
+status = "escape"

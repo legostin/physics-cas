@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Одна скорость сжатия, две разные судьбы энергии</title>
+<desc id="d">Отношение квадрата радиусов от 1,0622 до 4,2863 даёт отрицательный главный коэффициент. Показаны два набора радиусов при единичном объёме.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="50" y="49" font-size="16" fill="#006d63" font-weight="700" text-anchor="start">106   /   ТЕСТ УСТОЙЧИВОСТИ ПРИ ПОСТОЯННОМ ОБЪЁМЕ</text>
+<text x="50" y="98" font-size="38" fill="#15324a" font-weight="700" text-anchor="start">Одна скорость сжатия, два разных исхода</text>
+<text x="50" y="135" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Первые три радиуса уменьшаются с одинаковой относительной скоростью. Четвёртый растёт, сохраняя объём.</text>
+<path d="M50 162H1150" fill="none" stroke="#cdd8df" stroke-width="1" />
+<path d="M675 185V552" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="50" y="201" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">Множитель, нужный для компенсации</text>
+<text x="50" y="230" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Квадраты начальных радиусов равны 1, q, q и 1/q².</text>
+<rect x="123.21470270726014" y="257" width="374.03006702790833" height="250" fill="#fbece5"/>
+<text x="101" y="502.00000000000006" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">0,99</text>
+<path d="M116 497.00H638" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="101" y="460.0" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">1,00</text>
+<path d="M116 455.00H638" fill="none" stroke="#15324a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="101" y="417.99999999999994" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">1,01</text>
+<path d="M116 413.00H638" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="101" y="375.99999999999994" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">1,02</text>
+<path d="M116 371.00H638" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="101" y="333.9999999999999" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">1,03</text>
+<path d="M116 329.00H638" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="101" y="291.9999999999999" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">1,04</text>
+<path d="M116 287.00H638" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="116.0" y="528" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">1</text>
+<text x="232.0" y="528" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">2</text>
+<text x="348.0" y="528" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">3</text>
+<text x="464.0" y="528" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">4</text>
+<text x="580.0" y="528" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">5</text>
+<text x="373" y="557" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">Отношение квадратов радиусов q</text>
+<path d="M116.00 499.38L118.90 480.86L121.80 463.25L124.70 446.57L127.60 430.87L130.50 416.17L133.40 402.48L136.30 389.81L139.20 378.16L142.10 367.51L145.00 357.84L147.90 349.12L150.80 341.32L153.70 334.41L156.60 328.34L159.50 323.07L162.40 318.55L165.30 314.74L168.20 311.60L171.10 309.07L174.00 307.11L176.90 305.68L179.80 304.73L182.70 304.22L185.60 304.12L188.50 304.37L191.40 304.96L194.30 305.84L197.20 306.98L200.10 308.36L203.00 309.94L205.90 311.71L208.80 313.63L211.70 315.69L214.60 317.87L217.50 320.15L220.40 322.51L223.30 324.95L226.20 327.43L229.10 329.96L232.00 332.53L234.90 335.11L237.80 337.71L240.70 340.32L243.60 342.93L246.50 345.53L249.40 348.11L252.30 350.69L255.20 353.23L258.10 355.76L261.00 358.25L263.90 360.72L266.80 363.15L269.70 365.55L272.60 367.90L275.50 370.23L278.40 372.51L281.30 374.75L284.20 376.95L287.10 379.11L290.00 381.22L292.90 383.30L295.80 385.33L298.70 387.32L301.60 389.27L304.50 391.17L307.40 393.04L310.30 394.86L313.20 396.65L316.10 398.39L319.00 400.10L321.90 401.77L324.80 403.39L327.70 404.99L330.60 406.54L333.50 408.06L336.40 409.54L339.30 410.99L342.20 412.40L345.10 413.79L348.00 415.13L350.90 416.45L353.80 417.74L356.70 418.99L359.60 420.22L362.50 421.41L365.40 422.58L368.30 423.72L371.20 424.84L374.10 425.93L377.00 426.99L379.90 428.02L382.80 429.04L385.70 430.03L388.60 430.99L391.50 431.93L394.40 432.86L397.30 433.76L400.20 434.63L403.10 435.49L406.00 436.33L408.90 437.15L411.80 437.95L414.70 438.73L417.60 439.49L420.50 440.24L423.40 440.97L426.30 441.68L429.20 442.38L432.10 443.06L435.00 443.73L437.90 444.38L440.80 445.01L443.70 445.63L446.60 446.24L449.50 446.84L452.40 447.42L455.30 447.99L458.20 448.54L461.10 449.09L464.00 449.62L466.90 450.14L469.80 450.65L472.70 451.15L475.60 451.63L478.50 452.11L481.40 452.58L484.30 453.04L487.20 453.48L490.10 453.92L493.00 454.35L495.90 454.77L498.80 455.18L501.70 455.58L504.60 455.98L507.50 456.36L510.40 456.74L513.30 457.11L516.20 457.48L519.10 457.83L522.00 458.18L524.90 458.52L527.80 458.86L530.70 459.18L533.60 459.50L536.50 459.82L539.40 460.13L542.30 460.43L545.20 460.73L548.10 461.02L551.00 461.30L553.90 461.58L556.80 461.86L559.70 462.13L562.60 462.39L565.50 462.65L568.40 462.90L571.30 463.15L574.20 463.40L577.10 463.63L580.00 463.87L582.90 464.10L585.80 464.33L588.70 464.55L591.60 464.77L594.50 464.98L597.40 465.19L600.30 465.40L603.20 465.60L606.10 465.80L609.00 466.00L611.90 466.19L614.80 466.38L617.70 466.56L620.60 466.74L623.50 466.92L626.40 467.10L629.30 467.27L632.20 467.44L635.10 467.60L638.00 467.77" fill="none" stroke="#15324a" stroke-width="3.1" />
+<circle cx="123.21" cy="455.00" r="5.5" fill="#ad3c23" stroke="white" stroke-width="1.5"/>
+<circle cx="497.24" cy="455.00" r="5.5" fill="#ad3c23" stroke="white" stroke-width="1.5"/>
+<circle cx="116.00" cy="499.39" r="5.5" fill="#006d63" stroke="white" stroke-width="1.5"/>
+<circle cx="232.00" cy="332.56" r="5.5" fill="#ad3c23" stroke="white" stroke-width="1.5"/>
+<circle cx="184.95" cy="304.14" r="5.5" fill="#15324a" stroke="white" stroke-width="1.5"/>
+<text x="217" y="291" font-size="16" fill="#15324a" font-weight="700" text-anchor="start">1,0359202</text>
+<rect x="311" y="294" width="179" height="62" fill="#fbece5"/>
+<text x="400" y="314" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="middle">Энергия уходит вниз</text>
+<text x="400" y="341" font-size="16" fill="#ad3c23" font-weight="500" text-anchor="middle">при множителе 1</text>
+<text x="702" y="201" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">Два пути при множителе 1</text>
+<text x="702" y="230" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Начальные радиусы и предел энергии</text>
+<text x="702" y="263" font-size="17" fill="#15324a" font-weight="700" text-anchor="start">Равные радиусы</text>
+<circle cx="733" cy="318" r="24.000" stroke="#006d63" fill="#006d63" fill-opacity=".08" stroke-width="2.5"/>
+<text x="733" y="324" font-size="16" fill="#006d63" font-weight="700" text-anchor="middle">1</text>
+<circle cx="812" cy="318" r="24.000" stroke="#006d63" fill="#006d63" fill-opacity=".08" stroke-width="2.5"/>
+<text x="812" y="324" font-size="16" fill="#006d63" font-weight="700" text-anchor="middle">1</text>
+<circle cx="891" cy="318" r="24.000" stroke="#006d63" fill="#006d63" fill-opacity=".08" stroke-width="2.5"/>
+<text x="891" y="324" font-size="16" fill="#006d63" font-weight="700" text-anchor="middle">1</text>
+<circle cx="970" cy="318" r="24.000" stroke="#006d63" fill="#006d63" fill-opacity=".08" stroke-width="2.5"/>
+<text x="970" y="324" font-size="16" fill="#006d63" font-weight="700" text-anchor="middle">1</text>
+<text x="1067" y="329" font-size="35" fill="#006d63" font-weight="700" text-anchor="start">+∞</text>
+<text x="702" y="380" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Ведущий коэффициент</text>
+<text x="970" y="380" font-size="19" fill="#006d63" font-weight="700" text-anchor="start">+0,07419</text>
+<text x="702" y="422" font-size="17" fill="#15324a" font-weight="700" text-anchor="start">Смещённый старт</text>
+<circle cx="733" cy="477" r="24.000" stroke="#ad3c23" fill="#ad3c23" fill-opacity=".08" stroke-width="2.5"/>
+<text x="733" y="483" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="middle">1</text>
+<circle cx="812" cy="477" r="33.941" stroke="#ad3c23" fill="#ad3c23" fill-opacity=".08" stroke-width="2.5"/>
+<text x="812" y="483" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="middle">√2</text>
+<circle cx="891" cy="477" r="33.941" stroke="#ad3c23" fill="#ad3c23" fill-opacity=".08" stroke-width="2.5"/>
+<text x="891" y="483" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="middle">√2</text>
+<circle cx="970" cy="477" r="12.000" stroke="#ad3c23" fill="#ad3c23" fill-opacity=".08" stroke-width="2.5"/>
+<text x="970" y="483" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="middle">½</text>
+<text x="1067" y="488" font-size="35" fill="#ad3c23" font-weight="700" text-anchor="start">−∞</text>
+<text x="702" y="539" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Ведущий коэффициент</text>
+<text x="970" y="539" font-size="19" fill="#ad3c23" font-weight="700" text-anchor="start">−0,06800</text>
+<path d="M702 399H1150" fill="none" stroke="#cdd8df" stroke-width="1" />
+<rect x="50" y="582" width="1100" height="99" fill="#e7f1ef"/>
+<text x="73" y="620" font-size="21" fill="#006d63" font-weight="700" text-anchor="start">Все прямые из точки равных радиусов дают рост энергии.</text>
+<text x="73" y="656" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">При другом начальном соотношении радиусов та же скорость сжатия ведёт к сколь угодно отрицательной энергии.</text>
+</g></svg>

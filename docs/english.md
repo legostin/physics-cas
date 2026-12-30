@@ -86,6 +86,8 @@ scripts/origin --replay
 
 [Escape](escape.md) searches for collapsing cycles at fixed volume. [Study 105](../research/105-escape.md) proves a sharp global upper bound on the rectangular Epstein series with exponent $p>n$. For a negative tower plus $A\sum_i e^{-p h_i}$, the exact threshold for boundedness is the undeformed series in dimension $n-1$ at the same exponent divided by $n-1$. [Lean](../PhysicsCAS/Escape.lean) verifies sufficiency and necessity. An [exact matrix game](../reports/escape/escape.svg) detects joint instabilities missed by single-axis tests.
 
+[Facet](facet.md) compares rays from the equal-radius point with arbitrary escape paths. [Study 106](../research/106-facet.md) proves that for a rectangular negative Epstein term plus positive diagonal inverse powers at the same exponent, the thresholds agree exactly when the cheapest $n-1$ coefficients are equal. Lean checks [existence of separating parameters](../PhysicsCAS/Separation.lean) and [an explicit four-axis example](../PhysicsCAS/HiddenEscape.lean) without numerical hypotheses.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

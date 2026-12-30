@@ -1,0 +1,6 @@
+mode = "search"
+prices = [1, "1.01", "1.01"]
+scale = "separate"
+cut = 192
+grid = 96
+power = 7

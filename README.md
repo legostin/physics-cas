@@ -8,6 +8,11 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим facet](docs/facet.md) подбирает примеры, в которых все прямые из точки
+равных радиусов дают рост энергии, хотя энергия не ограничена снизу.
+[Исследование 106](research/106-facet.md) даёт [общий критерий](PhysicsCAS/FaceGap.lean)
+и [полностью проверенный в Lean пример](PhysicsCAS/HiddenEscape.lean).
+
 [Режим escape](docs/escape.md) ищет опасные направления сжатия окружностей.
 В [исследовании 105](research/105-escape.md) доказан [точный порог для
 бесконечной суммы](PhysicsCAS/Escape.lean). [Сравнение](reports/escape/escape.svg)
@@ -837,6 +842,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Может ли проверка всех направлений пропустить уход
+
+~~~sh
+uv run --locked python -m physics_cas facet examples/facet/simple.toml
+uv run --locked python -m physics_cas facet --replay reports/facet/window.json
+uv run --locked python -m physics_cas facet --resume reports/facet/resolve.json --read examples/facet/invent.toml
+scripts/facet --replay
+~~~
+
+В [исследовании 106](research/106-facet.md) один и тот же вектор скоростей
+при двух стартовых формах даёт противоположные пределы энергии.
+[Рисунок](reports/facet/facet.svg) показывает интервал опасных отношений
+квадратов радиусов и границы требуемого общего множителя цен.
 
 ## Как проверить устойчивость при сжатии окружностей
 
