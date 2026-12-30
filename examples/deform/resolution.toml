@@ -1,0 +1,4 @@
+mode = "precision"
+dimension = 5
+fields = 1
+epsilon = "1/1000000000000000000"

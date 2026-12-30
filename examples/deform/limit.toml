@@ -1,0 +1,3 @@
+mode = "coefficient"
+dimension = 128
+order = 127

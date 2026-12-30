@@ -1,0 +1,194 @@
+[[steps]]
+name = "eleven"
+run = "twins"
+file = "../twins/eleven.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "unfiltered"
+observe = "eleven"
+file = "../twins/unfiltered.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "demo"
+run = "deform"
+file = "../deform/demo.toml"
+[steps.expect]
+status = "distinct"
+
+[[steps]]
+name = "six"
+run = "deform"
+file = "../deform/six.toml"
+[steps.expect]
+status = "distinct"
+
+[[steps]]
+name = "mixed"
+run = "deform"
+file = "../deform/mixed.toml"
+[steps.expect]
+status = "distinct"
+
+[[steps]]
+name = "trace"
+run = "deform"
+file = "../deform/trace.toml"
+[steps.expect]
+status = "distinct"
+
+[[steps]]
+name = "table"
+run = "deform"
+file = "../deform/table.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "limit"
+run = "deform"
+file = "../deform/limit.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "edge"
+run = "deform"
+file = "../deform/edge.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "small"
+run = "deform"
+file = "../deform/small.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "measure5"
+run = "deform"
+file = "../deform/measure5.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "measure6"
+run = "deform"
+file = "../deform/measure6.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "volume"
+run = "deform"
+file = "../deform/volume.toml"
+[steps.expect]
+status = "predicted"
+
+[[steps]]
+name = "resolution"
+run = "deform"
+file = "../deform/resolution.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "order4"
+export = "measure5"
+via = "deform"
+file = "../deform/order4.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "order5"
+export = "measure5"
+via = "deform"
+file = "../deform/order5.toml"
+[steps.expect]
+status = "identified"
+
+[[steps]]
+name = "order6"
+export = "measure6"
+via = "deform"
+file = "../deform/order6.toml"
+[steps.expect]
+status = "identified"
+
+[[steps]]
+name = "varying"
+export = "volume"
+via = "deform"
+file = "../deform/varying.toml"
+[steps.expect]
+status = "identified"
+
+[[steps]]
+name = "coarse"
+export = "measure5"
+via = "deform"
+file = "../deform/coarse.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "local"
+export = "unfiltered"
+via = "deform"
+file = "../deform/local.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "blind"
+observe = "mixed"
+file = "../deform/blind.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "exchange"
+observe = "demo"
+file = "../deform/exchange.toml"
+[steps.expect]
+status = "permutation"
+
+[[steps]]
+name = "shallow"
+observe = "order5"
+file = "../deform/shallow.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "wrong"
+observe = "order5"
+file = "../deform/wrong.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "tighter"
+observe = "resolution"
+file = "../deform/tighter.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "joint"
+observe = "resolution"
+file = "../deform/joint.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "large"
+observe = "resolution"
+file = "../deform/large.toml"
+[steps.expect]
+status = "trivial"

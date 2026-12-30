@@ -1,0 +1,5 @@
+mode = "measure"
+grid = 9
+cut = 192
+through = 5
+values = [-9, -5, -1, 7, 8]

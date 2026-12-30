@@ -80,6 +80,8 @@ scripts/origin --replay
 
 [Twins](twins.md) finds models with equal small oscillation spectra for every smooth symmetric potential. [Study 102](../research/102-twins.md) separates two such models at degree six, proves the [sign of the full periodic energy difference](../reports/twins/twins.svg) and [bounds the discrepancy in clock ratios](../reports/twins/late.json) below $3.28\cdot10^{-29}$ over 7200 days at matched parameters.
 
+[Deform](deform.md) inverts the Taylor coefficients of a single periodic Casimir energy at equal radii. For linear variations of $n$ log radii, orders through $n$ suffice, up to permutation. [Study 103](../research/103-deform.md) proves a uniform sign bound, derives the sharp inverse exponent $1/n$ and runs [two blinded grid tests](../reports/deform/deform.svg). Lean verifies [real moment stability](../PhysicsCAS/SortedMoments.lean) and [parts of the coefficient argument](../PhysicsCAS/Deform.lean).
+
 ## Discovering laws from measurement tables
 
 ~~~sh

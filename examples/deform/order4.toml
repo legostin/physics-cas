@@ -1,0 +1,5 @@
+mode = "recover"
+through = 4
+resolution = "1/10"
+cut = 192
+show = 4

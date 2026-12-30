@@ -1,0 +1,47 @@
+{
+  "denominator": 9,
+  "fields": 1,
+  "format": "physics-cas/deform/1",
+  "input": {
+    "left": [
+      [
+        "-9/9"
+      ],
+      [
+        "-5/9"
+      ],
+      [
+        "-1/9"
+      ],
+      [
+        "7/9"
+      ],
+      [
+        "8/9"
+      ]
+    ],
+    "mode": "compare",
+    "right": [
+      [
+        "8/9"
+      ],
+      [
+        "7/9"
+      ],
+      [
+        "-1/9"
+      ],
+      [
+        "-5/9"
+      ],
+      [
+        "-9/9"
+      ]
+    ],
+    "through": 5
+  },
+  "n": 5,
+  "rows": [],
+  "squared": [],
+  "status": "permutation"
+}

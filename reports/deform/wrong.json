@@ -1,0 +1,45 @@
+{
+  "count": 0,
+  "format": "physics-cas/deform/1",
+  "history": [
+    {
+      "above": "4/45",
+      "below": "-4/45",
+      "groups": 91,
+      "inside": 967,
+      "order": 1,
+      "remaining": 967,
+      "start": 33649
+    },
+    {
+      "above": "-196642248090772217409341789497111/12800000000000000000000000000000000",
+      "below": null,
+      "groups": 144,
+      "inside": 0,
+      "order": 2,
+      "remaining": 0,
+      "start": 967
+    }
+  ],
+  "input": {
+    "cut": 192,
+    "dimension": 5,
+    "grid": 9,
+    "mode": "recover",
+    "ratios": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "-1/2"
+      ]
+    ],
+    "show": 4
+  },
+  "inside": 0,
+  "sample": [],
+  "status": "excluded",
+  "total": 33649
+}
