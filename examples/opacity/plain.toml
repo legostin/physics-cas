@@ -1,0 +1,3 @@
+strategy = "plain"
+reach = [1]
+depth = 0

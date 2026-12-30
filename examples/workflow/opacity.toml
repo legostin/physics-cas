@@ -1,0 +1,373 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/minusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/plusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/minusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/plusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/minusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/plusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/minusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan0"
+export = "minusscan0"
+via = "exposure"
+file = "../exposure/fitminusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusscan1"
+export = "plusscan1"
+via = "exposure"
+file = "../exposure/fitplusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan1"
+export = "minusscan1"
+via = "exposure"
+file = "../exposure/fitminusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip0"
+export = "plusflip0"
+via = "exposure"
+file = "../exposure/fitplusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip0"
+export = "minusflip0"
+via = "exposure"
+file = "../exposure/fitminusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip1"
+export = "plusflip1"
+via = "exposure"
+file = "../exposure/fitplusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip1"
+export = "minusflip1"
+via = "exposure"
+file = "../exposure/fitminusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "demo"
+run = "opacity"
+file = "../opacity/demo.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allplusscan0"
+export = "fitplusscan0"
+via = "opacity"
+file = "../opacity/allplusscan0.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allminusscan0"
+export = "fitminusscan0"
+via = "opacity"
+file = "../opacity/allminusscan0.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allplusscan1"
+export = "fitplusscan1"
+via = "opacity"
+file = "../opacity/allplusscan1.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allminusscan1"
+export = "fitminusscan1"
+via = "opacity"
+file = "../opacity/allminusscan1.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allplusflip0"
+export = "fitplusflip0"
+via = "opacity"
+file = "../opacity/allplusflip0.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allminusflip0"
+export = "fitminusflip0"
+via = "opacity"
+file = "../opacity/allminusflip0.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allplusflip1"
+export = "fitplusflip1"
+via = "opacity"
+file = "../opacity/allplusflip1.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "allminusflip1"
+export = "fitminusflip1"
+via = "opacity"
+file = "../opacity/allminusflip1.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "plain"
+observe = "demo"
+file = "../opacity/plain.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "center"
+observe = "plain"
+file = "../opacity/center.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "static"
+observe = "demo"
+file = "../opacity/static.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "noshift"
+observe = "demo"
+file = "../opacity/noshift.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "gain"
+observe = "demo"
+file = "../opacity/gain.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "early"
+observe = "demo"
+file = "../opacity/early.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "near"
+observe = "demo"
+file = "../opacity/near.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "normal"
+observe = "demo"
+file = "../opacity/normal.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "rigid"
+observe = "normal"
+file = "../opacity/rigid.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "precise"
+observe = "demo"
+file = "../opacity/precise.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "few"
+observe = "demo"
+file = "../opacity/few.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "lighter"
+observe = "demo"
+file = "../opacity/lighter.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "half"
+observe = "demo"
+file = "../opacity/half.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "anchor"
+observe = "demo"
+file = "../opacity/anchor.toml"
+[steps.expect]
+status = "excess"

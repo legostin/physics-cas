@@ -1,0 +1,8 @@
+fraction = "89/125"
+
+[geometry]
+dimension = 20
+wrapped = 6
+gravity = "66743/1000000000000000"
+momentum_ev = 73060
+log_radius = "1/20000"

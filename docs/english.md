@@ -70,6 +70,8 @@ scripts/origin --replay
 
 [Sumrule](sumrule.md) links electron form factors to the spectrum of charged excitations. [Study 097](../research/097-sumrule.md) requires at least 35 additional Dirac species below 1 MeV if the selected direct exchange stays within 1% of photon exchange. It also bounds [two positive contributions](../reports/sumrule/charge.svg) to the magnetic anomaly. The result assumes local dynamics on nine shared circles. Other contributions can cancel the magnetic shift.
 
+[Opacity](opacity.md) compares massive vector exchange with absorptive photon vacuum polarization. [Study 098](../research/098-opacity.md) covers continuous ranges of radii from 512 classes. At 80% of the reduced gravity scale, at least one of the [two normalized responses](../reports/opacity/scales.svg) exceeds unity under shared local kinetics, a Dirac tower and a gravity scale of at least three electron masses. This tests the size of individual terms in a model.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

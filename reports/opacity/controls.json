@@ -1,0 +1,98 @@
+{
+  "classes": 512,
+  "digits": 65,
+  "lattice": [
+    {
+      "axes": 6,
+      "columns": 31652,
+      "degree": 18,
+      "ordered_pairs": 1001817452,
+      "types": 503
+    },
+    {
+      "axes": 9,
+      "columns": 1656152,
+      "degree": 18,
+      "ordered_pairs": 2742837790952,
+      "types": 1171
+    }
+  ],
+  "samples": 8775,
+  "smallest_trace_margin": "0.00157064438",
+  "study": "098",
+  "uniform": {
+    "anchor": {
+      "crossing": "0.238106150403803",
+      "gravity_ev": "8985487.45364488"
+    },
+    "center": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "demo": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "early": {
+      "crossing": "1.00824198668241",
+      "gravity_ev": "1047697.64252794",
+      "loop_at_gravity": "0.335006719744444"
+    },
+    "few": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "gain": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "half": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "lighter": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "near": {
+      "crossing": "0.712885943329305",
+      "gravity_ev": "1533189.64374203"
+    },
+    "normal": {
+      "crossing": "0.549600363216778",
+      "gravity_ev": "18824808865.8409",
+      "loop_at_gravity": "36.3384306845652"
+    },
+    "noshift": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "plain": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "precise": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    },
+    "rigid": {
+      "crossing": "1.09920072215907",
+      "gravity_ev": "18824808865.8409",
+      "loop_at_gravity": "0.631969061731593"
+    },
+    "static": {
+      "crossing": "0.550819221362656",
+      "gravity_ev": "19130915515.433",
+      "loop_at_gravity": "35.8361178916043"
+    }
+  }
+}

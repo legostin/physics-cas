@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим opacity](docs/opacity.md) сравнивает электромагнитный отклик
+с многомерной гравитационной шкалой. В [исследовании 098](research/098-opacity.md)
+получены [границы для 512 классов и примеры обхода ограничений](reports/opacity/scales.svg).
+
 [Режим sumrule](docs/sumrule.md) связывает профиль электрона с числом
 заряженных партнёров. В [исследовании 097](research/097-sumrule.md)
 получены [границы для двух вкладов в магнитный момент](reports/sumrule/charge.svg).
@@ -801,6 +805,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как сопоставить поляризацию фотона со шкалой гравитации
+
+~~~sh
+uv run --locked python -m physics_cas opacity examples/opacity/demo.toml
+uv run --locked python -m physics_cas opacity --replay reports/opacity/allplusflip0.json
+uv run --locked python -m physics_cas opacity --resume reports/opacity/normal.json --read examples/opacity/rigid.toml
+scripts/opacity --replay
+~~~
+
+[Исследование 098](research/098-opacity.md) проверяет целые диапазоны радиусов.
+Для заданного заряженного сектора ищется энергия, на которой велик прямой
+обмен или вклад новых пар в поляризацию фотона.
 
 ## Как проверить спектр заряженных частиц
 

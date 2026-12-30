@@ -1,0 +1,9 @@
+gravity_floor = "41/20"
+fraction = 1
+
+[geometry]
+dimension = 20
+wrapped = 6
+gravity = "66743/1000000000000000"
+momentum_ev = 48060
+log_radius = "1/20000"
