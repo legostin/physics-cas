@@ -1,0 +1,432 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/minusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/plusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusscan1"
+export = "scan1"
+via = "radiative"
+file = "../exposure/minusscan1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/plusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip0"
+export = "flip0"
+via = "radiative"
+file = "../exposure/minusflip0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "plusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/plusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "minusflip1"
+export = "flip1"
+via = "radiative"
+file = "../exposure/minusflip1.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan0"
+export = "minusscan0"
+via = "exposure"
+file = "../exposure/fitminusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusscan1"
+export = "plusscan1"
+via = "exposure"
+file = "../exposure/fitplusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusscan1"
+export = "minusscan1"
+via = "exposure"
+file = "../exposure/fitminusscan1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip0"
+export = "plusflip0"
+via = "exposure"
+file = "../exposure/fitplusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip0"
+export = "minusflip0"
+via = "exposure"
+file = "../exposure/fitminusflip0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitplusflip1"
+export = "plusflip1"
+via = "exposure"
+file = "../exposure/fitplusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fitminusflip1"
+export = "minusflip1"
+via = "exposure"
+file = "../exposure/fitminusflip1.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "zero"
+observe = "visible"
+file = "../exposure/zero.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "allsingle"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/allsingle.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualA"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualA.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualB"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualB.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "allsquare"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/allsquare.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldouble"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldouble.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "demo"
+run = "hessian"
+file = "../hessian/demo.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "rankplusscan0"
+export = "fitplusscan0"
+via = "hessian"
+file = "../hessian/rankplusscan0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankminusscan0"
+export = "fitminusscan0"
+via = "hessian"
+file = "../hessian/rankminusscan0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankplusscan1"
+export = "fitplusscan1"
+via = "hessian"
+file = "../hessian/rankplusscan1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankminusscan1"
+export = "fitminusscan1"
+via = "hessian"
+file = "../hessian/rankminusscan1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankplusflip0"
+export = "fitplusflip0"
+via = "hessian"
+file = "../hessian/rankplusflip0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankminusflip0"
+export = "fitminusflip0"
+via = "hessian"
+file = "../hessian/rankminusflip0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankplusflip1"
+export = "fitplusflip1"
+via = "hessian"
+file = "../hessian/rankplusflip1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "rankminusflip1"
+export = "fitminusflip1"
+via = "hessian"
+file = "../hessian/rankminusflip1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "masssingle"
+export = "allsingle"
+via = "hessian"
+file = "../hessian/masssingle.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "massdualA"
+export = "alldualA"
+via = "hessian"
+file = "../hessian/massdualA.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "massdualB"
+export = "alldualB"
+via = "hessian"
+file = "../hessian/massdualB.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "masssquare"
+export = "allsquare"
+via = "hessian"
+file = "../hessian/masssquare.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "massdouble"
+export = "alldouble"
+via = "hessian"
+file = "../hessian/massdouble.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "common"
+observe = "rankplusscan0"
+file = "../hessian/common.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "apart"
+observe = "common"
+file = "../hessian/apart.toml"
+[steps.expect]
+status = "free"
+
+[[steps]]
+name = "opposite"
+observe = "common"
+file = "../hessian/opposite.toml"
+[steps.expect]
+status = "free"
+
+[[steps]]
+name = "independent"
+observe = "rankplusflip0"
+file = "../hessian/independent.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "quiet"
+observe = "demo"
+file = "../hessian/quiet.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "below"
+observe = "demo"
+file = "../hessian/below.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "above"
+observe = "demo"
+file = "../hessian/above.toml"
+[steps.expect]
+status = "fixed"
+
+[[steps]]
+name = "small"
+observe = "demo"
+file = "../hessian/small.toml"
+[steps.expect]
+status = "fixed"

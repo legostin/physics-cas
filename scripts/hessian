@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/hessian
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/hessian [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.hessian_checks "$out" --verify
+else
+    uv run --locked python -m research.hessian_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in demo rankplusscan0 rankminusscan0 rankplusscan1 rankminusscan1 rankplusflip0 rankminusflip0 rankplusflip1 rankminusflip1 masssingle massdualA massdualB masssquare massdouble common apart opposite independent quiet below above small controls; do
+    record reports/hessian "$name.json"
+done
+record reports/workflow hessian.json
+record reports/hessian axes.svg
+for name in demo rankplusscan0 rankminusscan0 rankplusscan1 rankminusscan1 rankplusflip0 rankminusflip0 rankplusflip1 rankminusflip1 masssingle massdualA massdualB masssquare massdouble common apart opposite independent quiet below above small; do
+    record examples/hessian "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

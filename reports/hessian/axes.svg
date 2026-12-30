@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Как симметрия ограничивает матрицу масс</title>
+<desc id="d">У 176 вариантов смешивание защищено внутри каждого блока, ещё у 16 нужна общая симметрия. Снизу пять верхних границ на модуль синуса двойного угла.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="52" y="43" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">PHYSICS CAS     /     ИССЛЕДОВАНИЕ 101</text>
+<text x="52" y="94" font-size="36" fill="#15324a" font-weight="700" text-anchor="start">Когда поправки могут смешать два поля?</text>
+<text x="52" y="132" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">512 вариантов исходного каталога с учётом знака петлевого вклада</text>
+<rect x="52" y="157" width="374.75" height="32" fill="#006d63"/>
+<text x="240.375" y="180" font-size="17" fill="white" font-weight="700" text-anchor="middle">176</text>
+<rect x="428.75" y="157" width="32.25" height="32" fill="#d39a2e"/>
+<text x="445.875" y="180" font-size="17" fill="#15324a" font-weight="700" text-anchor="middle">16</text>
+<rect x="463.0" y="157" width="683.0" height="32" fill="#ad3c23"/>
+<text x="805.5" y="180" font-size="17" fill="white" font-weight="700" text-anchor="middle">320</text>
+<rect x="52" y="216" width="14" height="14" fill="#006d63"/>
+<text x="76" y="229" font-size="18" fill="#15324a" font-weight="600" text-anchor="start">Защита по блокам</text>
+<rect x="378" y="216" width="14" height="14" fill="#d39a2e"/>
+<text x="402" y="229" font-size="18" fill="#15324a" font-weight="600" text-anchor="start">Нужна общая симметрия</text>
+<rect x="790" y="216" width="14" height="14" fill="#ad3c23"/>
+<text x="814" y="229" font-size="18" fill="#15324a" font-weight="600" text-anchor="start">Любая матрица масс</text>
+<path d="M52 257H1148" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="52" y="300" font-size="26" fill="#15324a" font-weight="700" text-anchor="start">Пять моделей часов без дополнительных поправок</text>
+<text x="52" y="333" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Модуль sin(2θ) по логарифмической шкале</text>
+<text x="815" y="333" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">Не выше</text>
+<text x="1026" y="333" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">Период в годах¹</text>
+<path d="M104 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="104" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻³⁰</text>
+<path d="M189 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="189" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁹</text>
+<path d="M274 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="274" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁸</text>
+<path d="M359 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="359" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁷</text>
+<path d="M444 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="444" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁶</text>
+<path d="M529 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="529" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁵</text>
+<path d="M614 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="614" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²⁴</text>
+<path d="M699 354V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="699" y="585" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10⁻²³</text>
+<text x="53" y="380" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">S</text>
+<path d="M104 373H205.78 M205.78 364v18" fill="none" stroke="#006d63" stroke-width="2.5" />
+<circle cx="182.84" cy="373" r="5.5" fill="#006d63"/>
+<text x="815" y="379" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">1,58 · 10⁻²⁹</text>
+<text x="1026" y="379" font-size="18" fill="#15324a" font-weight="500" text-anchor="middle">679–681</text>
+<text x="53" y="422" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">A</text>
+<path d="M104 415H410.23 M410.23 406v18" fill="none" stroke="#006d63" stroke-width="2.5" />
+<circle cx="387.29" cy="415" r="5.5" fill="#006d63"/>
+<text x="815" y="421" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">4,01 · 10⁻²⁷</text>
+<text x="1026" y="421" font-size="18" fill="#15324a" font-weight="500" text-anchor="middle">680–683</text>
+<text x="53" y="464" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">B</text>
+<path d="M104 457H410.23 M410.23 448v18" fill="none" stroke="#006d63" stroke-width="2.5" />
+<circle cx="387.29" cy="457" r="5.5" fill="#006d63"/>
+<text x="815" y="463" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">4,01 · 10⁻²⁷</text>
+<text x="1026" y="463" font-size="18" fill="#15324a" font-weight="500" text-anchor="middle">680–683</text>
+<text x="53" y="506" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">C</text>
+<path d="M104 499H467.71 M467.71 490v18" fill="none" stroke="#006d63" stroke-width="2.5" />
+<circle cx="444.70" cy="499" r="5.5" fill="#006d63"/>
+<text x="815" y="505" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">1,91 · 10⁻²⁶</text>
+<text x="1026" y="505" font-size="18" fill="#15324a" font-weight="500" text-anchor="middle">2154–2495</text>
+<text x="53" y="548" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">D</text>
+<path d="M104 541H673.70 M673.70 532v18" fill="none" stroke="#006d63" stroke-width="2.5" />
+<circle cx="649.42" cy="541" r="5.5" fill="#006d63"/>
+<text x="815" y="547" font-size="18" fill="#006d63" font-weight="700" text-anchor="middle">5,04 · 10⁻²⁴</text>
+<text x="1026" y="547" font-size="18" fill="#15324a" font-weight="500" text-anchor="middle">778–857</text>
+<text x="52" y="630" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Точка — контрольный расчёт при H = 20 ГэВ и D = −6. Черта справа — граница для всего диапазона.</text>
+<text x="52" y="662" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">¹ Для медленной моды. Быстрая совершает одно малое колебание за 63–64 суток.</text>
+<text x="52" y="692" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Параметры взяты из исследования 093. Оба периода рассчитаны по модели.</text>
+</g></svg>

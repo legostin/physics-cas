@@ -8,6 +8,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим hessian](docs/hessian.md) находит, какие элементы матрицы масс
+можно изменить симметричными поправками. [Исследование 101](research/101-hessian.md)
+даёт [результаты для 512 вариантов и частоты пяти моделей часов](reports/hessian/axes.svg).
+
 [Режим polygon](docs/polygon.md) находит скрытые повороты радиусов и
 проверяет смешивание полей. В [исследовании 100](research/100-polygon.md)
 получены [классификация 1 023 подмножеств](reports/polygon/protection.svg)
@@ -816,6 +820,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Какие частоты можно проверить при неизвестных поправках
+
+~~~sh
+uv run --locked python -m physics_cas hessian examples/hessian/demo.toml
+uv run --locked python -m physics_cas hessian --replay reports/hessian/massdouble.json
+uv run --locked python -m physics_cas hessian --resume reports/hessian/common.json --read examples/hessian/apart.toml
+scripts/hessian --replay
+~~~
+
+В [исследовании 101](research/101-hessian.md) платформа проверяет
+две возможные симметрии всех радиусов и связывает неизменный элемент
+матрицы масс с нижней границей разности квадратов частот.
 
 ## Как найти симметрию двух многоугольников
 

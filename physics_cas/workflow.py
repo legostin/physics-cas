@@ -55,6 +55,7 @@ ROOTS = (
     "opacity",
     "tension",
     "polygon",
+    "hessian",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -196,6 +197,7 @@ def submit(step, reports):
             "opacity",
             "tension",
             "polygon",
+            "hessian",
             "intensity",
             "amplitude",
             "resilient",
@@ -267,6 +269,9 @@ def submit(step, reports):
     if kind == "tension" and attrs.get("via") == "polygon":
         require(set(attrs) == {"via", "data"})
         return commands.engine("polygon").generate(parent, attrs["data"])
+    if kind in ("exposure", "pendulum") and attrs.get("via") == "hessian":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("hessian").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])
