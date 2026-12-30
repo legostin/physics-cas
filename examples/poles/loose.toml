@@ -1,0 +1,6 @@
+[geometry]
+dimension = 20
+wrapped = 9
+log_radius = "1/100"
+momentum_ev = ["510998.949", "510998.952"]
+gravity = "66743/1000000000000000"

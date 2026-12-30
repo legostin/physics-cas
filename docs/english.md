@@ -66,6 +66,8 @@ scripts/origin --replay
 
 [Phase](phase.md) bounds a common slope with arbitrary nonnegative exposure in each observation window. [Study 095](../research/095-phase.md) tests the five geometries from 093. Even with unknown timing they need a [positive drift](../reports/phase/windows.svg). The necessary interval is (1.4, 50) for a shared calibration or (1, 60) for an offset spread up to 10⁻¹⁸, in units of 10⁻²¹ per day.
 
+[Poles](poles.md) tests integrated spin-two exchange between pairs of vector modes. [Study 096](../research/096-poles.md) gives [two-sided bounds](../reports/poles/bands.svg) on a selected narrow-pole contribution. The first certified excesses occur at bin edges of 96 and 76 MeV for 19 and 20 extra dimensions. These estimates assume the spectrum persists to those energies. They provide no experimental cutoff.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -1,0 +1,164 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "allFive"
+export = "heavy"
+via = "drift"
+file = "../drift/allFive.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "lower"
+export = "allFive"
+via = "phase"
+file = "../phase/lower.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "common"
+observe = "lower"
+file = "../phase/common.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "demo"
+run = "poles"
+file = "../poles/demo.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "tower"
+export = "common"
+via = "poles"
+file = "../poles/tower.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "loose"
+observe = "demo"
+file = "../poles/loose.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "cutoff"
+observe = "tower"
+file = "../poles/cutoff.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "zero"
+observe = "tower"
+file = "../poles/zero.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "point"
+observe = "tower"
+file = "../poles/point.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "bulk"
+observe = "tower"
+file = "../poles/bulk.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "theta"
+observe = "tower"
+file = "../poles/theta.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "weighted"
+observe = "theta"
+file = "../poles/weighted.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "narrow"
+observe = "weighted"
+file = "../poles/narrow.toml"
+[steps.expect]
+status = "excess"
+
+[[steps]]
+name = "broad"
+observe = "weighted"
+file = "../poles/broad.toml"
+[steps.expect]
+status = "excess"

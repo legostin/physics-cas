@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Вклад резонансов в рассеяние векторных мод</title>
+<desc id="d">На общей шкале энергии показаны верхняя оценка до предела и первый пример превышения с точным подсчётом мод. Ниже показана чувствительность к ширине полюсов.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="48" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">096    /    ГРАВИТАЦИЯ И КАЛИБРОВОЧНЫЕ ПОЛЯ</text>
+<text x="56" y="93" font-size="33" fill="#15324a" font-weight="700" text-anchor="start">Когда сумма резонансов превышает предел?</text>
+<text x="56" y="128" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Верхний край окна в МэВ. Считаем поперечные гравитоны и пары векторных мод на девяти окружностях.</text>
+<path d="M240 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="240" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">40</text>
+<path d="M340 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="340" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">50</text>
+<path d="M440 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="440" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">60</text>
+<path d="M540 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="540" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">70</text>
+<path d="M640 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="640" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">80</text>
+<path d="M740 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="740" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">90</text>
+<path d="M840 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="840" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">100</text>
+<path d="M940 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="940" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">110</text>
+<path d="M1040 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="1040" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">120</text>
+<path d="M1140 185V355" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="1140" y="175" font-size="16" fill="#475f73" font-weight="500" text-anchor="middle">130</text>
+<text x="56" y="236" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">n = 19</text>
+<path d="M240 230H1140" fill="none" stroke="#cdd8df" stroke-width="2" />
+<rect x="240" y="223" width="370" height="14" fill="#006d63"/>
+<path d="M610 230H800" fill="none" stroke="#475f73" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="800" cy="230" r="9" fill="#ad3c23"/>
+<text x="610" y="210" font-size="21" fill="#006d63" font-weight="700" text-anchor="middle">77</text>
+<text x="800" y="210" font-size="21" fill="#ad3c23" font-weight="700" text-anchor="middle">96</text>
+<text x="56" y="318" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">n = 20</text>
+<path d="M240 312H1140" fill="none" stroke="#cdd8df" stroke-width="2" />
+<rect x="240" y="305" width="220" height="14" fill="#006d63"/>
+<path d="M460 312H600" fill="none" stroke="#475f73" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="600" cy="312" r="9" fill="#ad3c23"/>
+<text x="460" y="292" font-size="21" fill="#006d63" font-weight="700" text-anchor="middle">62</text>
+<text x="600" y="292" font-size="21" fill="#ad3c23" font-weight="700" text-anchor="middle">76</text>
+<rect x="57" y="376" width="35" height="11" fill="#006d63"/>
+<text x="108" y="388" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">До этого края вклад ≤ 1</text>
+<path d="M375 382H413" fill="none" stroke="#475f73" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="427" y="388" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Неопределённость</text>
+<circle cx="678" cy="382" r="7" fill="#ad3c23"/>
+<text x="698" y="388" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Первое окно с доказанным превышением</text>
+<path d="M56 416H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="454" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Проверка устойчивости</text>
+<text x="56" y="482" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Верхний край первого найденного окна, МэВ</text>
+<text x="551" y="481" font-size="16" fill="#475f73" font-weight="600" text-anchor="end">n = 19</text>
+<text x="649" y="481" font-size="16" fill="#475f73" font-weight="600" text-anchor="end">n = 20</text>
+<text x="56" y="516" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Бесконечно узкие полюса</text>
+<text x="551" y="516" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">96</text>
+<text x="649" y="516" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">76</text>
+<text x="56" y="549" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Ширина до 1% массы</text>
+<text x="551" y="549" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">99</text>
+<text x="649" y="549" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">79</text>
+<text x="56" y="582" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Ширина до 100% массы</text>
+<text x="551" y="582" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">115</text>
+<text x="649" y="582" font-size="17" fill="#ad3c23" font-weight="600" text-anchor="end">91</text>
+<text x="56" y="615" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">Только нулевая мода, оценка по объёму</text>
+<text x="551" y="615" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">2645</text>
+<text x="649" y="615" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">1396</text>
+<path d="M691 464V629" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="731" y="486" font-size="19" fill="#15324a" font-weight="700" text-anchor="start">Что проверено</text>
+<text x="731" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Усреднение по квадрату энергии.</text>
+<text x="731" y="541" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Нижний край не выше 97% верхнего.</text>
+<text x="731" y="566" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Верхняя оценка только при нулевой</text>
+<text x="731" y="591" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">ширине. Взаимное смешивание</text>
+<text x="731" y="616" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">резонансов не учтено.</text>
+<path d="M56 647H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="682" font-size="17" fill="#15324a" font-weight="600" text-anchor="start">Условная проверка приближения. Физическая энергия перехода к новой теории неизвестна.</text>
+</g></svg>

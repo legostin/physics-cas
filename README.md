@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим poles](docs/poles.md) проверяет рассеяние пар векторных мод
+через гравитоны. В [исследовании 096](research/096-poles.md)
+получены [границы применимости суммы узких резонансов](reports/poles/bands.svg).
+
 [Режим phase](docs/phase.md) проверяет произвольное усреднение внутри окон.
 В [исследовании 095](research/095-phase.md) сохраняется
 [ограничение на линейный тренд](reports/phase/windows.svg).
@@ -793,6 +797,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить суммарный вклад гравитонов
+
+~~~sh
+uv run --locked python -m physics_cas poles examples/poles/demo.toml
+uv run --locked python -m physics_cas poles --replay reports/poles/weighted.json
+uv run --locked python -m physics_cas poles --resume reports/poles/theta.json --read examples/poles/weighted.toml
+scripts/poles --replay
+~~~
+
+[Исследование 096](research/096-poles.md) проверяет парциальную волну
+для суперпозиции векторных пар. Вычисляются две границы в модели
+узких полюсов и чувствительность нижней оценки к конечной ширине.
 
 ## Как учесть неизвестное время работы часов
 
