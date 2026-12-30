@@ -1,0 +1,90 @@
+[[steps]]
+name = "unit"
+run = "barrier"
+file = "../barrier/unit.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "demo"
+run = "barrier"
+file = "../barrier/demo.toml"
+[steps.expect]
+status = "fold"
+
+[[steps]]
+name = "curve"
+run = "barrier"
+file = "../barrier/curve.toml"
+[steps.expect]
+status = "sampled"
+
+[[steps]]
+name = "fixed"
+run = "barrier"
+file = "../barrier/fixed.toml"
+[steps.expect]
+status = "profile"
+
+[[steps]]
+name = "reverse"
+observe = "unit"
+file = "../barrier/reverse.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "bulk"
+observe = "unit"
+file = "../barrier/bulk.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "boundary"
+observe = "unit"
+file = "../barrier/boundary.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "percent"
+observe = "unit"
+file = "../barrier/percent.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "joint"
+observe = "unit"
+file = "../barrier/joint.toml"
+[steps.expect]
+status = "pair"
+
+[[steps]]
+name = "left"
+observe = "demo"
+file = "../barrier/left.toml"
+[steps.expect]
+status = "fold"
+
+[[steps]]
+name = "right"
+observe = "demo"
+file = "../barrier/right.toml"
+[steps.expect]
+status = "fold"
+
+[[steps]]
+name = "refined"
+observe = "demo"
+file = "../barrier/refined.toml"
+[steps.expect]
+status = "fold"
+
+[[steps]]
+name = "test"
+observe = "demo"
+file = "../barrier/test.toml"
+[steps.expect]
+status = "fold"

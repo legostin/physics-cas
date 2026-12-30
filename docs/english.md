@@ -88,6 +88,8 @@ scripts/origin --replay
 
 [Facet](facet.md) compares rays from the equal-radius point with arbitrary escape paths. [Study 106](../research/106-facet.md) proves that for a rectangular negative Epstein term plus positive diagonal inverse powers at the same exponent, the thresholds agree exactly when the cheapest $n-1$ coefficients are equal. Lean checks [existence of separating parameters](../PhysicsCAS/Separation.lean) and [an explicit four-axis example](../PhysicsCAS/HiddenEscape.lean) without numerical hypotheses.
 
+[Barrier](barrier.md) follows a minimum and a saddle at fixed flux in the [De Luca, Silverstein and Torroba model](https://arxiv.org/abs/2612.30255). [Study 107](../research/107-barrier.md) reproduces the original barrier, computes a mixed response with an independent 65-digit check, and continues two operators together to a [formal merger curve](../reports/barrier/barrier.svg). The extrapolated merger lies outside a small-perturbation calculation. [Lean](../PhysicsCAS/Barrier.lean) checks a fixed-path criterion and local identities. The multi-field branch is numerical.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

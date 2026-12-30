@@ -1,0 +1,5 @@
+mode = "local"
+bulk = 1
+wall = 1
+order = 48
+nodes = 3

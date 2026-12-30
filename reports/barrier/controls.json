@@ -1,0 +1,113 @@
+{
+  "finite": [
+    {
+      "axes": [
+        "2.35627676e+31",
+        "36912.4085"
+      ],
+      "equal_mix": "0.984736816",
+      "limit": 1450,
+      "relative": "1.015051104",
+      "representatives": 7607,
+      "volume": "2.194393963"
+    },
+    {
+      "axes": [
+        "2.35658804e+31",
+        "36916.7989"
+      ],
+      "equal_mix": "0.984735317",
+      "limit": 2200,
+      "relative": "1.015472647",
+      "representatives": 61415,
+      "volume": "2.194495325",
+      "wall_linear": "-4.68586108e-05",
+      "wall_unit": "-4.68581e-05"
+    }
+  ],
+  "fold_checks": [
+    {
+      "augmented": "0.992380309",
+      "bend": "0.116175",
+      "null_error_below": "1e-11",
+      "share": "0.15",
+      "threshold": "0.992380309"
+    },
+    {
+      "augmented": "0.984735184",
+      "bend": "0.117847",
+      "null_error_below": "1e-11",
+      "share": "0.5",
+      "threshold": "0.984735184"
+    },
+    {
+      "augmented": "0.984724031",
+      "bend": "0.118354",
+      "null_error_below": "1e-11",
+      "share": "0.51373848",
+      "threshold": "0.984724031"
+    },
+    {
+      "augmented": "0.991775894",
+      "bend": "0.144912",
+      "null_error_below": "1e-11",
+      "share": "0.85",
+      "threshold": "0.991775894"
+    }
+  ],
+  "quadrature": {
+    "axes": [
+      "2.35661569e+31",
+      "36917.1889"
+    ],
+    "equal_mix": "0.984735184",
+    "expanded": true,
+    "order": 80,
+    "relative": "1.015510103",
+    "span": 7
+  },
+  "rectangle": {
+    "direct": "7.79339e-05",
+    "integrated": "7.79339e-05"
+  },
+  "scaling": {
+    "height_power": "1.5001",
+    "prediction": "0.6461429",
+    "spacing_power": "0.50003"
+  },
+  "separate": [
+    {
+      "bulk_share": "0.49",
+      "relative": "0.2514478",
+      "wall_share": "0"
+    },
+    {
+      "bulk_share": "0",
+      "relative": "0.3261641",
+      "wall_share": "0.49"
+    },
+    {
+      "bulk_share": "0.49",
+      "relative": "0.0002158306",
+      "wall_share": "0.49"
+    },
+    {
+      "bulk_share": "0.495",
+      "relative": "0.2469689",
+      "wall_share": "0"
+    },
+    {
+      "bulk_share": "0",
+      "relative": "0.3210251",
+      "wall_share": "0.495"
+    }
+  ],
+  "unit_work": {
+    "barrier": "0.0010224571635420666212",
+    "digits": 65,
+    "relative_bulk": "-1.022398446023702e-31",
+    "relative_interaction": "3.138064626238053e-36",
+    "relative_wall": "-4.685762747442323e-5",
+    "residual_below": "1e-39"
+  }
+}
