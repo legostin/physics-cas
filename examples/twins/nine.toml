@@ -1,0 +1,5 @@
+dimension = 20
+sides = 9
+delta = "0.00224"
+cut = 192
+depth = 4

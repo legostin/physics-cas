@@ -1,0 +1,6 @@
+scheme = [10, 1, 4]
+scale = "1/200"
+extra = 10
+winding = 2
+depth = 4
+cut = 192

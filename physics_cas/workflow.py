@@ -56,6 +56,7 @@ ROOTS = (
     "tension",
     "polygon",
     "hessian",
+    "twins",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -198,6 +199,7 @@ def submit(step, reports):
             "tension",
             "polygon",
             "hessian",
+            "twins",
             "intensity",
             "amplitude",
             "resilient",
@@ -272,6 +274,9 @@ def submit(step, reports):
     if kind in ("exposure", "pendulum") and attrs.get("via") == "hessian":
         require(set(attrs) == {"via", "data"})
         return commands.engine("hessian").generate(parent, attrs["data"])
+    if kind == "pendulum" and attrs.get("via") == "twins":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("twins").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])

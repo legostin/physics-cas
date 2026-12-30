@@ -1,0 +1,261 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "plusscan0"
+export = "scan0"
+via = "radiative"
+file = "../exposure/plusscan0.toml"
+[steps.expect]
+status = "candidate"
+
+[[steps]]
+name = "fitplusscan0"
+export = "plusscan0"
+via = "exposure"
+file = "../exposure/fitplusscan0.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "visible"
+observe = "fitplusscan0"
+file = "../exposure/visible.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "heavy"
+observe = "visible"
+file = "../exposure/heavy.toml"
+[steps.expect]
+status = "partial"
+
+[[steps]]
+name = "earlydualA"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlydualA.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "earlydualB"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/earlydualB.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "allsingle"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/allsingle.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualA"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualA.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alldualB"
+export = "heavy"
+via = "pendulum"
+file = "../pendulum/alldualB.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "demo"
+run = "twins"
+file = "../twins/demo.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "three"
+run = "twins"
+file = "../twins/three.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "five"
+run = "twins"
+file = "../twins/five.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "seven"
+run = "twins"
+file = "../twins/seven.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "nine"
+run = "twins"
+file = "../twins/nine.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "eleven"
+run = "twins"
+file = "../twins/eleven.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "thirteen"
+run = "twins"
+file = "../twins/thirteen.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "fifteen"
+run = "twins"
+file = "../twins/fifteen.toml"
+[steps.expect]
+status = "signed"
+
+[[steps]]
+name = "late"
+export = "alldualA"
+via = "twins"
+file = "../twins/late.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "early"
+export = "earlydualA"
+via = "twins"
+file = "../twins/early.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "reverse"
+export = "alldualB"
+via = "twins"
+file = "../twins/reverse.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "alone"
+export = "allsingle"
+via = "twins"
+file = "../twins/alone.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "unfiltered"
+observe = "eleven"
+file = "../twins/unfiltered.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "scan1"
+observe = "demo"
+file = "../twins/scan1.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "flip0"
+observe = "demo"
+file = "../twins/flip0.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "flip1"
+observe = "demo"
+file = "../twins/flip1.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "fewer"
+observe = "demo"
+file = "../twins/fewer.toml"
+[steps.expect]
+status = "unique"
+
+[[steps]]
+name = "slow"
+observe = "demo"
+file = "../twins/slow.toml"
+[steps.expect]
+status = "unique"
+
+[[steps]]
+name = "loose"
+observe = "demo"
+file = "../twins/loose.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "short"
+observe = "late"
+file = "../twins/short.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "large"
+observe = "five"
+file = "../twins/large.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "first"
+observe = "demo"
+file = "../twins/first.toml"
+[steps.expect]
+status = "resolved"

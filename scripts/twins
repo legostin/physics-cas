@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/twins
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/twins [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.twins_checks "$out" --verify
+else
+    uv run --locked python -m research.twins_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in demo three five seven nine eleven thirteen fifteen late early reverse alone unfiltered scan1 flip0 flip1 fewer slow loose short large first controls; do
+    record reports/twins "$name.json"
+done
+record reports/workflow twins.json
+record reports/twins twins.svg
+for name in demo three five seven nine eleven thirteen fifteen late early reverse alone unfiltered scan1 flip0 flip1 fewer slow loose short large first; do
+    record examples/twins "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi
