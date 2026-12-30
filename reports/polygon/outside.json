@@ -1,0 +1,32 @@
+{
+  "coupling": [
+    "0",
+    "0"
+  ],
+  "format": "physics-cas/polygon/1",
+  "geometry": null,
+  "input": {
+    "coupling": [
+      0,
+      0
+    ],
+    "degree": 24,
+    "masks": [
+      [
+        0
+      ]
+    ],
+    "scale": "1/200",
+    "scheme": [
+      8,
+      1,
+      3
+    ]
+  },
+  "scheme": [
+    8,
+    1,
+    3
+  ],
+  "status": "outside"
+}

@@ -1,0 +1,245 @@
+[[steps]]
+name = "seed"
+run = "predict"
+file = "../predict/order_base.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "srcfull"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcfull.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "srcother"
+export = "seed"
+via = "shield"
+file = "../vacuum/srcother.toml"
+[steps.expect]
+status = "cancelled"
+
+[[steps]]
+name = "scan"
+export = "srcfull"
+via = "vacuum"
+file = "../vacuum/scan.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "flip"
+export = "srcother"
+via = "vacuum"
+file = "../vacuum/flip.toml"
+[steps.expect]
+status = "unresolved"
+"counts.passes" = 2
+"counts.saddle" = 4
+"counts.clock" = 3
+
+[[steps]]
+name = "scan0"
+export = "scan"
+via = "torus"
+file = "../torus/scan0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "scan1"
+export = "scan"
+via = "torus"
+file = "../torus/scan1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip0"
+export = "flip"
+via = "torus"
+file = "../torus/flip0.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "flip1"
+export = "flip"
+via = "torus"
+file = "../torus/flip1.toml"
+[steps.expect]
+status = "embedded"
+
+[[steps]]
+name = "maskscan0"
+export = "scan0"
+via = "tension"
+file = "../tension/maskscan0.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "maskscan1"
+export = "scan1"
+via = "tension"
+file = "../tension/maskscan1.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "maskflip0"
+export = "flip0"
+via = "tension"
+file = "../tension/maskflip0.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "maskflip1"
+export = "flip1"
+via = "tension"
+file = "../tension/maskflip1.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "demo"
+run = "polygon"
+file = "../polygon/demo.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "polyscan0"
+export = "maskscan0"
+via = "polygon"
+file = "../polygon/polyscan0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "polyscan1"
+export = "maskscan1"
+via = "polygon"
+file = "../polygon/polyscan1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "polyflip0"
+export = "maskflip0"
+via = "polygon"
+file = "../polygon/polyflip0.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "polyflip1"
+export = "maskflip1"
+via = "polygon"
+file = "../polygon/polyflip1.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "alone"
+observe = "demo"
+file = "../polygon/alone.toml"
+[steps.expect]
+status = "protected"
+
+[[steps]]
+name = "reverse"
+observe = "demo"
+file = "../polygon/reverse.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "boundary"
+observe = "demo"
+file = "../polygon/boundary.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "fraction"
+observe = "demo"
+file = "../polygon/fraction.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "uncertain"
+observe = "demo"
+file = "../polygon/uncertain.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "broad"
+observe = "demo"
+file = "../polygon/broad.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "pair"
+observe = "alone"
+file = "../polygon/pair.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "missed"
+observe = "alone"
+file = "../polygon/missed.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "partial"
+observe = "alone"
+file = "../polygon/partial.toml"
+[steps.expect]
+status = "protected"
+
+[[steps]]
+name = "three"
+observe = "demo"
+file = "../polygon/three.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "seven"
+observe = "demo"
+file = "../polygon/seven.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "nine"
+observe = "alone"
+file = "../polygon/nine.toml"
+[steps.expect]
+status = "protected"
+
+[[steps]]
+name = "composite"
+observe = "nine"
+file = "../polygon/composite.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "outside"
+observe = "alone"
+file = "../polygon/outside.toml"
+[steps.expect]
+status = "outside"

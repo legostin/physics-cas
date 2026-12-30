@@ -54,6 +54,7 @@ ROOTS = (
     "sumrule",
     "opacity",
     "tension",
+    "polygon",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -194,6 +195,7 @@ def submit(step, reports):
             "sumrule",
             "opacity",
             "tension",
+            "polygon",
             "intensity",
             "amplitude",
             "resilient",
@@ -262,6 +264,9 @@ def submit(step, reports):
     if kind == "torus" and attrs.get("via") == "tension":
         require(set(attrs) == {"via", "data"})
         return commands.engine("tension").generate(parent, attrs["data"])
+    if kind == "tension" and attrs.get("via") == "polygon":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("polygon").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])

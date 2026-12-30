@@ -1,0 +1,4 @@
+scale = "1/200"
+masks = []
+degree = 24
+coupling = "inherit"

@@ -2,10 +2,17 @@
 
 [English guide](docs/english.md) · [Синтез моделей](docs/synthesis.md) · [Программа](RESEARCH.md) · [Исследования](research/) · [Решённые задачи](solved/) · [Модели и доказательства](examples/) · [Отчёты](reports/)
 
+[Итоги первых ста исследований и открытые вопросы](RESEARCH.md#что-установлено-к-исследованию-100)
+
 Исследовательская платформа для поиска законов сохранения, симметрий и
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим polygon](docs/polygon.md) находит скрытые повороты радиусов и
+проверяет смешивание полей. В [исследовании 100](research/100-polygon.md)
+получены [классификация 1 023 подмножеств](reports/polygon/protection.svg)
+и [доказательство знака для полной экспоненты](PhysicsCAS/Polygon.lean).
+
 [Режим tension](docs/tension.md) исключает два неизвестных объёмных члена
 из вакуумной энергии. В [исследовании 099](research/099-tension.md) найдены
 [первые неизбежные гармоники для полей на подторах](reports/tension/residue.svg).
@@ -809,6 +816,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как найти симметрию двух многоугольников
+
+~~~sh
+uv run --locked python -m physics_cas polygon examples/polygon/demo.toml
+uv run --locked python -m physics_cas polygon --replay reports/polygon/polyscan0.json
+uv run --locked python -m physics_cas polygon --resume reports/polygon/alone.json --read examples/polygon/missed.toml
+scripts/polygon --replay
+~~~
+
+В [исследовании 100](research/100-polygon.md) система проверяет, может ли
+симметричная функция радиусов произвести смешанный член в матрице масс.
+Если подмножества защищены, всё равно имеет значение связь массы и объёма
+внутри одной копии.
 
 ## Как отделить энергию формы от локальных поправок
 

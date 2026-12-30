@@ -74,6 +74,8 @@ scripts/origin --replay
 
 [Tension](tension.md) removes unknown volume terms from vacuum energies on wrapped subtori. [Study 099](../research/099-tension.md) bounds the [residual harmonics](../reports/tension/residue.svg) of two periodic massless towers. Arbitrary real weights of either sign require eighth order in the squared scale for a uniform bound. Observability and the full vacuum structure remain open.
 
+[Polygon](polygon.md) detects independent rotations and tests mixing of the two field directions. [Study 100](../research/100-polygon.md) classifies the [1,023 nonempty subsets](../reports/polygon/protection.svg) and proves a prime-order criterion. For the correlated exponential, [Lean proves a lower bound](../PhysicsCAS/Polygon.lean) on the absolute mixed derivative at all positive scales in the specified coupling range. The complete vacuum and kinetic sector remain open.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
