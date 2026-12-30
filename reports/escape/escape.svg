@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Сколько окружностей нужно сжать вместе?</title>
+<desc id="d">Слева цена одновременного сжатия. Справа наименьший показатель у осевого и совместного сжатия.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="50" y="49" font-size="16" fill="#006d63" font-weight="700" text-anchor="start">105   /   ЭНЕРГИЯ КАЗИМИРА ПРИ ПОСТОЯННОМ ОБЪЁМЕ</text>
+<text x="50" y="99" font-size="34" fill="#15324a" font-weight="700" text-anchor="start">Когда сжатие одной окружности скрывает неустойчивость</text>
+<text x="50" y="135" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Бозонная башня даёт отрицательную энергию. Коэффициенты указаны после деления на общий масштаб.</text>
+<path d="M50 160H1150" fill="none" stroke="#cdd8df" stroke-width="1" />
+<path d="M639 185V560" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="50" y="201" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Совместное сжатие</text>
+<text x="50" y="230" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Коэффициент, необходимый на выбранном луче</text>
+<text x="681" y="201" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Наихудшее направление</text>
+<text x="681" y="230" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Показатель экспоненты для четырёх радиусов</text>
+<text x="111" y="500.0" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">2,000</text>
+<path d="M127 495.0H590" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="111" y="431.5000000000015" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">2,005</text>
+<path d="M127 426.5000000000015H590" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="111" y="363.00000000000296" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">2,010</text>
+<path d="M127 358.00000000000296H590" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="111" y="294.4999999999983" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">2,015</text>
+<path d="M127 289.4999999999983H590" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="127.0" y="519" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">1</text>
+<text x="229.4" y="519" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">5</text>
+<text x="357.4" y="519" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">10</text>
+<text x="485.40000000000003" y="519" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">15</text>
+<text x="587.8" y="519" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">19</text>
+<text x="352" y="552" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">Число сжимающихся окружностей</text>
+<path d="M127.00 495.00L152.60 485.54L178.20 475.96L203.80 466.25L229.40 456.41L255.00 446.43L280.60 436.30L306.20 426.00L331.80 415.54L357.40 404.87L383.00 394.00L408.60 382.90L434.20 371.53L459.80 359.86L485.40 347.83L511.00 335.35L536.60 322.32L562.20 308.50" fill="none" stroke="#ad3c23" stroke-width="2.9" />
+<circle cx="127.00" cy="495.00" r="3.8" fill="#ad3c23"/>
+<circle cx="152.60" cy="485.54" r="3.8" fill="#ad3c23"/>
+<circle cx="178.20" cy="475.96" r="3.8" fill="#ad3c23"/>
+<circle cx="203.80" cy="466.25" r="3.8" fill="#ad3c23"/>
+<circle cx="229.40" cy="456.41" r="3.8" fill="#ad3c23"/>
+<circle cx="255.00" cy="446.43" r="3.8" fill="#ad3c23"/>
+<circle cx="280.60" cy="436.30" r="3.8" fill="#ad3c23"/>
+<circle cx="306.20" cy="426.00" r="3.8" fill="#ad3c23"/>
+<circle cx="331.80" cy="415.54" r="3.8" fill="#ad3c23"/>
+<circle cx="357.40" cy="404.87" r="3.8" fill="#ad3c23"/>
+<circle cx="383.00" cy="394.00" r="3.8" fill="#ad3c23"/>
+<circle cx="408.60" cy="382.90" r="3.8" fill="#ad3c23"/>
+<circle cx="434.20" cy="371.53" r="3.8" fill="#ad3c23"/>
+<circle cx="459.80" cy="359.86" r="3.8" fill="#ad3c23"/>
+<circle cx="485.40" cy="347.83" r="3.8" fill="#ad3c23"/>
+<circle cx="511.00" cy="335.35" r="3.8" fill="#ad3c23"/>
+<circle cx="536.60" cy="322.32" r="3.8" fill="#ad3c23"/>
+<circle cx="562.20" cy="308.50" r="3.8" fill="#ad3c23"/>
+<path d="M127 262h31" fill="none" stroke="#ad3c23" stroke-width="3" />
+<text x="168" y="267" font-size="16" fill="#ad3c23" font-weight="700" text-anchor="start">n = 19</text>
+<path d="M127.00 495.00L152.60 488.31L178.20 481.55L203.80 474.72L229.40 467.81L255.00 460.83L280.60 453.76L306.20 446.60L331.80 439.34L357.40 431.98L383.00 424.51L408.60 416.92L434.20 409.20L459.80 401.32L485.40 393.27L511.00 385.03L536.60 376.54L562.20 367.75L587.80 358.54" fill="none" stroke="#006d63" stroke-width="2.9" />
+<circle cx="127.00" cy="495.00" r="3.8" fill="#006d63"/>
+<circle cx="152.60" cy="488.31" r="3.8" fill="#006d63"/>
+<circle cx="178.20" cy="481.55" r="3.8" fill="#006d63"/>
+<circle cx="203.80" cy="474.72" r="3.8" fill="#006d63"/>
+<circle cx="229.40" cy="467.81" r="3.8" fill="#006d63"/>
+<circle cx="255.00" cy="460.83" r="3.8" fill="#006d63"/>
+<circle cx="280.60" cy="453.76" r="3.8" fill="#006d63"/>
+<circle cx="306.20" cy="446.60" r="3.8" fill="#006d63"/>
+<circle cx="331.80" cy="439.34" r="3.8" fill="#006d63"/>
+<circle cx="357.40" cy="431.98" r="3.8" fill="#006d63"/>
+<circle cx="383.00" cy="424.51" r="3.8" fill="#006d63"/>
+<circle cx="408.60" cy="416.92" r="3.8" fill="#006d63"/>
+<circle cx="434.20" cy="409.20" r="3.8" fill="#006d63"/>
+<circle cx="459.80" cy="401.32" r="3.8" fill="#006d63"/>
+<circle cx="485.40" cy="393.27" r="3.8" fill="#006d63"/>
+<circle cx="511.00" cy="385.03" r="3.8" fill="#006d63"/>
+<circle cx="536.60" cy="376.54" r="3.8" fill="#006d63"/>
+<circle cx="562.20" cy="367.75" r="3.8" fill="#006d63"/>
+<circle cx="587.80" cy="358.54" r="3.8" fill="#006d63"/>
+<path d="M255 262h31" fill="none" stroke="#006d63" stroke-width="3" />
+<text x="296" y="267" font-size="16" fill="#006d63" font-weight="700" text-anchor="start">n = 20</text>
+<path d="M127 358.00000000000296H590" fill="none" stroke="#15324a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="135" y="346.00000000000296" font-size="16" fill="#15324a" font-weight="700" text-anchor="start">Добавка 2,01</text>
+<text x="531" y="305" font-size="15" fill="#ad3c23" font-weight="700" text-anchor="end">2,01361</text>
+<circle cx="485.40000000000003" cy="347.83" r="8.5" fill="none" stroke="#ad3c23" stroke-width="2"/>
+<path d="M485.40 356.83V497" fill="none" stroke="#ad3c23" stroke-width="1.4" stroke-dasharray="3 5"/>
+<rect x="682" y="252" width="22" height="12" fill="#96a9b7"/>
+<text x="713" y="264" font-size="15" fill="#475f73" font-weight="400" text-anchor="start">Только по осям</text>
+<rect x="909" y="252" width="22" height="12" fill="#006d63"/>
+<text x="940" y="264" font-size="15" fill="#475f73" font-weight="400" text-anchor="start">Все направления</text>
+<text x="682" y="301" font-size="16" fill="#15324a" font-weight="600" text-anchor="start">Две отдельные пары</text>
+<rect x="682" y="310" width="308.0" height="13" fill="#96a9b7"/>
+<text x="1001.0" y="322" font-size="15" fill="#475f73" font-weight="700" text-anchor="start">9,33</text>
+<rect x="682" y="329" width="2" height="13" fill="#ad3c23"/>
+<text x="693.0" y="341" font-size="15" fill="#ad3c23" font-weight="700" text-anchor="start">0</text>
+<text x="682" y="384" font-size="16" fill="#15324a" font-weight="600" text-anchor="start">Разные показатели</text>
+<rect x="682" y="393" width="330.0" height="13" fill="#96a9b7"/>
+<text x="1023.0" y="405" font-size="15" fill="#475f73" font-weight="700" text-anchor="start">10</text>
+<rect x="682" y="412" width="252.2710843373494" height="13" fill="#ad3c23"/>
+<text x="956" y="424" font-size="15" fill="#ad3c23" font-weight="700" text-anchor="start">7,64</text>
+<text x="682" y="467" font-size="16" fill="#15324a" font-weight="600" text-anchor="start">После усиления</text>
+<rect x="682" y="476" width="396.0" height="13" fill="#96a9b7"/>
+<text x="1089.0" y="488" font-size="15" fill="#475f73" font-weight="700" text-anchor="start">12</text>
+<rect x="682" y="495" width="315.5810810810811" height="13" fill="#006d63"/>
+<text x="1008.581081081081" y="507" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">9,56</text>
+<path d="M946 281V520" fill="none" stroke="#15324a" stroke-width="1.7" stroke-dasharray="4 4"/>
+<text x="946" y="548" font-size="16" fill="#15324a" font-weight="600" text-anchor="middle">Критический показатель 8</text>
+<rect x="50" y="580" width="1100" height="100" fill="#e7f1ef"/>
+<text x="73" y="619" font-size="21" fill="#006d63" font-weight="700" text-anchor="start">Для n = 19 неустойчивость видна при сжатии 15 окружностей</text>
+<text x="73" y="654" font-size="16" fill="#15324a" font-weight="400" text-anchor="start">При n = 20 коэффициент 2,01 достаточен на всех направлениях. Этот вывод опирается на теорему о полной сумме.</text>
+</g></svg>

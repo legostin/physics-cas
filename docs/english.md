@@ -84,6 +84,8 @@ scripts/origin --replay
 
 [Valley](valley.md) synthesizes polynomial potentials whose global minima form a prescribed compact torus. [Study 104](../research/104-valley.md) gives separate integer tests for a normal mass gap and for a single orbit. It finds quartic and sextic stabilizers across [four catalogues](../reports/valley/controls.json), proves a permutation obstruction and computes the leading departure at nonzero velocity. [Lean](../PhysicsCAS/Valley.lean) verifies parts of the argument.
 
+[Escape](escape.md) searches for collapsing cycles at fixed volume. [Study 105](../research/105-escape.md) proves a sharp global upper bound on the rectangular Epstein series with exponent $p>n$. For a negative tower plus $A\sum_i e^{-p h_i}$, the exact threshold for boundedness is the undeformed series in dimension $n-1$ at the same exponent divided by $n-1$. [Lean](../PhysicsCAS/Escape.lean) verifies sufficiency and necessity. An [exact matrix game](../reports/escape/escape.svg) detects joint instabilities missed by single-axis tests.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

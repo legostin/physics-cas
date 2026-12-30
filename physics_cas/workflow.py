@@ -59,6 +59,7 @@ ROOTS = (
     "twins",
     "deform",
     "valley",
+    "escape",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -204,6 +205,7 @@ def submit(step, reports):
             "twins",
             "deform",
             "valley",
+            "escape",
             "intensity",
             "amplitude",
             "resilient",
@@ -287,6 +289,9 @@ def submit(step, reports):
     if kind == "twins" and attrs.get("via") == "valley":
         require(set(attrs) == {"via", "data"})
         return commands.engine("valley").generate(parent, attrs["data"])
+    if kind == "valley" and attrs.get("via") == "escape":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("escape").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])

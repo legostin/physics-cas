@@ -1,0 +1,6 @@
+mode = "threshold"
+n = 4
+power = 5
+rate = 5
+cut = 192
+price = "7/2"

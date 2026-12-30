@@ -1,0 +1,205 @@
+[[steps]]
+name = "search"
+run = "twins"
+file = "../twins/demo.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "library"
+export = "search"
+via = "valley"
+file = "../valley/all.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "demo"
+run = "escape"
+file = "../escape/demo.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "nineteen"
+run = "escape"
+file = "../escape/nineteen.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "small"
+run = "escape"
+file = "../escape/small.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "long"
+run = "escape"
+file = "../escape/long.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "high"
+run = "escape"
+file = "../escape/high.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "axis"
+run = "escape"
+file = "../escape/axis.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "group"
+run = "escape"
+file = "../escape/group.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "balanced"
+run = "escape"
+file = "../escape/balanced.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "corners"
+run = "escape"
+file = "../escape/corners.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "twoform"
+run = "escape"
+file = "../escape/twoform.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "highest"
+run = "escape"
+file = "../escape/highest.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "family"
+run = "escape"
+file = "../escape/family.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "critical"
+export = "library"
+via = "escape"
+file = "../escape/critical.toml"
+[steps.expect]
+status = "mixed"
+
+[[steps]]
+name = "bare"
+export = "library"
+via = "escape"
+file = "../escape/bare.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "short"
+observe = "demo"
+file = "../escape/short.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "strong"
+observe = "demo"
+file = "../escape/strong.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "weak"
+observe = "demo"
+file = "../escape/weak.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "near"
+observe = "demo"
+file = "../escape/near.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "deep"
+observe = "near"
+file = "../escape/deep.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "resolve"
+observe = "long"
+file = "../escape/resolve.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "linked"
+observe = "group"
+file = "../escape/linked.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "reweighted"
+observe = "corners"
+file = "../escape/reweighted.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "insufficient"
+observe = "balanced"
+file = "../escape/insufficient.toml"
+[steps.expect]
+status = "escape"
+
+[[steps]]
+name = "asymmetric"
+observe = "balanced"
+file = "../escape/asymmetric.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "boundary"
+observe = "twoform"
+file = "../escape/boundary.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "raised"
+observe = "twoform"
+file = "../escape/raised.toml"
+[steps.expect]
+status = "confined"
+
+[[steps]]
+name = "enough"
+observe = "critical"
+file = "../escape/enough.toml"
+[steps.expect]
+status = "minimum"
