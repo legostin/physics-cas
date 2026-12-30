@@ -1,0 +1,19 @@
+{
+  "fields": "local, 10 detuning/log/shear coordinates and b",
+  "format": "physics-cas/flux/1",
+  "gaps": [],
+  "input": {
+    "high": 79861,
+    "low": 79859,
+    "mode": "window"
+  },
+  "model": "2612.30255 (4.15), reference mean potential",
+  "rows": [],
+  "scope": "two exhibited classes, p3'=20/3, c0=-8, j=1",
+  "source": "17e778f1a80e3e3f0ec495c77283360f00e2feb4",
+  "status": "empty",
+  "units": "10^-36 M4^4",
+  "zero_runaway": [
+    79860
+  ]
+}

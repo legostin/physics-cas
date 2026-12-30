@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Промежуточные минимумы в двух окнах энергии</title>
+<desc id="d">На каждой шкале крайние уровни воспроизводят соседние точки последовательности с постоянными смешанными потоками. Зелёный уровень получен при смене знака первой пары.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="48" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">PHYSICS CAS     /     108                                          ДИСКРЕТНЫЕ ПОТОКИ     •     М-ТЕОРИЯ</text>
+<text x="54" y="99" font-size="36" fill="#15324a" font-weight="700" text-anchor="start">Между уровнями из препринта есть ещё один минимум</text>
+<text x="56" y="134" font-size="18" fill="#475f73" font-weight="400" text-anchor="start">Энергия в единицах 10⁻³⁶ M₄⁴. Для каждой точки заново найдены значения одиннадцати полей.</text>
+<text x="56" y="193" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">Вблизи нуля</text>
+<text x="1142" y="193" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">Полный шаг     5,574</text>
+<path d="M72 289H1112" fill="none" stroke="#475f73" stroke-width="1.4" />
+<path d="M72.0 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="72.0" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">−2</text>
+<path d="M220.571 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="220.571" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">−1</text>
+<path d="M369.143 224V334" fill="none" stroke="#ad3c23" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="369.143" y="350" font-size="15" fill="#ad3c23" font-weight="700" text-anchor="middle">0</text>
+<path d="M517.714 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="517.714" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">1</text>
+<path d="M666.286 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="666.286" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">2</text>
+<path d="M814.857 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="814.857" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">3</text>
+<path d="M963.429 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="963.429" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">4</text>
+<path d="M1112.0 284v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="1112.0" y="312" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">5</text>
+<circle cx="198.145" cy="289" r="8" fill="#15324a"/>
+<text x="198.145" y="254" font-size="26" fill="#15324a" font-weight="700" text-anchor="middle">−1,151</text>
+<text x="198.145" y="345" font-size="16" fill="#15324a" font-weight="600" text-anchor="middle">G = 79854</text>
+<path d="M613.575 277l12 12 -12 12 -12 -12Z" fill="none" stroke="#006d63" stroke-width="2" />
+<rect x="609.575" y="285" width="8" height="8" fill="#006d63"/>
+<text x="613.575" y="254" font-size="26" fill="#006d63" font-weight="700" text-anchor="middle">1,645</text>
+<text x="613.575" y="345" font-size="16" fill="#006d63" font-weight="600" text-anchor="middle">G = 79858</text>
+<circle cx="1026.248" cy="289" r="8" fill="#15324a"/>
+<text x="1026.248" y="254" font-size="26" fill="#15324a" font-weight="700" text-anchor="middle">4,423</text>
+<text x="1026.248" y="345" font-size="16" fill="#15324a" font-weight="600" text-anchor="middle">G = 79862</text>
+<path d="M223.145 261v12h133.715M454.86 273H588.575v-12" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="405.86" y="279" font-size="17" fill="#475f73" font-weight="500" text-anchor="middle">2,796</text>
+<path d="M638.575 261v12h132.3365M868.9115 273H1001.248v-12" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="819.9115" y="279" font-size="17" fill="#475f73" font-weight="500" text-anchor="middle">2,778</text>
+<path d="M56 377H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="417" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">Вблизи исходного примера авторов</text>
+<text x="1142" y="417" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">Полный шаг     4,548</text>
+<path d="M72 513H1112" fill="none" stroke="#475f73" stroke-width="1.4" />
+<path d="M72.0 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="72.0" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">69</text>
+<path d="M220.571 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="220.571" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">70</text>
+<path d="M369.143 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="369.143" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">71</text>
+<path d="M517.714 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="517.714" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">72</text>
+<path d="M666.286 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="666.286" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">73</text>
+<path d="M814.857 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="814.857" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">74</text>
+<path d="M963.429 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="963.429" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">75</text>
+<path d="M1112.0 508v10" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="1112.0" y="536" font-size="13" fill="#475f73" font-weight="400" text-anchor="middle">76</text>
+<circle cx="248.502" cy="513" r="8" fill="#15324a"/>
+<text x="248.502" y="478" font-size="26" fill="#15324a" font-weight="700" text-anchor="middle">70,188</text>
+<text x="248.502" y="569" font-size="16" fill="#15324a" font-weight="600" text-anchor="middle">G = 79966</text>
+<path d="M587.702 501l12 12 -12 12 -12 -12Z" fill="none" stroke="#006d63" stroke-width="2" />
+<rect x="583.702" y="509" width="8" height="8" fill="#006d63"/>
+<text x="587.702" y="478" font-size="26" fill="#006d63" font-weight="700" text-anchor="middle">72,471</text>
+<text x="587.702" y="569" font-size="16" fill="#006d63" font-weight="600" text-anchor="middle">G = 79970</text>
+<circle cx="924.203" cy="513" r="8" fill="#15324a"/>
+<text x="924.203" y="478" font-size="26" fill="#15324a" font-weight="700" text-anchor="middle">74,736</text>
+<text x="924.203" y="569" font-size="16" fill="#15324a" font-weight="600" text-anchor="middle">G = 79974</text>
+<path d="M273.502 485v12h95.59999999999997M467.102 497H562.702v-12" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="418.102" y="503" font-size="17" fill="#475f73" font-weight="500" text-anchor="middle">2,283</text>
+<path d="M612.702 485v12h94.25049999999999M804.9525 497H899.203v-12" fill="none" stroke="#475f73" stroke-width="1" />
+<text x="755.9525" y="503" font-size="17" fill="#475f73" font-weight="500" text-anchor="middle">2,265</text>
+<rect x="54" y="604" width="1092" height="92" fill="#e7f2ef"/>
+<text x="75" y="638" font-size="18" fill="#15324a" font-weight="600" text-anchor="start">Круги  ·  исходные смешанные потоки</text>
+<text x="620" y="638" font-size="18" fill="#006d63" font-weight="600" text-anchor="start">Ромбы  ·  меняем знаки p₁ и p′₁</text>
+<text x="75" y="671" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">G — эффективный поток. Показан исходный потенциал средних полей. Поправки могут изменить порядок.</text>
+</g></svg>

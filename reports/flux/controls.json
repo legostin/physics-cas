@@ -1,0 +1,169 @@
+{
+  "independent": {
+    "first_derivatives_in_enclosures": true,
+    "hessian_agreement": "1e-9",
+    "nodes_per_half": 112,
+    "observations": [
+      {
+        "at_center": "-1.15094939217482194741",
+        "flux": [
+          1,
+          1,
+          79854
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "1.31938e-34"
+      },
+      {
+        "at_center": "1.64521881051091827879",
+        "flux": [
+          -1,
+          1,
+          79858
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "1.70131e-34"
+      },
+      {
+        "at_center": "4.42282640514155531264",
+        "flux": [
+          1,
+          1,
+          79862
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "2.07777e-34"
+      },
+      {
+        "at_center": "70.1879963487430200094",
+        "flux": [
+          1,
+          1,
+          79966
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "8.46132e-34"
+      },
+      {
+        "at_center": "72.4710729403555340259",
+        "flux": [
+          -1,
+          1,
+          79970
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "8.52525e-34"
+      },
+      {
+        "at_center": "74.7359802124336997132",
+        "flux": [
+          1,
+          1,
+          79974
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "8.57273e-34"
+      },
+      {
+        "at_center": "1.64522416295201756255",
+        "flux": [
+          1,
+          1,
+          79858
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "1.70131e-34"
+      },
+      {
+        "at_center": "70.1879922163915253491",
+        "flux": [
+          -1,
+          1,
+          79966
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "8.46132e-34"
+      }
+    ],
+    "precision": 65
+  },
+  "near_paper_minimum": {
+    "baseline": {
+      "gap": [
+        "227399193184533/50000000000000",
+        "45479838636907/10000000000000"
+      ],
+      "ppm_boundary": [
+        "6583375221/200000000",
+        "32916876251/1000000000"
+      ]
+    },
+    "split": [
+      {
+        "gap": [
+          "182646127329/80000000000",
+          "228307659161253/100000000000000"
+        ],
+        "ppm_boundary": [
+          "4115800097/250000000",
+          "16463200461/1000000000"
+        ]
+      },
+      {
+        "gap": [
+          "45298145441563/20000000000000",
+          "113245363603909/50000000000000"
+        ],
+        "ppm_boundary": [
+          "4113401089/250000000",
+          "1645360443/100000000"
+        ]
+      }
+    ]
+  },
+  "near_zero": {
+    "baseline": {
+      "gap": [
+        "557377579731637/100000000000000",
+        "557377579731639/100000000000000"
+      ],
+      "ppm_boundary": [
+        "16705242723/500000000",
+        "16705242797/500000000"
+      ]
+    },
+    "split": [
+      {
+        "gap": [
+          "279616820268573/100000000000000",
+          "11184672810743/4000000000000"
+        ],
+        "ppm_boundary": [
+          "16709283427/1000000000",
+          "16709283501/1000000000"
+        ]
+      },
+      {
+        "gap": [
+          "277760759463063/100000000000000",
+          "55552151892613/20000000000000"
+        ],
+        "ppm_boundary": [
+          "8350610417/500000000",
+          "16701220909/1000000000"
+        ]
+      }
+    ]
+  },
+  "sampling": {
+    "distinct_projections": 33050,
+    "raw_count": 33614
+  },
+  "scale_comparison": "279 ppm in the separate reference-sector EFT analysis is not an error bound here",
+  "scope": "reference mean potential, fixed flux in each minimisation",
+  "sign_control_only": [
+    "535244109/100000000000000",
+    "535244111/100000000000000"
+  ],
+  "units": "10^-36 M4^4"
+}

@@ -51,7 +51,7 @@ def saddle_guess():
     )
 
 
-def pieces(y, winding=barrier_heat.evaluate, **kwargs):
+def pieces(y, winding=barrier_heat.evaluate, *, flux=(1, 1, 79966), **kwargs):
     """Reference, smooth curvature term, reflected winding term and b curvature."""
     raw = variables(y)
     logs, (dx, dy, dw) = fields(raw)
@@ -60,9 +60,12 @@ def pieces(y, winding=barrier_heat.evaluate, **kwargs):
     g = 8 * CHARGE / (u * v * f * z)
     r = (0.01 * raw[0]).exp()
     mismatch = r.unary(expm1(0.01 * raw[0].value), 1, 0)
-    first = (2 * CHARGE / 3) / (x * v * w * z) - g * dw * dx
-    second = (2 * CHARGE / 3) / (Y * u * w * z) + g * dw * dy
-    third = (79966 * CHARGE) / (x * Y * f * z) - g * dx * dy
+    # The first two entries measure n_i in units of 2/3. The winding
+    # geometry here assumes the same p'_3=20/3 in every sector.
+    n1, n2, geff = flux
+    first = (2 * CHARGE / 3 * n1) / (x * v * w * z) - g * dw * dx
+    second = (2 * CHARGE / 3 * n2) / (Y * u * w * z) + g * dw * dy
+    third = (geff * CHARGE) / (x * Y * f * z) - g * dx * dy
     detuning = g**2 * (mismatch**2 + dx**2 + dy**2 + dw**2)
     gauge = (2 * CHARGE / 3) / (z * (x * u) ** 2)
     tree = 0.25 * (detuning + first**2 + second**2 + third**2) + gauge

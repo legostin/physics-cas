@@ -1,0 +1,19 @@
+{
+  "format": "physics-cas/flux/1",
+  "input": {
+    "fiber": [
+      0,
+      0
+    ],
+    "flux": [
+      0,
+      1,
+      79858
+    ],
+    "mode": "lift"
+  },
+  "model": "2612.30255 (4.15), reference mean potential",
+  "scope": "two exhibited classes, p3'=20/3, c0=-8, j=1",
+  "source": "17e778f1a80e3e3f0ec495c77283360f00e2feb4",
+  "status": "outside"
+}

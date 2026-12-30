@@ -22,10 +22,10 @@ D = R(str(model.D))
 NORM = 64 * (2 * mp.pi) ** 8 / mp.pi ** R("5.5")
 
 
-@lru_cache(maxsize=1)
-def rule():
+@lru_cache(maxsize=3)
+def rule(order=74):
     # Lower split frequency and different node count from the double solver.
-    nodes, weights = mp.gauss_quadrature(74, "legendre")
+    nodes, weights = mp.gauss_quadrature(order, "legendre")
     t0 = mp.pi / 256**2
     for_dual = []
     for dual in (False, True):
@@ -43,7 +43,8 @@ def rule():
     return for_dual, t0 * mp.exp(-7)
 
 
-def base(x, bulk):
+def base(x, bulk, flux=(1, 1, 79966)):
+    a1, a2, effective = flux
     X, Y, U, V, F, W, Z = [k * mp.exp(a) for k, a in zip(REF, x[:7], strict=True)]
     dx, dy, dw = x[7:]
     g = 8 * Q / (U * V * F * Z)
@@ -51,9 +52,9 @@ def base(x, bulk):
     value = (
         (a - g) ** 2
         + g**2 * (dx * dx + dy * dy + dw * dw)
-        + (2 * Q / (3 * X * V * W * Z) - g * dx * dw) ** 2
-        + (2 * Q / (3 * Y * U * W * Z) + g * dy * dw) ** 2
-        + (79966 * Q / (X * Y * F * Z) - g * dx * dy) ** 2
+        + (2 * a1 * Q / (3 * X * V * W * Z) - g * dx * dw) ** 2
+        + (2 * a2 * Q / (3 * Y * U * W * Z) + g * dy * dw) ** 2
+        + (effective * Q / (X * Y * F * Z) - g * dx * dy) ** 2
     ) / 4
     bulk_term = (11 * a**4 / 4) ** 2 / (4 * (R(3) / 4) ** 6)
     return value + 2 * Q / (3 * Z * (X * U) ** 2) + bulk * bulk_term
@@ -133,8 +134,8 @@ def tilted(k, dual, F, W, d):
     return total, df, dw, dd
 
 
-def potential(x, bulk, wall):
-    data, minimum = rule()
+def potential(x, bulk, wall, flux=(1, 1, 79966), *, order=74):
+    data, minimum = rule(order)
     U, V, F, W, Z = [k * mp.exp(a) for k, a in zip(REF[2:], x[2:7], strict=True)]
     det = U * V * F * W * Z
     value = -(mp.pi ** R("2.5")) * minimum**3 / (3 * det)
@@ -158,12 +159,12 @@ def potential(x, bulk, wall):
             )
         ):
             gi[i] += unit * q
-    value = base(x, bulk) + NORM * value
+    value = base(x, bulk, flux) + NORM * value
     grad = []
     for i in range(10):
         trial = list(x)
         trial[i] += mp.j * R("1e-31")
-        grad.append(mp.im(base(trial, bulk)) * R("1e31") - (value if i < 7 else 0))
+        grad.append(mp.im(base(trial, bulk, flux)) * R("1e31") - (value if i < 7 else 0))
     for i, d in zip((2, 3, 4, 5, 6, 9), gi, strict=True):
         grad[i] += NORM * d
     scale = mp.exp(-sum(x[:7])) / D

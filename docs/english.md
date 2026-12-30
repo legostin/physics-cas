@@ -90,6 +90,8 @@ scripts/origin --replay
 
 [Barrier](barrier.md) follows a minimum and a saddle at fixed flux in the [De Luca, Silverstein and Torroba model](https://arxiv.org/abs/2612.30255). [Study 107](../research/107-barrier.md) reproduces the original barrier, computes a mixed response with an independent 65-digit check, and continues two operators together to a [formal merger curve](../reports/barrier/barrier.svg). The extrapolated merger lies outside a small-perturbation calculation. [Lean](../PhysicsCAS/Barrier.lean) checks a fixed-path criterion and local identities. The multi-field branch is numerical.
 
+[Flux](flux.md) tests quantised sectors in the [twist-four example](https://arxiv.org/abs/2612.30255). [Study 108](../research/108-flux.md) finds a local minimum at about $1.64521881051\times10^{-36}M_4^4$ between two levels of the authors’ single-flux scan. The [period note](../research/notes/flux-periods.md) gives a conditional extension of the graph argument. The [local verification](../research/notes/flux-verification.md) includes the infinite sum and eleven mean fields. It leaves corrections in the new sector open.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

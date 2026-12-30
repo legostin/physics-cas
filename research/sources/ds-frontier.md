@@ -1,6 +1,6 @@
 ## Supplement to A Frontier de Sitter model in M theory
 
-[Source tree](https://github.com/gbdl/ds-frontier/tree/17e778f1a80e3e3f0ec495c77283360f00e2feb4) · [Original license](https://github.com/gbdl/ds-frontier/blob/17e778f1a80e3e3f0ec495c77283360f00e2feb4/LICENSE) · [Use in study 107](../107-barrier.md)
+[Source tree](https://github.com/gbdl/ds-frontier/tree/17e778f1a80e3e3f0ec495c77283360f00e2feb4) · [Original license](https://github.com/gbdl/ds-frontier/blob/17e778f1a80e3e3f0ec495c77283360f00e2feb4/LICENSE) · [Study 107](../107-barrier.md) · [Study 108](../108-flux.md)
 
 ~~~text
 MIT License

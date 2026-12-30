@@ -1,0 +1,83 @@
+[[steps]]
+name = "demo"
+run = "flux"
+file = "../flux/demo.toml"
+[steps.expect]
+status = "isolated"
+
+[[steps]]
+name = "control"
+run = "flux"
+file = "../flux/control.toml"
+[steps.expect]
+status = "control"
+
+[[steps]]
+name = "origin"
+run = "flux"
+file = "../flux/origin.toml"
+[steps.expect]
+status = "lifted"
+
+[[steps]]
+name = "middle"
+run = "flux"
+file = "../flux/middle.toml"
+[steps.expect]
+status = "lifted"
+
+[[steps]]
+name = "near"
+observe = "demo"
+file = "../flux/near.toml"
+[steps.expect]
+status = "isolated"
+
+[[steps]]
+name = "runaway"
+observe = "demo"
+file = "../flux/runaway.toml"
+[steps.expect]
+status = "empty"
+
+[[steps]]
+name = "other"
+observe = "control"
+file = "../flux/other.toml"
+[steps.expect]
+status = "control"
+
+[[steps]]
+name = "before"
+observe = "origin"
+file = "../flux/before.toml"
+[steps.expect]
+status = "lifted"
+
+[[steps]]
+name = "odd"
+observe = "origin"
+file = "../flux/odd.toml"
+[steps.expect]
+status = "outside"
+
+[[steps]]
+name = "shift"
+observe = "middle"
+file = "../flux/shift.toml"
+[steps.expect]
+status = "lifted"
+
+[[steps]]
+name = "wrong"
+observe = "middle"
+file = "../flux/wrong.toml"
+[steps.expect]
+status = "outside"
+
+[[steps]]
+name = "different"
+observe = "middle"
+file = "../flux/different.toml"
+[steps.expect]
+status = "outside"

@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/flux
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/flux [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.flux_checks "$out" --verify
+else
+    uv run --locked python -m research.flux_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in demo control origin middle near runaway other before odd shift wrong different controls; do
+    record reports/flux "$name.json"
+done
+record reports/workflow flux.json
+record reports/flux steps.svg
+for name in demo control origin middle near runaway other before odd shift wrong different; do
+    record examples/flux "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi
