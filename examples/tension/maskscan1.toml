@@ -1,0 +1,8 @@
+scale = "1/200"
+wraps = "sectors"
+local = "matched"
+orientation = "signed"
+limit = 8
+order = 12
+cut = 48
+depth = 96

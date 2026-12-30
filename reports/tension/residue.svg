@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Какую часть угловой зависимости нельзя убрать?</title>
+<desc id="d">Сравнение трёх способов выбрать поля на шести и девяти окружностях. Первый неизбежный порядок возрастает с пяти до восьми при добавлении свободы подстройки.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="48" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">099    /    ВАКУУМНАЯ ЭНЕРГИЯ НА ПОДТОРАХ</text>
+<text x="56" y="94" font-size="32" fill="#15324a" font-weight="700" text-anchor="start">Что остаётся после подстройки объёмных членов?</text>
+<text x="56" y="130" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Первый неизбежный порядок по t = λ² / 4 для периодических безмассовых полей. Нормируем на max |g| = 1.</text>
+<text x="56" y="190" font-size="19" fill="#15324a" font-weight="700" text-anchor="start">Свобода выбора</text>
+<text x="581" y="190" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">Степень t</text>
+<text x="882" y="190" font-size="17" fill="#475f73" font-weight="600" text-anchor="start">Хотя бы одна гармоника</text>
+<text x="397" y="224" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">4</text>
+<path d="M397 238 V445" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="489" y="224" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">5</text>
+<path d="M489 238 V445" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="581" y="224" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">6</text>
+<path d="M581 238 V445" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="673" y="224" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">7</text>
+<path d="M673 238 V445" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="765" y="224" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">8</text>
+<path d="M765 238 V445" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="261" font-size="19" fill="#15324a" font-weight="600" text-anchor="start">9 окружностей</text>
+<text x="56" y="286" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Один объёмный член</text>
+<path d="M397 265 H489" fill="none" stroke="#006d63" stroke-width="2" />
+<circle cx="397" cy="265" r="7" fill="#fbfcfa" stroke="#006d63" stroke-width="2"/>
+<circle cx="489" cy="265" r="18" fill="#006d63"/>
+<text x="489" y="271" font-size="18" fill="white" font-weight="700" text-anchor="middle">5</text>
+<text x="882" y="274" font-size="27" fill="#006d63" font-weight="700" text-anchor="start">≥ 26,19 t⁵</text>
+<text x="56" y="337" font-size="19" fill="#15324a" font-weight="600" text-anchor="start">6 и 9, веса одного знака</text>
+<text x="56" y="362" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Два объёмных члена</text>
+<path d="M397 341 H673" fill="none" stroke="#006d63" stroke-width="2" />
+<circle cx="397" cy="341" r="7" fill="#fbfcfa" stroke="#006d63" stroke-width="2"/>
+<circle cx="489" cy="341" r="7" fill="#fbfcfa" stroke="#006d63" stroke-width="2"/>
+<circle cx="581" cy="341" r="7" fill="#fbfcfa" stroke="#006d63" stroke-width="2"/>
+<circle cx="673" cy="341" r="18" fill="#006d63"/>
+<text x="673" y="347" font-size="18" fill="white" font-weight="700" text-anchor="middle">7</text>
+<text x="882" y="350" font-size="27" fill="#006d63" font-weight="700" text-anchor="start">≥ 3,475 t⁷</text>
+<text x="56" y="413" font-size="19" fill="#15324a" font-weight="600" text-anchor="start">6 и 9, любые знаки</text>
+<text x="56" y="438" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Два объёмных члена</text>
+<path d="M397 417 H765" fill="none" stroke="#ad3c23" stroke-width="2" />
+<circle cx="397" cy="417" r="7" fill="#fbfcfa" stroke="#ad3c23" stroke-width="2"/>
+<circle cx="489" cy="417" r="7" fill="#fbfcfa" stroke="#ad3c23" stroke-width="2"/>
+<circle cx="581" cy="417" r="7" fill="#fbfcfa" stroke="#ad3c23" stroke-width="2"/>
+<circle cx="673" cy="417" r="7" fill="#fbfcfa" stroke="#ad3c23" stroke-width="2"/>
+<circle cx="765" cy="417" r="18" fill="#ad3c23"/>
+<text x="765" y="423" font-size="18" fill="white" font-weight="700" text-anchor="middle">8</text>
+<text x="882" y="426" font-size="27" fill="#ad3c23" font-weight="700" text-anchor="start">≥ 15,32 t⁸</text>
+<path d="M56 474 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="514" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Почему седьмого порядка иногда мало</text>
+<text x="56" y="549" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">На пятом порядке три гармоники связаны в отношении 1 ∶ 10 ∶ 5. На седьмом остаётся одно условие,</text>
+<text x="56" y="577" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">которое можно выполнить противоположными весами. На восьмом возникает второе, независимое.</text>
+<rect x="56" y="612" width="1088" height="71" fill="#e6f2ed"/>
+<text x="76" y="642" font-size="17" fill="#006d63" font-weight="600" text-anchor="start">Для λ = 0,005 последняя нижняя граница равна примерно 3,57 × 10⁻⁴¹. Все 12 коэффициентов</text>
+<text x="76" y="668" font-size="17" fill="#006d63" font-weight="600" text-anchor="start">проверены прямым интегрированием. Само наличие остатка ещё не говорит о его наблюдаемости.</text>
+</g></svg>

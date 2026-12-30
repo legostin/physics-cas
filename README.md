@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим tension](docs/tension.md) исключает два неизвестных объёмных члена
+из вакуумной энергии. В [исследовании 099](research/099-tension.md) найдены
+[первые неизбежные гармоники для полей на подторах](reports/tension/residue.svg).
+
 [Режим opacity](docs/opacity.md) сравнивает электромагнитный отклик
 с многомерной гравитационной шкалой. В [исследовании 098](research/098-opacity.md)
 получены [границы для 512 классов и примеры обхода ограничений](reports/opacity/scales.svg).
@@ -805,6 +809,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как отделить энергию формы от локальных поправок
+
+~~~sh
+uv run --locked python -m physics_cas tension examples/tension/demo.toml
+uv run --locked python -m physics_cas tension --replay reports/tension/maskflip0.json
+uv run --locked python -m physics_cas tension --resume reports/tension/demo.json --read examples/tension/same.toml
+scripts/tension --replay
+~~~
+
+[Исследование 099](research/099-tension.md) проверяет обратное влияние полей
+на радиусы. Даже при произвольных коэффициентах двух объёмных членов
+часть угловой зависимости остаётся, если веса башен не равны нулю одновременно.
 
 ## Как сопоставить поляризацию фотона со шкалой гравитации
 

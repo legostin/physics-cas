@@ -1,0 +1,9 @@
+scale = "1/200"
+wraps = "both"
+local = "matched"
+orientation = "signed"
+limit = 8
+order = 12
+cut = 48
+depth = 96
+scheme = [10, 1, 4]

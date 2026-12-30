@@ -72,6 +72,8 @@ scripts/origin --replay
 
 [Opacity](opacity.md) compares massive vector exchange with absorptive photon vacuum polarization. [Study 098](../research/098-opacity.md) covers continuous ranges of radii from 512 classes. At 80% of the reduced gravity scale, at least one of the [two normalized responses](../reports/opacity/scales.svg) exceeds unity under shared local kinetics, a Dirac tower and a gravity scale of at least three electron masses. This tests the size of individual terms in a model.
 
+[Tension](tension.md) removes unknown volume terms from vacuum energies on wrapped subtori. [Study 099](../research/099-tension.md) bounds the [residual harmonics](../reports/tension/residue.svg) of two periodic massless towers. Arbitrary real weights of either sign require eighth order in the squared scale for a uniform bound. Observability and the full vacuum structure remain open.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
