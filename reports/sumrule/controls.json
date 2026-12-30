@@ -1,0 +1,144 @@
+{
+  "counts": {
+    "axis": {
+      "ordered_pairs": 2,
+      "representatives": 2,
+      "vectors": 2
+    },
+    "joint": {
+      "ordered_pairs": 2485969740,
+      "representatives": 166,
+      "vectors": 49860
+    }
+  },
+  "digits": 48,
+  "local": [
+    {
+      "direct": "0.0",
+      "first_gap_sq": "1.0",
+      "potential": "0",
+      "states": 162
+    },
+    {
+      "direct": "0.0009003275966",
+      "first_gap_sq": "1.000041664",
+      "potential": "0.01",
+      "states": 162
+    },
+    {
+      "direct": "0.09330910715",
+      "first_gap_sq": "1.004145135",
+      "potential": "0.1",
+      "states": 162
+    },
+    {
+      "direct": "1.095996309",
+      "first_gap_sq": "1.035872919",
+      "potential": "0.3",
+      "states": 162
+    },
+    {
+      "direct": "41.6502501",
+      "first_gap_sq": "1.296547398",
+      "potential": "1",
+      "states": 54
+    },
+    {
+      "direct": "254.3587343",
+      "first_gap_sq": "1.756849961",
+      "potential": "2",
+      "states": 18
+    },
+    {
+      "direct": "565.0745304",
+      "first_gap_sq": "2.180052997",
+      "potential": "3",
+      "states": 9
+    },
+    {
+      "direct": "1646.89457",
+      "first_gap_sq": "3.192131527",
+      "potential": "6",
+      "states": 0
+    },
+    {
+      "direct": "2694.388615",
+      "first_gap_sq": "3.975028927",
+      "potential": "9",
+      "states": 0
+    }
+  ],
+  "study": "097",
+  "uniform": [
+    {
+      "edge_ev": 1400000,
+      "error_proxy": "0.0",
+      "stiffness": 1,
+      "uniform_states": 0,
+      "vacuum": "0.0"
+    },
+    {
+      "edge_ev": 1450000,
+      "error_proxy": "3.223e-26",
+      "stiffness": 1,
+      "uniform_states": 18,
+      "vacuum": "4.49920521006e-10"
+    },
+    {
+      "edge_ev": 1500000,
+      "error_proxy": "3.316e-24",
+      "stiffness": 1,
+      "uniform_states": 18,
+      "vacuum": "1.66058711591e-8"
+    },
+    {
+      "edge_ev": 1750000,
+      "error_proxy": "3.61e-21",
+      "stiffness": 1,
+      "uniform_states": 18,
+      "vacuum": "1.53313443206e-7"
+    },
+    {
+      "edge_ev": 2000000,
+      "error_proxy": "1.426e-18",
+      "stiffness": 1,
+      "uniform_states": 162,
+      "vacuum": "7.82244938443e-7"
+    },
+    {
+      "edge_ev": 2500000,
+      "error_proxy": "3.336e-15",
+      "stiffness": 1,
+      "uniform_states": 2868,
+      "vacuum": "8.69947206301e-6"
+    },
+    {
+      "edge_ev": 3000000,
+      "error_proxy": "5.003e-13",
+      "stiffness": 1,
+      "uniform_states": 27252,
+      "vacuum": "4.98424580638e-5"
+    },
+    {
+      "edge_ev": 2000000,
+      "error_proxy": "0.0",
+      "stiffness": 3,
+      "uniform_states": 0,
+      "vacuum": "0.0"
+    },
+    {
+      "edge_ev": 3000000,
+      "error_proxy": "3.841e-15",
+      "stiffness": 3,
+      "uniform_states": 162,
+      "vacuum": "3.8384447304e-7"
+    },
+    {
+      "edge_ev": 3000000,
+      "error_proxy": "0.0",
+      "stiffness": 8,
+      "uniform_states": 0,
+      "vacuum": "0.0"
+    }
+  ]
+}

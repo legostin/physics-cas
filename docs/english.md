@@ -68,6 +68,8 @@ scripts/origin --replay
 
 [Poles](poles.md) tests integrated spin-two exchange between pairs of vector modes. [Study 096](../research/096-poles.md) gives [two-sided bounds](../reports/poles/bands.svg) on a selected narrow-pole contribution. The first certified excesses occur at bin edges of 96 and 76 MeV for 19 and 20 extra dimensions. These estimates assume the spectrum persists to those energies. They provide no experimental cutoff.
 
+[Sumrule](sumrule.md) links electron form factors to the spectrum of charged excitations. [Study 097](../research/097-sumrule.md) requires at least 35 additional Dirac species below 1 MeV if the selected direct exchange stays within 1% of photon exchange. It also bounds [two positive contributions](../reports/sumrule/charge.svg) to the magnetic anomaly. The result assumes local dynamics on nine shared circles. Other contributions can cancel the magnetic shift.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

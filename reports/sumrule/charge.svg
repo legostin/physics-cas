@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Связь заряда с дополнительными измерениями</title>
+<desc id="d">Слева нижние оценки числа новых состояний при ограничении обмена через тяжёлые фотоны. Справа нижняя оценка двух положительных вкладов в магнитный момент при повышении границы интегрирования.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="49" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">097    /    ЭЛЕКТРОН НА ДЕВЯТИ ОКРУЖНОСТЯХ</text>
+<text x="56" y="93" font-size="32" fill="#15324a" font-weight="700" text-anchor="start">Что меняется при подавлении тяжёлых фотонов?</text>
+<text x="56" y="128" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">В минимальной модели профиль заряда ограничивает и прямой обмен, и число лёгких состояний.</text>
+<text x="56" y="188" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Новые заряженные состояния</text>
+<text x="56" y="218" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Нижняя граница для масс менее 1 МэВ</text>
+<text x="56" y="248" font-size="15" fill="#475f73" font-weight="400" text-anchor="start">Вклад тяжёлых фотонов в прямой обмен</text>
+<text x="126" y="290" font-size="17" fill="#15324a" font-weight="500" text-anchor="end">0%</text>
+<rect x="148" y="274" width="348.0" height="21" fill="#006d63"/>
+<text x="512.0" y="290" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">40</text>
+<text x="126" y="334" font-size="17" fill="#15324a" font-weight="500" text-anchor="end">0,01%</text>
+<rect x="148" y="318" width="348.0" height="21" fill="#006d63"/>
+<text x="512.0" y="334" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">40</text>
+<text x="126" y="378" font-size="17" fill="#15324a" font-weight="500" text-anchor="end">1%</text>
+<rect x="148" y="362" width="304.5" height="21" fill="#006d63"/>
+<text x="468.5" y="378" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">35</text>
+<text x="126" y="422" font-size="17" fill="#15324a" font-weight="500" text-anchor="end">10%</text>
+<rect x="148" y="406" width="217.49999999999997" height="21" fill="#006d63"/>
+<text x="381.5" y="422" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">25</text>
+<text x="126" y="466" font-size="17" fill="#15324a" font-weight="500" text-anchor="end">100%</text>
+<rect x="148" y="450" width="87.0" height="21" fill="#006d63"/>
+<text x="251.0" y="466" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">10</text>
+<path d="M578 175V547" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="615" y="188" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Поправка к магнитному моменту</text>
+<text x="615" y="218" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Нижняя оценка суммы двух вкладов в aₑ</text>
+<path d="M690 475H1144" fill="none" stroke="#ad3c23" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="677" y="480" font-size="15" fill="#ad3c23" font-weight="500" text-anchor="end">10⁻¹¹</text>
+<path d="M690 407H1144" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<text x="677" y="412" font-size="15" fill="#475f73" font-weight="500" text-anchor="end">10⁻⁹</text>
+<path d="M690 339H1144" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<text x="677" y="344" font-size="15" fill="#475f73" font-weight="500" text-anchor="end">10⁻⁷</text>
+<path d="M690 271H1144" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<text x="677" y="276" font-size="15" fill="#475f73" font-weight="500" text-anchor="end">10⁻⁵</text>
+<path d="M717 475V468.92" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="717" cy="468.92" r="6" fill="#006d63"/>
+<text x="717" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">1,45</text>
+<path d="M795 475V397.71" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="795" cy="397.71" r="6" fill="#006d63"/>
+<text x="795" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">1,5</text>
+<path d="M873 475V353.34" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="873" cy="353.34" r="6" fill="#006d63"/>
+<text x="873" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">1,75</text>
+<path d="M951 475V330.05" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="951" cy="330.05" r="6" fill="#006d63"/>
+<text x="951" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">2,0</text>
+<path d="M1029 475V294.94" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="1029" cy="294.94" r="6" fill="#006d63"/>
+<text x="1029" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">2,5</text>
+<path d="M1107 475V269.68" fill="none" stroke="#006d63" stroke-width="4" />
+<circle cx="1107" cy="269.68" r="6" fill="#006d63"/>
+<text x="1107" y="501" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">3,0</text>
+<text x="906" y="533" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">Верхняя энергия спектрального интеграла, МэВ</text>
+<text x="56" y="510" font-size="15" fill="#475f73" font-weight="400" text-anchor="start">Проценты даны относительно обычного фотона</text>
+<text x="56" y="533" font-size="15" fill="#475f73" font-weight="400" text-anchor="start">при пространственноподобном импульсе Q = mₑ.</text>
+<path d="M56 564H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="602" font-size="19" fill="#15324a" font-weight="700" text-anchor="start">Контроль на равномерном профиле</text>
+<text x="56" y="634" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Тяжёлые фотоны не дают прямого обмена. Явный спектр содержит 162 новых состояния легче 1 МэВ.</text>
+<text x="56" y="678" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Пунктир показывает выбранный допуск. Знак и величина остальных вкладов в aₑ требуют отдельной проверки.</text>
+</g></svg>

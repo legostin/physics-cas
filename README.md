@@ -6,6 +6,10 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим sumrule](docs/sumrule.md) связывает профиль электрона с числом
+заряженных партнёров. В [исследовании 097](research/097-sumrule.md)
+получены [границы для двух вкладов в магнитный момент](reports/sumrule/charge.svg).
+
 [Режим poles](docs/poles.md) проверяет рассеяние пар векторных мод
 через гравитоны. В [исследовании 096](research/096-poles.md)
 получены [границы применимости суммы узких резонансов](reports/poles/bands.svg).
@@ -797,6 +801,19 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить спектр заряженных частиц
+
+~~~sh
+uv run --locked python -m physics_cas sumrule examples/sumrule/demo.toml
+uv run --locked python -m physics_cas sumrule --replay reports/sumrule/joint.json
+uv run --locked python -m physics_cas sumrule --resume reports/sumrule/stiff.json --read examples/sumrule/higher.toml
+scripts/sumrule --replay
+~~~
+
+[Исследование 097](research/097-sumrule.md) проверяет, удастся ли ослабить
+прямую связь электрона с массивными векторами и одновременно сделать тяжёлыми
+остальные заряженные частицы. Профиль электрона можно не задавать.
 
 ## Как проверить суммарный вклад гравитонов
 

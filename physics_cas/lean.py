@@ -241,9 +241,11 @@ end Generated
 
 
 def audit(log: str, theorem: str = THEOREM) -> list[str]:
-    pattern = rf"'{re.escape(theorem)}' depends on axioms:\s*\[([^\]]*)\]"
-    matches = re.findall(pattern, log)
-    if len(matches) != 1 or "sorry" in log:
+    # Lean prints a sentence instead of an empty list for axiom-free proofs.
+    head = rf"'{re.escape(theorem)}' "
+    pattern = rf"^{head}(?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)[ \t]*$"
+    matches = re.findall(pattern, log, re.MULTILINE)
+    if len(matches) != 1 or len(re.findall(head, log)) != 1 or "sorry" in log:
         raise RuntimeError("Нет однозначного отчёта Lean об аксиомах.\n" + log)
     names = {a.strip() for a in matches[0].split(",") if a.strip()}
     if names - AXIOMS:
@@ -322,6 +324,7 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
                 "PhysicsCAS.Drift",
                 "PhysicsCAS.Phase",
                 "PhysicsCAS.Poles",
+                "PhysicsCAS.Sumrule",
                 "PhysicsCAS.Sweep",
                 "PhysicsCAS.Intensity",
                 "PhysicsCAS.Amplitude",

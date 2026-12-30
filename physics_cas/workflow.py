@@ -51,6 +51,7 @@ ROOTS = (
     "drift",
     "phase",
     "poles",
+    "sumrule",
     "reciprocity",
     "intensity",
     "amplitude",
@@ -188,6 +189,7 @@ def submit(step, reports):
             "drift",
             "phase",
             "poles",
+            "sumrule",
             "intensity",
             "amplitude",
             "resilient",
@@ -247,6 +249,9 @@ def submit(step, reports):
     if kind == "phase" and attrs.get("via") == "poles":
         require(set(attrs) == {"via", "data"})
         return commands.engine("poles").generate(parent, attrs["data"])
+    if kind == "poles" and attrs.get("via") == "sumrule":
+        require(set(attrs) == {"via", "data"})
+        return commands.engine("sumrule").generate(parent, attrs["data"])
     if kind == "vacuum" and attrs.get("via") == "evolve":
         require(set(attrs) == {"via", "data"})
         return commands.engine("evolve").generate(parent, attrs["data"])

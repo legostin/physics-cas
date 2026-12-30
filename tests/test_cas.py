@@ -152,6 +152,22 @@ class DiscoveryTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 audit(output)
 
+    def test_axiom_free_proof(self):
+        empty = "'SumRule.localTerm' does not depend on any axioms"
+        other = "'SumRule.localTerm' depends on axioms: [propext]"
+        self.assertEqual(audit(empty + "\n", "SumRule.localTerm"), [])
+        self.assertEqual(audit(other, "SumRule.localTerm"), ["propext"])
+        for msg in (
+            empty + "\n" + other,
+            empty + "\n" + empty,
+            empty + " [oracle]",
+            empty + "\nsorry",
+            "misleading " + empty,
+            empty + "\n" + other[:-1],
+        ):
+            with self.assertRaises(RuntimeError):
+                audit(msg, "SumRule.localTerm")
+
 
 if __name__ == "__main__":
     unittest.main()
