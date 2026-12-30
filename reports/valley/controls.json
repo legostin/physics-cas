@@ -1,0 +1,98 @@
+{
+  "decimal_places": 116,
+  "groups": [
+    {
+      "group_order": 20,
+      "orders": {
+        "4": 48,
+        "6": 16
+      },
+      "profiles": 64,
+      "scheme": [
+        10,
+        1,
+        4
+      ],
+      "zero_floor": {
+        "4": 4,
+        "5": 8,
+        "6": 34,
+        "7": 18
+      }
+    },
+    {
+      "group_order": 20,
+      "orders": {
+        "4": 48,
+        "6": 16
+      },
+      "profiles": 64,
+      "scheme": [
+        10,
+        1,
+        6
+      ],
+      "zero_floor": {
+        "4": 4,
+        "5": 8,
+        "6": 34,
+        "7": 18
+      }
+    },
+    {
+      "group_order": 20,
+      "orders": {
+        "4": 48,
+        "6": 16
+      },
+      "profiles": 64,
+      "scheme": [
+        5,
+        2,
+        2
+      ],
+      "zero_floor": {
+        "4": 4,
+        "5": 8,
+        "6": 34,
+        "7": 18
+      }
+    },
+    {
+      "group_order": 20,
+      "orders": {
+        "4": 48,
+        "6": 16
+      },
+      "profiles": 64,
+      "scheme": [
+        5,
+        2,
+        3
+      ],
+      "zero_floor": {
+        "4": 4,
+        "5": 8,
+        "6": 34,
+        "7": 18
+      }
+    }
+  ],
+  "lines": 991,
+  "models": 26,
+  "primitive_vectors": 28389,
+  "probe_after": {
+    "complement": "0",
+    "pairs": "2/5",
+    "radial": "0",
+    "total": "2/5"
+  },
+  "probe_before": {
+    "complement": "0",
+    "pairs": "0",
+    "radial": "0",
+    "total": "0"
+  },
+  "searches": 21,
+  "threshold": "1e-92"
+}

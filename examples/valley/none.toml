@@ -1,0 +1,7 @@
+mode = "catalogue"
+scheme = [10, 1, 4]
+extra = 5
+winding = 1
+scale = "1/200"
+degree = 6
+direction = [1, 1]

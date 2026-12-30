@@ -1,0 +1,93 @@
+{
+  "counts": {},
+  "format": "physics-cas/valley/1",
+  "forms": [],
+  "input": {
+    "degree": 6,
+    "direction": [
+      1,
+      1
+    ],
+    "extra": 5,
+    "mode": "catalogue",
+    "scale": "1/200",
+    "scheme": [
+      10,
+      1,
+      4
+    ],
+    "winding": 1
+  },
+  "outcome": {},
+  "samples": [],
+  "status": "empty",
+  "symmetry": {
+    "order": 20,
+    "tests": [
+      {
+        "exchange": 0,
+        "missing": null,
+        "signs": [
+          1,
+          1
+        ]
+      },
+      {
+        "exchange": 0,
+        "missing": 1,
+        "signs": [
+          1,
+          -1
+        ]
+      },
+      {
+        "exchange": 0,
+        "missing": 1,
+        "signs": [
+          -1,
+          1
+        ]
+      },
+      {
+        "exchange": 0,
+        "missing": null,
+        "signs": [
+          -1,
+          -1
+        ]
+      },
+      {
+        "exchange": 1,
+        "missing": 1,
+        "signs": [
+          1,
+          1
+        ]
+      },
+      {
+        "exchange": 1,
+        "missing": 1,
+        "signs": [
+          1,
+          -1
+        ]
+      },
+      {
+        "exchange": 1,
+        "missing": 1,
+        "signs": [
+          -1,
+          1
+        ]
+      },
+      {
+        "exchange": 1,
+        "missing": 1,
+        "signs": [
+          -1,
+          -1
+        ]
+      }
+    ]
+  }
+}

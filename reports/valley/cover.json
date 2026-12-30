@@ -1,0 +1,192 @@
+{
+  "classification": {
+    "chart": {
+      "denominator": 2,
+      "free": [
+        1
+      ],
+      "numerators": [
+        [
+          -12
+        ]
+      ],
+      "pivots": [
+        0
+      ],
+      "tested": 9
+    },
+    "degree": null,
+    "frequencies": [
+      [
+        2
+      ],
+      [
+        12
+      ]
+    ],
+    "kernel": [
+      [
+        -6,
+        1
+      ]
+    ],
+    "local_degree": null,
+    "locks": [],
+    "relations": [],
+    "source_diagonal": [
+      2
+    ],
+    "source_left": [
+      [
+        1
+      ]
+    ],
+    "source_right": [
+      [
+        1,
+        -6
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "steps": [
+      {
+        "components": 1,
+        "count": 0,
+        "degree": 2,
+        "diagonal": [],
+        "flat": 1,
+        "left": [],
+        "phase": "continuous",
+        "rank": 0,
+        "retained": 0,
+        "right": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "witness": {
+          "angle": "1/2",
+          "long": [
+            -6,
+            1
+          ],
+          "turns": [
+            "1/12",
+            "0"
+          ]
+        }
+      },
+      {
+        "components": 1,
+        "count": 0,
+        "degree": 4,
+        "diagonal": [],
+        "flat": 1,
+        "left": [],
+        "phase": "continuous",
+        "rank": 0,
+        "retained": 0,
+        "right": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "witness": {
+          "angle": "1/2",
+          "long": [
+            -6,
+            1
+          ],
+          "turns": [
+            "1/12",
+            "0"
+          ]
+        }
+      }
+    ]
+  },
+  "format": "physics-cas/valley/1",
+  "input": {
+    "degree": 4,
+    "direction": [
+      1
+    ],
+    "mode": "orbit",
+    "radii_sq": [
+      "1/2",
+      "3/4"
+    ],
+    "waves": [
+      [
+        2
+      ],
+      [
+        12
+      ]
+    ]
+  },
+  "status": "flat",
+  "well": {
+    "binomials": [],
+    "complement": 0,
+    "curve": {
+      "bend_sq": "15560",
+      "extra": [],
+      "floor": "1210",
+      "leading": "1945",
+      "rates": [
+        "2",
+        "12"
+      ],
+      "speed_sq": "110"
+    },
+    "degree": 4,
+    "dimension": 4,
+    "massive": 2,
+    "metric": [
+      [
+        "110"
+      ]
+    ],
+    "planes": 2,
+    "radial_weights": [
+      "1/16",
+      "3/32"
+    ],
+    "radii_sq": [
+      "1/2",
+      "3/4"
+    ],
+    "spectrum": {
+      "angular": null,
+      "basis": [],
+      "eigenvalues": [
+        {
+          "count": 2,
+          "value": "1"
+        }
+      ],
+      "gram": [],
+      "inverse": [],
+      "normal": [
+        "1",
+        "1"
+      ]
+    },
+    "tangent": 1,
+    "zero": 2
+  }
+}

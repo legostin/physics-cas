@@ -1,0 +1,180 @@
+[[steps]]
+name = "search"
+run = "twins"
+file = "../twins/demo.toml"
+[steps.expect]
+status = "resolved"
+
+[[steps]]
+name = "demo"
+run = "valley"
+file = "../valley/demo.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "index"
+run = "valley"
+file = "../valley/index.toml"
+[steps.expect]
+status = "copies"
+
+[[steps]]
+name = "cover"
+run = "valley"
+file = "../valley/cover.toml"
+[steps.expect]
+status = "flat"
+
+[[steps]]
+name = "free"
+run = "valley"
+file = "../valley/free.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "signed"
+run = "valley"
+file = "../valley/signed.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "long"
+run = "valley"
+file = "../valley/long.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "denom"
+run = "valley"
+file = "../valley/denom.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "edge"
+run = "valley"
+file = "../valley/edge.toml"
+[steps.expect]
+status = "flat"
+
+[[steps]]
+name = "none"
+run = "valley"
+file = "../valley/none.toml"
+[steps.expect]
+status = "empty"
+
+[[steps]]
+name = "all"
+export = "search"
+via = "valley"
+file = "../valley/all.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "single"
+export = "search"
+via = "valley"
+file = "../valley/single.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "duala"
+export = "search"
+via = "valley"
+file = "../valley/duala.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "dualb"
+export = "search"
+via = "valley"
+file = "../valley/dualb.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "square"
+export = "search"
+via = "valley"
+file = "../valley/square.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "double"
+export = "search"
+via = "valley"
+file = "../valley/double.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "gap"
+observe = "index"
+file = "../valley/gap.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "even"
+observe = "cover"
+file = "../valley/even.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "shallow"
+observe = "long"
+file = "../valley/shallow.toml"
+[steps.expect]
+status = "flat"
+
+[[steps]]
+name = "test"
+observe = "demo"
+file = "../valley/test.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "off"
+observe = "demo"
+file = "../valley/off.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "blind"
+observe = "square"
+file = "../valley/blind.toml"
+[steps.expect]
+status = "flat"
+
+[[steps]]
+name = "blindtwo"
+observe = "double"
+file = "../valley/blindtwo.toml"
+[steps.expect]
+status = "flat"
+
+[[steps]]
+name = "slow"
+observe = "single"
+file = "../valley/slow.toml"
+[steps.expect]
+status = "built"
+
+[[steps]]
+name = "small"
+observe = "dualb"
+file = "../valley/small.toml"
+[steps.expect]
+status = "built"

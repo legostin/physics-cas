@@ -1,0 +1,6 @@
+mode = "orbit"
+waves = [[2], [-2], [2]]
+radii_sq = [1, 1, 1]
+degree = 4
+direction = ["2/3"]
+probe = [[0, 1], [0, -1], [0, 1]]

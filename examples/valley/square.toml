@@ -1,0 +1,3 @@
+degree = 6
+direction = [1, 1]
+pick = [1, 1, 1, 2, 4, 5, 1, -1]

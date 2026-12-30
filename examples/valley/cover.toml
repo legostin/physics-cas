@@ -1,0 +1,5 @@
+mode = "orbit"
+waves = [[2], [12]]
+radii_sq = ["1/2", "3/4"]
+degree = 4
+direction = [1]

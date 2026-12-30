@@ -82,6 +82,8 @@ scripts/origin --replay
 
 [Deform](deform.md) inverts the Taylor coefficients of a single periodic Casimir energy at equal radii. For linear variations of $n$ log radii, orders through $n$ suffice, up to permutation. [Study 103](../research/103-deform.md) proves a uniform sign bound, derives the sharp inverse exponent $1/n$ and runs [two blinded grid tests](../reports/deform/deform.svg). Lean verifies [real moment stability](../PhysicsCAS/SortedMoments.lean) and [parts of the coefficient argument](../PhysicsCAS/Deform.lean).
 
+[Valley](valley.md) synthesizes polynomial potentials whose global minima form a prescribed compact torus. [Study 104](../research/104-valley.md) gives separate integer tests for a normal mass gap and for a single orbit. It finds quartic and sextic stabilizers across [four catalogues](../reports/valley/controls.json), proves a permutation obstruction and computes the leading departure at nonzero velocity. [Lean](../PhysicsCAS/Valley.lean) verifies parts of the argument.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
