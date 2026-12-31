@@ -1,0 +1,4 @@
+mode = "form"
+axes = ["phi2", "chi2"]
+terms = [[1, 2, 0], [1, 0, 2], ["-11/10", 1, 1]]
+goal = "positive"

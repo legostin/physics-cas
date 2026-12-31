@@ -1,0 +1,76 @@
+[[steps]]
+name = "demo"
+run = "ceiling"
+file = "../ceiling/demo.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "matter"
+run = "ceiling"
+file = "../ceiling/matter.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "pair"
+run = "ceiling"
+file = "../ceiling/pair.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "edge"
+observe = "demo"
+file = "../ceiling/edge.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "outside"
+observe = "edge"
+file = "../ceiling/outside.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "integer"
+observe = "demo"
+file = "../ceiling/integer.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "short"
+observe = "demo"
+file = "../ceiling/short.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "small"
+observe = "short"
+file = "../ceiling/small.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "flat"
+observe = "matter"
+file = "../ceiling/flat.toml"
+[steps.expect]
+status = "proved"
+
+[[steps]]
+name = "zero"
+observe = "flat"
+file = "../ceiling/zero.toml"
+[steps.expect]
+status = "counterexample"
+
+[[steps]]
+name = "triple"
+observe = "matter"
+file = "../ceiling/triple.toml"
+[steps.expect]
+status = "counterexample"

@@ -8,6 +8,12 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим ceiling](docs/ceiling.md) ищет доказательства знака однородных форм.
+[В исследовании 113](research/113-ceiling.md) это дало [более чем двукратное
+улучшение](reports/ceiling/limit.svg) аналитической границы вакуумной энергии
+в конкретной модели M-теории. [Доказательство Lean](examples/ceiling/edge.lean)
+включает полную решёточную сумму и оба варианта локального минимума.
+
 [Режим rescale](docs/rescale.md) ищет степенное преобразование с минимальной
 ценой нарушений. [В исследовании 112](research/112-rescale.md) найден
 [строгий знак поправки](PhysicsCAS/FluxMonotone.lean) к приближённому
@@ -875,6 +881,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как проверить знак потенциальной энергии
+
+~~~sh
+uv run --locked python -m physics_cas ceiling examples/ceiling/matter.toml
+uv run --locked python -m physics_cas ceiling --resume reports/ceiling/matter.json --read examples/ceiling/triple.toml
+uv run --locked python -m physics_cas ceiling --replay reports/ceiling/edge.json --verify
+scripts/ceiling --replay
+~~~
+
+Три поля могут [потерять устойчивость вместе](reports/ceiling/triple.json)
+при [строгой устойчивости каждой пары](reports/ceiling/pair.json).
+Тот же поиск доказывает [ограничение на положительные минимумы](research/113-ceiling.md)
+в ведущем потенциале с вкладом Казимира.
 
 ## Как найти степенной закон и узнать, что его нарушает
 

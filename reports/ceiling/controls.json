@@ -1,0 +1,24 @@
+{
+  "binary_quadratics": {
+    "counterexample": 2208,
+    "proved": 1680
+  },
+  "both_winding_squares": true,
+  "compiled_form_evaluations": 512,
+  "leaf_minimum_coefficients": {
+    "demo": [
+      "1183/768",
+      "1183/768",
+      "1183/768"
+    ],
+    "edge": [
+      "52450060792/114295958477",
+      "52450060792/114295958477",
+      "170352000000/114295958477",
+      "170352000000/114295958477",
+      "170352000000/114295958477"
+    ]
+  },
+  "mixed_curvature": true,
+  "scope": "Leading potential only. A counterexample to cubic positivity is not a physical state."
+}

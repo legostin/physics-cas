@@ -1,0 +1,72 @@
+{
+  "form": {
+    "axes": [
+      "phi2",
+      "chi2"
+    ],
+    "degree": 2,
+    "goal": "positive",
+    "terms": [
+      [
+        "1",
+        2,
+        0
+      ],
+      [
+        "-11/10",
+        1,
+        1
+      ],
+      [
+        "1",
+        0,
+        2
+      ]
+    ]
+  },
+  "format": "physics-cas/ceiling/1",
+  "input": {
+    "axes": [
+      "phi2",
+      "chi2"
+    ],
+    "goal": "positive",
+    "mode": "form",
+    "terms": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        "-11/10",
+        1,
+        1
+      ]
+    ]
+  },
+  "status": "proved",
+  "tree": {
+    "left": {
+      "leaf": true
+    },
+    "ray": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "right": {
+      "leaf": true
+    }
+  },
+  "work": {
+    "nodes": 3,
+    "probes": 1
+  }
+}

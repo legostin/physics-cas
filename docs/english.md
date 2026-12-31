@@ -102,6 +102,8 @@ scripts/origin --replay
 
 [Rescale](rescale.md) finds every minimum-cost set of exceptions to a rational system of scaling equations. [Study 112](../research/112-rescale.md) proves a [strict sign for the deviation](../PhysicsCAS/FluxMonotone.lean) from [Guleryuz’s leading scaling law](https://arxiv.org/pdf/2612.43543#page=8). Along a smooth stationary branch at fixed $xy$ and $Gy$, $V/y^{14}$ decreases strictly for positive $y$, even at negative energies. A [separate finite trial](../PhysicsCAS/Rescale.lean) can reach negative energy in another quantised sector without guaranteeing a stationary endpoint.
 
+[Ceiling](ceiling.md) searches for rational subdivisions certifying signs of homogeneous polynomials. [Study 113 in English](../research/notes/ceiling-en.md) improves [Guleryuz’s bound (3.9)](https://arxiv.org/pdf/2612.43543v1#page=10) to $9653V<100\mathcal D$ in the leading potential. The [Lean proof](../examples/ceiling/edge.lean) covers positive minima of both the ten-field slice and the eleven-field potential, with [convergence of the full winding sum](../PhysicsCAS/LatticeSum.lean).
+
 ## Discovering laws from measurement tables
 
 ~~~sh
