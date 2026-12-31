@@ -100,6 +100,8 @@ scripts/origin --replay
 
 [Isotone](isotone.md) tests a single monotone map when every column has interval uncertainty. A [Lean theorem](../PhysicsCAS/Isotone.lean) reduces feasibility for each orientation to pair comparisons in arbitrary finite dimension. The [proof and algorithm](../research/notes/isotone-boxes.md) include the endpoint rule for relative errors. [Study 111](../research/111-isotone.md) excludes every coordinatewise monotone dependence of the gravitational scale on energy and coupling in four quantised sectors. Nonmonotone maps and additional observables remain possible.
 
+[Rescale](rescale.md) finds every minimum-cost set of exceptions to a rational system of scaling equations. [Study 112](../research/112-rescale.md) proves a [strict sign for the deviation](../PhysicsCAS/FluxMonotone.lean) from [Guleryuz’s leading scaling law](https://arxiv.org/pdf/2612.43543#page=8). Along a smooth stationary branch at fixed $xy$ and $Gy$, $V/y^{14}$ decreases strictly for positive $y$, even at negative energies. A [separate finite trial](../PhysicsCAS/Rescale.lean) can reach negative energy in another quantised sector without guaranteeing a stationary endpoint.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -8,6 +8,12 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим rescale](docs/rescale.md) ищет степенное преобразование с минимальной
+ценой нарушений. [В исследовании 112](research/112-rescale.md) найден
+[строгий знак поправки](PhysicsCAS/FluxMonotone.lean) к приближённому
+масштабированию вакуумной энергии и [конечный перенос](reports/rescale/trial.svg)
+между квантованными секторами.
+
 [Режим isotone](docs/isotone.md) проверяет одну монотонную функцию
 на таблицах с независимыми погрешностями во всех столбцах.
 [В исследовании 111](research/111-isotone.md) четыре квантованных минимума
@@ -869,6 +875,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как найти степенной закон и узнать, что его нарушает
+
+~~~sh
+uv run --locked python -m physics_cas rescale examples/rescale/tie.toml
+uv run --locked python -m physics_cas rescale examples/rescale/demo.toml
+uv run --locked python -m physics_cas rescale --audit reports/rescale/jump.json
+scripts/rescale --replay
+~~~
+
+[Пример с двумя законами сил](reports/rescale/tie.json) даёт две оптимальные
+семьи. Для [потенциала с потоками](reports/rescale/demo.json) определены
+степени, нарушенные условия и точный порог чувствительности к ценам.
+[Доказательство](PhysicsCAS/Rescale.lean) оценивает энергию после переноса полей.
 
 ## Как исключить монотонную связь целиком
 

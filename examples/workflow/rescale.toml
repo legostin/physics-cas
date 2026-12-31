@@ -1,0 +1,83 @@
+[[steps]]
+name = "demo"
+run = "rescale"
+file = "../rescale/demo.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "jump"
+run = "rescale"
+file = "../rescale/jump.toml"
+[steps.expect]
+status = "negative"
+
+[[steps]]
+name = "tie"
+run = "rescale"
+file = "../rescale/tie.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "flat"
+observe = "demo"
+file = "../rescale/flat.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "strict"
+observe = "demo"
+file = "../rescale/strict.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "leading"
+observe = "demo"
+file = "../rescale/leading.toml"
+[steps.expect]
+status = "exact"
+
+[[steps]]
+name = "first"
+observe = "demo"
+file = "../rescale/first.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "reverse"
+observe = "demo"
+file = "../rescale/reverse.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "control"
+observe = "jump"
+file = "../rescale/control.toml"
+[steps.expect]
+status = "positive"
+
+[[steps]]
+name = "forces"
+observe = "tie"
+file = "../rescale/forces.toml"
+[steps.expect]
+status = "broken"
+
+[[steps]]
+name = "subset"
+observe = "tie"
+file = "../rescale/subset.toml"
+[steps.expect]
+status = "exact"
+
+[[steps]]
+name = "single"
+observe = "subset"
+file = "../rescale/single.toml"
+[steps.expect]
+status = "exact"

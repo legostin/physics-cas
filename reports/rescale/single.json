@@ -1,0 +1,119 @@
+{
+  "format": "physics-cas/rescale/1",
+  "input": {
+    "axes": [
+      "radius",
+      "time",
+      "mass"
+    ],
+    "equations": [
+      [
+        "unit",
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "mode": "fit",
+    "readings": [
+      [
+        "velocity",
+        1,
+        -1,
+        0
+      ],
+      [
+        "angular",
+        2,
+        -1,
+        1
+      ]
+    ]
+  },
+  "program": {
+    "axes": [
+      "radius",
+      "time",
+      "mass"
+    ],
+    "equations": [
+      [
+        "unit",
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "mode": "fit",
+    "readings": [
+      [
+        "velocity",
+        1,
+        -1,
+        0
+      ],
+      [
+        "angular",
+        2,
+        -1,
+        1
+      ]
+    ]
+  },
+  "result": {
+    "conflicts": [],
+    "cost": 0,
+    "families": [
+      {
+        "basis": [
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "free": [
+          "time",
+          "mass"
+        ],
+        "offsets": {},
+        "omitted": [],
+        "point": [
+          "1",
+          "0",
+          "0"
+        ],
+        "readings": {
+          "angular": {
+            "at": "2",
+            "slopes": [
+              "-1",
+              "1"
+            ]
+          },
+          "velocity": {
+            "at": "1",
+            "slopes": [
+              "-1",
+              "0"
+            ]
+          }
+        }
+      }
+    ],
+    "status": "exact"
+  },
+  "stability": {
+    "status": "exact"
+  },
+  "status": "exact"
+}

@@ -1,0 +1,4 @@
+mode = "fit"
+axes = ["radius", "time", "mass"]
+equations = [["unit", 0, 1, 1, 0, 0], ["kepler", 1, 0, -3, 2, 0], ["spring", 1, 0, 0, 2, 0]]
+readings = [["velocity", 1, -1, 0], ["angular", 2, -1, 1]]

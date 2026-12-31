@@ -1,0 +1,114 @@
+{
+  "digits": 65,
+  "endpoint_check": {
+    "control": {
+      "energy_at_moved_center": "90972204684.067707957",
+      "max_gradient_component_in_reference_units": "1.557631232e+10",
+      "starts": {
+        "at_center": "69.0162803845575029349",
+        "flux": [
+          5,
+          1,
+          79910
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "8.44432e-34"
+      }
+    },
+    "jump": {
+      "energy_at_moved_center": "-266885340756.74130624",
+      "max_gradient_component_in_reference_units": "1.787766823e+10",
+      "starts": {
+        "at_center": "19.5421229678249457389",
+        "flux": [
+          5,
+          1,
+          79830
+        ],
+        "independent_gradient_below": "1e-11",
+        "max_value_or_gradient_difference": "4.17688e-34"
+      }
+    }
+  },
+  "exhaustive": {
+    "demo": {
+      "cost": 241281735026300939,
+      "different_support": 241281737901667415,
+      "optimal_masks": 1,
+      "radius": "1437683238/9129786775",
+      "subsets": 2048
+    },
+    "first": {
+      "cost": 5527740506145568,
+      "different_support": 5527749133039860,
+      "optimal_masks": 1,
+      "radius": "4313447146/9129786775",
+      "subsets": 2048
+    },
+    "flat": {
+      "cost": 1,
+      "different_support": 2,
+      "optimal_masks": 1,
+      "radius": "1/3",
+      "subsets": 2048
+    },
+    "forces": {
+      "cost": 1,
+      "different_support": null,
+      "optimal_masks": 1,
+      "radius": null,
+      "subsets": 2
+    },
+    "leading": {
+      "cost": 0,
+      "different_support": null,
+      "optimal_masks": 1,
+      "radius": null,
+      "subsets": 1
+    },
+    "reverse": {
+      "cost": 241281735026300939,
+      "different_support": 241281737901667415,
+      "optimal_masks": 1,
+      "radius": "1437683238/9129786775",
+      "subsets": 2048
+    },
+    "single": {
+      "cost": 0,
+      "different_support": null,
+      "optimal_masks": 1,
+      "radius": null,
+      "subsets": 1
+    },
+    "strict": {
+      "cost": null,
+      "different_support": null,
+      "optimal_masks": 0,
+      "radius": null,
+      "subsets": 1
+    },
+    "subset": {
+      "cost": 0,
+      "different_support": null,
+      "optimal_masks": 1,
+      "radius": null,
+      "subsets": 1
+    },
+    "tie": {
+      "cost": 1,
+      "different_support": null,
+      "optimal_masks": 2,
+      "radius": "0",
+      "subsets": 4
+    }
+  },
+  "nodes_per_half": 112,
+  "random": {
+    "broken": 606,
+    "exact": 352,
+    "impossible": 242,
+    "subsets": 22157,
+    "ties": 215
+  },
+  "scope": "independent numerics at centres only, not a second interval proof"
+}
