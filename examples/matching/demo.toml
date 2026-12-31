@@ -1,0 +1,4 @@
+mode = "continuous"
+energy = 0
+ppm = 0
+band = true

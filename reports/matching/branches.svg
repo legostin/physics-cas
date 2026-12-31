@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Одинаковая связь, разный отклик гравитации</title>
+<desc id="d">Для положительного x кривая повторно пересекает исходный уровень калибровочной связи. При изменении энергии и сохранении этой связи квадрат массы Планка растёт в первой точке и убывает во второй.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="53" y="53" font-size="34" fill="#15324a" font-weight="700" text-anchor="start">Одинаковая связь, разный отклик гравитации</text>
+<text x="54" y="91" font-size="20" fill="#475f73" font-weight="400" text-anchor="start">Непрерывное изменение потоков в ведущем потенциале. Показана область x &gt; 0.</text>
+<path d="M54 119H1146" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="54" y="162" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">1. При нулевой энергии</text>
+<text x="54" y="193" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Отклонение g₄² от исходного значения</text>
+<text x="724" y="162" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">2. При неизменном g₄²</text>
+<text x="724" y="193" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Отклик (M₄ ℓ₁₁)² на рост энергии</text>
+<path d="M688 149V536" fill="none" stroke="#cdd8df" stroke-width="1" />
+<path d="M119 488H637" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="106" y="493" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">−3 %</text>
+<path d="M119 437H637" fill="none" stroke="#15324a" stroke-width="1.5" />
+<text x="106" y="442" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">0 %</text>
+<path d="M119 386H637" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="106" y="391" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">3 %</text>
+<path d="M119 335H637" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="106" y="340" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">6 %</text>
+<path d="M119 284H637" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="106" y="289" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">9 %</text>
+<path d="M119 233H637" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="106" y="238" font-size="15" fill="#475f73" font-weight="400" text-anchor="end">12 %</text>
+<path d="M119.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="119.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">0</text>
+<path d="M209.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="209.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">20</text>
+<path d="M299.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="299.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">40</text>
+<path d="M389.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="389.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">60</text>
+<path d="M479.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="479.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">80</text>
+<path d="M569.0 233V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="569.0" y="515" font-size="15" fill="#475f73" font-weight="400" text-anchor="middle">100</text>
+<text x="645" y="515" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">x</text>
+<path d="M123.5 295.59 L132.5 296.7 L141.5 298.89 L150.5 302.13 L159.5 306.35 L168.5 311.48 L177.5 317.42 L186.5 324.08 L195.5 331.35 L204.5 339.12 L213.5 347.27 L222.5 355.7 L231.5 364.3 L240.5 372.98 L249.5 381.65 L258.5 390.21 L267.5 398.59 L276.5 406.71 L285.5 414.53 L294.5 421.99 L303.5 429.03 L312.5 435.62 L321.5 441.72 L330.5 447.3 L339.5 452.33 L348.5 456.8 L357.5 460.69 L366.5 463.98 L375.5 466.65 L384.5 468.71 L393.5 470.13 L402.5 470.92 L411.5 471.07 L420.5 470.57 L429.5 469.42 L438.5 467.61 L447.5 465.15 L456.5 462.02 L465.5 458.23 L474.5 453.77 L483.5 448.64 L492.5 442.84 L501.5 436.36 L510.5 429.2 L519.5 421.34 L528.5 412.8 L537.5 403.55 L546.5 393.59 L555.5 382.92 L564.5 371.53 L573.5 359.4 L582.5 346.53 L591.5 332.91 L600.5 318.53 L609.5 303.36 L618.5 287.41 L627.5 270.64 L636.5 253.06" fill="none" stroke="#15324a" stroke-width="3.5" />
+<circle cx="314.48" cy="437" r="8" fill="#006d63" stroke="white" stroke-width="2"/>
+<text x="324.48" y="408" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">x ≈ 43,44</text>
+<text x="724" y="246" font-size="19" fill="#006d63" font-weight="700" text-anchor="start">x ≈ 43,44</text>
+<text x="1145" y="246" font-size="18" fill="#15324a" font-weight="500" text-anchor="end">3,69086 × 10¹⁴</text>
+<path d="M724 295H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<path d="M933 275V315" fill="none" stroke="#475f73" stroke-width="1.5" />
+<rect x="933" y="287" width="172.0" height="16" fill="#006d63"/>
+<text x="724" y="345" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">+98,3 ppm на единицу энергии</text>
+<circle cx="500.65" cy="437" r="8" fill="#ad3c23" stroke="white" stroke-width="2"/>
+<text x="490.65" y="408" font-size="17" fill="#ad3c23" font-weight="700" text-anchor="end">x ≈ 84,81</text>
+<text x="724" y="389" font-size="19" fill="#ad3c23" font-weight="700" text-anchor="start">x ≈ 84,81</text>
+<text x="1145" y="389" font-size="18" fill="#15324a" font-weight="500" text-anchor="end">3,66583 × 10¹⁴</text>
+<path d="M724 438H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<path d="M933 418V458" fill="none" stroke="#475f73" stroke-width="1.5" />
+<rect x="809.66" y="430" width="123.34000000000003" height="16" fill="#ad3c23"/>
+<text x="724" y="488" font-size="17" fill="#ad3c23" font-weight="700" text-anchor="start">−70,5 ppm на единицу энергии</text>
+<text x="724" y="528" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Единица энергии равна 10⁻³⁶ M₄⁴.</text>
+<rect x="54" y="564" width="1092" height="111" fill="#e8f1f4"/>
+<text x="78" y="603" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Две точки при x &gt; 0 и ещё две при x &lt; 0</text>
+<text x="78" y="637" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Кривая слева получена численно. Интервалы подтверждают четыре решения и знаки</text>
+<text x="78" y="660" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">локальных производных. Для целых потоков нужно заново найти минимум.</text>
+</g></svg>

@@ -94,6 +94,8 @@ scripts/origin --replay
 
 [Dilation](dilation.md) searches for a direction that cancels unknown powers in the second variation. [Study 109](../research/109-dilation.md) gives a [Lean proof](../PhysicsCAS/Dilation.lean) of $3/4<a/\ell_B<1$ at any nonnegative local minimum of the leading twist-four potential. It bounds the wall coupling in the unwarped action convention. A [quantised example](../reports/dilation/small.json) has positive vacuum energy about $6.145\times 10^{-39}M_4^4$, sensitive to uncomputed corrections. The results cover this model and do not establish scientific priority.
 
+[Matching](matching.md) encloses inverse branches at fixed vacuum energy and gauge coupling. [Study 110](../research/110-matching.md) finds four distinct Planck scales and opposite local responses in the continuous relaxation. All four neighbourhoods exclude admissible fluxes. [Retuning on the lattice](../reports/matching/back.json) lowers the positive energy by a factor above 90 with a change below 0.05% in the squared gauge coupling. See the [verification note](../research/notes/matching-verification.md) for the numerical and formal parts of the argument.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

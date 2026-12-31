@@ -1,0 +1,76 @@
+[[steps]]
+name = "demo"
+run = "matching"
+file = "../matching/demo.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "tile"
+run = "matching"
+file = "../matching/tile.toml"
+[steps.expect]
+status = "bracketed"
+
+[[steps]]
+name = "exact"
+observe = "demo"
+file = "../matching/exact.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "positive"
+observe = "demo"
+file = "../matching/positive.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "more"
+observe = "demo"
+file = "../matching/more.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "less"
+observe = "demo"
+file = "../matching/less.toml"
+[steps.expect]
+status = "no_witness"
+
+[[steps]]
+name = "mirror"
+observe = "tile"
+file = "../matching/mirror.toml"
+[steps.expect]
+status = "bracketed"
+
+[[steps]]
+name = "far"
+observe = "tile"
+file = "../matching/far.toml"
+[steps.expect]
+status = "bracketed"
+
+[[steps]]
+name = "back"
+observe = "tile"
+file = "../matching/back.toml"
+[steps.expect]
+status = "bracketed"
+
+[[steps]]
+name = "drift"
+observe = "tile"
+file = "../matching/drift.toml"
+[steps.expect]
+status = "bracketed"
+
+[[steps]]
+name = "previous"
+observe = "tile"
+file = "../matching/previous.toml"
+[steps.expect]
+status = "bracketed"

@@ -43,9 +43,16 @@ class Data:
 
 
 @lru_cache(maxsize=64)
-def data(flux, center):
+def data(flux, center, *, vary=False):
+    """At fixed integer fluxes, or with two log controls for continuous matching.
+
+    The extra coordinates scale x and G by exp(t) at fixed y. Their
+    coefficients in the first and third log amplitudes have magnitude
+    one and leave the norm of each log slope below six. The Casimir
+    function is independent of both controls.
+    """
     check(len(center) == N and all(isinstance(x, (Q, int)) for x in center))
-    check(len(flux) == 3 and all(type(i) is int for i in flux))
+    check(len(flux) == 3 and all(type(i) is int or (vary and isinstance(i, Q)) for i in flux))
     a, b, c = flux
     x, y, u, v, f, w, z = center[:7]
     check(min(x, y, u, v, f, w, z) > 0 and max(map(abs, center[7:])) <= Q(1, 50))
@@ -63,6 +70,9 @@ def data(flux, center):
     r2 = (q * Q(2 * b, 3 * y * u * w * z)) * (-ly - lu - lw - lz).exp_zero()
     k = q * Q(1, x * y * f * z) * (-lx - ly - lf - lz).exp_zero()
     r3 = c * k
+    if vary:
+        r1 = r1 * axis(N).exp_zero()
+        r3 = r3 * axis(N + 1).exp_zero()
     wall = q * Q(2, 3 * z * (x * u) ** 2) * (-lz - 2 * (lx + lu)).exp_zero()
     tree = factor * (
         wall

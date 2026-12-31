@@ -1,0 +1,582 @@
+{
+  "continuous": {
+    "demo": [
+      {
+        "energy_error": "1.2651e-15",
+        "gauge_error": "8.838e-21",
+        "gradient": "2.0691e-17",
+        "nearest_x": 43
+      },
+      {
+        "energy_error": "4.8037e-17",
+        "gauge_error": "1.0098e-21",
+        "gradient": "2.8866e-18",
+        "nearest_x": 85
+      },
+      {
+        "energy_error": "1.4719e-17",
+        "gauge_error": "1.0286e-22",
+        "gradient": "2.4077e-19",
+        "nearest_x": -43
+      },
+      {
+        "energy_error": "1.9525e-17",
+        "gauge_error": "4.1038e-22",
+        "gradient": "1.173e-18",
+        "nearest_x": -85
+      }
+    ],
+    "exact": [
+      {
+        "energy_error": "1.2651e-15",
+        "gauge_error": "8.838e-21",
+        "gradient": "2.0691e-17",
+        "nearest_x": 43
+      },
+      {
+        "energy_error": "4.8037e-17",
+        "gauge_error": "1.0098e-21",
+        "gradient": "2.8866e-18",
+        "nearest_x": 85
+      },
+      {
+        "energy_error": "1.4719e-17",
+        "gauge_error": "1.0286e-22",
+        "gradient": "2.4077e-19",
+        "nearest_x": -43
+      },
+      {
+        "energy_error": "1.9525e-17",
+        "gauge_error": "4.1038e-22",
+        "gradient": "1.173e-18",
+        "nearest_x": -85
+      }
+    ],
+    "more": [
+      {
+        "energy_error": "2.122e-17",
+        "gauge_error": "6.5595e-22",
+        "gradient": "2.2264e-18",
+        "nearest_x": 111
+      },
+      {
+        "energy_error": "2.4668e-17",
+        "gauge_error": "7.6285e-22",
+        "gradient": "2.5883e-18",
+        "nearest_x": -111
+      }
+    ],
+    "positive": [
+      {
+        "energy_error": "6.2146e-17",
+        "gauge_error": "4.2462e-22",
+        "gradient": "9.9081e-19",
+        "nearest_x": 43
+      },
+      {
+        "energy_error": "4.5157e-17",
+        "gauge_error": "9.5792e-22",
+        "gradient": "2.7436e-18",
+        "nearest_x": 85
+      },
+      {
+        "energy_error": "1.2062e-18",
+        "gauge_error": "8.2419e-24",
+        "gradient": "1.9253e-20",
+        "nearest_x": -43
+      },
+      {
+        "energy_error": "3.5944e-17",
+        "gauge_error": "7.6254e-22",
+        "gradient": "2.1841e-18",
+        "nearest_x": -85
+      }
+    ]
+  },
+  "finite_steps": [
+    {
+      "estimates": {
+        "energy": [
+          "-0.013056",
+          "0.0011954",
+          "9.8284e-05",
+          "9.8284e-05"
+        ],
+        "log_gauge_squared": [
+          "-12.542",
+          "1.1275",
+          "-0.012685",
+          "-1.0127"
+        ]
+      },
+      "nearest_x": 43
+    },
+    {
+      "estimates": {
+        "energy": [
+          "0.0057484",
+          "-0.0015369",
+          "-7.0483e-05",
+          "-7.0483e-05"
+        ],
+        "log_gauge_squared": [
+          "5.9318",
+          "-1.6092",
+          "-0.181",
+          "-1.181"
+        ]
+      },
+      "nearest_x": 85
+    },
+    {
+      "estimates": {
+        "energy": [
+          "-0.013056",
+          "0.0011954",
+          "9.8284e-05",
+          "9.8284e-05"
+        ],
+        "log_gauge_squared": [
+          "-12.542",
+          "1.1275",
+          "-0.012684",
+          "-1.0127"
+        ]
+      },
+      "nearest_x": -43
+    },
+    {
+      "estimates": {
+        "energy": [
+          "0.0057484",
+          "-0.0015369",
+          "-7.0483e-05",
+          "-7.0483e-05"
+        ],
+        "log_gauge_squared": [
+          "5.9318",
+          "-1.6092",
+          "-0.181",
+          "-1.181"
+        ]
+      },
+      "nearest_x": -85
+    }
+  ],
+  "lattice": {
+    "back": {
+      "controls": [
+        {
+          "at_center": "-4.47455251639372679667",
+          "flux": [
+            -85,
+            1,
+            68034
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "1.70347e-34"
+        },
+        {
+          "at_center": "0.767437309277219715592",
+          "flux": [
+            -85,
+            1,
+            68042
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "1.03648e-34"
+        }
+      ],
+      "ratio": [
+        "182915257/2000000",
+        "457288143/5000000"
+      ]
+    },
+    "drift": {
+      "controls": [
+        {
+          "at_center": "-5.05327308834231597024",
+          "flux": [
+            -81,
+            1,
+            68898
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "2.85386e-35"
+        },
+        {
+          "at_center": "0.0742879605788497447801",
+          "flux": [
+            -81,
+            1,
+            68906
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "6.3026e-35"
+        }
+      ],
+      "ratio": [
+        "4724049213/5000000",
+        "9448098427/10000000"
+      ]
+    },
+    "far": {
+      "controls": [
+        {
+          "at_center": "-1.8448006061512912682",
+          "flux": [
+            85,
+            1,
+            68038
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "1.3694e-34"
+        },
+        {
+          "at_center": "3.36366971532806643286",
+          "flux": [
+            85,
+            1,
+            68046
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "7.04863e-35"
+        }
+      ],
+      "ratio": [
+        "208664947/10000000",
+        "52166237/2500000"
+      ]
+    },
+    "mirror": {
+      "controls": [
+        {
+          "at_center": "-2.09026092881169249391",
+          "flux": [
+            -43,
+            1,
+            76126
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "5.41675e-34"
+        },
+        {
+          "at_center": "2.76727962061250672741",
+          "flux": [
+            -43,
+            1,
+            76134
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "5.86641e-34"
+        }
+      ],
+      "ratio": [
+        "1585221/62500",
+        "253635361/10000000"
+      ]
+    },
+    "previous": {
+      "controls": [
+        {
+          "at_center": "-5.97655481629279157817",
+          "flux": [
+            -101,
+            1,
+            64458
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "9.44305e-34"
+        },
+        {
+          "at_center": "0.00614497676588593305212",
+          "flux": [
+            -101,
+            1,
+            64466
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "8.8423e-34"
+        }
+      ],
+      "ratio": [
+        "114220116727/10000000",
+        "14277514591/1250000"
+      ]
+    },
+    "tile": {
+      "controls": [
+        {
+          "at_center": "-4.54207446714055566025",
+          "flux": [
+            43,
+            1,
+            76122
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "5.1793e-34"
+        },
+        {
+          "at_center": "0.346433326334127868334",
+          "flux": [
+            43,
+            1,
+            76130
+          ],
+          "independent_gradient_below": "1e-11",
+          "max_value_or_gradient_difference": "5.64592e-34"
+        }
+      ],
+      "ratio": [
+        "2026017447/10000000",
+        "253252181/1250000"
+      ]
+    }
+  },
+  "order": [
+    "log_abs_x",
+    "log_G",
+    "log_Z",
+    "log_planck_squared"
+  ],
+  "original_chart_distance_upper": "940669/125000000000000000",
+  "positive_trace_ppm_at_zero": [
+    [
+      1,
+      83183
+    ],
+    [
+      3,
+      82531
+    ],
+    [
+      5,
+      81240
+    ],
+    [
+      7,
+      79335
+    ],
+    [
+      9,
+      76852
+    ],
+    [
+      11,
+      73836
+    ],
+    [
+      13,
+      70339
+    ],
+    [
+      15,
+      66422
+    ],
+    [
+      17,
+      62147
+    ],
+    [
+      19,
+      57579
+    ],
+    [
+      21,
+      52783
+    ],
+    [
+      23,
+      47824
+    ],
+    [
+      25,
+      42762
+    ],
+    [
+      27,
+      37656
+    ],
+    [
+      29,
+      32561
+    ],
+    [
+      31,
+      27526
+    ],
+    [
+      33,
+      22597
+    ],
+    [
+      35,
+      17815
+    ],
+    [
+      37,
+      13215
+    ],
+    [
+      39,
+      8831
+    ],
+    [
+      41,
+      4689
+    ],
+    [
+      43,
+      813
+    ],
+    [
+      45,
+      -2774
+    ],
+    [
+      47,
+      -6057
+    ],
+    [
+      49,
+      -9019
+    ],
+    [
+      51,
+      -11648
+    ],
+    [
+      53,
+      -13934
+    ],
+    [
+      55,
+      -15868
+    ],
+    [
+      57,
+      -17442
+    ],
+    [
+      59,
+      -18651
+    ],
+    [
+      61,
+      -19489
+    ],
+    [
+      63,
+      -19954
+    ],
+    [
+      65,
+      -20040
+    ],
+    [
+      67,
+      -19746
+    ],
+    [
+      69,
+      -19068
+    ],
+    [
+      71,
+      -18006
+    ],
+    [
+      73,
+      -16556
+    ],
+    [
+      75,
+      -14718
+    ],
+    [
+      77,
+      -12489
+    ],
+    [
+      79,
+      -9867
+    ],
+    [
+      81,
+      -6850
+    ],
+    [
+      83,
+      -3437
+    ],
+    [
+      85,
+      376
+    ],
+    [
+      87,
+      4590
+    ],
+    [
+      89,
+      9210
+    ],
+    [
+      91,
+      14238
+    ],
+    [
+      93,
+      19678
+    ],
+    [
+      95,
+      25534
+    ],
+    [
+      97,
+      31810
+    ],
+    [
+      99,
+      38512
+    ],
+    [
+      101,
+      45645
+    ],
+    [
+      103,
+      53215
+    ],
+    [
+      105,
+      61228
+    ],
+    [
+      107,
+      69691
+    ],
+    [
+      109,
+      78611
+    ],
+    [
+      111,
+      87997
+    ],
+    [
+      113,
+      97858
+    ],
+    [
+      115,
+      108202
+    ]
+  ],
+  "precision": 65,
+  "steps": [
+    "0.01",
+    "0.000001"
+  ]
+}
