@@ -1,0 +1,69 @@
+[[steps]]
+name = "demo"
+run = "isotone"
+file = "../isotone/demo.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "pairs"
+run = "isotone"
+file = "../isotone/pairs.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "numbers"
+run = "isotone"
+file = "../isotone/numbers.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fixed"
+observe = "demo"
+file = "../isotone/fixed.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "positive"
+observe = "demo"
+file = "../isotone/positive.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "robust"
+observe = "demo"
+file = "../isotone/robust.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "wide"
+observe = "robust"
+file = "../isotone/wide.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "repeat"
+observe = "numbers"
+file = "../isotone/repeat.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "overlap"
+observe = "numbers"
+file = "../isotone/overlap.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "three"
+observe = "numbers"
+file = "../isotone/three.toml"
+[steps.expect]
+status = "compatible"

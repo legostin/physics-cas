@@ -1,0 +1,5 @@
+mode = "scan"
+energy = "local"
+strategy = "tight"
+ppm = 1000
+positive = false

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Четыре минимума исключают четыре направления</title>
+<desc id="d">Слева энергия, квадрат связи и квадрат массы Планка. Справа указана пара строк для каждого выбора знаков и запас в миллионных долях.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="58" font-size="35" fill="#15324a" font-weight="700" text-anchor="start">Четыре минимума исключают все направления</text>
+<text x="57" y="96" font-size="19" fill="#475f73" font-weight="400" text-anchor="start">При движении по стрелкам S должна сохраняться или расти. В каждой из четырёх пар она падает.</text>
+<path d="M56 126 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="56" y="175" font-size="23" fill="#15324a" font-weight="700" text-anchor="start">Квантованные секторы</text>
+<text x="611" y="175" font-size="23" fill="#15324a" font-weight="700" text-anchor="start">Гипотеза о росте S</text>
+<path d="M570 151 V514" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="176" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">Энергия E</text>
+<text x="340" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">ΔR, ppm</text>
+<text x="514" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="end">S / S₀</text>
+<text x="626" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">E</text>
+<text x="688" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">R</text>
+<text x="792" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">Пара</text>
+<text x="1025" y="223" font-size="17" fill="#475f73" font-weight="600" text-anchor="middle">Запас, ppm</text>
+<path d="M56 240 H520" fill="none" stroke="#cdd8df" stroke-width="1" />
+<circle cx="75" cy="268" r="17" fill="#15324a"/>
+<text x="75" y="274" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">A</text>
+<text x="176" y="275" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">32,78</text>
+<text x="340" y="275" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">−193,69</text>
+<text x="514" y="275" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">0,986924</text>
+<path d="M56 306 H520" fill="none" stroke="#cdd8df" stroke-width="1" />
+<circle cx="75" cy="334" r="17" fill="#15324a"/>
+<text x="75" y="340" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">B</text>
+<text x="176" y="341" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">39,47</text>
+<text x="340" y="341" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">−105,25</text>
+<text x="514" y="341" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">0,986574</text>
+<path d="M56 372 H520" fill="none" stroke="#cdd8df" stroke-width="1" />
+<circle cx="75" cy="400" r="17" fill="#15324a"/>
+<text x="75" y="406" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">C</text>
+<text x="176" y="407" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">63,25</text>
+<text x="340" y="407" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">−153,33</text>
+<text x="514" y="407" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">0,999764</text>
+<path d="M56 438 H520" fill="none" stroke="#cdd8df" stroke-width="1" />
+<circle cx="75" cy="466" r="17" fill="#15324a"/>
+<text x="75" y="472" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">D</text>
+<text x="176" y="473" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">79,23</text>
+<text x="340" y="473" font-size="20" fill="#15324a" font-weight="500" text-anchor="end">−165,44</text>
+<text x="514" y="473" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">0,985445</text>
+<path d="M610 240 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="626" y="276" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↑</text>
+<text x="688" y="276" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↑</text>
+<text x="792" y="275" font-size="21" fill="#15324a" font-weight="600" text-anchor="middle">A → B</text>
+<rect x="880" y="261" width="161" height="14" fill="#e1e9eb"/>
+<rect x="880" y="261" width="150.38" height="14" fill="#006d63"/>
+<text x="1140" y="275" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">44,228</text>
+<path d="M610 306 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="626" y="342" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↑</text>
+<text x="688" y="342" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↓</text>
+<text x="792" y="341" font-size="21" fill="#15324a" font-weight="600" text-anchor="middle">B → D</text>
+<rect x="880" y="327" width="161" height="14" fill="#e1e9eb"/>
+<rect x="880" y="327" width="102.34" height="14" fill="#006d63"/>
+<text x="1140" y="341" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">30,099</text>
+<path d="M610 372 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="626" y="408" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↓</text>
+<text x="688" y="408" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↑</text>
+<text x="792" y="407" font-size="21" fill="#15324a" font-weight="600" text-anchor="middle">C → B</text>
+<rect x="880" y="393" width="161" height="14" fill="#e1e9eb"/>
+<rect x="880" y="393" width="81.74" height="14" fill="#006d63"/>
+<text x="1140" y="407" font-size="20" fill="#006d63" font-weight="700" text-anchor="end">24,042</text>
+<path d="M610 438 H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="626" y="474" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↓</text>
+<text x="688" y="474" font-size="29" fill="#15324a" font-weight="600" text-anchor="middle">↓</text>
+<text x="792" y="473" font-size="21" fill="#15324a" font-weight="600" text-anchor="middle">C → A</text>
+<rect x="880" y="459" width="161" height="14" fill="#e1e9eb"/>
+<rect x="880" y="459" width="68.63" height="14" fill="#ad3c23"/>
+<text x="1140" y="473" font-size="20" fill="#ad3c23" font-weight="700" text-anchor="end">20,186</text>
+<text x="56" y="520" font-size="18" fill="#475f73" font-weight="400" text-anchor="start">R = g₄² / g₄,₀²     ·     S = (M₄ ℓ₁₁)²</text>
+<text x="610" y="520" font-size="18" fill="#475f73" font-weight="400" text-anchor="start">↑  увеличение      ↓  уменьшение</text>
+<rect x="56" y="559" width="1088" height="122" fill="#ebf2f3"/>
+<text x="80" y="597" font-size="21" fill="#15324a" font-weight="700" text-anchor="start">Самое чувствительное сравнение — C → A. Порог около 20,1856 ppm.</text>
+<text x="80" y="633" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Запас показывает, насколько можно независимо сдвинуть каждое число, сохранив противоречие.</text>
+<text x="80" y="659" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">Один ppm равен миллионной доле. Сдвиг ΔR отсчитывается от эталона, где R = 1.</text>
+</g></svg>

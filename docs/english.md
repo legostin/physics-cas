@@ -96,6 +96,8 @@ scripts/origin --replay
 
 [Matching](matching.md) encloses inverse branches at fixed vacuum energy and gauge coupling. [Study 110](../research/110-matching.md) finds four distinct Planck scales and opposite local responses in the continuous relaxation. All four neighbourhoods exclude admissible fluxes. [Retuning on the lattice](../reports/matching/back.json) lowers the positive energy by a factor above 90 with a change below 0.05% in the squared gauge coupling. See the [verification note](../research/notes/matching-verification.md) for the numerical and formal parts of the argument.
 
+[Isotone](isotone.md) tests a single monotone map when every column has interval uncertainty. A [Lean theorem](../PhysicsCAS/Isotone.lean) reduces feasibility for each orientation to pair comparisons in arbitrary finite dimension. The [proof and algorithm](../research/notes/isotone-boxes.md) include the endpoint rule for relative errors. [Study 111](../research/111-isotone.md) excludes every coordinatewise monotone dependence of the gravitational scale on energy and coupling in four quantised sectors. Nonmonotone maps and additional observables remain possible.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

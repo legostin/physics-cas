@@ -1,0 +1,282 @@
+{
+  "fixed_inputs": [
+    "0",
+    "0"
+  ],
+  "format": "physics-cas/isotone/1",
+  "input": {
+    "mode": "table",
+    "rows": [
+      [
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        [
+          2,
+          3
+        ],
+        1,
+        4
+      ],
+      [
+        "7/2",
+        4,
+        3,
+        "4.5"
+      ]
+    ]
+  },
+  "intersection": {
+    "attained": true,
+    "fit": {
+      "direction": "+++",
+      "radius": "1/5",
+      "rows": [
+        [
+          "4/5",
+          "4/5",
+          "8/5",
+          "4/5"
+        ],
+        [
+          "8/5",
+          "12/5",
+          "4/5",
+          "16/5"
+        ],
+        [
+          "14/5",
+          "16/5",
+          "12/5",
+          "18/5"
+        ]
+      ]
+    },
+    "infimum": "1/5"
+  },
+  "joint": [
+    "0",
+    "0"
+  ],
+  "minimum_cover": false,
+  "observations": [
+    [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1"
+      ]
+    ],
+    [
+      [
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ],
+      [
+        "1",
+        "1"
+      ],
+      [
+        "4",
+        "4"
+      ]
+    ],
+    [
+      [
+        "7/2",
+        "7/2"
+      ],
+      [
+        "4",
+        "4"
+      ],
+      [
+        "3",
+        "3"
+      ],
+      [
+        "9/2",
+        "9/2"
+      ]
+    ]
+  ],
+  "orientations": {
+    "+++": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "++-": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "+-+": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "+--": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "-++": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "-+-": {
+      "attained": [
+        true,
+        true
+      ],
+      "fixed_inputs": [
+        "0",
+        "0"
+      ],
+      "joint": [
+        "0",
+        "0"
+      ]
+    },
+    "--+": {
+      "attained": [
+        false,
+        false
+      ],
+      "fixed_inputs": [
+        "3/5",
+        "3/5"
+      ],
+      "joint": [
+        "1/3",
+        "1/3"
+      ],
+      "obstruction": {
+        "closed": true,
+        "pair": [
+          1,
+          0
+        ],
+        "radius": "1/3"
+      }
+    },
+    "---": {
+      "attained": [
+        false,
+        false
+      ],
+      "fixed_inputs": [
+        "7/11",
+        "7/11"
+      ],
+      "joint": [
+        "1/5",
+        "1/5"
+      ],
+      "obstruction": {
+        "closed": true,
+        "pair": [
+          2,
+          0
+        ],
+        "radius": "1/5"
+      }
+    }
+  },
+  "pair_cover": [],
+  "status": "compatible",
+  "union": {
+    "attained": true,
+    "fit": {
+      "direction": "+++",
+      "radius": "0",
+      "rows": [
+        [
+          "1",
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "2",
+          "2",
+          "1",
+          "4"
+        ],
+        [
+          "7/2",
+          "4",
+          "3",
+          "9/2"
+        ]
+      ]
+    },
+    "infimum": "0"
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "grid_size": 966,
+  "minima": [
+    {
+      "at_center": "54.8375148835946178237",
+      "flux": [
+        -103,
+        1,
+        64086
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "3.12092e-34"
+    },
+    {
+      "at_center": "11.5856521976692795396",
+      "flux": [
+        -37,
+        1,
+        77042
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "6.39938e-34"
+    },
+    {
+      "at_center": "50.8762613715241616461",
+      "flux": [
+        -19,
+        1,
+        79142
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.0417e-34"
+    },
+    {
+      "at_center": "56.6487967743593008227",
+      "flux": [
+        -15,
+        1,
+        79446
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.16378e-34"
+    },
+    {
+      "at_center": "63.2522819964733448172",
+      "flux": [
+        -11,
+        1,
+        79686
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.33001e-34"
+    },
+    {
+      "at_center": "67.7358757953041781967",
+      "flux": [
+        -7,
+        1,
+        79854
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.42307e-34"
+    },
+    {
+      "at_center": "75.8116051162980112581",
+      "flux": [
+        -5,
+        1,
+        79922
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.59158e-34"
+    },
+    {
+      "at_center": "69.0445340080388313653",
+      "flux": [
+        3,
+        1,
+        79946
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.43107e-34"
+    },
+    {
+      "at_center": "64.3955706539469105031",
+      "flux": [
+        5,
+        1,
+        79902
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.26551e-34"
+    },
+    {
+      "at_center": "69.0162803845575029349",
+      "flux": [
+        5,
+        1,
+        79910
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.44432e-34"
+    },
+    {
+      "at_center": "47.684059704418188627",
+      "flux": [
+        21,
+        1,
+        78966
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "7.96775e-34"
+    },
+    {
+      "at_center": "30.9470987160061891888",
+      "flux": [
+        29,
+        1,
+        78110
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "7.40179e-34"
+    },
+    {
+      "at_center": "29.570476392279012051",
+      "flux": [
+        33,
+        1,
+        77614
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "7.50871e-34"
+    },
+    {
+      "at_center": "29.5196617652464807146",
+      "flux": [
+        93,
+        1,
+        66318
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.46388e-35"
+    },
+    {
+      "at_center": "27.722852630705445213",
+      "flux": [
+        95,
+        1,
+        65866
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "2.13974e-34"
+    },
+    {
+      "at_center": "32.7831013593116762469",
+      "flux": [
+        97,
+        1,
+        65422
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "2.55137e-34"
+    },
+    {
+      "at_center": "39.4734190737242237111",
+      "flux": [
+        99,
+        1,
+        64978
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "2.78732e-34"
+    },
+    {
+      "at_center": "37.001523164071456495",
+      "flux": [
+        101,
+        1,
+        64518
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "4.354e-34"
+    },
+    {
+      "at_center": "62.7044568447726814158",
+      "flux": [
+        103,
+        1,
+        64098
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "1.9531e-34"
+    },
+    {
+      "at_center": "63.381473607995522908",
+      "flux": [
+        105,
+        1,
+        63638
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "3.23208e-34"
+    },
+    {
+      "at_center": "79.2320593589983096601",
+      "flux": [
+        109,
+        1,
+        62734
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "3.78992e-34"
+    },
+    {
+      "at_center": "94.3760611105054308351",
+      "flux": [
+        111,
+        1,
+        62290
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "2.99452e-34"
+    }
+  ],
+  "precision": 65,
+  "rank_enumeration": {
+    "examples": [
+      "demo",
+      "fixed",
+      "numbers",
+      "overlap",
+      "pairs",
+      "positive",
+      "repeat",
+      "robust",
+      "three"
+    ],
+    "random": {
+      "counts": {
+        "compatible": 1989,
+        "excluded": 802,
+        "unresolved": 1199
+      },
+      "rows_inputs_cases": [
+        [
+          3,
+          1,
+          1200
+        ],
+        [
+          3,
+          2,
+          1200
+        ],
+        [
+          4,
+          2,
+          1000
+        ],
+        [
+          4,
+          3,
+          350
+        ],
+        [
+          5,
+          2,
+          220
+        ],
+        [
+          6,
+          2,
+          20
+        ]
+      ],
+      "seed": 111
+    }
+  },
+  "reference_chart_distance_upper": "940669/125000000000000000",
+  "scan": {
+    "demo": {
+      "candidates": 27,
+      "selected": 4
+    },
+    "fixed": {
+      "candidates": 27,
+      "selected": 4
+    },
+    "positive": {
+      "candidates": 37,
+      "selected": 4
+    },
+    "robust": {
+      "candidates": 27,
+      "selected": 5
+    },
+    "wide": {
+      "candidates": 258,
+      "selected": 7
+    }
+  }
+}
