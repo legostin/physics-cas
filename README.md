@@ -8,6 +8,12 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим ratio](docs/ratio.md) ищет точную нижнюю грань отношения
+при полиномиальных ограничениях. В [исследовании 114](research/114-ratio.md)
+он нашёл число 104 и [разбиение на три области](reports/ratio/cones.svg).
+[Lean](examples/ratio/demo.lean) проверил оценку вакуумной энергии
+и отдельно границу применимости двух неравенств.
+
 [Режим ceiling](docs/ceiling.md) ищет доказательства знака однородных форм.
 [В исследовании 113](research/113-ceiling.md) это дало [более чем двукратное
 улучшение](reports/ceiling/limit.svg) аналитической границы вакуумной энергии
@@ -881,6 +887,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как найти точную нижнюю грань отношения
+
+~~~sh
+uv run --locked python -m physics_cas ratio examples/ratio/two.toml
+uv run --locked python -m physics_cas ratio --resume reports/ratio/two.json --read examples/ratio/shift.toml
+uv run --locked python -m physics_cas ratio --replay reports/ratio/demo.json --verify
+scripts/ratio --replay
+~~~
+
+В [первом примере](examples/ratio/two.toml) каждое слагаемое больше
+знаменателя. Их сумма после деления больше двух и [сколь угодно близка к двум](examples/ratio/two.lean).
+[Для модели с энергией Казимира](research/114-ratio.md) тот же поиск
+даёт более сложное [доказательство](examples/ratio/demo.lean).
 
 ## Как проверить знак потенциальной энергии
 

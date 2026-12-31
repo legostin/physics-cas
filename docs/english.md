@@ -104,6 +104,8 @@ scripts/origin --replay
 
 [Ceiling](ceiling.md) searches for rational subdivisions certifying signs of homogeneous polynomials. [Study 113 in English](../research/notes/ceiling-en.md) improves [Guleryuz’s bound (3.9)](https://arxiv.org/pdf/2612.43543v1#page=10) to $9653V<100\mathcal D$ in the leading potential. The [Lean proof](../examples/ceiling/edge.lean) covers positive minima of both the ten-field slice and the eleven-field potential, with [convergence of the full winding sum](../PhysicsCAS/LatticeSum.lean).
 
+[Ratio](ratio.md) optimises linear ratios subject to one or two strict homogeneous tests. [Study 114 in English](../research/notes/ratio-en.md) proves $104V<\mathcal D$ in the same leading potential. The [formal proof](../examples/ratio/demo.lean) separates the physical bound from sharpness for the two cubics.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

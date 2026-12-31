@@ -1,0 +1,7 @@
+mode = "form"
+axes = ["x", "y", "z", "E"]
+prices = [1, 1, 1]
+floor = 0
+forms = [[[1, 0, 0, 0, 3], [-1, 1, 1, 1, 0]]]
+bounds = [1, 6]
+step = "1/100"

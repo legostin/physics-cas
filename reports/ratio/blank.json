@@ -1,0 +1,35 @@
+{
+  "axes": [
+    "H",
+    "P",
+    "z",
+    "E"
+  ],
+  "degree": 3,
+  "format": "physics-cas/ratio/1",
+  "input": {
+    "bounds": [
+      100,
+      104
+    ],
+    "budget": 0,
+    "mode": "model",
+    "step": "1/10"
+  },
+  "lower": null,
+  "status": "unresolved",
+  "trace": [
+    {
+      "factor": "100",
+      "index": 0,
+      "status": "unresolved",
+      "work": {
+        "nodes": 1,
+        "rays": 0,
+        "retries": 0,
+        "visits": 1
+      }
+    }
+  ],
+  "upper": null
+}

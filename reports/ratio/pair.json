@@ -1,0 +1,224 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 2,
+  "format": "physics-cas/ratio/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "bounds": [
+      1,
+      4
+    ],
+    "floor": 0,
+    "forms": [
+      [
+        [
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "mode": "form",
+    "prices": [
+      1,
+      1
+    ],
+    "step": "1/100"
+  },
+  "lower": {
+    "factor": "2",
+    "path": {
+      "curves": [
+        [
+          "0",
+          "-2",
+          "-1"
+        ],
+        [
+          "0",
+          "-2",
+          "-1"
+        ]
+      ],
+      "energy": "1",
+      "vertex": [
+        1,
+        1
+      ]
+    },
+    "status": "proved",
+    "tree": {
+      "left": {
+        "weight": "0"
+      },
+      "ray": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "right": {
+        "weight": "0"
+      }
+    },
+    "work": {
+      "nodes": 3,
+      "rays": 1,
+      "retries": 0,
+      "visits": 3
+    }
+  },
+  "status": "sharp",
+  "trace": [
+    {
+      "factor": "1",
+      "index": 0,
+      "status": "proved",
+      "work": {
+        "nodes": 1,
+        "rays": 0,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "4",
+      "index": 300,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 0,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "5/2",
+      "index": 150,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 1,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "7/4",
+      "index": 75,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 1,
+        "retries": 0,
+        "visits": 3
+      }
+    },
+    {
+      "factor": "53/25",
+      "index": 112,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 1,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "193/100",
+      "index": 93,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 1,
+        "retries": 0,
+        "visits": 3
+      }
+    },
+    {
+      "factor": "101/50",
+      "index": 102,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 1,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "197/100",
+      "index": 97,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 1,
+        "retries": 0,
+        "visits": 3
+      }
+    },
+    {
+      "factor": "199/100",
+      "index": 99,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 1,
+        "retries": 0,
+        "visits": 3
+      }
+    },
+    {
+      "factor": "2",
+      "index": 100,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 1,
+        "retries": 0,
+        "visits": 3
+      }
+    }
+  ],
+  "upper": {
+    "at": [
+      1,
+      1,
+      "100/101"
+    ],
+    "factor": "101/50",
+    "point": [
+      1,
+      1,
+      0
+    ],
+    "ratio": "101/50",
+    "status": "witness",
+    "values": [
+      "-201/10201",
+      "-201/10201"
+    ],
+    "work": {
+      "nodes": 1,
+      "rays": 1,
+      "retries": 0,
+      "visits": 1
+    }
+  }
+}

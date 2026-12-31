@@ -2,6 +2,8 @@
 
 [Study 113 in Russian](../113-ceiling.md) · [Formal statement](../../examples/ceiling/edge.lean) · [Potential and fields](../../PhysicsCAS/LeadingFields.lean) · [Input and certificate](../../reports/ceiling/edge.json)
 
+**Update.** [Study 114](ratio-en.md) proves the stronger bound $104V<\mathcal D$ for the same potential.
+
 **Claim.** Let $V$ be the leading homogeneous potential of [De Luca, Silverstein and Torroba, eqs. (4.15)–(4.16)](https://arxiv.org/pdf/2612.30255v1#page=33), after eliminating the exact flux component. Let $\mathcal D$ be the absolute value of its Casimir contribution, including the same inverse volume as $V$. At every positive local minimum,
 
 $$

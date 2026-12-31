@@ -1,0 +1,3 @@
+mode = "model"
+bounds = [60, 160]
+step = "1/10"

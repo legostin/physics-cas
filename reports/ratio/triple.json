@@ -1,0 +1,278 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "z",
+    "E"
+  ],
+  "degree": 3,
+  "format": "physics-cas/ratio/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "z",
+      "E"
+    ],
+    "bounds": [
+      1,
+      6
+    ],
+    "floor": 0,
+    "forms": [
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "mode": "form",
+    "prices": [
+      1,
+      1,
+      1
+    ],
+    "step": "1/100"
+  },
+  "lower": {
+    "factor": "3",
+    "path": {
+      "curves": [
+        [
+          "0",
+          "-3",
+          "-3",
+          "-1"
+        ],
+        [
+          "0",
+          "-3",
+          "-3",
+          "-1"
+        ]
+      ],
+      "energy": "1",
+      "vertex": [
+        1,
+        1,
+        1
+      ]
+    },
+    "status": "proved",
+    "tree": {
+      "left": {
+        "left": {
+          "weight": "0"
+        },
+        "ray": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "right": {
+          "left": {
+            "weight": "0"
+          },
+          "ray": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "right": {
+            "weight": "0"
+          }
+        }
+      },
+      "ray": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "right": {
+        "left": {
+          "weight": "0"
+        },
+        "ray": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "right": {
+          "left": {
+            "weight": "0"
+          },
+          "ray": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "right": {
+            "weight": "0"
+          }
+        }
+      }
+    },
+    "work": {
+      "nodes": 11,
+      "rays": 415,
+      "retries": 1,
+      "visits": 24
+    }
+  },
+  "status": "sharp",
+  "trace": [
+    {
+      "factor": "1",
+      "index": 0,
+      "status": "proved",
+      "work": {
+        "nodes": 1,
+        "rays": 0,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "6",
+      "index": 500,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 0,
+        "retries": 0,
+        "visits": 1
+      }
+    },
+    {
+      "factor": "7/2",
+      "index": 250,
+      "status": "witness",
+      "work": {
+        "nodes": 2,
+        "rays": 72,
+        "retries": 0,
+        "visits": 2
+      }
+    },
+    {
+      "factor": "9/4",
+      "index": 125,
+      "status": "proved",
+      "work": {
+        "nodes": 3,
+        "rays": 3,
+        "retries": 0,
+        "visits": 3
+      }
+    },
+    {
+      "factor": "287/100",
+      "index": 187,
+      "status": "proved",
+      "work": {
+        "nodes": 11,
+        "rays": 464,
+        "retries": 2,
+        "visits": 35
+      }
+    },
+    {
+      "factor": "159/50",
+      "index": 218,
+      "status": "witness",
+      "work": {
+        "nodes": 15,
+        "rays": 371,
+        "retries": 1,
+        "visits": 15
+      }
+    },
+    {
+      "factor": "151/50",
+      "index": 202,
+      "status": "witness",
+      "work": {
+        "nodes": 15,
+        "rays": 371,
+        "retries": 1,
+        "visits": 15
+      }
+    },
+    {
+      "factor": "147/50",
+      "index": 194,
+      "status": "proved",
+      "work": {
+        "nodes": 11,
+        "rays": 415,
+        "retries": 1,
+        "visits": 24
+      }
+    },
+    {
+      "factor": "149/50",
+      "index": 198,
+      "status": "proved",
+      "work": {
+        "nodes": 11,
+        "rays": 415,
+        "retries": 1,
+        "visits": 24
+      }
+    },
+    {
+      "factor": "3",
+      "index": 200,
+      "status": "proved",
+      "work": {
+        "nodes": 11,
+        "rays": 415,
+        "retries": 1,
+        "visits": 24
+      }
+    }
+  ],
+  "upper": {
+    "at": [
+      1,
+      1,
+      1,
+      "150/151"
+    ],
+    "factor": "151/50",
+    "point": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ratio": "151/50",
+    "status": "witness",
+    "values": [
+      "-67951/3442951",
+      "-67951/3442951"
+    ],
+    "work": {
+      "nodes": 15,
+      "rays": 371,
+      "retries": 1,
+      "visits": 15
+    }
+  }
+}

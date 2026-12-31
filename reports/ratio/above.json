@@ -1,0 +1,60 @@
+{
+  "axes": [
+    "H",
+    "P",
+    "z",
+    "E"
+  ],
+  "degree": 3,
+  "format": "physics-cas/ratio/1",
+  "input": {
+    "bounds": [
+      105,
+      105
+    ],
+    "mode": "model",
+    "step": "1/10"
+  },
+  "lower": null,
+  "status": "upper_bound",
+  "trace": [
+    {
+      "factor": "105",
+      "index": 0,
+      "status": "witness",
+      "work": {
+        "nodes": 1,
+        "rays": 14,
+        "retries": 0,
+        "visits": 1
+      }
+    }
+  ],
+  "upper": {
+    "at": [
+      3,
+      0,
+      1,
+      "5/57"
+    ],
+    "factor": "105",
+    "point": [
+      3,
+      0,
+      1,
+      0
+    ],
+    "ratio": "105",
+    "status": "witness",
+    "values": [
+      "-304685/61731",
+      "-255950/61731"
+    ],
+    "work": {
+      "nodes": 1,
+      "rays": 14,
+      "retries": 0,
+      "visits": 1
+    }
+  }
+}

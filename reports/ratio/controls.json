@@ -1,0 +1,18 @@
+{
+  "path_t_positive": {
+    "J": "0",
+    "Z": "-3 t",
+    "both_forms": "-3 t (112 t + 229)^2 / 196",
+    "ratio": "104 + 56 t"
+  },
+  "quadratic_cuts": {
+    "proved": 400,
+    "witness": 400
+  },
+  "scope": "The ratio bound applies to positive local minima. The limiting path is only for the two cubics and violates stationarity.",
+  "two_linear_cuts": {
+    "proved": 400,
+    "witness": 400
+  },
+  "winding_loss_and_first_variations": true
+}

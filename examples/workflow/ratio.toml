@@ -1,0 +1,76 @@
+[[steps]]
+name = "demo"
+run = "ratio"
+file = "../ratio/demo.toml"
+[steps.expect]
+status = "sharp"
+
+[[steps]]
+name = "pair"
+run = "ratio"
+file = "../ratio/pair.toml"
+[steps.expect]
+status = "sharp"
+
+[[steps]]
+name = "two"
+run = "ratio"
+file = "../ratio/two.toml"
+[steps.expect]
+status = "sharp"
+
+[[steps]]
+name = "triple"
+run = "ratio"
+file = "../ratio/triple.toml"
+[steps.expect]
+status = "sharp"
+
+[[steps]]
+name = "fine"
+observe = "pair"
+file = "../ratio/fine.toml"
+[steps.expect]
+status = "bracket"
+
+[[steps]]
+name = "tilted"
+observe = "pair"
+file = "../ratio/tilted.toml"
+[steps.expect]
+status = "bracket"
+
+[[steps]]
+name = "shift"
+observe = "two"
+file = "../ratio/shift.toml"
+[steps.expect]
+status = "sharp"
+
+[[steps]]
+name = "limited"
+observe = "demo"
+file = "../ratio/limited.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "below"
+observe = "demo"
+file = "../ratio/below.toml"
+[steps.expect]
+status = "lower_bound"
+
+[[steps]]
+name = "above"
+observe = "demo"
+file = "../ratio/above.toml"
+[steps.expect]
+status = "upper_bound"
+
+[[steps]]
+name = "blank"
+observe = "demo"
+file = "../ratio/blank.toml"
+[steps.expect]
+status = "unresolved"

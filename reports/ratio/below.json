@@ -1,0 +1,68 @@
+{
+  "axes": [
+    "H",
+    "P",
+    "z",
+    "E"
+  ],
+  "degree": 3,
+  "format": "physics-cas/ratio/1",
+  "input": {
+    "bounds": [
+      103,
+      103
+    ],
+    "mode": "model",
+    "step": "1/10"
+  },
+  "lower": {
+    "factor": "103",
+    "status": "proved",
+    "tree": {
+      "left": {
+        "left": {
+          "weight": "0"
+        },
+        "ray": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "right": {
+          "weight": "0"
+        }
+      },
+      "ray": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "right": {
+        "weight": "0"
+      }
+    },
+    "work": {
+      "nodes": 5,
+      "rays": 75,
+      "retries": 0,
+      "visits": 5
+    }
+  },
+  "status": "lower_bound",
+  "trace": [
+    {
+      "factor": "103",
+      "index": 0,
+      "status": "proved",
+      "work": {
+        "nodes": 5,
+        "rays": 75,
+        "retries": 0,
+        "visits": 5
+      }
+    }
+  ],
+  "upper": null
+}

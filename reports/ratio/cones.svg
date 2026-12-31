@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Как возникает граница 104</title>
+<desc id="d">Разбиение треугольника H, P, z на три области для доказательства нижней границы. Вспомогательная предельная точка лежит на общей границе областей и не является минимумом.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="55" y="45" font-size="15" fill="#006d63" font-weight="700" text-anchor="start">PHYSICS CAS  /  114  ·  ДВА КУБИЧЕСКИХ ОГРАНИЧЕНИЯ</text>
+<text x="53" y="92" font-size="34" fill="#15324a" font-weight="700" text-anchor="start">Почему в положительном минимуме 104 V &lt; 𝒟</text>
+<path d="M55 116H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="55" y="151" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Три области доказательства</text>
+<text x="55" y="181" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Сечение H + P + z = 1. Запас r ≥ 0 произволен.</text>
+<path d="M634 139V581" fill="none" stroke="#cdd8df" stroke-width="1" />
+<polygon points="85,518 320,229 179,518" fill="#cae7e0" stroke="#15324a" stroke-width="1.5"/>
+<circle cx="176" cy="441" r="17" fill="#006d63"/>
+<text x="176" y="447" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<polygon points="179,518 320,229 437.5,373.5" fill="#e4ecf2" stroke="#15324a" stroke-width="1.5"/>
+<circle cx="313" cy="378" r="17" fill="#15324a"/>
+<text x="313" y="384" font-size="17" fill="white" font-weight="700" text-anchor="middle">2</text>
+<polygon points="179,518 437.5,373.5 555,518" fill="#f8dfcc" stroke="#15324a" stroke-width="1.5"/>
+<circle cx="400" cy="466" r="17" fill="#ad3c23"/>
+<text x="400" y="472" font-size="17" fill="white" font-weight="700" text-anchor="middle">3</text>
+<text x="64" y="535" font-size="18" fill="#15324a" font-weight="700" text-anchor="middle">H</text>
+<text x="320" y="215" font-size="18" fill="#15324a" font-weight="700" text-anchor="middle">P</text>
+<text x="576" y="535" font-size="18" fill="#15324a" font-weight="700" text-anchor="middle">z</text>
+<circle cx="179" cy="518" r="7" fill="#15324a" stroke="white" stroke-width="2"/>
+<path d="M179 526v14h17" fill="none" stroke="#15324a" stroke-width="1.5" />
+<text x="204" y="546" font-size="16" fill="#15324a" font-weight="700" text-anchor="start">(4, 0, 1) / 5</text>
+<text x="55" y="581" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">В областях 1 и 2 достаточно F1 ≥ 0. В области 3 — F1 + 2F2 ≥ 0.</text>
+<text x="672" y="151" font-size="22" fill="#15324a" font-weight="700" text-anchor="start">Поиск коэффициента n</text>
+<text x="672" y="181" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">Проверяем D / E &gt; n только для двух неравенств.</text>
+<text x="672" y="219" font-size="13" fill="#475f73" font-weight="700" text-anchor="start">ШАГ</text>
+<text x="790" y="219" font-size="15" fill="#475f73" font-weight="700" text-anchor="end">n</text>
+<text x="829" y="219" font-size="13" fill="#475f73" font-weight="700" text-anchor="start">РЕЗУЛЬТАТ</text>
+<path d="M662 228H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="252" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">01</text>
+<text x="790" y="252" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">60</text>
+<text x="829" y="252" font-size="17" fill="#006d63" font-weight="500" text-anchor="start">Доказано</text>
+<path d="M662 263H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="287" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">02</text>
+<text x="790" y="287" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">160</text>
+<text x="829" y="287" font-size="17" fill="#ad3c23" font-weight="500" text-anchor="start">Найден контрпример</text>
+<path d="M662 298H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="322" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">03</text>
+<text x="790" y="322" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">110</text>
+<text x="829" y="322" font-size="17" fill="#ad3c23" font-weight="500" text-anchor="start">Найден контрпример</text>
+<path d="M662 333H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="357" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">04</text>
+<text x="790" y="357" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">85</text>
+<text x="829" y="357" font-size="17" fill="#006d63" font-weight="500" text-anchor="start">Доказано</text>
+<path d="M662 368H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="392" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">05</text>
+<text x="790" y="392" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">97,5</text>
+<text x="829" y="392" font-size="17" fill="#006d63" font-weight="500" text-anchor="start">Доказано</text>
+<path d="M662 403H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="427" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">06</text>
+<text x="790" y="427" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">103,7</text>
+<text x="829" y="427" font-size="17" fill="#006d63" font-weight="500" text-anchor="start">Доказано</text>
+<path d="M662 438H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="462" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">07</text>
+<text x="790" y="462" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">106,8</text>
+<text x="829" y="462" font-size="17" fill="#ad3c23" font-weight="500" text-anchor="start">Найден контрпример</text>
+<path d="M662 473H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="497" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">08</text>
+<text x="790" y="497" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">105,2</text>
+<text x="829" y="497" font-size="17" fill="#ad3c23" font-weight="500" text-anchor="start">Найден контрпример</text>
+<path d="M662 508H1145" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="672" y="532" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">09</text>
+<text x="790" y="532" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">104,4</text>
+<text x="829" y="532" font-size="17" fill="#ad3c23" font-weight="500" text-anchor="start">Найден контрпример</text>
+<rect x="660" y="544" width="485" height="33" fill="#d6eee7"/>
+<text x="672" y="567" font-size="15" fill="#475f73" font-weight="500" text-anchor="start">10</text>
+<text x="790" y="567" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">104</text>
+<text x="829" y="567" font-size="17" fill="#006d63" font-weight="700" text-anchor="start">Доказано, грань точна</text>
+<rect x="54" y="612" width="1091" height="79" fill="#e9f0f1"/>
+<text x="73" y="643" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">Точность доказана для пары неравенств. Предельная точка не задаёт физический минимум.</text>
+<text x="73" y="672" font-size="17" fill="#15324a" font-weight="400" text-anchor="start">На пути к ней D / E = 104 + 56t при t &gt; 0, но Z = −3t противоречит уравнениям стационарности.</text>
+</g></svg>
