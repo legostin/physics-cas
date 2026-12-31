@@ -1,0 +1,159 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 2,
+  "denominator": {
+    "status": "proved",
+    "tree": {
+      "leaf": true
+    },
+    "work": {
+      "nodes": 1,
+      "probes": 0
+    }
+  },
+  "direction": "min",
+  "format": "physics-cas/tradeoff/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "denominator": [
+      [
+        "1",
+        2,
+        0,
+        0
+      ],
+      [
+        "2",
+        1,
+        1,
+        0
+      ],
+      [
+        "2",
+        1,
+        0,
+        1
+      ],
+      [
+        "1",
+        0,
+        2,
+        0
+      ],
+      [
+        "2",
+        0,
+        1,
+        1
+      ],
+      [
+        "1",
+        0,
+        0,
+        2
+      ]
+    ],
+    "direction": "min",
+    "mode": "form",
+    "numerator": [
+      [
+        "4",
+        1,
+        1,
+        0
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "status": "optimal",
+  "trace": [
+    {
+      "degree": 2,
+      "result": {
+        "status": "proved",
+        "tree": {
+          "leaf": true
+        },
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        1,
+        0
+      ]
+    }
+  ],
+  "weights": [
+    "1",
+    "1",
+    "1"
+  ],
+  "winner": {
+    "coefficients": [
+      "1",
+      "0"
+    ],
+    "curve": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "difference": [
+      [
+        "4",
+        1,
+        1,
+        0
+      ]
+    ],
+    "monotonicity": {
+      "form": [],
+      "status": "constant"
+    },
+    "section": [
+      [],
+      [
+        [
+          "1",
+          2,
+          0
+        ],
+        [
+          "2",
+          1,
+          1
+        ],
+        [
+          "1",
+          0,
+          2
+        ]
+      ]
+    ],
+    "weights": [
+      1,
+      0
+    ]
+  }
+}

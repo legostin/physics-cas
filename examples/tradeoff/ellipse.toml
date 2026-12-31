@@ -1,0 +1,6 @@
+mode = "form"
+axes = ["x", "y", "E"]
+weights = [1, 1, 1]
+direction = "max"
+numerator = [["4", 1, 1, 0]]
+denominator = [["1", 2, 0, 0], ["-1", 1, 1, 0], ["1", 0, 2, 0], ["1", 0, 0, 2]]

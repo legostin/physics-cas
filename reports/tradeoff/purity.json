@@ -1,0 +1,316 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 2,
+  "denominator": {
+    "status": "proved",
+    "tree": {
+      "leaf": true
+    },
+    "work": {
+      "nodes": 1,
+      "probes": 0
+    }
+  },
+  "direction": "min",
+  "format": "physics-cas/tradeoff/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "denominator": [
+      [
+        "1",
+        2,
+        0,
+        0
+      ],
+      [
+        "2",
+        1,
+        1,
+        0
+      ],
+      [
+        "2",
+        1,
+        0,
+        1
+      ],
+      [
+        "1",
+        0,
+        2,
+        0
+      ],
+      [
+        "2",
+        0,
+        1,
+        1
+      ],
+      [
+        "1",
+        0,
+        0,
+        2
+      ]
+    ],
+    "direction": "min",
+    "mode": "form",
+    "numerator": [
+      [
+        "1",
+        2,
+        0,
+        0
+      ],
+      [
+        "1",
+        0,
+        2,
+        0
+      ],
+      [
+        "1",
+        0,
+        0,
+        2
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "status": "optimal",
+  "trace": [
+    {
+      "degree": 2,
+      "result": {
+        "point": [
+          1,
+          1,
+          1
+        ],
+        "status": "counterexample",
+        "value": "-2",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        1,
+        0
+      ]
+    },
+    {
+      "degree": 2,
+      "result": {
+        "point": [
+          1,
+          1,
+          1
+        ],
+        "status": "counterexample",
+        "value": "-2",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        0,
+        1
+      ]
+    },
+    {
+      "degree": 2,
+      "result": {
+        "status": "proved",
+        "tree": {
+          "left": {
+            "leaf": true
+          },
+          "ray": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "right": {
+            "leaf": true
+          }
+        },
+        "work": {
+          "nodes": 3,
+          "probes": 1
+        }
+      },
+      "weights": [
+        1,
+        1
+      ]
+    }
+  ],
+  "weights": [
+    "1",
+    "1",
+    "1"
+  ],
+  "winner": {
+    "coefficients": [
+      "1/2",
+      "1/2"
+    ],
+    "curve": [
+      [
+        "1/2",
+        "-1",
+        "3/2"
+      ],
+      [
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "difference": [
+      [
+        "1/2",
+        2,
+        0,
+        0
+      ],
+      [
+        "-1",
+        1,
+        1,
+        0
+      ],
+      [
+        "1/2",
+        0,
+        2,
+        0
+      ]
+    ],
+    "monotonicity": {
+      "examples": {
+        "fall": [
+          4,
+          0,
+          3,
+          1
+        ],
+        "rise": [
+          3,
+          1,
+          2,
+          2
+        ]
+      },
+      "form": [
+        [
+          "1",
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          "-1/2",
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          "-1/2",
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          "-2",
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "nondecreasing": {
+        "point": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "status": "counterexample",
+        "value": "-1",
+        "work": {
+          "nodes": 1,
+          "probes": 1
+        }
+      },
+      "nonincreasing": {
+        "point": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "status": "counterexample",
+        "value": "-2",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "status": "nonmonotone"
+    },
+    "section": [
+      [
+        [
+          "1/2",
+          2,
+          0
+        ],
+        [
+          "1",
+          0,
+          2
+        ]
+      ],
+      [
+        [
+          "1",
+          2,
+          0
+        ],
+        [
+          "2",
+          1,
+          1
+        ],
+        [
+          "1",
+          0,
+          2
+        ]
+      ]
+    ],
+    "weights": [
+      1,
+      1
+    ]
+  }
+}

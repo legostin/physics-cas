@@ -1,0 +1,265 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 2,
+  "denominator": {
+    "status": "proved",
+    "tree": {
+      "left": {
+        "leaf": true
+      },
+      "ray": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "right": {
+        "leaf": true
+      }
+    },
+    "work": {
+      "nodes": 3,
+      "probes": 1
+    }
+  },
+  "direction": "max",
+  "format": "physics-cas/tradeoff/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "denominator": [
+      [
+        "1",
+        2,
+        0,
+        0
+      ],
+      [
+        "-1",
+        1,
+        1,
+        0
+      ],
+      [
+        "1",
+        0,
+        2,
+        0
+      ],
+      [
+        "1",
+        0,
+        0,
+        2
+      ]
+    ],
+    "direction": "max",
+    "mode": "form",
+    "numerator": [
+      [
+        "4",
+        1,
+        1,
+        0
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "status": "optimal",
+  "trace": [
+    {
+      "degree": 4,
+      "result": {
+        "point": [
+          1,
+          1,
+          1
+        ],
+        "status": "counterexample",
+        "value": "-20",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        1,
+        0
+      ]
+    },
+    {
+      "degree": 4,
+      "result": {
+        "point": [
+          1,
+          1,
+          1
+        ],
+        "status": "counterexample",
+        "value": "-20",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        0,
+        1
+      ]
+    },
+    {
+      "degree": 4,
+      "result": {
+        "status": "proved",
+        "tree": {
+          "left": {
+            "leaf": true
+          },
+          "ray": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "right": {
+            "leaf": true
+          }
+        },
+        "work": {
+          "nodes": 3,
+          "probes": 3
+        }
+      },
+      "weights": [
+        1,
+        1
+      ]
+    }
+  ],
+  "weights": [
+    "1",
+    "1",
+    "1"
+  ],
+  "winner": {
+    "coefficients": [
+      "1/2",
+      "1/2"
+    ],
+    "curve": [
+      [
+        "1",
+        "-2",
+        "1"
+      ],
+      [
+        "1/4",
+        "-1/2",
+        "5/4"
+      ]
+    ],
+    "difference": [
+      [
+        "1",
+        4,
+        0,
+        0
+      ],
+      [
+        "-2",
+        2,
+        2,
+        0
+      ],
+      [
+        "1",
+        2,
+        0,
+        2
+      ],
+      [
+        "-2",
+        1,
+        1,
+        2
+      ],
+      [
+        "1",
+        0,
+        4,
+        0
+      ],
+      [
+        "1",
+        0,
+        2,
+        2
+      ]
+    ],
+    "monotonicity": {
+      "form": [
+        [
+          "1",
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          "1",
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "nonincreasing": {
+        "status": "proved",
+        "tree": {
+          "leaf": true
+        },
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "status": "nonincreasing"
+    },
+    "section": [
+      [
+        [
+          "1",
+          2,
+          0
+        ]
+      ],
+      [
+        [
+          "1/4",
+          2,
+          0
+        ],
+        [
+          "1",
+          0,
+          2
+        ]
+      ]
+    ],
+    "weights": [
+      1,
+      1
+    ]
+  }
+}

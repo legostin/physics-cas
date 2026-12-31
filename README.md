@@ -8,6 +8,12 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+[Режим tradeoff](docs/tradeoff.md) ищет, как граница одной величины зависит
+от другой. В [исследовании 115](research/115-tradeoff.md) получены
+[ограничения на калибровочную связь и массу Планка](reports/tradeoff/window.svg)
+через вакуумную энергию и размеры дополнительных измерений. Вывод относится
+к ведущему потенциалу одной модели M-теории.
+
 [Режим ratio](docs/ratio.md) ищет точную нижнюю грань отношения
 при полиномиальных ограничениях. В [исследовании 114](research/114-ratio.md)
 он нашёл число 104 и [разбиение на три области](reports/ratio/cones.svg).
@@ -887,6 +893,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как найти зависимость одной границы от другой величины
+
+~~~sh
+uv run --locked python -m physics_cas tradeoff examples/tradeoff/contrast.toml
+uv run --locked python -m physics_cas tradeoff --resume reports/tradeoff/contrast.json --read examples/tradeoff/low.toml
+uv run --locked python -m physics_cas tradeoff --replay reports/tradeoff/demo.json --verify
+scripts/tradeoff --replay
+~~~
+
+В [задаче об интерференции](examples/tradeoff/contrast.toml) получаем
+[точный максимум](examples/tradeoff/contrast.lean) при любой доле фона.
+Тот же поиск находит [энергетическое ограничение на связь](research/115-tradeoff.md)
+для всех положительных минимумов ведущего потенциала.
 
 ## Как найти точную нижнюю грань отношения
 

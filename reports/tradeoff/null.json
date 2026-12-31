@@ -1,0 +1,79 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 2,
+  "denominator": {
+    "point": [
+      1,
+      1,
+      0
+    ],
+    "status": "counterexample",
+    "value": "0",
+    "work": {
+      "nodes": 1,
+      "probes": 1
+    }
+  },
+  "direction": "max",
+  "format": "physics-cas/tradeoff/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "denominator": [
+      [
+        "1",
+        2,
+        0,
+        0
+      ],
+      [
+        "-2",
+        1,
+        1,
+        0
+      ],
+      [
+        "1",
+        0,
+        2,
+        0
+      ],
+      [
+        "1",
+        0,
+        0,
+        2
+      ]
+    ],
+    "direction": "max",
+    "mode": "form",
+    "numerator": [
+      [
+        "4",
+        1,
+        1,
+        0
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "status": "nonpositive",
+  "trace": [],
+  "weights": [
+    "1",
+    "1",
+    "1"
+  ],
+  "winner": null
+}

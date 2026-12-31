@@ -1,0 +1,65 @@
+{
+  "at_least_one_over_190_from_lower_endpoints": 108,
+  "digests": {
+    "census_proof.csv": "fb64a0179262c1a943fcb5cc421e19e6624a7efcca0184e72ea732daa7977664",
+    "minima.csv": "b1f4b3f205945e81fc763e5e7e2a3409ef76087f08154ec4a5459767a6c9c783",
+    "other_minima.csv": "f62cf33956cbaaa9d34e20bad0f6de8f10768ad879d03f551927b8e6d29165ae"
+  },
+  "max_r": {
+    "bound": "12.92189172",
+    "key": [
+      89,
+      1,
+      67526,
+      5
+    ],
+    "r": "0.005986913543",
+    "s": "15.99284095",
+    "slack": "3.070949236"
+  },
+  "max_relative_energy_discrepancy_below": "1e-8",
+  "max_s": {
+    "bound": "12.92189172",
+    "key": [
+      89,
+      1,
+      67526,
+      5
+    ],
+    "r": "0.005986913543",
+    "s": "15.99284095",
+    "slack": "3.070949236"
+  },
+  "max_scaled_stationarity_residual_below": "5e-7",
+  "min_s": {
+    "bound": "12.00484596",
+    "key": [
+      9,
+      -9,
+      8874,
+      5
+    ],
+    "r": "3.387425999e-05",
+    "s": "14.73246663",
+    "slack": "2.727620676"
+  },
+  "min_slack": {
+    "bound": "12.37455084",
+    "key": [
+      1,
+      -9,
+      9962,
+      5
+    ],
+    "r": "0.002540418678",
+    "s": "15.03010873",
+    "slack": "2.655557889"
+  },
+  "revision": "80f0df3b606fdd07e9d58bbf076a38b82a74aac6",
+  "rows": 18379,
+  "scope": "Floating-point comparison of rounded tabulated fields. No revalidation of the census, box centres, lattice sums or Hessians.",
+  "six_times_tilt": {
+    "-1": 351,
+    "5": 18028
+  }
+}

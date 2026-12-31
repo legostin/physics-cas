@@ -1,0 +1,183 @@
+{
+  "axes": [
+    "x",
+    "y",
+    "E"
+  ],
+  "degree": 1,
+  "denominator": {
+    "status": "proved",
+    "tree": {
+      "leaf": true
+    },
+    "work": {
+      "nodes": 1,
+      "probes": 0
+    }
+  },
+  "direction": "max",
+  "format": "physics-cas/tradeoff/1",
+  "input": {
+    "axes": [
+      "x",
+      "y",
+      "E"
+    ],
+    "denominator": [
+      [
+        "2",
+        1,
+        0,
+        0
+      ],
+      [
+        "2",
+        0,
+        1,
+        0
+      ],
+      [
+        "2",
+        0,
+        0,
+        1
+      ]
+    ],
+    "direction": "max",
+    "mode": "form",
+    "numerator": [
+      [
+        "1",
+        1,
+        0,
+        0
+      ],
+      [
+        "2",
+        0,
+        0,
+        1
+      ]
+    ],
+    "weights": [
+      1,
+      1,
+      1
+    ]
+  },
+  "status": "optimal",
+  "trace": [
+    {
+      "degree": 1,
+      "result": {
+        "status": "proved",
+        "tree": {
+          "leaf": true
+        },
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "weights": [
+        1,
+        0
+      ]
+    }
+  ],
+  "weights": [
+    "1",
+    "1",
+    "1"
+  ],
+  "winner": {
+    "coefficients": [
+      "1",
+      "0"
+    ],
+    "curve": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "0"
+      ]
+    ],
+    "difference": [
+      [
+        "1",
+        0,
+        1,
+        0
+      ]
+    ],
+    "monotonicity": {
+      "form": [
+        [
+          "-2",
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "nondecreasing": {
+        "status": "proved",
+        "tree": {
+          "leaf": true
+        },
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "nonincreasing": {
+        "point": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "status": "counterexample",
+        "value": "-2",
+        "work": {
+          "nodes": 1,
+          "probes": 0
+        }
+      },
+      "status": "nondecreasing"
+    },
+    "section": [
+      [
+        [
+          "1",
+          1,
+          0
+        ],
+        [
+          "2",
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          "2",
+          1,
+          0
+        ],
+        [
+          "2",
+          0,
+          1
+        ]
+      ]
+    ],
+    "weights": [
+      1,
+      0
+    ]
+  }
+}

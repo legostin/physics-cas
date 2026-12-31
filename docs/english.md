@@ -106,6 +106,8 @@ scripts/origin --replay
 
 [Ratio](ratio.md) optimises linear ratios subject to one or two strict homogeneous tests. [Study 114 in English](../research/notes/ratio-en.md) proves $104V<\mathcal D$ in the same leading potential. The [formal proof](../examples/ratio/demo.lean) separates the physical bound from sharpness for the two cubics.
 
+[Tradeoff](tradeoff.md) finds sharp conditional extrema of rational observables. [Study 115 in English](../research/notes/tradeoff-en.md) bounds the wall coupling and Planck scale in terms of the vacuum energy and internal lengths. The [proof](../examples/tradeoff/demo.lean) is independent of [the comparison with 18,379 tabulated minima](../reports/tradeoff/census.json).
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -1,0 +1,83 @@
+[[steps]]
+name = "demo"
+run = "tradeoff"
+file = "../tradeoff/demo.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "contrast"
+run = "tradeoff"
+file = "../tradeoff/contrast.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "purity"
+run = "tradeoff"
+file = "../tradeoff/purity.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "source"
+run = "tradeoff"
+file = "../tradeoff/source.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "trio"
+run = "tradeoff"
+file = "../tradeoff/trio.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "ellipse"
+run = "tradeoff"
+file = "../tradeoff/ellipse.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "low"
+observe = "contrast"
+file = "../tradeoff/low.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "corners"
+observe = "contrast"
+file = "../tradeoff/corners.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "stopped"
+observe = "contrast"
+file = "../tradeoff/stopped.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "weight"
+observe = "purity"
+file = "../tradeoff/weight.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "null"
+observe = "ellipse"
+file = "../tradeoff/null.toml"
+[steps.expect]
+status = "nonpositive"
+
+[[steps]]
+name = "blank"
+observe = "ellipse"
+file = "../tradeoff/blank.toml"
+[steps.expect]
+status = "unresolved"
