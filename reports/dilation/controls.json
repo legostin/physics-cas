@@ -1,0 +1,92 @@
+{
+  "independent": {
+    "middle": {
+      "at_center": "1.64521881051091827879",
+      "correction_slopes": [
+        "-19",
+        "-53/3"
+      ],
+      "curvature_agreement": "1e-10",
+      "flux": [
+        -1,
+        1,
+        79858
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "1.70131e-34",
+      "second_derivative_relative_to_value": "1e-6"
+    },
+    "origin": {
+      "at_center": "70.1879963487430200094",
+      "correction_slopes": [
+        "-19",
+        "-53/3"
+      ],
+      "curvature_agreement": "1e-10",
+      "flux": [
+        1,
+        1,
+        79966
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.46132e-34",
+      "second_derivative_relative_to_value": "1e-6"
+    },
+    "small": {
+      "at_center": "0.00614497676588593305212",
+      "correction_slopes": [
+        "-19",
+        "-53/3"
+      ],
+      "curvature_agreement": "1e-10",
+      "flux": [
+        -101,
+        1,
+        64466
+      ],
+      "independent_gradient_below": "1e-11",
+      "max_value_or_gradient_difference": "8.8423e-34",
+      "second_derivative_relative_to_value": "1e-6"
+    }
+  },
+  "middle_over_small_energy": [
+    "5354678701613/20000000000",
+    "26773393508109/100000000000"
+  ],
+  "primitive_radius_five": {
+    "both": 0,
+    "bulk": 0,
+    "demo": 3,
+    "wall": 2
+  },
+  "relative_to_origin": {
+    "middle": {
+      "energy": [
+        "2344017347/100000000000",
+        "586004337/25000000000"
+      ],
+      "gauge_squared": [
+        "108148159053/100000000000",
+        "54074079527/50000000000"
+      ],
+      "planck_squared": [
+        "4585168057/5000000000",
+        "91703361141/100000000000"
+      ]
+    },
+    "small": {
+      "energy": [
+        "350201/4000000000",
+        "4377513/50000000000"
+      ],
+      "gauge_squared": [
+        "26140997657/25000000000",
+        "104563990629/100000000000"
+      ],
+      "planck_squared": [
+        "93860646083/100000000000",
+        "23465161521/25000000000"
+      ]
+    }
+  }
+}

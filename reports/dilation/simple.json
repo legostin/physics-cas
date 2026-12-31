@@ -1,0 +1,77 @@
+{
+  "basis": [
+    0,
+    1
+  ],
+  "candidates": 1,
+  "format": "physics-cas/dilation/1",
+  "input": {
+    "mode": "search",
+    "negative": [
+      3
+    ],
+    "nuisance": [
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "positive": [
+      4
+    ],
+    "probes": [
+      [
+        "3/2"
+      ],
+      [
+        2
+      ],
+      [
+        -1
+      ]
+    ]
+  },
+  "inverse": [
+    [
+      "1"
+    ]
+  ],
+  "lines": [
+    {
+      "direction": [
+        1
+      ],
+      "energy_coefficient": "2",
+      "powers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "3/2",
+        "2",
+        "-1"
+      ],
+      "ratio_floor": "1/3",
+      "residues": [
+        "0",
+        "0",
+        "2",
+        "6",
+        "-1/4",
+        "0",
+        "6"
+      ],
+      "rhs": [
+        1
+      ],
+      "roots": [
+        "1",
+        "2"
+      ]
+    }
+  ],
+  "rejected": [],
+  "status": "separated"
+}

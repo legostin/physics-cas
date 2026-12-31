@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">Калибровочная связь и энергия трёх минимумов</title>
+<desc id="d">Ведущий потенциал. Энергии занимают четыре порядка величины. Квадрат калибровочной связи отличается менее чем на девять процентов от исходного примера.</desc>
+<rect width="1200" height="720" fill="#fbfcfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="56" y="51" font-size="32" fill="#15324a" font-weight="700" text-anchor="start">Энергия и калибровочная связь в одном минимуме</text>
+<text x="57" y="89" font-size="21" fill="#475f73" font-weight="400" text-anchor="start">Три набора квантованных потоков в ведущем потенциале M-теории</text>
+<path d="M56 114H1144" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="57" y="153" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">Сектор</text>
+<text x="352" y="153" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">Энергия в 10⁻³⁶ M₄⁴</text>
+<text x="869" y="153" font-size="20" fill="#15324a" font-weight="700" text-anchor="start">Изменение g₄²</text>
+<text x="57" y="183" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Потоки (x, y, G)</text>
+<text x="352" y="183" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">Логарифмическая шкала</text>
+<text x="869" y="183" font-size="16" fill="#475f73" font-weight="400" text-anchor="start">От исходного значения</text>
+<path d="M352 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="352" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">0,001</text>
+<path d="M438 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="438" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">0,01</text>
+<path d="M524 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="524" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">0,1</text>
+<path d="M610 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="610" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">1</text>
+<path d="M696 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="696" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">10</text>
+<path d="M782 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="782" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">100</text>
+<path d="M870 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="870" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">0 %</text>
+<path d="M998 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="998" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">5 %</text>
+<path d="M1126 216V488" fill="none" stroke="#cdd8df" stroke-width="1" />
+<text x="1126" y="516" font-size="16" fill="#475f73" font-weight="400" text-anchor="middle">10 %</text>
+<text x="57" y="256" font-size="19" fill="#15324a" font-weight="700" text-anchor="start">Исходный пример</text>
+<text x="57" y="284" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">(1, 1, 79966)</text>
+<path d="M352 262H782" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<circle cx="768.78" cy="262" r="7" fill="#15324a"/>
+<text x="752.78" y="252" font-size="18" fill="#15324a" font-weight="700" text-anchor="end">70,188</text>
+<path d="M870 262H1126" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<rect x="870" y="258" width="0.0" height="8" fill="#15324a"/>
+<circle cx="870.0" cy="262" r="6" fill="#15324a"/>
+<text x="870" y="248" font-size="18" fill="#15324a" font-weight="700" text-anchor="start">0 %</text>
+<text x="57" y="351" font-size="19" fill="#475f73" font-weight="700" text-anchor="start">Исследование 108</text>
+<text x="57" y="379" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">(−1, 1, 79858)</text>
+<path d="M352 357H782" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<circle cx="628.6" cy="357" r="7" fill="#475f73"/>
+<text x="644.6" y="347" font-size="18" fill="#475f73" font-weight="700" text-anchor="start">1,6452</text>
+<path d="M870 357H1126" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<rect x="870" y="353" width="208.58999999999992" height="8" fill="#475f73"/>
+<circle cx="1078.59" cy="357" r="6" fill="#475f73"/>
+<text x="870" y="343" font-size="18" fill="#475f73" font-weight="700" text-anchor="start">+8,15 %</text>
+<text x="57" y="446" font-size="19" fill="#006d63" font-weight="700" text-anchor="start">Исследование 109</text>
+<text x="57" y="474" font-size="17" fill="#475f73" font-weight="400" text-anchor="start">(−101, 1, 64466)</text>
+<path d="M352 452H782" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<circle cx="419.81" cy="452" r="7" fill="#006d63"/>
+<text x="435.81" y="442" font-size="18" fill="#006d63" font-weight="700" text-anchor="start">0,006145</text>
+<path d="M870 452H1126" fill="none" stroke="#cdd8df" stroke-width="1.5" />
+<rect x="870" y="448" width="116.84000000000003" height="8" fill="#006d63"/>
+<circle cx="986.84" cy="452" r="6" fill="#006d63"/>
+<text x="870" y="438" font-size="18" fill="#006d63" font-weight="700" text-anchor="start">+4,56 %</text>
+<rect x="56" y="550" width="1088" height="119" fill="#e7f3f0"/>
+<text x="80" y="588" font-size="22" fill="#006d63" font-weight="700" text-anchor="start">Положительная энергия уменьшилась ещё в 267,7 раза</text>
+<text x="80" y="622" font-size="18" fill="#15324a" font-weight="400" text-anchor="start">Знак самой малой энергии чувствителен к поправкам порядка 0,069 миллионной доли</text>
+<text x="80" y="647" font-size="18" fill="#15324a" font-weight="400" text-anchor="start">местного вклада Казимира. Неизвестные поправки в интервалы не входят.</text>
+</g></svg>

@@ -1,0 +1,5 @@
+mode = "search"
+nuisance = [[1], [2]]
+negative = [3]
+positive = [4]
+probes = [["3/2"], [2], [-1]]

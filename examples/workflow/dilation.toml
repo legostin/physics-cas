@@ -1,0 +1,62 @@
+[[steps]]
+name = "demo"
+run = "dilation"
+file = "../dilation/demo.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "simple"
+run = "dilation"
+file = "../dilation/simple.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "origin"
+run = "dilation"
+file = "../dilation/origin.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "bulk"
+observe = "demo"
+file = "../dilation/bulk.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "wall"
+observe = "demo"
+file = "../dilation/wall.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "both"
+observe = "demo"
+file = "../dilation/both.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "inside"
+observe = "simple"
+file = "../dilation/inside.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "middle"
+observe = "origin"
+file = "../dilation/middle.toml"
+[steps.expect]
+status = "minimum"
+
+[[steps]]
+name = "small"
+observe = "origin"
+file = "../dilation/small.toml"
+[steps.expect]
+status = "minimum"

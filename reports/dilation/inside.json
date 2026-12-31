@@ -1,0 +1,55 @@
+{
+  "basis": [
+    0,
+    1
+  ],
+  "candidates": 1,
+  "format": "physics-cas/dilation/1",
+  "input": {
+    "mode": "search",
+    "negative": [
+      3
+    ],
+    "nuisance": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        "3/2"
+      ]
+    ],
+    "positive": [
+      4
+    ],
+    "probes": [
+      [
+        "3/2"
+      ],
+      [
+        2
+      ],
+      [
+        -1
+      ]
+    ]
+  },
+  "inverse": [
+    [
+      "1"
+    ]
+  ],
+  "lines": [],
+  "rejected": [
+    {
+      "rhs": [
+        1
+      ],
+      "row": 2,
+      "value": "1/2"
+    }
+  ],
+  "status": "unresolved"
+}

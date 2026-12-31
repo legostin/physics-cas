@@ -92,6 +92,8 @@ scripts/origin --replay
 
 [Flux](flux.md) tests quantised sectors in the [twist-four example](https://arxiv.org/abs/2612.30255). [Study 108](../research/108-flux.md) finds a local minimum at about $1.64521881051\times10^{-36}M_4^4$ between two levels of the authors’ single-flux scan. The [period note](../research/notes/flux-periods.md) gives a conditional extension of the graph argument. The [local verification](../research/notes/flux-verification.md) includes the infinite sum and eleven mean fields. It leaves corrections in the new sector open.
 
+[Dilation](dilation.md) searches for a direction that cancels unknown powers in the second variation. [Study 109](../research/109-dilation.md) gives a [Lean proof](../PhysicsCAS/Dilation.lean) of $3/4<a/\ell_B<1$ at any nonnegative local minimum of the leading twist-four potential. It bounds the wall coupling in the unwarped action convention. A [quantised example](../reports/dilation/small.json) has positive vacuum energy about $6.145\times 10^{-39}M_4^4$, sensitive to uncomputed corrections. The results cover this model and do not establish scientific priority.
+
 ## Discovering laws from measurement tables
 
 ~~~sh
