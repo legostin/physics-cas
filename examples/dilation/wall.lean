@@ -120,7 +120,7 @@ private theorem check12 : claim12 := by
 def claim13 : Prop :=
   (1:ℚ)*(0:ℚ) + (1:ℚ)*(1:ℚ) + (6:ℚ)*(0:ℚ) = (1:ℚ) ∧
   ((1:ℚ)-(1:ℚ))*((1:ℚ)-(3:ℚ)) = (0:ℚ) ∧
-  (1:ℚ) = (1:ℚ) ∨ (1:ℚ) = (3:ℚ)
+  ((1:ℚ) = (1:ℚ) ∨ (1:ℚ) = (3:ℚ))
 
 private theorem check13 : claim13 := by
   unfold claim13
@@ -143,7 +143,7 @@ private theorem check15 : claim15 := by
 def claim16 : Prop :=
   (1:ℚ)*(0:ℚ) + (3:ℚ)*(1:ℚ) + (7:ℚ)*(0:ℚ) = (3:ℚ) ∧
   ((3:ℚ)-(1:ℚ))*((3:ℚ)-(3:ℚ)) = (0:ℚ) ∧
-  (3:ℚ) = (1:ℚ) ∨ (3:ℚ) = (3:ℚ)
+  ((3:ℚ) = (1:ℚ) ∨ (3:ℚ) = (3:ℚ))
 
 private theorem check16 : claim16 := by
   unfold claim16

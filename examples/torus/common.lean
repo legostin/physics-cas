@@ -10,7 +10,7 @@ set_option maxRecDepth 12000
 open Matrix
 
 def claim0 : Prop :=
-  0 < (1/10:ℚ) ∨ 0 < (2/5:ℚ) ∧
+  (0 < (1/10:ℚ) ∨ 0 < (2/5:ℚ)) ∧
   (1/10:ℚ) < 1 ∧
   (2/5:ℚ) < 1
 

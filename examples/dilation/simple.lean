@@ -25,7 +25,7 @@ private theorem check1 : claim1 := by
 
 def claim2 : Prop :=
   ((1:ℚ)-(1:ℚ))*((1:ℚ)-(2:ℚ)) = (0:ℚ) ∧
-  (1:ℚ) = (1:ℚ) ∨ (1:ℚ) = (2:ℚ)
+  ((1:ℚ) = (1:ℚ) ∨ (1:ℚ) = (2:ℚ))
 
 private theorem check2 : claim2 := by
   unfold claim2
@@ -34,7 +34,7 @@ private theorem check2 : claim2 := by
 def claim3 : Prop :=
   (2:ℚ)*(1:ℚ) = (2:ℚ) ∧
   ((2:ℚ)-(1:ℚ))*((2:ℚ)-(2:ℚ)) = (0:ℚ) ∧
-  (2:ℚ) = (1:ℚ) ∨ (2:ℚ) = (2:ℚ)
+  ((2:ℚ) = (1:ℚ) ∨ (2:ℚ) = (2:ℚ))
 
 private theorem check3 : claim3 := by
   unfold claim3

@@ -38,8 +38,22 @@ def rat(x):
     return f"({x}:ℚ)"
 
 
+def conjunction(checks):
+    """Keep each arithmetic obligation inside its own logical scope.
+
+    Lean parses A ∧ B ∨ C as (A ∧ B) ∨ C. A successful proof of C
+    alone would therefore leave A unchecked. Keep the compact format
+    for lists of numeric comparisons, including nested conjunctions.
+    """
+    low = ("∨", "\\/", "→", "->", "↔", "∀", "∃", "if ", "let ", "match ", "fun ")
+    items = list(checks)
+    if len(items) == 1:
+        return items[0]
+    return " ∧\n  ".join(f"({t})" if any(k in t for k in low) else t for t in items)
+
+
 def claim(proof, checks):
-    z = " ∧\n  ".join(checks)
+    z = conjunction(checks)
     if z and z not in proof.checked:
         proof.claim(z, "decide +kernel")
         proof.checked.add(z)
