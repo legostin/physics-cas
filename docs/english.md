@@ -17,6 +17,13 @@ scripts/prolong --replay
 scripts/crossing --replay
 ```
 
+[Axial waves](../research/notes/axial-waves.md) removes the plane assumption on **both** Maxwell fields when $Q_{xz}=Q_{yz}=0$. With two moving profiles and a separate free scalar for each square the exact minimum is two for $Q_{zz}=0$ and three otherwise. The [trace command](trace.md) projects the hidden amplitudes and tests every resulting branch against a supplied conservation law. The [generated proof](../PhysicsCAS/TraceWave.lean) starts from the six input equations. Its [application](../PhysicsCAS/TraceAxial.lean) recovers the obstruction from the normalized Maxwell and scalar equations.
+
+~~~sh
+uv run --locked python -m physics_cas trace examples/trace/wave.toml --verify
+scripts/trace --replay
+~~~
+
 [Independent scalars](../research/notes/independent-scalars.md) treats two Maxwell squares with separately chosen denominators. In the plane model, allowing an arbitrary finite sum of separated products in each denominator still forces a vanishing longitudinal column. Exempting one denominator permits a nonzero longitudinal diagonal. The `separate` command infers constant weights and parameter constraints from rational maps of two varying profiles.
 
 ~~~sh

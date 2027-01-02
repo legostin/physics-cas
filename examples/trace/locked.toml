@@ -1,0 +1,9 @@
+phase = "k"
+hidden = ["x"]
+speed = "2*k"
+growth = "-1"
+flux = "x"
+observable = "x"
+
+[equations]
+profile = "x^2-k"

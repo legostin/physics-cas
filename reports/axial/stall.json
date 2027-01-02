@@ -1,0 +1,61 @@
+{
+  "conditions": [
+    {
+      "factor": "k",
+      "reason": "stationary",
+      "witness": [
+        "2"
+      ]
+    },
+    {
+      "factor": "k**2 + 1",
+      "reason": "regular",
+      "witness": [
+        "2",
+        "2",
+        "-k"
+      ]
+    }
+  ],
+  "exceptions": "k",
+  "flux": {
+    "columns": 3,
+    "highest_power": 0,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "k*(k**2 + 1)",
+    "rank": 3,
+    "rows": 3
+  },
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 4,
+  "input": {
+    "equations": {
+      "profile": "k*(1+k^2)"
+    },
+    "flux": "x",
+    "growth": "-1",
+    "hidden": [
+      "x"
+    ],
+    "observable": "x",
+    "phase": "k",
+    "speed": "2*k"
+  },
+  "mode": "flux",
+  "observable": {
+    "columns": 3,
+    "highest_power": 0,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "k*(k**2 + 1)",
+    "rank": 3,
+    "rows": 3
+  },
+  "order": 2,
+  "power": 1,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "exceptional"
+}

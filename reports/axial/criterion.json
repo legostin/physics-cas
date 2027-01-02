@@ -1,0 +1,27 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "module": "PhysicsCAS.Trace",
+  "scope": "Local single-target Lean export. No independent statement comparison or Landrun.",
+  "sources": {
+    "PhysicsCAS.CrossBase": "ca480866eb020e389446b4a43db3e7f4ca9442d622840bccbc670894c8cb3810",
+    "PhysicsCAS.SeparateHorner": "65920d4b4272e3af6c1814fe62b704f0d131999cedd128cbd59f51ff44f5dc3e",
+    "PhysicsCAS.Trace": "79bdcdf4cb739864e9b50c36fa4cb4846f8aeb68f8907d051d16fcd5900d048d"
+  },
+  "stream": {
+    "bytes": 10174735,
+    "lines": 194364,
+    "sha256": "57ee84c4c049f5fb3a921d90d961a797ce1bf1d8b131a7fbb4bca7e2b310b316"
+  },
+  "theorem": "Cross.Trace.criterion",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "flux": {
+    "columns": 3,
+    "highest_power": 2,
+    "multipliers": {},
+    "polynomial": null,
+    "rank": 0,
+    "rows": 0
+  },
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 4,
+  "input": {
+    "equations": {},
+    "flux": "x",
+    "growth": "-1",
+    "hidden": [
+      "x"
+    ],
+    "observable": "x",
+    "phase": "k",
+    "speed": "2*k"
+  },
+  "mode": "limit",
+  "observable": {
+    "columns": 3,
+    "highest_power": 2,
+    "multipliers": {},
+    "polynomial": null,
+    "rank": 0,
+    "rows": 0
+  },
+  "order": 2,
+  "power": 1,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "unresolved"
+}

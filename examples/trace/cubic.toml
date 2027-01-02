@@ -1,0 +1,7 @@
+growth = "1/2"
+order = 3
+speed = "(k*k+2)/3"
+guard = "k*(2*k*k+9*k+4)"
+
+[equations]
+profile = "x^3-k"

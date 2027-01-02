@@ -1,0 +1,17 @@
+phase = "k"
+hidden = ["x", "y", "z", "d", "a"]
+speed = "k*(k+2)/2"
+growth = "1"
+guard = "k"
+power = 2
+flux = "a+d"
+observable = "x+2*y+z"
+degree = 4
+
+[equations]
+a = "(1-k)*(a^2-z)-a"
+b = "(2*(1-k)*a-1)*x-(2*(1-k)*d-k^2)*y"
+c = "(2*(1-k)*a-1)*y-(2*(1-k)*d-k^2)*z"
+d = "(1-k)*(x-d^2)+k*k*d+k*k*(1+k)/4"
+e = "(4*a-4*d-k)*(d+k*a)-4*(y+k*z-x-k*y)"
+f = "x*z-y^2"

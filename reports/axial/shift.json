@@ -1,0 +1,69 @@
+{
+  "branches": [
+    {
+      "derivative": "-2*k - 2*value**2",
+      "factor": "-k + value**2",
+      "multiplicity": 1,
+      "result": "removed",
+      "witness": [
+        "4*k",
+        "-2",
+        "-1"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "factor": "k",
+      "reason": "stationary",
+      "witness": [
+        "2"
+      ]
+    }
+  ],
+  "content": "1",
+  "exceptions": "k",
+  "flux": {
+    "columns": 5,
+    "highest_power": 2,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "-k + value**2",
+    "rank": 3,
+    "rows": 3
+  },
+  "flux_coefficient": "1",
+  "flux_index": 2,
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 4,
+  "input": {
+    "equations": {
+      "profile": "x^2-k"
+    },
+    "flux": "x",
+    "growth": "1",
+    "hidden": [
+      "x"
+    ],
+    "observable": "x",
+    "phase": "k",
+    "speed": "2*k"
+  },
+  "mode": "trace",
+  "observable": {
+    "columns": 5,
+    "highest_power": 2,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "-k + value**2",
+    "rank": 3,
+    "rows": 3
+  },
+  "order": 2,
+  "power": 1,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "exceptional",
+  "survivors": "1"
+}

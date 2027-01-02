@@ -1,0 +1,11 @@
+phase = "k"
+hidden = ["x"]
+speed = "2*k*(1-k)"
+growth = "k-1"
+flux = "x+x^2"
+observable = "x"
+guard = "k*(1-k)"
+power = 2
+
+[equations]
+profile = "x^2-k"

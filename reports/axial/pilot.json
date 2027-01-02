@@ -1,0 +1,50 @@
+{
+  "flux": {
+    "columns": 44,
+    "highest_power": 2,
+    "multipliers": {},
+    "polynomial": null,
+    "rank": 31,
+    "rows": 33
+  },
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 3,
+  "input": {
+    "degree": 3,
+    "equations": {
+      "a": "(1-k)*(a^2-z)-a",
+      "b": "(2*(1-k)*a-1)*x-(2*(1-k)*d-k^2)*y",
+      "c": "(2*(1-k)*a-1)*y-(2*(1-k)*d-k^2)*z",
+      "d": "(1-k)*(x-d^2)+k*k*d+k*k*(1+k)/4",
+      "e": "(4*a-4*d-k)*(d+k*a)-4*(y+k*z-x-k*y)",
+      "f": "x*z-y^2"
+    },
+    "flux": "a+d",
+    "growth": "1",
+    "guard": "k",
+    "hidden": [
+      "x",
+      "y",
+      "z",
+      "d",
+      "a"
+    ],
+    "observable": "x+2*y+z",
+    "phase": "k",
+    "power": 2,
+    "speed": "k*(k+2)/2"
+  },
+  "mode": "limit",
+  "observable": {
+    "columns": 44,
+    "highest_power": 2,
+    "multipliers": {},
+    "polynomial": null,
+    "rank": 31,
+    "rows": 33
+  },
+  "order": 2,
+  "power": 2,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "unresolved"
+}

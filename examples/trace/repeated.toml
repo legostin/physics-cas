@@ -1,0 +1,4 @@
+order = 4
+
+[equations]
+profile = "((x-1)*x)^2"

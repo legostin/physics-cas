@@ -1,0 +1,64 @@
+{
+  "branches": [
+    {
+      "derivative": "-2*k - value",
+      "factor": "-k + value",
+      "multiplicity": 1,
+      "result": "removed",
+      "witness": [
+        "3*k",
+        "-1",
+        "-1"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "factor": "k",
+      "reason": "guard",
+      "witness": [
+        "1"
+      ]
+    }
+  ],
+  "content": "1",
+  "exceptions": "1",
+  "flux": {
+    "columns": 1,
+    "highest_power": 1,
+    "multipliers": {},
+    "polynomial": "value",
+    "rank": 0,
+    "rows": 0
+  },
+  "flux_coefficient": "1",
+  "flux_index": 1,
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 4,
+  "input": {
+    "equations": {},
+    "flux": "0",
+    "growth": "1",
+    "guard": "k",
+    "hidden": [
+      "x"
+    ],
+    "observable": "k",
+    "phase": "k",
+    "speed": "2*k"
+  },
+  "mode": "trace",
+  "observable": {
+    "columns": 1,
+    "highest_power": 1,
+    "multipliers": {},
+    "polynomial": "-k + value",
+    "rank": 0,
+    "rows": 0
+  },
+  "order": 2,
+  "power": 1,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "excluded",
+  "survivors": "1"
+}

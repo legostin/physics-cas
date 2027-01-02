@@ -1,0 +1,153 @@
+[[steps]]
+name = "pilot"
+run = "trace"
+file = "../trace/pilot.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "wave"
+run = "trace"
+file = "../trace/wave.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "node"
+observe = "wave"
+file = "../trace/node.toml"
+[steps.expect]
+status = "exceptional"
+
+[[steps]]
+name = "locked"
+run = "trace"
+file = "../trace/locked.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "shift"
+observe = "locked"
+file = "../trace/shift.toml"
+[steps.expect]
+status = "exceptional"
+
+[[steps]]
+name = "nonzero"
+observe = "shift"
+file = "../trace/nonzero.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "polynomial"
+observe = "locked"
+file = "../trace/polynomial.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "pure"
+observe = "locked"
+file = "../trace/pure.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "stall"
+observe = "locked"
+file = "../trace/stall.toml"
+[steps.expect]
+status = "exceptional"
+
+[[steps]]
+name = "mixed"
+observe = "locked"
+file = "../trace/mixed.toml"
+[steps.expect]
+status = "restricted"
+
+[[steps]]
+name = "repeated"
+observe = "mixed"
+file = "../trace/repeated.toml"
+[steps.expect]
+status = "restricted"
+
+[[steps]]
+name = "neutral"
+observe = "mixed"
+file = "../trace/neutral.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "conditional"
+observe = "mixed"
+file = "../trace/conditional.toml"
+[steps.expect]
+status = "restricted"
+
+[[steps]]
+name = "zero"
+observe = "locked"
+file = "../trace/zero.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "silent"
+observe = "zero"
+file = "../trace/silent.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "unbound"
+observe = "locked"
+file = "../trace/unbound.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "cubic"
+observe = "locked"
+file = "../trace/cubic.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "balanced"
+run = "trace"
+file = "../trace/balanced.toml"
+[steps.expect]
+status = "open"
+
+[[steps]]
+name = "mismatch"
+observe = "balanced"
+file = "../trace/mismatch.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "refit"
+observe = "balanced"
+file = "../trace/refit.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "broken"
+run = "trace"
+file = "../trace/broken.toml"
+[steps.expect]
+status = "exceptional"
+
+[[steps]]
+name = "weak"
+run = "trace"
+file = "../trace/weak.toml"
+[steps.expect]
+status = "exceptional"

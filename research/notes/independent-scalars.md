@@ -47,7 +47,7 @@ With **arbitrary Maxwell fields and at least one transverse**, the last four row
 
 [One square is always impossible](../../PhysicsCAS/CrossRoots.lean) under the two motion hypotheses, even for arbitrary Maxwell fields and arbitrary scalar. When two terms fail in the table, three suffice over a field containing a square root of the constant $M^2-8KL$. In particular this gives exact counts over complex meromorphic germs. For the two rows allowing a free choice of one denominator, three suffice over the original field. We prove a four-term upper bound in the other rows without any root assumption. We do not assert that four is ever necessary.
 
-For the rows allowing nonplanar Maxwell fields with a transverse factor, the corresponding three-term upper construction has at least one transverse factor. We make **no** claim here about the lower bound when both longitudinal Maxwell components are nonzero and the plane assumption on the factors is dropped.
+For the rows allowing nonplanar Maxwell fields with a transverse factor, the corresponding three-term upper construction has at least one transverse factor. The [follow-up on axial waves](axial-waves.md) proves the free-scalar count for $K=L=0$ with both Maxwell fields unrestricted. It also gives a necessary profile condition for nonzero $be$ with arbitrary scalars.
 
 ## Explicit witnesses
 

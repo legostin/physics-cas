@@ -1,0 +1,78 @@
+{
+  "branches": [
+    {
+      "derivative": "-k**2/3 - 3*value**3/2 - 2/3",
+      "factor": "-k + value**3",
+      "multiplicity": 1,
+      "result": "removed",
+      "witness": [
+        "2*k**2 + 9*k + 4",
+        "-9",
+        "-6"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "factor": "k + 4",
+      "reason": "guard",
+      "witness": [
+        "2*k**2 + k"
+      ]
+    },
+    {
+      "factor": "2*k + 1",
+      "reason": "guard",
+      "witness": [
+        "k**2 + 4*k"
+      ]
+    }
+  ],
+  "content": "1",
+  "exceptions": "1",
+  "flux": {
+    "columns": 5,
+    "highest_power": 3,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "-k + value**3",
+    "rank": 2,
+    "rows": 2
+  },
+  "flux_coefficient": "1",
+  "flux_index": 3,
+  "format": "physics-cas/trace/1",
+  "hidden_degree": 4,
+  "input": {
+    "equations": {
+      "profile": "x^3-k"
+    },
+    "flux": "x",
+    "growth": "1/2",
+    "guard": "k*(2*k*k+9*k+4)",
+    "hidden": [
+      "x"
+    ],
+    "observable": "x",
+    "order": 3,
+    "phase": "k",
+    "speed": "(k*k+2)/3"
+  },
+  "mode": "trace",
+  "observable": {
+    "columns": 5,
+    "highest_power": 3,
+    "multipliers": {
+      "profile": "1"
+    },
+    "polynomial": "-k + value**3",
+    "rank": 2,
+    "rows": 2
+  },
+  "order": 3,
+  "power": 1,
+  "scope": "Identities over a characteristic zero differential field. E k=0, D k=speed, D w=growth*w, guard and w nonzero, w*observable=t^power, D t=E flux. Necessary conditions only. A surviving factor is not an existence proof. A failed bounded search is inconclusive.",
+  "status": "excluded",
+  "survivors": "1"
+}

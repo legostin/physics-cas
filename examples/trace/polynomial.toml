@@ -1,0 +1,5 @@
+speed = "3*k"
+order = 3
+
+[equations]
+profile = "x^3-k"

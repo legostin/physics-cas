@@ -1,0 +1,6 @@
+flux = "0"
+observable = "k"
+growth = "1"
+guard = "k"
+
+[equations]
