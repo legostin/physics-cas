@@ -1,0 +1,53 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 100429945,
+  "case": "CosmicCensorship",
+  "challenge": {
+    "bytes": 195126141,
+    "constants": 35721,
+    "lines": 3614697,
+    "sha256": "d32d24f13f29eb95588d6504a207561755532d6b30706d44828207b636358138"
+  },
+  "challenge_sha256": "f2c0662bcf1575d9d0ee7d7fee1c4aae8c54fb11fece34499c82e7117b497807",
+  "comparator": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+  "config_sha256": "43137044625bbed6577c0fe4107ab93362f06ef72b0c8ba35a2ae69aab041bfd",
+  "dependency_revisions": {
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  "driver_sha256": "43d5bab72fedc3c905c1898886330f952be1e95c60fa6dd683765a94cb83f644",
+  "external_checker": "nanoda_bin 0.4.31",
+  "lake_build_and_fresh_export": true,
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "line_feeds": 2410596,
+  "module_count": 4295,
+  "negative_control_rejected": "sorryAx",
+  "scope": "Local Comparator library and separate Nanoda run. No Landrun isolation. Physical assumptions require separate review.",
+  "solution": {
+    "bytes": 5992381545,
+    "constants": 475424,
+    "lines": 105926045,
+    "sha256": "e17d6232c1a1d8d86f15f87e71dc5d45f4220c2d2f46d37a9666bdb9d7e3cd2e"
+  },
+  "source_revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "sources_sha256": "b42b827b9b7008b61c830dbe03985abe654c5ffb21c4d1cb19f81e357b676015",
+  "theorem": "OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.cosmicCensorship",
+  "verified": [
+    "STATEMENTS_MATCH",
+    "AXIOMS_ALLOWED",
+    "LEAN_REPLAY_ACCEPTED",
+    "NANODA_ACCEPTED"
+  ]
+}

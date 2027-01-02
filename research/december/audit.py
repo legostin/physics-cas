@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 
 from .derive import APPLICATIONS, LEMMA, ROOT, material
@@ -23,7 +24,7 @@ from .source import (
     prepare,
     require,
 )
-from .verify import MARKERS, describe
+from .verify import MARKERS, describe, describe_stream
 
 OUT = ROOT / "reports/december"
 
@@ -119,14 +120,30 @@ def controls(row):
         )
 
 
-def verify(folder=OUT, base=None):
+def records():
+    from .extend import PROJECTS
+
+    return sorted(
+        [*CASES, *("application-" + k for k in APPLICATIONS), *("extension-" + k for k in PROJECTS)]
+    )
+
+
+def verify(folder=OUT, base=None, *, record=None):
     from .extend import PROJECTS, audit_extension
 
+    require(record is None or record in records(), "Unknown December record")
     controls(json.loads((folder / "controls.json").read_text()))
+    rows = {}
     for key, case in CASES.items():
-        original = audit(case, folder, base=base)
-        if key in APPLICATIONS:
-            result = audit(case, folder, derived=True, base=base)
+        derived = "application-" + key
+        if record is not None and record not in (key, derived):
+            continue
+        workspace = case.work(base) if base else None
+        original = audit(case, folder, base=workspace if record != derived else None)
+        if record != derived:
+            rows[key] = original
+        if key in APPLICATIONS and record != key:
+            result = audit(case, folder, derived=True, base=workspace)
             for k in (
                 "sources_sha256",
                 "challenge_sha256",
@@ -136,21 +153,46 @@ def verify(folder=OUT, base=None):
                 "dependency_revisions",
             ):
                 require(original[k] == result[k], "Upstream inputs differ between checks")
+            rows[derived] = result
 
-    for name in PROJECTS:
-        audit_extension(name, folder, base)
+    for name, project in PROJECTS.items():
+        label = "extension-" + name
+        if record is None or record == label:
+            rows[label] = audit_extension(name, folder, project.case.work(base) if base else None)
+    return rows
+
+
+def compressed(row, folder):
+    """Validate uncompressed bytes without creating multi-GB staging files."""
+    for side in ("challenge", "solution"):
+        path = folder / (side + ".ndjson.zst")
+        with subprocess.Popen(["zstd", "-qdc", "--", path], stdout=subprocess.PIPE) as proc:
+            try:
+                raw = describe_stream(proc.stdout, limit=row[side]["bytes"])
+            finally:
+                proc.stdout.close()
+            require(proc.wait() == 0, "Could not decompress " + path.name)
+        require(raw.items() <= row[side].items(), "Export differs from archived report")
 
 
 def cli():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--work", type=Path)
-    args = parser.parse_args()
-    verify(base=args.work.resolve() if args.work else None)
-    print(
-        "Consistent records"
-        + (" and local sources/exports" if args.work else "")
-        + ". No proof replay performed."
+    parser.add_argument(
+        "--record", choices=records(), help="Check only this proof and its metadata"
     )
+    paths = parser.add_mutually_exclusive_group()
+    paths.add_argument("--work", type=Path)
+    paths.add_argument("--zstd-dir", type=Path, help="Stream both compressed exports of one record")
+    args = parser.parse_args()
+    if args.zstd_dir and not args.record:
+        parser.error("--zstd-dir requires --record")
+    rows = verify(base=args.work.resolve() if args.work else None, record=args.record)
+    if args.zstd_dir:
+        compressed(rows[args.record], args.zstd_dir.resolve())
+    scope = " and local sources/exports" if args.work else ""
+    if args.zstd_dir:
+        scope = " and decompressed exports"
+    print("Consistent records" + scope + ". No proof replay performed.")
 
 
 if __name__ == "__main__":

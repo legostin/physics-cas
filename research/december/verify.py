@@ -143,23 +143,31 @@ def export(base, case, env):
         tmp.replace(dest)
 
 
-def describe(path):
-    h = hashlib.sha256()
-    lines = size = 0
-    with path.open("rb") as f:
-        header = json.loads(f.readline())["meta"]
-        f.seek(0)
-        while chunk := f.read(2**20):
-            lines += chunk.count(b"\n")
-            size += len(chunk)
-            h.update(chunk)
-        f.seek(-1, 2)
-        require(f.read() == b"\n", "Incomplete export")
+def describe_stream(f, limit=None):
+    """Single pass over an export, including non-seekable decompression streams."""
+    first = f.readline(2**20)
+    require(first.endswith(b"\n"), "Incomplete or oversized export header")
+    require(limit is None or len(first) <= limit, "Export header is larger than recorded")
+    header = json.loads(first)["meta"]
     require(
         header["lean"]["githash"] == LEAN and header["format"]["version"] == "3.1.0",
         "Unexpected metadata",
     )
+    h = hashlib.sha256(first)
+    lines, size, tail = 1, len(first), first[-1:]
+    while chunk := f.read(2**20):
+        lines += chunk.count(b"\n")
+        size += len(chunk)
+        require(limit is None or size <= limit, "Export is larger than recorded")
+        h.update(chunk)
+        tail = chunk[-1:]
+    require(lines > 1 and tail == b"\n", "Incomplete export")
     return {"lines": lines, "bytes": size, "sha256": h.hexdigest()}
+
+
+def describe(path):
+    with path.open("rb") as f:
+        return describe_stream(f)
 
 
 def attest(text, case):
@@ -281,7 +289,7 @@ def cli():
     args = p.parse_args()
     require(args.threads > 0, "Positive thread count required")
     case = CASES[args.case]
-    base = args.work.resolve()
+    base = case.work(args.work.resolve())
     env = environment(base, args.threads)
     phase = args.stage
     record = prepare(base, case, phase in ("all", "prepare"))

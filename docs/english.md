@@ -116,6 +116,8 @@ scripts/origin --replay
 
 [Pulses](pulses.md) finds all strict elliptic traces that satisfy simultaneous matrix power constraints. [Study 117](../research/notes/pulses-en.md) constructs smooth vacuum and electromagnetic waves with identical neutral scattering between flat regions. A [single internal Ricci measurement](../PhysicsCAS/PulseStrength.lean) separates the two.
 
+[The December replays](../research/notes/december-replay.md) cover vacuum collapse, focusing and gravitational entanglement. In the [collapse application](../research/notes/december-curvature.md), stronger winding lemmas inside the proof provide the directions and growth needed for robust sampling of the Kretschmann scalar and its oriented companion. The [standalone question](../research/december/CurvatureSpec.lean) concerns one null and one timelike trajectory per development in an open family. It gives no observing clock or remote detector.
+
 [Sampling](../research/notes/robust-sampling.md) computes the sharp relative noise cutoff for rejecting exact polynomial laws on a pair of readings. It gives a lower bound for all datasets and a sufficient budget on a path reaching arbitrarily large radii along each ray. [A quartic input](../examples/sampling/quartic.toml) and [an exact endpoint](../examples/sampling/edge.toml) are part of the [replay](../scripts/sampling).
 
 ## Discovering laws from measurement tables

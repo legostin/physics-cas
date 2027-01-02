@@ -1,4 +1,4 @@
-"""Materialize the two small import closures from a pinned Git tree.
+"""Materialize the selected import closures from a pinned Git tree.
 
 Do not modify Physics CAS's Lean dependencies. A missing module fails the
 target build. Every selected source byte must match the original Git blob.
@@ -56,6 +56,10 @@ class Case:
     count: int
     digest: str
 
+    def work(self, root):
+        """Keep distinct closed module inventories even when their package names overlap."""
+        return root / "cosmos" if self.folder == "cosmic" else root
+
     @property
     def config(self):
         return {
@@ -92,6 +96,15 @@ class Case:
 
 
 CASES = {
+    "cosmic": Case(
+        "CosmicCensorship",
+        "cosmic",
+        "VacuumCollapse",
+        "CosmicCensorship",
+        "VacuumCollapse.CosmicCensorship.cosmicCensorship",
+        4295,
+        "0e9aceab6ec91f6b7e7af36a6a47619218cb2e68efeb74d64dfe5210d37a6198",
+    ),
     "focus": Case(
         "VacuumWaveFocusing",
         "focus",

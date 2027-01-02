@@ -1,6 +1,8 @@
 import copy
 import hashlib
+import io
 import json
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -12,7 +14,7 @@ from research.december import audit, derive, source, verify
 
 class ExternalInputs(unittest.TestCase):
     def test_list(self):
-        for key, count in (("focus", 651), ("ent", 1423)):
+        for key, count in (("focus", 651), ("ent", 1423), ("cosmic", 4295)):
             case = source.CASES[key]
             files = case.sources()
             self.assertEqual(len(set(files)), count)
@@ -25,6 +27,16 @@ class ExternalInputs(unittest.TestCase):
                 self.assertRaises(ValueError),
             ):
                 case.sources()
+
+    def test_overlapping_packages(self):
+        a = source.CASES["focus"]
+        b = source.CASES["cosmic"]
+        root = Path("work")
+        self.assertEqual(a.library, b.library)
+        self.assertEqual(len(set(a.sources()) & set(b.sources())), 490)
+        self.assertEqual(a.work(root), root)
+        self.assertNotEqual(a.work(root), b.work(root))
+        self.assertNotIn(b.folder, derive.APPLICATIONS)
 
     def test_local_corruption(self):
         with tempfile.TemporaryDirectory() as work:
@@ -136,6 +148,60 @@ class ReplayChecks(unittest.TestCase):
                 path.write_bytes(bad)
                 with self.assertRaises(ValueError):
                     verify.describe(path)
+
+    def test_record_selection(self):
+        self.assertEqual(len(audit.records()), 8)
+        for name in audit.records():
+            with self.subTest(record=name):
+                self.assertEqual(list(audit.verify(record=name)), [name])
+        with self.assertRaises(ValueError):
+            audit.verify(record="../foo")
+        self.assertEqual(source.CASES["cosmic"].work(Path("out")), Path("out/cosmos"))
+        self.assertEqual(source.CASES["focus"].work(Path("out")), Path("out"))
+
+    @staticmethod
+    def sample():
+        header = {"meta": {"lean": {"githash": source.LEAN}, "format": {"version": "3.1.0"}}}
+        return (json.dumps(header) + "\n" + "a" * (2**20 + 1) + "\n").encode()
+
+    def test_export_stream(self):
+        data = self.sample()
+        self.assertEqual(
+            verify.describe_stream(io.BytesIO(data), len(data))["sha256"],
+            hashlib.sha256(data).hexdigest(),
+        )
+        for raw in (b"", data[:-1], data[: data.index(b"\n") + 1], b"a" * (2**20) + data):
+            with self.assertRaises(ValueError):
+                verify.describe_stream(io.BytesIO(raw))
+        with self.assertRaises(ValueError):
+            verify.describe_stream(io.BytesIO(data), len(data) - 1)
+        with self.assertRaisesRegex(ValueError, "header is larger"):
+            verify.describe_stream(io.BytesIO(data), 8)
+
+    @unittest.skipUnless(shutil.which("zstd"), "optional archive reader")
+    def test_compressed(self):
+        with tempfile.TemporaryDirectory() as work:
+            folder = Path(work)
+            data = self.sample()
+            row = {}
+            for name in ("challenge", "solution"):
+                raw = data + name.encode() + b"\n"
+                row[name] = verify.describe_stream(io.BytesIO(raw)) | {"constants": 8}
+                path = folder / (name + ".ndjson.zst")
+                path.write_bytes(subprocess.check_output(["zstd", "-qc"], input=raw))
+            audit.compressed(row, folder)
+            changed = copy.deepcopy(row)
+            changed["challenge"]["sha256"] = "0" * 64
+            with self.assertRaises(ValueError):
+                audit.compressed(changed, folder)
+            changed = copy.deepcopy(row)
+            changed["solution"]["bytes"] -= 1
+            with self.assertRaises(ValueError):
+                audit.compressed(changed, folder)
+            path.write_bytes(path.read_bytes()[:-1])
+            with self.assertRaises(ValueError):
+                audit.compressed(row, folder)
+            self.assertEqual(len(list(folder.iterdir())), 2)
 
     def test_record_integrity(self):
         audit.verify()

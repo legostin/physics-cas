@@ -15,7 +15,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from .audit import digest
-from .derive import LEMMA, material
+from .derive import APPLICATIONS, LEMMA, material
 from .source import CASES, HERE, prepare, require
 from .verify import attest, checked, environment, kernel_version, replay, target_list
 
@@ -52,13 +52,20 @@ class Extension:
             "@[expose] public section\nnamespace PhysicsCAS.December\n"
             f"theorem {self.name} : {self.goal} := by sorry\nend PhysicsCAS.December\n"
         ).encode()
-        _, dependency = material(self.case)
-        shared = LEMMA.read_bytes()
+        if self.upstream in APPLICATIONS:
+            _, dependency = material(self.case)
+            common = {"PhysicsCAS/GrowingTests": LEMMA.read_bytes()}
+        else:
+            dependency = {
+                k: f"module\npublic import {self.case.config[k + '_module']}\n".encode()
+                for k in ("challenge", "solution")
+            }
+            common = {}
         core = {"PhysicsCAS/" + n: (LEMMA.parent / (n + ".lean")).read_bytes() for n in self.core}
         helpers = {n: (HERE / (n + ".lean")).read_bytes() for n in self.helpers}
         return {
             key: {
-                "PhysicsCAS/GrowingTests": shared,
+                **common,
                 self.theory: dependency[key],
                 **core,
                 self.spec: spec,
@@ -70,6 +77,39 @@ class Extension:
 
 
 PROJECTS = {
+    "curvature": Extension(
+        "cosmic",
+        "Collapse",
+        "CurvatureSpec",
+        "CurvatureSampling",
+        "universalSampling",
+        "CurvatureSampling",
+        (
+            "PolynomialProbe",
+            "CurvatureProbe",
+            "ProbeBasis",
+            "ProbeTube",
+            "ProbeRank",
+            "ProbeRays",
+            "ProbeSchedule",
+            "ProbeMinimal",
+            "ProbeLines",
+            "ProbeAngles",
+            "ProbeSpacing",
+            "ProbeMesh",
+            "ProbeUniform",
+            "ProbeDesign",
+            "ProbeFinite",
+            "ProbeCover",
+            "ProbeAlias",
+            "ProbeGreedy",
+            "ProbeCycle",
+            "ProbeArcs",
+            "ProbeCounts",
+            "ProbeBudget",
+        ),
+        ("CurvatureBridge",),
+    ),
     "return": Extension(
         "ent",
         "Entropy",
@@ -199,7 +239,7 @@ def cli():
     p.add_argument("--threads", type=int, default=4)
     args = p.parse_args()
     require(args.threads > 0, "Positive thread count required")
-    base = args.work.resolve()
+    base = PROJECTS[args.name].case.work(args.work.resolve())
     run(base, args.name, environment(base, args.threads), args.nanoda)
 
 

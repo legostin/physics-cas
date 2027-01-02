@@ -97,7 +97,7 @@ def build(base, case, env, folder, record):
 
 def cli():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("case", choices=CASES)
+    p.add_argument("case", choices=APPLICATIONS)
     p.add_argument("--nanoda", default="nanoda_bin")
     p.add_argument("--work", type=Path, default=Path("build/december"))
     p.add_argument("--threads", type=int, default=3)
