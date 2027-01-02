@@ -1,0 +1,3 @@
+mode = "sensor"
+curves = [[0, 1], [0], [1]]
+error = "1/5"

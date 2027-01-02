@@ -1,0 +1,70 @@
+{
+  "curves": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "1"
+    ],
+    [
+      "0"
+    ]
+  ],
+  "format": "physics-cas/rosen/1",
+  "input": {
+    "curves": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "mode": "sensor"
+  },
+  "model": {},
+  "orders": [],
+  "sensor": {
+    "cover": [
+      {
+        "bound": "0",
+        "controls": [
+          "0"
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "slab": [
+          "0",
+          "1"
+        ]
+      }
+    ],
+    "crossing": null,
+    "error": "0",
+    "lower": "0",
+    "precision_met": true,
+    "range": [
+      "0",
+      "1"
+    ],
+    "status": "overlap",
+    "steps": 0,
+    "upper": "0",
+    "values": [
+      "1",
+      "1",
+      "0"
+    ],
+    "x": "0"
+  },
+  "status": "overlap"
+}

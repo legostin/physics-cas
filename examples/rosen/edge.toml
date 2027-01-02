@@ -1,0 +1,4 @@
+mode = "slab"
+degree = 1
+amplitude = "1/2"
+orders = [1, 2]

@@ -1,0 +1,83 @@
+[[steps]]
+name = "demo"
+run = "rosen"
+file = "../rosen/demo.toml"
+[steps.expect]
+status = "aliased"
+
+[[steps]]
+name = "edge"
+run = "rosen"
+file = "../rosen/edge.toml"
+[steps.expect]
+status = "aliased"
+
+[[steps]]
+name = "one"
+run = "rosen"
+file = "../rosen/one.toml"
+[steps.expect]
+status = "unique"
+
+[[steps]]
+name = "many"
+run = "rosen"
+file = "../rosen/many.toml"
+[steps.expect]
+status = "aliased"
+
+[[steps]]
+name = "cross"
+run = "rosen"
+file = "../rosen/cross.toml"
+[steps.expect]
+status = "separated"
+
+[[steps]]
+name = "duplicate"
+run = "rosen"
+file = "../rosen/duplicate.toml"
+[steps.expect]
+status = "overlap"
+
+[[steps]]
+name = "stopped"
+run = "rosen"
+file = "../rosen/stopped.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "empty"
+observe = "one"
+file = "../rosen/empty.toml"
+[steps.expect]
+status = "empty"
+
+[[steps]]
+name = "noisy"
+observe = "demo"
+file = "../rosen/noisy.toml"
+[steps.expect]
+status = "aliased"
+
+[[steps]]
+name = "touch"
+observe = "cross"
+file = "../rosen/touch.toml"
+[steps.expect]
+status = "overlap"
+
+[[steps]]
+name = "restricted"
+observe = "cross"
+file = "../rosen/restricted.toml"
+[steps.expect]
+status = "overlap"
+
+[[steps]]
+name = "finished"
+observe = "stopped"
+file = "../rosen/finished.toml"
+[steps.expect]
+status = "overlap"

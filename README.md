@@ -8,6 +8,13 @@
 параметров физических моделей. [Поиск неявных уравнений](docs/implicit.md)
 строит обе стороны закона по интервальным данным. Для некоторых классов
 с заданными пределами он проверяет все целые показатели без ограничения степени.
+
+[Разбор декабрьских работ OpenAI о гравитации](research/notes/december-gravity.md)
+привёл к [исследованию 116](research/116-rosen.md). Три плоские волны
+Эйнштейна–Максвелла дают один и тот же перенос нейтральных частиц.
+[Режим rosen](docs/rosen.md) находит [оптимальное внутреннее измерение](reports/rosen/signals.svg)
+и проверяет, достаточно ли точен датчик.
+
 [Режим tradeoff](docs/tradeoff.md) ищет, как граница одной величины зависит
 от другой. В [исследовании 115](research/115-tradeoff.md) получены
 [ограничения на калибровочную связь и массу Планка](reports/tradeoff/window.svg)
@@ -893,6 +900,20 @@ uv run --locked python -m physics_cas replay reports/feedback/exact.json reports
 код выхода будет ненулевым. Для сводных таблиц без `format` и проверки
 исходных данных используйте сценарий соответствующего исследования.
 Для проверки доказательств Lean у каждого режима есть отдельные команды.
+
+## Как различить волны с одинаковым переносом
+
+~~~sh
+uv run --locked python -m physics_cas rosen examples/rosen/demo.toml
+uv run --locked python -m physics_cas rosen --resume reports/rosen/demo.json --read examples/rosen/noisy.toml
+uv run --locked python -m physics_cas rosen --replay reports/rosen/demo.json --verify
+scripts/rosen --replay
+~~~
+
+Для трёх допустимых частот одного измерения нормированной кривизны
+с ошибкой [±0,150 достаточно](examples/rosen/demo.lean).
+При [±0,152 такой гарантии нет](examples/rosen/noisy.lean) ни в одной точке.
+[Выбор датчика](docs/rosen.md) работает и для произвольных полиномиальных гипотез.
 
 ## Как найти зависимость одной границы от другой величины
 

@@ -1,0 +1,152 @@
+{
+  "curves": [
+    [
+      "0",
+      "1"
+    ],
+    [
+      "0"
+    ],
+    [
+      "1"
+    ]
+  ],
+  "format": "physics-cas/rosen/1",
+  "input": {
+    "curves": [
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "error": "1/4",
+    "mode": "sensor"
+  },
+  "model": {},
+  "orders": [],
+  "sensor": {
+    "cover": [
+      {
+        "bound": "1/2",
+        "controls": [
+          "0",
+          "1/2"
+        ],
+        "pair": [
+          0,
+          1
+        ],
+        "slab": [
+          "0",
+          "1/2"
+        ]
+      },
+      {
+        "bound": "1/2",
+        "controls": [
+          "-1/2",
+          "0"
+        ],
+        "pair": [
+          0,
+          2
+        ],
+        "slab": [
+          "1/2",
+          "1"
+        ]
+      }
+    ],
+    "crossing": {
+      "bracket": [
+        "1/4",
+        "3/4"
+      ],
+      "cap": "1/4",
+      "crossing": [
+        "-1",
+        "2"
+      ],
+      "derivatives": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "exterior": [
+        [
+          {
+            "bound": "1/4",
+            "controls": [
+              "0",
+              "1/4"
+            ],
+            "pair": [
+              0,
+              1
+            ],
+            "slab": [
+              "0",
+              "1/4"
+            ]
+          }
+        ],
+        [
+          {
+            "bound": "1/4",
+            "controls": [
+              "-1/4",
+              "0"
+            ],
+            "pair": [
+              0,
+              2
+            ],
+            "slab": [
+              "3/4",
+              "1"
+            ]
+          }
+        ]
+      ],
+      "falling": [
+        2,
+        0
+      ],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "rising": [
+        0,
+        1
+      ]
+    },
+    "error": "1/4",
+    "lower": "1/2",
+    "precision_met": true,
+    "range": [
+      "0",
+      "1"
+    ],
+    "status": "overlap",
+    "steps": 1,
+    "upper": "1/2",
+    "values": [
+      "1/2",
+      "0",
+      "1"
+    ],
+    "x": "1/2"
+  },
+  "status": "overlap"
+}

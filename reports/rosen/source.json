@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/build/main.tex#L258-L534",
+  "sha256": "774d40d872491a0ccc9a69740deaac63b4b9bc678e2d079e4c1b01e2f12ff766",
+  "frequency": 32,
+  "points": [
+    401,
+    51,
+    401,
+    51
+  ],
+  "max_x_error_plot_units": "5.0000e-05",
+  "max_y_error_plot_units": [
+    "4.9997e-05",
+    "4.9033e-05",
+    "4.9890e-05",
+    "4.8724e-05"
+  ],
+  "grid_doubling_max_change": "3.895e-13",
+  "scope": "Numerical check of the four curves in the plane-wave example only."
+}

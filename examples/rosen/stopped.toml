@@ -1,0 +1,4 @@
+mode = "sensor"
+curves = [[0], [0, 1, -1]]
+budget = 0
+error = "1/6"

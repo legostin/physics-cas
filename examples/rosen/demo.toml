@@ -1,0 +1,6 @@
+mode = "slab"
+degree = 2
+amplitude = "1/4"
+orders = [1, 2, 3]
+precision = "1/100000000"
+error = "3/20"

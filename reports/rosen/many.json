@@ -1,0 +1,47 @@
+{
+  "curves": [],
+  "format": "physics-cas/rosen/1",
+  "input": {
+    "amplitude": "1/6",
+    "degree": 2,
+    "mode": "slab"
+  },
+  "model": {
+    "argmax": "3/4",
+    "at_zero": false,
+    "count": 4,
+    "derivative": [
+      "0",
+      "1/3"
+    ],
+    "factor": [
+      "1/12",
+      "2/9",
+      "4/9"
+    ],
+    "first_impossible": "-11/64",
+    "maximum": "3/64",
+    "mean": "5/288",
+    "primitive": [
+      "-5/288",
+      "-5/432",
+      "-1/108",
+      "1/18"
+    ],
+    "profile": [
+      "0",
+      "0",
+      "1/6"
+    ],
+    "strain": [
+      "0",
+      "0",
+      "0",
+      "4/9",
+      "-4/9"
+    ]
+  },
+  "orders": [],
+  "sensor": null,
+  "status": "aliased"
+}

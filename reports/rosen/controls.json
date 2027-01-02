@@ -1,0 +1,50 @@
+{
+  "demo": {
+    "T": "0.9962720762207499",
+    "columns": [
+      "I_minus",
+      "I_plus",
+      "mean"
+    ],
+    "gap": "0.3035933054425234",
+    "noise_boundary": "0.1517966527212617",
+    "peak_x": "0.1677205804813574",
+    "readings": [
+      "0.9960732954461634",
+      "0.69247999000364",
+      "0.3888866845611166"
+    ],
+    "s_over_pi": [
+      "0.1343097510417897",
+      "0.8656902489582103"
+    ],
+    "scope": "Rounded checks. Exact inequalities and uniqueness are in the Lean file.",
+    "values": [
+      [
+        "2.646630906854583",
+        "3.854547043883118",
+        "0.9609375"
+      ],
+      [
+        "2.646630906854583",
+        "3.854547043883118",
+        "0.84375"
+      ],
+      [
+        "2.646630906854583",
+        "3.854547043883118",
+        "0.6484375"
+      ]
+    ]
+  },
+  "tensor": {
+    "connection_nonzero": 7,
+    "einstein_components": 16,
+    "einstein_residual_ss": "2(1-w'(s)^2-e(s)^2)",
+    "geodesic_components": 4,
+    "maxwell_closure": 64,
+    "maxwell_divergence": 4,
+    "norm_checked": true,
+    "null_field": true
+  }
+}
