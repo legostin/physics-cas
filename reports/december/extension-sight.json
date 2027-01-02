@@ -1,0 +1,76 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 12403524,
+  "case": "VacuumWaveFocusing",
+  "challenge": {
+    "bytes": 223898323,
+    "constants": 39205,
+    "lines": 4147975,
+    "sha256": "a3e1bf4aef72f68fcadf63126ae9d003be51201e57fc4d4bab445f0ed49f38ef"
+  },
+  "challenge_sha256": "07a81386a811e0de4f408f10790e8362164451300a72164a13476038259a4bd7",
+  "comparator": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+  "config_sha256": "db3a55166aac1110e4aec36ac81598550a20be0c9a7ef861ad24f338f820779f",
+  "dependency_revisions": {
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  "driver_sha256": "43d5bab72fedc3c905c1898886330f952be1e95c60fa6dd683765a94cb83f644",
+  "extension_config_sha256": "901c92894c779b12b488c4ff13112fcff10c6013c2352fb23b5ea33dfa5ca34f",
+  "external_checker": "nanoda_bin 0.4.31",
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "line_feeds": 307392,
+  "module_count": 651,
+  "module_sha256": {
+    "challenge": {
+      "ClaimSight": "7919c1c0b4a3e814793eb899600f95f204d15f305149c993ac4476b67f277bbb",
+      "Focus": "c409622b6bc70aadca8a64e0ed37dc9a005e32166e17add8c1cc29347ed14005",
+      "PhysicsCAS/GrowingTests": "f6acc86b122cbebff80532dca98af01defaf30785a0f0bb2fb68cb175aca2cb3",
+      "PhysicsCAS/Vertex": "972710638972b472b1412bc816d9ba3b11fd2dbf6a3461fb790ac917c077aa7b",
+      "PhysicsCAS/VertexStable": "7ede196aa142f2dcda9b01c8930e09e3748566d78ab57a156e3b57d0ced92813",
+      "SightSpec": "f941d9908f762a28fdf9b48a55f7fe461992b6dbd3e0de982717a20e2228863c"
+    },
+    "solution": {
+      "Focus": "30b4aadae4b45651bf6bf57cb55f9fa1e9e125114ed8d26b52cc5872c1190fbd",
+      "PhysicsCAS/GrowingTests": "f6acc86b122cbebff80532dca98af01defaf30785a0f0bb2fb68cb175aca2cb3",
+      "PhysicsCAS/Vertex": "972710638972b472b1412bc816d9ba3b11fd2dbf6a3461fb790ac917c077aa7b",
+      "PhysicsCAS/VertexStable": "7ede196aa142f2dcda9b01c8930e09e3748566d78ab57a156e3b57d0ced92813",
+      "Sight": "80cabe6fcb21172d9073534291bd1cd7ac34cd01e020a19c5c0b235acb963532",
+      "SightArea": "89d43063a75f02f32aa4075c91f9c57848a49b5894681124620097806ca8cc65",
+      "SightRay": "685c1bcd1f3cfdd497bc7339dac7866766175692d2e9113669cc7637ad382caf",
+      "SightSpec": "f941d9908f762a28fdf9b48a55f7fe461992b6dbd3e0de982717a20e2228863c",
+      "SightStep": "88e458b8d785c48bbf63ff831c0eca201ffb4c838d2eb564dfb3a0e56cc5a445"
+    }
+  },
+  "negative_control_rejected": "sorryAx",
+  "question": "OpticalRecovery",
+  "question_origin": "Physics CAS, not an original OpenAI challenge",
+  "scope": "Local Comparator library and separate Nanoda run. No Landrun isolation. Physical assumptions require separate review.",
+  "solution": {
+    "bytes": 1153979499,
+    "constants": 101187,
+    "lines": 21158965,
+    "sha256": "67637538c0a4e43a03161f680b6255ad8d9dc7b2bbfd9a319314d271a649945a"
+  },
+  "source_revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "sources_sha256": "88af1697a630258aba6c2b9b6e800d45663041be470f749617175379548d2218",
+  "theorem": "PhysicsCAS.December.opticalRecovery",
+  "verified": [
+    "STATEMENTS_MATCH",
+    "AXIOMS_ALLOWED",
+    "LEAN_REPLAY_ACCEPTED",
+    "NANODA_ACCEPTED"
+  ]
+}

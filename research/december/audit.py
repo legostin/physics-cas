@@ -32,7 +32,7 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def validate(case, row, *, derived=False):
+def validate(case, row, *, derived=False, extension=None):
     expected = {
         "source_revision": REVISION,
         "case": case.title,
@@ -47,7 +47,21 @@ def validate(case, row, *, derived=False):
         "verified": [*MARKERS, "NANODA_ACCEPTED"],
         "external_checker": "nanoda_bin 0.4.31",
     }
-    if derived:
+    if extension is not None:
+        require(
+            not derived
+            and set(extension)
+            == {
+                "theorem",
+                "question",
+                "question_origin",
+                "module_sha256",
+                "extension_config_sha256",
+            },
+            "Invalid extension metadata",
+        )
+        expected.update(extension)
+    elif derived:
         config, data = material(case)
         expected.update(
             source_theorem=expected["theorem"],
@@ -106,6 +120,8 @@ def controls(row):
 
 
 def verify(folder=OUT, base=None):
+    from .extend import PROJECTS, audit_extension
+
     controls(json.loads((folder / "controls.json").read_text()))
     for key, case in CASES.items():
         original = audit(case, folder, base=base)
@@ -120,6 +136,9 @@ def verify(folder=OUT, base=None):
                 "dependency_revisions",
             ):
                 require(original[k] == result[k], "Upstream inputs differ between checks")
+
+    for name in PROJECTS:
+        audit_extension(name, folder, base)
 
 
 def cli():
