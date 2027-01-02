@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/prolong
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/prolong [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    scripts/lake build PhysicsCAS.CrossSpin PhysicsCAS.CrossJets
+    uv run --locked python -m research.prolong_checks "$out" --verify
+else
+    uv run --locked python -m research.prolong_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for src in examples/prolong/*.toml; do
+    name=$(basename "$src" .toml)
+    record reports/prolong "$name.json"
+    record examples/prolong "$name.lean"
+done
+record reports/prolong grid.json
+record reports/workflow prolong.json
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

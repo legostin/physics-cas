@@ -1,0 +1,146 @@
+[[steps]]
+name = "start"
+run = "crossing"
+file = "../crossing/start.toml"
+[steps.expect]
+status = "motion_open"
+
+[[steps]]
+name = "predict"
+observe = "start"
+file = "../crossing/predict.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "open"
+observe = "predict"
+file = "../crossing/open.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "margin"
+observe = "open"
+file = "../crossing/margin.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "touch"
+observe = "open"
+file = "../crossing/touch.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "stop"
+observe = "open"
+file = "../crossing/stop.toml"
+[steps.expect]
+status = "motion_open"
+
+[[steps]]
+name = "null"
+observe = "predict"
+file = "../crossing/null.toml"
+[steps.expect]
+status = "zero_allowed"
+
+[[steps]]
+name = "retry"
+observe = "open"
+file = "../crossing/retry.toml"
+[steps.expect]
+status = "inconsistent"
+
+[[steps]]
+name = "repair"
+observe = "retry"
+file = "../crossing/repair.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "overlap"
+observe = "retry"
+file = "../crossing/overlap.toml"
+[steps.expect]
+status = "forecast"
+
+[[steps]]
+name = "fixed"
+run = "crossing"
+file = "../crossing/fixed.toml"
+[steps.expect]
+status = "motion_open"
+
+[[steps]]
+name = "front"
+observe = "fixed"
+file = "../crossing/front.toml"
+[steps.expect]
+status = "motion_open"
+
+[[steps]]
+name = "cross"
+observe = "front"
+file = "../crossing/cross.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "edge"
+observe = "cross"
+file = "../crossing/edge.toml"
+[steps.expect]
+status = "motion_open"
+
+[[steps]]
+name = "oblique"
+run = "crossing"
+file = "../crossing/oblique.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "partial"
+run = "crossing"
+file = "../crossing/partial.toml"
+[steps.expect]
+status = "insufficient"
+
+[[steps]]
+name = "gap"
+observe = "partial"
+file = "../crossing/gap.toml"
+[steps.expect]
+status = "insufficient"
+
+[[steps]]
+name = "repeat"
+observe = "gap"
+file = "../crossing/repeat.toml"
+[steps.expect]
+status = "insufficient"
+
+[[steps]]
+name = "finish"
+observe = "gap"
+file = "../crossing/finish.toml"
+[steps.expect]
+status = "determining"
+
+[[steps]]
+name = "both"
+run = "crossing"
+file = "../crossing/both.toml"
+[steps.expect]
+status = "insufficient"
+
+[[steps]]
+name = "full"
+observe = "both"
+file = "../crossing/full.toml"
+[steps.expect]
+status = "determining"

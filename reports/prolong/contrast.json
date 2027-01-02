@@ -1,0 +1,87 @@
+{
+  "degree": 4,
+  "equation_rank": 1,
+  "equations": [
+    {
+      "jet": "Y_t",
+      "polynomial": "a_t*b/3"
+    },
+    {
+      "jet": "Y_t_t",
+      "polynomial": "a_t_t*b/3"
+    }
+  ],
+  "format": "physics-cas/prolong/1",
+  "guard": "a*a_t",
+  "history": [
+    {
+      "degree": 4,
+      "laws": 1,
+      "power": 1,
+      "rows": 1,
+      "status": "found"
+    }
+  ],
+  "input": {
+    "axes": [
+      "t"
+    ],
+    "depends": {
+      "X": [
+        "t"
+      ],
+      "Y": []
+    },
+    "fields": {
+      "a": [
+        "t"
+      ],
+      "b": []
+    },
+    "guards": [
+      "X_t"
+    ],
+    "order": 2,
+    "outputs": {
+      "X": "a^2/2",
+      "Y": "a*b/3+1"
+    }
+  },
+  "laws": [
+    {
+      "multipliers": [
+        [
+          0,
+          [
+            [
+              0,
+              2
+            ]
+          ],
+          "1"
+        ]
+      ],
+      "weights": [
+        "-1",
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "monomials": 3,
+  "power": 1,
+  "rows": 1,
+  "scope": "Commuting derivatives in characteristic zero. A found relation holds on the guarded domain. A missing relation may require higher derivatives, other tests or a larger multiplier space. Existence of an input satisfying every assumption is separate.",
+  "status": "found",
+  "tests": [
+    "1",
+    "X",
+    "Y"
+  ],
+  "variables": [
+    "a",
+    "b",
+    "a_t",
+    "a_t_t"
+  ]
+}

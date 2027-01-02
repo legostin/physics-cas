@@ -1,0 +1,3 @@
+mode = "schedule"
+degrees = [5, 8]
+probes = [{ u = 1, v = 0 }, { u = -1, v = 1 }]

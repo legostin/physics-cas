@@ -1,0 +1,39 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "module": "PhysicsCAS.CrossBlind",
+  "scope": "Local single-target Lean export. No independent statement comparison or Landrun.",
+  "sources": {
+    "PhysicsCAS.CrossBase": "ca480866eb020e389446b4a43db3e7f4ca9442d622840bccbc670894c8cb3810",
+    "PhysicsCAS.CrossBlind": "b405f73500ef8f09d7a73eef4b66586d1cac97a63f3e654aef0f25cd90cd0b28",
+    "PhysicsCAS.CrossConstant": "93acc5afda80d4bd2c0102d99044bbe5fdec1e17f01269c4fd8e6a54ddef16bc",
+    "PhysicsCAS.CrossFree": "6d68ee0657f9f6d1e6e38bc1cdb4d5ef6744a0e3dea43e8a67e8c22ac57ccd2f",
+    "PhysicsCAS.CrossMask": "44a6bbf6469bec7b74c33d3c15eb16db4bc0d81197d2d700d424244b64730c84",
+    "PhysicsCAS.CrossOdd": "414ac7858c5132a84ebeaaf9a841939421c3489b8f6600365b6504ec1e824c88",
+    "PhysicsCAS.CrossPairs": "31faf473c72dd31c980b835a82b29ef8e854971b2ff088ebd616a77da7a867af",
+    "PhysicsCAS.CrossPolynomial": "605b2633184cee48844b035cd08d4d170f0cc217e303e2cccd171dbde86ca144",
+    "PhysicsCAS.CrossRatios": "00848b7a458c578b3c8177a779dcc9c2c3aa6c66311a46e9e654f009b3c11997",
+    "PhysicsCAS.CrossRigid": "a3c4614f9bdc79f37680a07e4443439e5159b98a3e66e4ece23bd63b5168c2cf",
+    "PhysicsCAS.CrossRoots": "f80b12b3ab0a4863d92346a147e69fedeab21eaeb63b19a5b7a08fc32bc9306f",
+    "PhysicsCAS.CrossSlope": "5520b0885e91eb3da53cbcd77b258dec068721fdf282f9469f0e2e6387d3dcd4",
+    "PhysicsCAS.CrossTilt": "86566e3901181dabaa2af1891fb8d6433066d91d440cd64465f943444dea17e1",
+    "PhysicsCAS.CrossTriple": "4e33d1b55f752cf10d93ce7dc9fd4ae5117a54f3fb56c22596d3de6409ab5a77",
+    "PhysicsCAS.Crossing": "6190595f2b6da30d8f944ab687ba2dd58a88810068f20ae68f89561c69504b0e"
+  },
+  "stream": {
+    "bytes": 46527901,
+    "lines": 894357,
+    "sha256": "b52a39d50661146f70994322038075932efd31d9a2cebb6a029dbc03f425683e"
+  },
+  "theorem": "Cross.blind",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

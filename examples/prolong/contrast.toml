@@ -1,0 +1,15 @@
+axes = ["t"]
+guards = ["X_t"]
+order = 2
+
+[fields]
+a = ["t"]
+b = []
+
+[outputs]
+X = "a^2/2"
+Y = "a*b/3+1"
+
+[depends]
+X = ["t"]
+Y = []

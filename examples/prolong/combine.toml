@@ -1,0 +1,6 @@
+[tests]
+A = "P+K"
+B = "P-K"
+C = "R+N+M"
+D = "R"
+E = "R+N-M"

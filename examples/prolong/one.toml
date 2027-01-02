@@ -1,0 +1,19 @@
+axes = ["u", "v"]
+order = 2
+guards = ["p0_u", "p2_v"]
+
+[fields]
+a0 = ["u"]
+a1 = ["v"]
+b0 = ["u"]
+b1 = ["v"]
+
+[outputs]
+p0 = "a0*b0"
+p1 = "a0*b1+a1*b0"
+p2 = "a1*b1"
+
+[depends]
+p0 = ["u"]
+p1 = []
+p2 = ["v"]

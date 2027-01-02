@@ -1,0 +1,71 @@
+{
+  "axes": {
+    "u": {
+      "additional": null,
+      "blind_term": null,
+      "capacity": 3,
+      "degree": 1,
+      "missing": 0,
+      "sites": [
+        [
+          "0",
+          1
+        ],
+        [
+          "1",
+          0
+        ]
+      ]
+    },
+    "v": {
+      "additional": null,
+      "blind_term": null,
+      "capacity": 5,
+      "degree": 4,
+      "missing": 0,
+      "sites": [
+        [
+          "0",
+          1
+        ],
+        [
+          "1/2",
+          0
+        ],
+        [
+          "1",
+          1
+        ]
+      ]
+    }
+  },
+  "counterexamples": [],
+  "format": "physics-cas/crossing/1",
+  "input": {
+    "degrees": [
+      1,
+      4
+    ],
+    "mode": "schedule",
+    "probes": [
+      {
+        "order": 1,
+        "u": 0,
+        "v": 0
+      },
+      {
+        "u": 1,
+        "v": "1/2"
+      },
+      {
+        "v": 1
+      },
+      {
+        "order": 1,
+        "v": 1
+      }
+    ]
+  },
+  "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+  "status": "determining"
+}

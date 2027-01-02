@@ -151,3 +151,5 @@ The replay compares the 16 reports, generated theorem files, workflow and contro
 ## Physical scope
 
 The algebraic motivation is the [Weyl double copy, Luna et al., (3.11)](https://arxiv.org/pdf/1810.08183#page=7). For the observer-dependent decomposition and its quadratic and cubic invariants see [Wylleman, Costa and Natário](https://arxiv.org/pdf/2007.15384#page=15). In this interpretation $Q=E+iH$ packages the electric and magnetic parts of the Weyl tensor. The Euclidean component norm varies with the observer. Its value needs a frame, a scale and a measurement model. The model permits a freely adjusted complex scalar and vector at one event. It does not impose Maxwell propagation, the Einstein equations for a metric, or the dynamics of the scalar. More restrictive hypotheses may be testable with fewer data. We have not established priority for the sharp conditional estimate or the full range theorem.
+
+[Crossing free waves](crossing-waves.md) studies a different question. Requiring Maxwell evolution throughout a region yields a test on a reserved component. Its interval tolerance is absolute and depends on the measured channels.

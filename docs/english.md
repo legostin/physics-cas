@@ -4,6 +4,19 @@
 
 Physics CAS explores conserved quantities, symmetries and model constraints. The original mechanics mode handles the line and the plane. Supply a force law and a degree bound. SymPy solves for polynomial first integrals, and an optional Lean 4 step checks conservation along trajectories. Physical dimensions use [Physlib](https://github.com/leanprover-community/physlib).
 
+## Testing a field relation beyond one event
+
+[Crossing waves](../research/notes/crossing-waves.md) classifies a shared-scalar product of two Maxwell fields for plane-symmetric free spin two with two varying profiles. It proves that the factors inherit the symmetry. The [measurement workflow](../examples/workflow/crossing.toml) reserves a channel for testing and computes an absolute interval tolerance. The examples are synthetic.
+
+[Plane products](../research/notes/plane-products.md) studies the general degree problem with plane symmetry imposed on both factors. The `prolong` command derives equations by differentiation and finds polynomial certificates of relations between observables. Try the [diagram](../examples/prolong/modes.html) or run
+
+```sh
+uv run --locked python -m physics_cas prolong examples/prolong/first.toml --json build/jets.json --verify
+uv run --locked python -m physics_cas prolong --resume build/jets.json --read examples/prolong/mixed.toml --verify
+scripts/prolong --replay
+scripts/crossing --replay
+```
+
 ## Generating geometric hypotheses
 
 ~~~sh

@@ -1,0 +1,25 @@
+axes = ["u", "v"]
+guards = ["P_u", "R_v"]
+order = 1
+
+[fields]
+a = ["u"]
+b = []
+c = ["v"]
+d = ["u"]
+e = []
+f = ["v"]
+
+[outputs]
+P = "a*d"
+K = "a*e+b*d"
+M = "a*f+4*b*e+c*d"
+N = "b*f+c*e"
+R = "c*f"
+
+[depends]
+P = ["u"]
+K = []
+M = []
+N = []
+R = ["v"]

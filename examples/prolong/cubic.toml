@@ -1,0 +1,15 @@
+axes = ["t"]
+guards = ["G_t"]
+max_power = 6
+order = 3
+
+[fields]
+x = ["t"]
+
+[outputs]
+F = "x^3"
+G = "x"
+
+[depends]
+F = []
+G = ["t"]

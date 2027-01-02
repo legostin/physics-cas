@@ -1,0 +1,37 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "module": "PhysicsCAS.CrossJets",
+  "scope": "Local single-target Lean export. No independent statement comparison or Landrun.",
+  "sources": {
+    "PhysicsCAS.CrossAttain": "827903e299f1de31bcc3fb3aafbcc882e3cebd356b17b4b0e3a45589cdf319cf",
+    "PhysicsCAS.CrossBase": "ca480866eb020e389446b4a43db3e7f4ca9442d622840bccbc670894c8cb3810",
+    "PhysicsCAS.CrossDegrees": "0a333bb5c5b9e3ef966655e30aa8479dabdb94864f3ecf61ed5b0f3d88a1f8b4",
+    "PhysicsCAS.CrossJets": "b8c3c2fe4c808e8c553e964568993ff15e446f23f1b5678c2c703bc5614ce049",
+    "PhysicsCAS.CrossModes": "d10fbbbc7c89baaaea97f55366a86766af1ed19ec7678d8f0e44e8238d123f81",
+    "PhysicsCAS.CrossOdd": "414ac7858c5132a84ebeaaf9a841939421c3489b8f6600365b6504ec1e824c88",
+    "PhysicsCAS.CrossPoint": "fabd2904cd825071a59df39b72e59815306262c7dfd8a1e6d6de9e9e68f533f2",
+    "PhysicsCAS.CrossRatios": "00848b7a458c578b3c8177a779dcc9c2c3aa6c66311a46e9e654f009b3c11997",
+    "PhysicsCAS.CrossRigid": "a3c4614f9bdc79f37680a07e4443439e5159b98a3e66e4ece23bd63b5168c2cf",
+    "PhysicsCAS.CrossSeries": "5a03058abc9671e2950a60c0714dcd20e058ef82d71d2c3d5ecd07eaa26a5cc5",
+    "PhysicsCAS.CrossSlope": "5520b0885e91eb3da53cbcd77b258dec068721fdf282f9469f0e2e6387d3dcd4",
+    "PhysicsCAS.CrossStride": "451ce40e9eb4fb3991671c1938fc546da16ae1aeba7fa4536b516362073d02e8",
+    "PhysicsCAS.CrossTilt": "86566e3901181dabaa2af1891fb8d6433066d91d440cd64465f943444dea17e1"
+  },
+  "stream": {
+    "bytes": 20282244,
+    "lines": 385092,
+    "sha256": "644be56d347cd39ad1b98965945be3b911ea34db9eacdacf237661a7cffcdc8d"
+  },
+  "theorem": "Cross.Series.point_rule",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

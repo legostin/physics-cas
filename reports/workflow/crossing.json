@@ -1,0 +1,4887 @@
+{
+  "format": "physics-cas/workflow/1",
+  "results": {
+    "both": {
+      "axes": {
+        "u": {
+          "additional": {
+            "order": 3,
+            "site": "0"
+          },
+          "blind_term": {
+            "degree": 2,
+            "factors": [
+              [
+                "-1",
+                1
+              ],
+              [
+                "1",
+                1
+              ]
+            ],
+            "normalize_at": "0"
+          },
+          "capacity": 2,
+          "degree": 5,
+          "missing": 4,
+          "sites": [
+            [
+              "-1",
+              0
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": {
+            "order": 6,
+            "site": "2"
+          },
+          "blind_term": {
+            "degree": 2,
+            "factors": [
+              [
+                "0",
+                1
+              ],
+              [
+                "1",
+                1
+              ]
+            ],
+            "normalize_at": "2"
+          },
+          "capacity": 2,
+          "degree": 8,
+          "missing": 7,
+          "sites": [
+            [
+              "0",
+              0
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        }
+      },
+      "counterexamples": [
+        {
+          "changed_profile": "4 + normalized blind term",
+          "common_profile": "4",
+          "distinguishing_site": "0",
+          "middle": [
+            0,
+            4,
+            0
+          ],
+          "other_profile": "1-v",
+          "shared_square_counts": [
+            2,
+            3
+          ],
+          "unresolved": "u",
+          "values": [
+            4,
+            5
+          ]
+        },
+        {
+          "changed_profile": "4 + normalized blind term",
+          "common_profile": "4",
+          "distinguishing_site": "2",
+          "middle": [
+            0,
+            4,
+            0
+          ],
+          "other_profile": "1-u",
+          "shared_square_counts": [
+            2,
+            3
+          ],
+          "unresolved": "v",
+          "values": [
+            4,
+            5
+          ]
+        }
+      ],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          5,
+          8
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "u": 1,
+            "v": 0
+          },
+          {
+            "u": -1,
+            "v": 1
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "insufficient"
+    },
+    "cross": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          0
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          1
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          2
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "5",
+          "5",
+          2
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          2
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "19/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-11/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -3,
+                0
+              ],
+              [
+                -3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 0
+          },
+          {
+            "electric": [
+              [
+                "16/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-8/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 1,
+            "v": 0
+          },
+          {
+            "electric": [
+              [
+                "22/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-14/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 1
+          }
+        ]
+      },
+      "missing": [],
+      "motion_limit": "1/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "1/2",
+          "support": [
+            22,
+            2
+          ],
+          "values": [
+            "1",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "1/2",
+          "support": [
+            0,
+            10
+          ],
+          "values": [
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "8/3",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "excluded",
+      "window": {
+        "closed": "0",
+        "open": "1/2"
+      }
+    },
+    "edge": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          0
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          1
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          2
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "5",
+          "5",
+          2
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          2
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "19/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-11/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -3,
+                0
+              ],
+              [
+                -3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 0
+          },
+          {
+            "electric": [
+              [
+                "16/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-8/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 1,
+            "v": 0
+          },
+          {
+            "electric": [
+              [
+                "22/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-14/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 1
+          }
+        ],
+        "slack": "1/2"
+      },
+      "missing": [],
+      "motion_limit": "1/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "1/2",
+          "support": [
+            22,
+            2
+          ],
+          "values": [
+            "1",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1",
+            "0",
+            "9/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "1/2",
+          "support": [
+            0,
+            10
+          ],
+          "values": [
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "8/3",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "1",
+            "0",
+            "5",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "1/2",
+      "status": "motion_open",
+      "window": {
+        "closed": "0",
+        "open": "1/2"
+      }
+    },
+    "finish": {
+      "axes": {
+        "u": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 3,
+          "degree": 1,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 5,
+          "degree": 4,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1/2",
+              0
+            ],
+            [
+              "1",
+              1
+            ]
+          ]
+        }
+      },
+      "counterexamples": [],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          1,
+          4
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "order": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "u": 1,
+            "v": "1/2"
+          },
+          {
+            "v": 1
+          },
+          {
+            "order": 1,
+            "v": 1
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "determining"
+    },
+    "fixed": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          0
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "19/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-11/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -3,
+                0
+              ],
+              [
+                -3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 0
+          }
+        ]
+      },
+      "missing": [],
+      "motion_limit": "0",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "8/3",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "motion_open",
+      "window": null
+    },
+    "front": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          0
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "4",
+          "4",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "-8/3",
+          "-8/3",
+          1
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          1
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "19/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-11/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -3,
+                0
+              ],
+              [
+                -3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 0
+          },
+          {
+            "electric": [
+              [
+                "16/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-8/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 1,
+            "v": 0
+          }
+        ]
+      },
+      "missing": [],
+      "motion_limit": "0",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "1/2",
+          "support": [
+            0,
+            10
+          ],
+          "values": [
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0",
+            "1/2",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-8/3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "8/3",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "motion_open",
+      "window": null
+    },
+    "full": {
+      "axes": {
+        "u": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 6,
+          "degree": 5,
+          "missing": 0,
+          "sites": [
+            [
+              "-1",
+              0
+            ],
+            [
+              "0",
+              3
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 9,
+          "degree": 8,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              0
+            ],
+            [
+              "1",
+              0
+            ],
+            [
+              "2",
+              6
+            ]
+          ]
+        }
+      },
+      "counterexamples": [],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          5,
+          8
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "u": 1,
+            "v": 0
+          },
+          {
+            "u": -1,
+            "v": 1
+          },
+          {
+            "order": 3,
+            "u": 0
+          },
+          {
+            "order": 6,
+            "v": 2
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "determining"
+    },
+    "gap": {
+      "axes": {
+        "u": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 3,
+          "degree": 1,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": {
+            "order": 0,
+            "site": "2"
+          },
+          "blind_term": {
+            "degree": 4,
+            "factors": [
+              [
+                "0",
+                2
+              ],
+              [
+                "1/2",
+                1
+              ],
+              [
+                "1",
+                1
+              ]
+            ],
+            "normalize_at": "2"
+          },
+          "capacity": 4,
+          "degree": 4,
+          "missing": 1,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1/2",
+              0
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        }
+      },
+      "counterexamples": [
+        {
+          "changed_profile": "4 + normalized blind term",
+          "common_profile": "4",
+          "distinguishing_site": "2",
+          "middle": [
+            0,
+            4,
+            0
+          ],
+          "other_profile": "1-u",
+          "shared_square_counts": [
+            2,
+            3
+          ],
+          "unresolved": "v",
+          "values": [
+            4,
+            5
+          ]
+        }
+      ],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          1,
+          4
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "order": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "u": 1,
+            "v": "1/2"
+          },
+          {
+            "v": 1
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "insufficient"
+    },
+    "margin": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          }
+        ],
+        "slack": "0.749999999999999999999"
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "749999999999999999999/1000000000000000000000",
+      "status": "excluded",
+      "window": {
+        "closed": "0",
+        "open": "3/4"
+      }
+    },
+    "null": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "zz",
+          "re",
+          "0",
+          "0",
+          "0",
+          2
+        ],
+        [
+          "zz",
+          "im",
+          "0",
+          "0",
+          "0",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": 0,
+            "yz": 0,
+            "zz": 0
+          }
+        ]
+      },
+      "missing": [],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "zero_allowed",
+      "window": null
+    },
+    "oblique": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "2/7",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "2/7",
+          "-3",
+          "-2",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "-1",
+          "-1",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "7",
+          "1",
+          "1",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "7",
+          "1",
+          "2",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "3",
+          "5",
+          1
+        ],
+        [
+          "yz",
+          "re",
+          "0",
+          "2",
+          "2",
+          1
+        ],
+        [
+          "yz",
+          "im",
+          "0",
+          "-3",
+          "-3",
+          1
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": {
+              "re": [
+                -1,
+                0
+              ]
+            },
+            "plus": [
+              1,
+              [
+                -3,
+                -2
+              ]
+            ],
+            "u": "2/7",
+            "v": -1
+          },
+          {
+            "minus": {
+              "re": [
+                3,
+                5
+              ]
+            },
+            "plus": [
+              1,
+              [
+                1,
+                2
+              ]
+            ],
+            "u": 7,
+            "v": 0,
+            "yz": [
+              2,
+              -3
+            ]
+          }
+        ]
+      },
+      "missing": [
+        "xz.re",
+        "xz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "-5/2",
+            "-1/2",
+            "1",
+            "3/2",
+            "4",
+            "2",
+            "-3"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            5,
+            2
+          ],
+          "values": [
+            "1",
+            "-5/2",
+            "3/2",
+            "1",
+            "3/2",
+            "3/2",
+            "2",
+            "-3"
+          ]
+        },
+        "plus": {
+          "radius": "3/2",
+          "support": [
+            4,
+            1
+          ],
+          "values": [
+            "1",
+            "-1/2",
+            "-1/2",
+            "1",
+            "-1/2",
+            "4",
+            "2",
+            "-3"
+          ]
+        },
+        "pure": {
+          "radius": "3",
+          "support": [
+            7
+          ],
+          "values": [
+            "1",
+            "-5/2",
+            "-1/2",
+            "1",
+            "3/2",
+            "4",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "excluded",
+      "window": {
+        "closed": "0",
+        "open": "3/2"
+      }
+    },
+    "open": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          }
+        ]
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "excluded",
+      "window": {
+        "closed": "0",
+        "open": "3/4"
+      }
+    },
+    "overlap": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ],
+        [
+          "plus",
+          "re",
+          "0",
+          "2",
+          "2",
+          3
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          3
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          },
+          {
+            "plus": 2,
+            "u": 0
+          }
+        ],
+        "slack": "3/4"
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "1/2",
+          "support": [
+            9,
+            0
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "3/2",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "3/4",
+      "status": "forecast",
+      "window": {
+        "closed": "1/2",
+        "open": "3/4"
+      }
+    },
+    "partial": {
+      "axes": {
+        "u": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 3,
+          "degree": 1,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": {
+            "order": 1,
+            "site": "1"
+          },
+          "blind_term": {
+            "degree": 3,
+            "factors": [
+              [
+                "0",
+                2
+              ],
+              [
+                "1/2",
+                1
+              ]
+            ],
+            "normalize_at": "1"
+          },
+          "capacity": 3,
+          "degree": 4,
+          "missing": 2,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1/2",
+              0
+            ]
+          ]
+        }
+      },
+      "counterexamples": [
+        {
+          "changed_profile": "4 + normalized blind term",
+          "common_profile": "4",
+          "distinguishing_site": "1",
+          "middle": [
+            0,
+            4,
+            0
+          ],
+          "other_profile": "1-u",
+          "shared_square_counts": [
+            2,
+            3
+          ],
+          "unresolved": "v",
+          "values": [
+            4,
+            5
+          ]
+        }
+      ],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          1,
+          4
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "order": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "u": 1,
+            "v": "1/2"
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "insufficient"
+    },
+    "predict": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          }
+        ]
+      },
+      "missing": [
+        "xz.re",
+        "xz.im",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "forecast",
+      "window": null
+    },
+    "repair": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ],
+        [
+          "plus",
+          "re",
+          "0",
+          "2",
+          "2",
+          3
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          3
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          },
+          {
+            "plus": 2,
+            "u": 0
+          }
+        ],
+        "slack": "1/2"
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "1/2",
+          "support": [
+            9,
+            0
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "3/2",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "1/2",
+      "status": "excluded",
+      "window": {
+        "closed": "1/2",
+        "open": "3/4"
+      }
+    },
+    "repeat": {
+      "axes": {
+        "u": {
+          "additional": null,
+          "blind_term": null,
+          "capacity": 3,
+          "degree": 1,
+          "missing": 0,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        },
+        "v": {
+          "additional": {
+            "order": 0,
+            "site": "2"
+          },
+          "blind_term": {
+            "degree": 4,
+            "factors": [
+              [
+                "0",
+                2
+              ],
+              [
+                "1/2",
+                1
+              ],
+              [
+                "1",
+                1
+              ]
+            ],
+            "normalize_at": "2"
+          },
+          "capacity": 4,
+          "degree": 4,
+          "missing": 1,
+          "sites": [
+            [
+              "0",
+              1
+            ],
+            [
+              "1/2",
+              0
+            ],
+            [
+              "1",
+              0
+            ]
+          ]
+        }
+      },
+      "counterexamples": [
+        {
+          "changed_profile": "4 + normalized blind term",
+          "common_profile": "4",
+          "distinguishing_site": "2",
+          "middle": [
+            0,
+            4,
+            0
+          ],
+          "other_profile": "1-u",
+          "shared_square_counts": [
+            2,
+            3
+          ],
+          "unresolved": "v",
+          "values": [
+            4,
+            5
+          ]
+        }
+      ],
+      "format": "physics-cas/crossing/1",
+      "input": {
+        "degrees": [
+          1,
+          4
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "order": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "u": 1,
+            "v": "1/2"
+          },
+          {
+            "v": 1
+          },
+          {
+            "v": "1.0"
+          }
+        ]
+      },
+      "scope": "Exact, known constant background. Positive polynomial degree caps. At each site all derivative orders from zero through order are measured. The criterion decides the shared-scalar pair for every input in a differential field admitting square roots. This is a worst-case statement, not an individual fit.",
+      "status": "insufficient"
+    },
+    "retry": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ],
+        [
+          "plus",
+          "re",
+          "0",
+          "2",
+          "2",
+          3
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          3
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          },
+          {
+            "plus": 2,
+            "u": 0
+          }
+        ]
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "1/2",
+          "support": [
+            9,
+            0
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1",
+            "3/2",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1",
+            "3",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "3/2",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0",
+            "3/2",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "inconsistent",
+      "window": {
+        "closed": "1/2",
+        "open": "3/4"
+      }
+    },
+    "start": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          }
+        ]
+      },
+      "missing": [
+        "xz.re",
+        "xz.im",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "0",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0"
+          ]
+        },
+        "minus": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0"
+          ]
+        },
+        "plus": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0"
+          ]
+        },
+        "pure": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "0",
+      "status": "motion_open",
+      "window": null
+    },
+    "stop": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": null,
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          }
+        ],
+        "slack": "3/2"
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "3/2",
+      "status": "motion_open",
+      "window": {
+        "closed": "0",
+        "open": "3/4"
+      }
+    },
+    "touch": {
+      "bands": [
+        [
+          "plus",
+          "re",
+          "0",
+          "1",
+          "1",
+          0
+        ],
+        [
+          "plus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "minus",
+          "re",
+          "0",
+          "2",
+          "2",
+          0
+        ],
+        [
+          "minus",
+          "im",
+          "0",
+          "0",
+          "0",
+          0
+        ],
+        [
+          "plus",
+          "re",
+          "1",
+          "5",
+          "5",
+          1
+        ],
+        [
+          "plus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "minus",
+          "re",
+          "1",
+          "-1",
+          "-1",
+          1
+        ],
+        [
+          "minus",
+          "im",
+          "1",
+          "0",
+          "0",
+          1
+        ],
+        [
+          "xz",
+          "im",
+          "0",
+          "3/4",
+          "5/4",
+          2
+        ]
+      ],
+      "format": "physics-cas/crossing/1",
+      "if_pair": {
+        "xz": [
+          "0",
+          "0"
+        ],
+        "yz": [
+          "0",
+          "0"
+        ],
+        "zz": [
+          "0",
+          "0"
+        ]
+      },
+      "input": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          },
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          }
+        ],
+        "slack": "3/4"
+      },
+      "missing": [
+        "xz.re",
+        "yz.re",
+        "yz.im",
+        "zz.re",
+        "zz.im"
+      ],
+      "motion_limit": "3/2",
+      "proof": {
+        "free": {
+          "radius": "0",
+          "support": [],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "minus": {
+          "radius": "3/2",
+          "support": [
+            2,
+            6
+          ],
+          "values": [
+            "1",
+            "0",
+            "1/2",
+            "0",
+            "5",
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ]
+        },
+        "plus": {
+          "radius": "2",
+          "support": [
+            4,
+            0
+          ],
+          "values": [
+            "3",
+            "0",
+            "2",
+            "0",
+            "3",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        },
+        "pure": {
+          "radius": "3/4",
+          "support": [
+            8
+          ],
+          "values": [
+            "1",
+            "0",
+            "2",
+            "0",
+            "5",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ]
+        }
+      },
+      "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+      "slack": "3/4",
+      "status": "forecast",
+      "window": {
+        "closed": "0",
+        "open": "3/4"
+      }
+    }
+  },
+  "steps": [
+    {
+      "data": {
+        "readings": [
+          {
+            "minus": 2,
+            "plus": 1,
+            "u": 0,
+            "v": 0
+          }
+        ]
+      },
+      "expect": {
+        "status": "motion_open"
+      },
+      "name": "start",
+      "run": "crossing"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "minus": -1,
+            "plus": 5,
+            "u": 1,
+            "v": 1
+          }
+        ]
+      },
+      "expect": {
+        "status": "forecast"
+      },
+      "name": "predict",
+      "observe": "start"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "xz": {
+              "im": [
+                "3/4",
+                "5/4"
+              ]
+            }
+          }
+        ]
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "open",
+      "observe": "predict"
+    },
+    {
+      "data": {
+        "slack": "0.749999999999999999999"
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "margin",
+      "observe": "open"
+    },
+    {
+      "data": {
+        "slack": "3/4"
+      },
+      "expect": {
+        "status": "forecast"
+      },
+      "name": "touch",
+      "observe": "open"
+    },
+    {
+      "data": {
+        "slack": "3/2"
+      },
+      "expect": {
+        "status": "motion_open"
+      },
+      "name": "stop",
+      "observe": "open"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "xz": 0,
+            "yz": 0,
+            "zz": 0
+          }
+        ]
+      },
+      "expect": {
+        "status": "zero_allowed"
+      },
+      "name": "null",
+      "observe": "predict"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "plus": 2,
+            "u": 0
+          }
+        ]
+      },
+      "expect": {
+        "status": "inconsistent"
+      },
+      "name": "retry",
+      "observe": "open"
+    },
+    {
+      "data": {
+        "slack": "1/2"
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "repair",
+      "observe": "retry"
+    },
+    {
+      "data": {
+        "slack": "3/4"
+      },
+      "expect": {
+        "status": "forecast"
+      },
+      "name": "overlap",
+      "observe": "retry"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "19/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-11/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -3,
+                0
+              ],
+              [
+                -3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 0
+          }
+        ]
+      },
+      "expect": {
+        "status": "motion_open"
+      },
+      "name": "fixed",
+      "run": "crossing"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "16/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-8/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 1,
+            "v": 0
+          }
+        ]
+      },
+      "expect": {
+        "status": "motion_open"
+      },
+      "name": "front",
+      "observe": "fixed"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "electric": [
+              [
+                "22/3",
+                0,
+                0
+              ],
+              [
+                0,
+                "-14/3",
+                0
+              ],
+              [
+                0,
+                0,
+                "-8/3"
+              ]
+            ],
+            "magnetic": [
+              [
+                0,
+                -4,
+                0
+              ],
+              [
+                -4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "u": 0,
+            "v": 1
+          }
+        ]
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "cross",
+      "observe": "front"
+    },
+    {
+      "data": {
+        "slack": "1/2"
+      },
+      "expect": {
+        "status": "motion_open"
+      },
+      "name": "edge",
+      "observe": "cross"
+    },
+    {
+      "data": {
+        "readings": [
+          {
+            "minus": {
+              "re": [
+                -1,
+                0
+              ]
+            },
+            "plus": [
+              1,
+              [
+                -3,
+                -2
+              ]
+            ],
+            "u": "2/7",
+            "v": -1
+          },
+          {
+            "minus": {
+              "re": [
+                3,
+                5
+              ]
+            },
+            "plus": [
+              1,
+              [
+                1,
+                2
+              ]
+            ],
+            "u": 7,
+            "v": 0,
+            "yz": [
+              2,
+              -3
+            ]
+          }
+        ]
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "oblique",
+      "run": "crossing"
+    },
+    {
+      "data": {
+        "degrees": [
+          1,
+          4
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "order": 1,
+            "u": 0,
+            "v": 0
+          },
+          {
+            "u": 1,
+            "v": "1/2"
+          }
+        ]
+      },
+      "expect": {
+        "status": "insufficient"
+      },
+      "name": "partial",
+      "run": "crossing"
+    },
+    {
+      "data": {
+        "probes": [
+          {
+            "v": 1
+          }
+        ]
+      },
+      "expect": {
+        "status": "insufficient"
+      },
+      "name": "gap",
+      "observe": "partial"
+    },
+    {
+      "data": {
+        "probes": [
+          {
+            "v": "1.0"
+          }
+        ]
+      },
+      "expect": {
+        "status": "insufficient"
+      },
+      "name": "repeat",
+      "observe": "gap"
+    },
+    {
+      "data": {
+        "probes": [
+          {
+            "order": 1,
+            "v": 1
+          }
+        ]
+      },
+      "expect": {
+        "status": "determining"
+      },
+      "name": "finish",
+      "observe": "gap"
+    },
+    {
+      "data": {
+        "degrees": [
+          5,
+          8
+        ],
+        "mode": "schedule",
+        "probes": [
+          {
+            "u": 1,
+            "v": 0
+          },
+          {
+            "u": -1,
+            "v": 1
+          }
+        ]
+      },
+      "expect": {
+        "status": "insufficient"
+      },
+      "name": "both",
+      "run": "crossing"
+    },
+    {
+      "data": {
+        "probes": [
+          {
+            "order": 3,
+            "u": 0
+          },
+          {
+            "order": 6,
+            "v": 2
+          }
+        ]
+      },
+      "expect": {
+        "status": "determining"
+      },
+      "name": "full",
+      "observe": "both"
+    }
+  ]
+}

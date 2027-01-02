@@ -1,0 +1,1322 @@
+{
+  "model": "Plane-symmetric binary products with both extreme coefficients varying",
+  "point_counterexample": {
+    "M": "-3*u*v + 3",
+    "a": "u + 1",
+    "at_zero": {
+      "M": 3,
+      "M_u": 0,
+      "M_uv": -3,
+      "M_v": 0,
+      "P_u": -1,
+      "R_v": 1
+    },
+    "b": "0",
+    "c": "v + 1",
+    "d": "1 - 2*u",
+    "e": "0",
+    "f": "2 - v"
+  },
+  "records": [
+    {
+      "first": {
+        "equation_rank": 19,
+        "monomials": 32,
+        "rows": 24,
+        "status": "unresolved",
+        "zero": []
+      },
+      "r": 1,
+      "s": 1,
+      "second": {
+        "equation_rank": 28,
+        "monomials": 32,
+        "rows": 33,
+        "status": "found",
+        "zero": [
+          "p1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 46,
+        "monomials": 55,
+        "rows": 70,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3"
+        ]
+      },
+      "r": 1,
+      "s": 2,
+      "second": {
+        "equation_rank": 55,
+        "monomials": 55,
+        "rows": 100,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 63,
+        "monomials": 69,
+        "rows": 116,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p4"
+        ]
+      },
+      "r": 1,
+      "s": 3,
+      "second": {
+        "equation_rank": 69,
+        "monomials": 69,
+        "rows": 152,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 79,
+        "monomials": 85,
+        "rows": 158,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p5"
+        ]
+      },
+      "r": 1,
+      "s": 4,
+      "second": {
+        "equation_rank": 85,
+        "monomials": 85,
+        "rows": 202,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 95,
+        "monomials": 101,
+        "rows": 200,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p6"
+        ]
+      },
+      "r": 1,
+      "s": 5,
+      "second": {
+        "equation_rank": 101,
+        "monomials": 101,
+        "rows": 252,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 111,
+        "monomials": 117,
+        "rows": 242,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p4",
+          "p7"
+        ]
+      },
+      "r": 1,
+      "s": 6,
+      "second": {
+        "equation_rank": 117,
+        "monomials": 117,
+        "rows": 302,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 127,
+        "monomials": 133,
+        "rows": 284,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p4",
+          "p5",
+          "p8"
+        ]
+      },
+      "r": 1,
+      "s": 7,
+      "second": {
+        "equation_rank": 133,
+        "monomials": 133,
+        "rows": 352,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 46,
+        "monomials": 55,
+        "rows": 70,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3"
+        ]
+      },
+      "r": 2,
+      "s": 1,
+      "second": {
+        "equation_rank": 55,
+        "monomials": 55,
+        "rows": 100,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 58,
+        "monomials": 74,
+        "rows": 80,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p3"
+        ]
+      },
+      "r": 2,
+      "s": 2,
+      "second": {
+        "equation_rank": 70,
+        "monomials": 74,
+        "rows": 101,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 165,
+        "monomials": 176,
+        "rows": 268,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p5"
+        ]
+      },
+      "r": 2,
+      "s": 3,
+      "second": {
+        "equation_rank": 176,
+        "monomials": 176,
+        "rows": 366,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 177,
+        "monomials": 186,
+        "rows": 322,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p5",
+          "p6"
+        ]
+      },
+      "r": 2,
+      "s": 4,
+      "second": {
+        "equation_rank": 186,
+        "monomials": 186,
+        "rows": 424,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 189,
+        "monomials": 195,
+        "rows": 404,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p6",
+          "p7"
+        ]
+      },
+      "r": 2,
+      "s": 5,
+      "second": {
+        "equation_rank": 195,
+        "monomials": 195,
+        "rows": 506,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 218,
+        "monomials": 224,
+        "rows": 488,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p5",
+          "p7",
+          "p8"
+        ]
+      },
+      "r": 2,
+      "s": 6,
+      "second": {
+        "equation_rank": 224,
+        "monomials": 224,
+        "rows": 604,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 247,
+        "monomials": 253,
+        "rows": 572,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p6",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 2,
+      "s": 7,
+      "second": {
+        "equation_rank": 253,
+        "monomials": 253,
+        "rows": 702,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 63,
+        "monomials": 69,
+        "rows": 116,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p4"
+        ]
+      },
+      "r": 3,
+      "s": 1,
+      "second": {
+        "equation_rank": 69,
+        "monomials": 69,
+        "rows": 152,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 165,
+        "monomials": 176,
+        "rows": 268,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p5"
+        ]
+      },
+      "r": 3,
+      "s": 2,
+      "second": {
+        "equation_rank": 176,
+        "monomials": 176,
+        "rows": 366,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 116,
+        "monomials": 136,
+        "rows": 172,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p4",
+          "p5"
+        ]
+      },
+      "r": 3,
+      "s": 3,
+      "second": {
+        "equation_rank": 132,
+        "monomials": 136,
+        "rows": 211,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 424,
+        "monomials": 437,
+        "rows": 736,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p7"
+        ]
+      },
+      "r": 3,
+      "s": 4,
+      "second": {
+        "equation_rank": 437,
+        "monomials": 437,
+        "rows": 982,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 493,
+        "monomials": 499,
+        "rows": 980,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p4",
+          "p7",
+          "p8"
+        ]
+      },
+      "r": 3,
+      "s": 5,
+      "second": {
+        "equation_rank": 499,
+        "monomials": 499,
+        "rows": 1258,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 394,
+        "monomials": 403,
+        "rows": 780,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 3,
+      "s": 6,
+      "second": {
+        "equation_rank": 403,
+        "monomials": 403,
+        "rows": 1002,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 383,
+        "monomials": 389,
+        "rows": 878,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p2",
+          "p5",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 3,
+      "s": 7,
+      "second": {
+        "equation_rank": 389,
+        "monomials": 389,
+        "rows": 1082,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 79,
+        "monomials": 85,
+        "rows": 158,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p5"
+        ]
+      },
+      "r": 4,
+      "s": 1,
+      "second": {
+        "equation_rank": 85,
+        "monomials": 85,
+        "rows": 202,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 177,
+        "monomials": 186,
+        "rows": 322,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p5",
+          "p6"
+        ]
+      },
+      "r": 4,
+      "s": 2,
+      "second": {
+        "equation_rank": 186,
+        "monomials": 186,
+        "rows": 424,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 424,
+        "monomials": 437,
+        "rows": 736,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p7"
+        ]
+      },
+      "r": 4,
+      "s": 3,
+      "second": {
+        "equation_rank": 437,
+        "monomials": 437,
+        "rows": 982,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 193,
+        "monomials": 218,
+        "rows": 300,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      },
+      "r": 4,
+      "s": 4,
+      "second": {
+        "equation_rank": 214,
+        "monomials": 218,
+        "rows": 363,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 903,
+        "monomials": 918,
+        "rows": 1646,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p9"
+        ]
+      },
+      "r": 4,
+      "s": 5,
+      "second": {
+        "equation_rank": 918,
+        "monomials": 918,
+        "rows": 2168,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 869,
+        "monomials": 880,
+        "rows": 1710,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p3",
+          "p5",
+          "p7",
+          "p9"
+        ]
+      },
+      "r": 4,
+      "s": 6,
+      "second": {
+        "equation_rank": 880,
+        "monomials": 880,
+        "rows": 2208,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 959,
+        "monomials": 965,
+        "rows": 2096,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p11",
+          "p2",
+          "p5",
+          "p6",
+          "p9"
+        ]
+      },
+      "r": 4,
+      "s": 7,
+      "second": {
+        "equation_rank": 965,
+        "monomials": 965,
+        "rows": 2634,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 95,
+        "monomials": 101,
+        "rows": 200,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p6"
+        ]
+      },
+      "r": 5,
+      "s": 1,
+      "second": {
+        "equation_rank": 101,
+        "monomials": 101,
+        "rows": 252,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 189,
+        "monomials": 195,
+        "rows": 404,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p6",
+          "p7"
+        ]
+      },
+      "r": 5,
+      "s": 2,
+      "second": {
+        "equation_rank": 195,
+        "monomials": 195,
+        "rows": 506,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 493,
+        "monomials": 499,
+        "rows": 980,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p4",
+          "p7",
+          "p8"
+        ]
+      },
+      "r": 5,
+      "s": 3,
+      "second": {
+        "equation_rank": 499,
+        "monomials": 499,
+        "rows": 1258,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 903,
+        "monomials": 918,
+        "rows": 1646,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p9"
+        ]
+      },
+      "r": 5,
+      "s": 4,
+      "second": {
+        "equation_rank": 918,
+        "monomials": 918,
+        "rows": 2168,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 289,
+        "monomials": 320,
+        "rows": 464,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p6",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 5,
+      "s": 5,
+      "second": {
+        "equation_rank": 316,
+        "monomials": 320,
+        "rows": 557,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 1702,
+        "monomials": 1719,
+        "rows": 3220,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p11"
+        ]
+      },
+      "r": 5,
+      "s": 6,
+      "second": {
+        "equation_rank": 1719,
+        "monomials": 1719,
+        "rows": 4204,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 1839,
+        "monomials": 1845,
+        "rows": 3834,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p11",
+          "p12",
+          "p3",
+          "p4",
+          "p6",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 5,
+      "s": 7,
+      "second": {
+        "equation_rank": 1845,
+        "monomials": 1845,
+        "rows": 4886,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 111,
+        "monomials": 117,
+        "rows": 242,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p4",
+          "p7"
+        ]
+      },
+      "r": 6,
+      "s": 1,
+      "second": {
+        "equation_rank": 117,
+        "monomials": 117,
+        "rows": 302,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 218,
+        "monomials": 224,
+        "rows": 488,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p5",
+          "p7",
+          "p8"
+        ]
+      },
+      "r": 6,
+      "s": 2,
+      "second": {
+        "equation_rank": 224,
+        "monomials": 224,
+        "rows": 604,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 394,
+        "monomials": 403,
+        "rows": 780,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p2",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 6,
+      "s": 3,
+      "second": {
+        "equation_rank": 403,
+        "monomials": 403,
+        "rows": 1002,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 869,
+        "monomials": 880,
+        "rows": 1710,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p3",
+          "p5",
+          "p7",
+          "p9"
+        ]
+      },
+      "r": 6,
+      "s": 4,
+      "second": {
+        "equation_rank": 880,
+        "monomials": 880,
+        "rows": 2208,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 1702,
+        "monomials": 1719,
+        "rows": 3220,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p11"
+        ]
+      },
+      "r": 6,
+      "s": 5,
+      "second": {
+        "equation_rank": 1719,
+        "monomials": 1719,
+        "rows": 4204,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 404,
+        "monomials": 442,
+        "rows": 664,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p10",
+          "p11",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 6,
+      "s": 6,
+      "second": {
+        "equation_rank": 438,
+        "monomials": 442,
+        "rows": 793,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p10",
+          "p11",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 2939,
+        "monomials": 2958,
+        "rows": 5718,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p13"
+        ]
+      },
+      "r": 6,
+      "s": 7,
+      "second": {
+        "equation_rank": 2958,
+        "monomials": 2958,
+        "rows": 7420,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 127,
+        "monomials": 133,
+        "rows": 284,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p3",
+          "p4",
+          "p5",
+          "p8"
+        ]
+      },
+      "r": 7,
+      "s": 1,
+      "second": {
+        "equation_rank": 133,
+        "monomials": 133,
+        "rows": 352,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 247,
+        "monomials": 253,
+        "rows": 572,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p3",
+          "p6",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 7,
+      "s": 2,
+      "second": {
+        "equation_rank": 253,
+        "monomials": 253,
+        "rows": 702,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 383,
+        "monomials": 389,
+        "rows": 878,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p2",
+          "p5",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 7,
+      "s": 3,
+      "second": {
+        "equation_rank": 389,
+        "monomials": 389,
+        "rows": 1082,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 959,
+        "monomials": 965,
+        "rows": 2096,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p10",
+          "p11",
+          "p2",
+          "p5",
+          "p6",
+          "p9"
+        ]
+      },
+      "r": 7,
+      "s": 4,
+      "second": {
+        "equation_rank": 965,
+        "monomials": 965,
+        "rows": 2634,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 1839,
+        "monomials": 1845,
+        "rows": 3834,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p1",
+          "p11",
+          "p12",
+          "p3",
+          "p4",
+          "p6",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 7,
+      "s": 5,
+      "second": {
+        "equation_rank": 1845,
+        "monomials": 1845,
+        "rows": 4886,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 2939,
+        "monomials": 2958,
+        "rows": 5718,
+        "status": "found",
+        "zero": [
+          "p0",
+          "p13"
+        ]
+      },
+      "r": 7,
+      "s": 6,
+      "second": {
+        "equation_rank": 2958,
+        "monomials": 2958,
+        "rows": 7420,
+        "status": "inconsistent",
+        "zero": [
+          "1"
+        ]
+      }
+    },
+    {
+      "first": {
+        "equation_rank": 538,
+        "monomials": 584,
+        "rows": 900,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p8",
+          "p9"
+        ]
+      },
+      "r": 7,
+      "s": 7,
+      "second": {
+        "equation_rank": 580,
+        "monomials": 584,
+        "rows": 1071,
+        "status": "found",
+        "zero": [
+          "p1",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9"
+        ]
+      }
+    }
+  ],
+  "scope": "Finite reproduction, not an independent physical test or proof by induction",
+  "square": 7
+}

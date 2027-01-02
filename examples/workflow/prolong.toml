@@ -1,0 +1,76 @@
+[[steps]]
+name = "first"
+run = "prolong"
+file = "../prolong/first.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "mixed"
+observe = "first"
+file = "../prolong/mixed.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "third"
+observe = "mixed"
+file = "../prolong/third.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "combine"
+observe = "mixed"
+file = "../prolong/combine.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "one"
+run = "prolong"
+file = "../prolong/one.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "different"
+run = "prolong"
+file = "../prolong/different.toml"
+[steps.expect]
+status = "inconsistent"
+
+[[steps]]
+name = "reverse"
+run = "prolong"
+file = "../prolong/reverse.toml"
+[steps.expect]
+status = "inconsistent"
+
+[[steps]]
+name = "six"
+run = "prolong"
+file = "../prolong/six.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "eight"
+run = "prolong"
+file = "../prolong/eight.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "contrast"
+run = "prolong"
+file = "../prolong/contrast.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "cubic"
+run = "prolong"
+file = "../prolong/cubic.toml"
+[steps.expect]
+status = "inconsistent"

@@ -1,0 +1,246 @@
+{
+  "bands": [
+    [
+      "plus",
+      "re",
+      "0",
+      "1",
+      "1",
+      0
+    ],
+    [
+      "plus",
+      "im",
+      "0",
+      "0",
+      "0",
+      0
+    ],
+    [
+      "minus",
+      "re",
+      "0",
+      "2",
+      "2",
+      0
+    ],
+    [
+      "minus",
+      "im",
+      "0",
+      "0",
+      "0",
+      0
+    ],
+    [
+      "plus",
+      "re",
+      "1",
+      "5",
+      "5",
+      1
+    ],
+    [
+      "plus",
+      "im",
+      "1",
+      "0",
+      "0",
+      1
+    ],
+    [
+      "minus",
+      "re",
+      "1",
+      "-1",
+      "-1",
+      1
+    ],
+    [
+      "minus",
+      "im",
+      "1",
+      "0",
+      "0",
+      1
+    ],
+    [
+      "xz",
+      "re",
+      "0",
+      "0",
+      "0",
+      2
+    ],
+    [
+      "xz",
+      "im",
+      "0",
+      "0",
+      "0",
+      2
+    ],
+    [
+      "yz",
+      "re",
+      "0",
+      "0",
+      "0",
+      2
+    ],
+    [
+      "yz",
+      "im",
+      "0",
+      "0",
+      "0",
+      2
+    ],
+    [
+      "zz",
+      "re",
+      "0",
+      "0",
+      "0",
+      2
+    ],
+    [
+      "zz",
+      "im",
+      "0",
+      "0",
+      "0",
+      2
+    ]
+  ],
+  "format": "physics-cas/crossing/1",
+  "if_pair": {
+    "xz": [
+      "0",
+      "0"
+    ],
+    "yz": [
+      "0",
+      "0"
+    ],
+    "zz": [
+      "0",
+      "0"
+    ]
+  },
+  "input": {
+    "readings": [
+      {
+        "minus": 2,
+        "plus": 1,
+        "u": 0,
+        "v": 0
+      },
+      {
+        "minus": -1,
+        "plus": 5,
+        "u": 1,
+        "v": 1
+      },
+      {
+        "xz": 0,
+        "yz": 0,
+        "zz": 0
+      }
+    ]
+  },
+  "missing": [],
+  "motion_limit": "3/2",
+  "proof": {
+    "free": {
+      "radius": "0",
+      "support": [],
+      "values": [
+        "1",
+        "0",
+        "2",
+        "0",
+        "5",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "minus": {
+      "radius": "3/2",
+      "support": [
+        2,
+        6
+      ],
+      "values": [
+        "1",
+        "0",
+        "1/2",
+        "0",
+        "5",
+        "0",
+        "1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "plus": {
+      "radius": "2",
+      "support": [
+        4,
+        0
+      ],
+      "values": [
+        "3",
+        "0",
+        "2",
+        "0",
+        "3",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "pure": {
+      "radius": "0",
+      "support": [],
+      "values": [
+        "1",
+        "0",
+        "2",
+        "0",
+        "5",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "scope": "Planar free spin two in a fixed flat frame. The two Maxwell squares share one nonzero scalar. The rank-three construction assumes square roots in the differential field. Tolerance is independent on the real and imaginary channel readings.",
+  "slack": "0",
+  "status": "zero_allowed",
+  "window": null
+}
