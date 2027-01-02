@@ -1,0 +1,31 @@
+{
+  "controls": {
+    "extra_axiom": {
+      "axiom_rejected": "Mini.extra",
+      "comparator_accepted": false,
+      "nanoda_accepted": false
+    },
+    "other_valid_statement": {
+      "axiom_rejected": null,
+      "comparator_accepted": false,
+      "nanoda_accepted": true
+    },
+    "placeholder": {
+      "axiom_rejected": "sorryAx",
+      "comparator_accepted": false,
+      "nanoda_accepted": false
+    },
+    "valid": {
+      "axiom_rejected": null,
+      "comparator_accepted": true,
+      "nanoda_accepted": true
+    }
+  },
+  "external_checker": "nanoda_bin 0.4.31",
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

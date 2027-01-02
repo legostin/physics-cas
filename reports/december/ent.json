@@ -1,0 +1,53 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 36593313,
+  "case": "NewtonianEntanglement",
+  "challenge": {
+    "bytes": 288790500,
+    "constants": 46378,
+    "lines": 5343460,
+    "sha256": "87a4305fb67ff6a7a7f733227a82e17f0a9841749a54c9b59cb0a6e988fade44"
+  },
+  "challenge_sha256": "03ef9dea4d8da05c90ea83b151fba499073dd036e6e0bfd9c0213a3e15ff2a8a",
+  "comparator": "d03acab154d269c06e60e4de7e4cc85deebff94b",
+  "config_sha256": "3f0824afa9fe0e3496e0260296a47c17052c81331dafb0c49647a1e67d927325",
+  "dependency_revisions": {
+    "Cli": "e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204",
+    "LeanSearchClient": "ddf04cf3949fa556442341e87d47f9f6e6074707",
+    "Qq": "6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259",
+    "aesop": "355695d523e41d0554926416cba2a2b3544fbbc9",
+    "batteries": "f2effa3d803fda822b1f97b806c47cf2adfbcbc2",
+    "importGraph": "e928b72544873815af278d38681b31c0293588e3",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "plausible": "118aa17ee84656b8bd727fef7c458ee8c833385c",
+    "proofwidgets": "106ff4fafc74ef4ac99d81dbf3ab399118f497a5"
+  },
+  "driver_sha256": "43d5bab72fedc3c905c1898886330f952be1e95c60fa6dd683765a94cb83f644",
+  "external_checker": "nanoda_bin 0.4.31",
+  "lake_build_and_fresh_export": true,
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "line_feeds": 783445,
+  "module_count": 1423,
+  "negative_control_rejected": "sorryAx",
+  "scope": "Local Comparator library and separate Nanoda run. No Landrun isolation. Physical assumptions require separate review.",
+  "solution": {
+    "bytes": 2433687820,
+    "constants": 198938,
+    "lines": 43895356,
+    "sha256": "6cf3a6d7cc07030466b6eec71f806d8de4c18ac654f464dc91ba51a7d93c7176"
+  },
+  "source_revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "sources_sha256": "41572f9aaa038d1b0667822e01f6b20ff04ffca71a1ff90931d9a3c382d86045",
+  "theorem": "OAI.MathematicalPhysics.NewtonianEntanglement.sixBodyEntanglement",
+  "verified": [
+    "STATEMENTS_MATCH",
+    "AXIOMS_ALLOWED",
+    "LEAN_REPLAY_ACCEPTED",
+    "NANODA_ACCEPTED"
+  ]
+}
