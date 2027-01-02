@@ -1,0 +1,35 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+out=build/sampling
+mode=${1:-}
+usage() {
+    echo 'Usage: scripts/sampling [--replay|--verify]' >&2
+    exit 1
+}
+case "$mode" in
+    ""|--replay|--verify) ;;
+    *) usage ;;
+esac
+if [ "$#" -gt 1 ]; then usage; fi
+mkdir -p "$out"
+if [ "$mode" = --verify ]; then
+    uv run --locked python -m research.sampling_checks "$out" --verify
+else
+    uv run --locked python -m research.sampling_checks "$out"
+fi
+record() {
+    case "$mode" in
+        --replay) cmp "$out/$2" "$1/$2" ;;
+        --verify) mkdir -p "$1"; cp "$out/$2" "$1/" ;;
+    esac
+}
+for name in quartic near short enough closer large edge beyond exact half closed controls; do
+    record reports/sampling "$name.json"
+done
+record reports/workflow sampling.json
+record reports/sampling budget.svg
+for name in quartic near short enough closer large edge beyond exact half closed; do
+    record examples/sampling "$name.lean"
+done
+if [ "$mode" = --replay ]; then echo REPRODUCED; fi

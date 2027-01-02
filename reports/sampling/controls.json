@@ -1,0 +1,14 @@
+{
+  "degrees": [
+    1,
+    4
+  ],
+  "fully_coverable_parameter_pairs": 105,
+  "minimal_regular_witnesses": 29,
+  "noncoverable": 42660,
+  "nonempty_subsets_tested": 163460,
+  "site_counts": [
+    2,
+    11
+  ]
+}

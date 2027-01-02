@@ -1,0 +1,44 @@
+{
+  "boundary": {
+    "k": 1,
+    "less": true,
+    "method": "taylor",
+    "ratio": "1/8",
+    "x": "392699/1000000"
+  },
+  "design": {
+    "angles": "j*pi/row_size for j=0,...,row_size-1",
+    "last_row": 533,
+    "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+    "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+  },
+  "dimension": 15,
+  "error_model": "independent closed disks of radius error times the true pair norm",
+  "format": "physics-cas/sampling/1",
+  "homogeneous_minimum": 533,
+  "input": {
+    "budget": 543,
+    "degree": 4,
+    "error": "0.382"
+  },
+  "lower": 533,
+  "previous": {
+    "k": 1,
+    "less": false,
+    "method": "taylor",
+    "ratio": "66/529",
+    "x": "391957/1000000"
+  },
+  "rounds": 133,
+  "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+  "selected": {
+    "k": 1,
+    "less": true,
+    "method": "taylor",
+    "ratio": "133/1066",
+    "x": "195981/500000"
+  },
+  "status": "sufficient",
+  "threshold_pi": "1/8",
+  "upper": 543
+}

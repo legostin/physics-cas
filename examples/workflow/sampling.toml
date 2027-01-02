@@ -1,0 +1,76 @@
+[[steps]]
+name = "quartic"
+run = "sampling"
+file = "../sampling/quartic.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "near"
+observe = "quartic"
+file = "../sampling/near.toml"
+[steps.expect]
+status = "gap"
+
+[[steps]]
+name = "short"
+observe = "near"
+file = "../sampling/short.toml"
+[steps.expect]
+status = "insufficient"
+
+[[steps]]
+name = "enough"
+observe = "near"
+file = "../sampling/enough.toml"
+[steps.expect]
+status = "sufficient"
+
+[[steps]]
+name = "closer"
+observe = "near"
+file = "../sampling/closer.toml"
+[steps.expect]
+status = "sufficient"
+
+[[steps]]
+name = "large"
+observe = "quartic"
+file = "../sampling/large.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "edge"
+observe = "quartic"
+file = "../sampling/edge.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "beyond"
+observe = "quartic"
+file = "../sampling/beyond.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "exact"
+run = "sampling"
+file = "../sampling/exact.toml"
+[steps.expect]
+status = "optimal"
+
+[[steps]]
+name = "half"
+run = "sampling"
+file = "../sampling/half.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "closed"
+run = "sampling"
+file = "../sampling/closed.toml"
+[steps.expect]
+status = "bounded"

@@ -1,0 +1,562 @@
+{
+  "format": "physics-cas/workflow/1",
+  "results": {
+    "beyond": {
+      "alias": {
+        "degree": 4,
+        "formula": "Im((X+iY)^d)",
+        "terms": [
+          {
+            "X": 3,
+            "Y": 1,
+            "coefficient": 4
+          },
+          {
+            "X": 1,
+            "Y": 3,
+            "coefficient": -4
+          }
+        ]
+      },
+      "boundary": {
+        "k": 1,
+        "less": false,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "3927/10000"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "input": {
+        "degree": 4,
+        "error": "0.39"
+      },
+      "scope": "every dataset",
+      "status": "impossible",
+      "threshold_pi": "1/8"
+    },
+    "closed": {
+      "boundary": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/4",
+        "x": "157/200"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 5,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 6,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 5,
+      "input": {
+        "degree": 2,
+        "error": "1/2"
+      },
+      "lower": 6,
+      "previous": {
+        "less": false,
+        "method": "known",
+        "ratio": "1/6"
+      },
+      "rounds": 2,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/5",
+        "x": "157/250"
+      },
+      "status": "bounded",
+      "threshold_pi": "1/4",
+      "upper": 8
+    },
+    "closer": {
+      "boundary": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "392699/1000000"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 533,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 533,
+      "input": {
+        "budget": 543,
+        "degree": 4,
+        "error": "0.382"
+      },
+      "lower": 533,
+      "previous": {
+        "k": 1,
+        "less": false,
+        "method": "taylor",
+        "ratio": "66/529",
+        "x": "391957/1000000"
+      },
+      "rounds": 133,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "133/1066",
+        "x": "195981/500000"
+      },
+      "status": "sufficient",
+      "threshold_pi": "1/8",
+      "upper": 543
+    },
+    "edge": {
+      "alias": {
+        "degree": 4,
+        "formula": "Im((X+iY)^d)",
+        "terms": [
+          {
+            "X": 3,
+            "Y": 1,
+            "coefficient": 4
+          },
+          {
+            "X": 1,
+            "Y": 3,
+            "coefficient": -4
+          }
+        ]
+      },
+      "boundary": {
+        "less": false,
+        "method": "angle",
+        "ratio": "1/8"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "input": {
+        "angle": "1/8",
+        "degree": 4
+      },
+      "scope": "every dataset",
+      "status": "impossible",
+      "threshold_pi": "1/8"
+    },
+    "enough": {
+      "boundary": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "49/125"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 137,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 137,
+      "input": {
+        "budget": 147,
+        "degree": 4,
+        "error": "0.38"
+      },
+      "lower": 137,
+      "previous": {
+        "k": 1,
+        "less": false,
+        "method": "taylor",
+        "ratio": "33/266",
+        "x": "389747/1000000"
+      },
+      "rounds": 34,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "17/137",
+        "x": "48729/125000"
+      },
+      "status": "sufficient",
+      "threshold_pi": "1/8",
+      "upper": 147
+    },
+    "exact": {
+      "boundary": {
+        "less": true,
+        "method": "positive",
+        "ratio": "1/16"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 9,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 45,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 9,
+      "input": {
+        "degree": 8,
+        "error": 0
+      },
+      "lower": 45,
+      "previous": {
+        "less": false,
+        "method": "known",
+        "ratio": "0"
+      },
+      "rounds": 1,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "less": true,
+        "method": "positive",
+        "ratio": "1/18"
+      },
+      "status": "optimal",
+      "threshold_pi": "1/16",
+      "upper": 45
+    },
+    "half": {
+      "alias": {
+        "degree": 3,
+        "formula": "Im((X+iY)^d)",
+        "terms": [
+          {
+            "X": 2,
+            "Y": 1,
+            "coefficient": 3
+          },
+          {
+            "X": 0,
+            "Y": 3,
+            "coefficient": -1
+          }
+        ]
+      },
+      "boundary": {
+        "less": false,
+        "method": "known",
+        "ratio": "1/6"
+      },
+      "dimension": 10,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "input": {
+        "degree": 3,
+        "error": "1/2"
+      },
+      "scope": "every dataset",
+      "status": "impossible",
+      "threshold_pi": "1/6"
+    },
+    "large": {
+      "boundary": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "392699/1000000"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 105705,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 105705,
+      "input": {
+        "degree": 4,
+        "error": "0.38268"
+      },
+      "lower": 105705,
+      "previous": {
+        "k": 3,
+        "less": false,
+        "method": "taylor",
+        "ratio": "26425/211402",
+        "x": "392695366511/1000000000000"
+      },
+      "rounds": 26426,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 3,
+        "less": true,
+        "method": "taylor",
+        "ratio": "13213/105705",
+        "x": "392695366651/1000000000000"
+      },
+      "status": "bounded",
+      "threshold_pi": "1/8",
+      "upper": 105715
+    },
+    "near": {
+      "boundary": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "49/125"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 137,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 137,
+      "input": {
+        "budget": 140,
+        "degree": 4,
+        "error": "0.38"
+      },
+      "lower": 137,
+      "previous": {
+        "k": 1,
+        "less": false,
+        "method": "taylor",
+        "ratio": "33/266",
+        "x": "389747/1000000"
+      },
+      "rounds": 34,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "17/137",
+        "x": "48729/125000"
+      },
+      "status": "gap",
+      "threshold_pi": "1/8",
+      "upper": 147
+    },
+    "quartic": {
+      "boundary": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "49/125"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 5,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 5,
+      "input": {
+        "degree": 4,
+        "error": "0.30"
+      },
+      "lower": 15,
+      "previous": {
+        "less": false,
+        "method": "known",
+        "ratio": "0"
+      },
+      "rounds": 1,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/10",
+        "x": "157/500"
+      },
+      "status": "optimal",
+      "threshold_pi": "1/8",
+      "upper": 15
+    },
+    "short": {
+      "boundary": {
+        "k": 0,
+        "less": true,
+        "method": "taylor",
+        "ratio": "1/8",
+        "x": "49/125"
+      },
+      "design": {
+        "angles": "j*pi/row_size for j=0,...,row_size-1",
+        "last_row": 137,
+        "orders_below_d": "one sample for order zero, k+1 rays for each 1 <= k < d",
+        "radii": "sufficiently large after all previous rows, no numerical clock supplied"
+      },
+      "dimension": 15,
+      "error_model": "independent closed disks of radius error times the true pair norm",
+      "format": "physics-cas/sampling/1",
+      "homogeneous_minimum": 137,
+      "input": {
+        "budget": 136,
+        "degree": 4,
+        "error": "0.38"
+      },
+      "lower": 137,
+      "previous": {
+        "k": 1,
+        "less": false,
+        "method": "taylor",
+        "ratio": "33/266",
+        "x": "389747/1000000"
+      },
+      "rounds": 34,
+      "scope": "lower is universal. Upper requires arbitrarily large samples on every ray",
+      "selected": {
+        "k": 1,
+        "less": true,
+        "method": "taylor",
+        "ratio": "17/137",
+        "x": "48729/125000"
+      },
+      "status": "insufficient",
+      "threshold_pi": "1/8",
+      "upper": 147
+    }
+  },
+  "steps": [
+    {
+      "data": {
+        "degree": 4,
+        "error": "0.30"
+      },
+      "expect": {
+        "status": "optimal"
+      },
+      "name": "quartic",
+      "run": "sampling"
+    },
+    {
+      "data": {
+        "budget": 140,
+        "error": "0.38"
+      },
+      "expect": {
+        "status": "gap"
+      },
+      "name": "near",
+      "observe": "quartic"
+    },
+    {
+      "data": {
+        "budget": 136
+      },
+      "expect": {
+        "status": "insufficient"
+      },
+      "name": "short",
+      "observe": "near"
+    },
+    {
+      "data": {
+        "budget": 147
+      },
+      "expect": {
+        "status": "sufficient"
+      },
+      "name": "enough",
+      "observe": "near"
+    },
+    {
+      "data": {
+        "budget": 543,
+        "error": "0.382"
+      },
+      "expect": {
+        "status": "sufficient"
+      },
+      "name": "closer",
+      "observe": "near"
+    },
+    {
+      "data": {
+        "error": "0.38268"
+      },
+      "expect": {
+        "status": "bounded"
+      },
+      "name": "large",
+      "observe": "quartic"
+    },
+    {
+      "data": {
+        "angle": "1/8"
+      },
+      "expect": {
+        "status": "impossible"
+      },
+      "name": "edge",
+      "observe": "quartic"
+    },
+    {
+      "data": {
+        "error": "0.39"
+      },
+      "expect": {
+        "status": "impossible"
+      },
+      "name": "beyond",
+      "observe": "quartic"
+    },
+    {
+      "data": {
+        "degree": 8,
+        "error": 0
+      },
+      "expect": {
+        "status": "optimal"
+      },
+      "name": "exact",
+      "run": "sampling"
+    },
+    {
+      "data": {
+        "degree": 3,
+        "error": "1/2"
+      },
+      "expect": {
+        "status": "impossible"
+      },
+      "name": "half",
+      "run": "sampling"
+    },
+    {
+      "data": {
+        "degree": 2,
+        "error": "1/2"
+      },
+      "expect": {
+        "status": "bounded"
+      },
+      "name": "closed",
+      "run": "sampling"
+    }
+  ]
+}

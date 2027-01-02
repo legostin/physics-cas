@@ -1,0 +1,35 @@
+{
+  "alias": {
+    "degree": 4,
+    "formula": "Im((X+iY)^d)",
+    "terms": [
+      {
+        "X": 3,
+        "Y": 1,
+        "coefficient": 4
+      },
+      {
+        "X": 1,
+        "Y": 3,
+        "coefficient": -4
+      }
+    ]
+  },
+  "boundary": {
+    "k": 1,
+    "less": false,
+    "method": "taylor",
+    "ratio": "1/8",
+    "x": "3927/10000"
+  },
+  "dimension": 15,
+  "error_model": "independent closed disks of radius error times the true pair norm",
+  "format": "physics-cas/sampling/1",
+  "input": {
+    "degree": 4,
+    "error": "0.39"
+  },
+  "scope": "every dataset",
+  "status": "impossible",
+  "threshold_pi": "1/8"
+}
