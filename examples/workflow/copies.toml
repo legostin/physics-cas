@@ -1,0 +1,111 @@
+[[steps]]
+name = "laws"
+run = "copies"
+file = "../copies/laws.toml"
+[steps.expect]
+status = "equivalent"
+
+[[steps]]
+name = "axial"
+observe = "laws"
+file = "../copies/axial.toml"
+[steps.expect]
+status = "single"
+
+[[steps]]
+name = "blind"
+observe = "laws"
+file = "../copies/blind.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "null"
+observe = "laws"
+file = "../copies/null.toml"
+[steps.expect]
+status = "single"
+
+[[steps]]
+name = "triple"
+observe = "laws"
+file = "../copies/triple.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "general"
+observe = "laws"
+file = "../copies/general.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "complex"
+observe = "laws"
+file = "../copies/complex.toml"
+[steps.expect]
+status = "single"
+
+[[steps]]
+name = "coarse"
+observe = "laws"
+file = "../copies/coarse.toml"
+[steps.expect]
+status = "undecided"
+
+[[steps]]
+name = "resolved"
+observe = "coarse"
+file = "../copies/resolved.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "weak"
+observe = "resolved"
+file = "../copies/weak.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "strong"
+observe = "resolved"
+file = "../copies/strong.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "contact"
+observe = "laws"
+file = "../copies/contact.toml"
+[steps.expect]
+status = "compatible"
+
+[[steps]]
+name = "just_below"
+observe = "contact"
+file = "../copies/just_below.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "phases"
+observe = "laws"
+file = "../copies/phases.toml"
+[steps.expect]
+status = "bounded"
+
+[[steps]]
+name = "field"
+run = "copies"
+file = "../copies/field.toml"
+[steps.expect]
+status = "positive_floor"
+
+[[steps]]
+name = "full"
+observe = "field"
+file = "../copies/full.toml"
+[steps.expect]
+status = "zero_floor"

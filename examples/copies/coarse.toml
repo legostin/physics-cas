@@ -1,0 +1,5 @@
+mode = "wave"
+d = 1
+n = 1
+error = "1/2"
+bits = 5

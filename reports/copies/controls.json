@@ -1,0 +1,28 @@
+{
+  "lines": {
+    "directions_per_input": 728,
+    "input_direction_pairs": 5096,
+    "smallest_squared_residual": {
+      "coarse": "4",
+      "contact": "6",
+      "just_below": "6",
+      "phases": "2317/550",
+      "resolved": "4",
+      "strong": "6",
+      "weak": "1/4"
+    },
+    "violations": 0
+  },
+  "tensors": {
+    "counts": {
+      "failed_scalar": 58256,
+      "false_scalar_pass": 704,
+      "nonzero_quadratic": 272,
+      "single": 89,
+      "vanishing_quadratic": 432
+    },
+    "cubic_minor_disagreements": 0,
+    "domain": "five independent complex coordinates, all parts in -1, 0, 1",
+    "tested": 59049
+  }
+}

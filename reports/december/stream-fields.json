@@ -1,0 +1,59 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "lean4export": "076e8e57707e813375e8f9da8bf989799ace9680",
+  "modules": {
+    "Collapse": "b4440633d410949c68d287cd1b64b04b2a304b40270a316047d011cb568619ed",
+    "CurvatureBridge": "c30f9d79bcab71538a907195f9b67cc4f7745d3998d978961c94b84266194dd7",
+    "CurvatureFields": "53612432da17fe591e7b16c879c415851fc4a32791dc40afe3cc81190aca2b02",
+    "CurvatureSampling": "7c29be9b524c96715c797bc4e91fe03aa9cf68442a5db34f7eab53322f0f601b",
+    "CurvatureSpec": "c3a7495fe6ba94e535981828b8e28d5c7d5a0f4f82ba0d27b5afe2a45212199c",
+    "PhysicsCAS/CopyBound": "a83a3efe266a9f85afb1f6649ffc7a9ef0a80d49ad1deda9e203ba288775b862",
+    "PhysicsCAS/CopyRay": "ecf7997af86d9c70f843a960a80b9e88cd6cc6af3d1421f5d4e78aed857ea9c8",
+    "PhysicsCAS/CopySharp": "382ef1315c65baaa3a679b0181a105a2f7d8b641585964dd120448bd38cfb2e0",
+    "PhysicsCAS/CopySignal": "e4d6aac1f2e4152638b2e51d4b2558d14e4fe48545448f043b9b8fe3b17807bf",
+    "PhysicsCAS/CopyTensor": "98286abde32b79339a5c50bbe8f9902bfe5713983f3d25019d79ff89fa59e84a",
+    "PhysicsCAS/CurvatureProbe": "9c2dc4bfcaf26f6ea9b40579f855530251995525ec568f872738b1bace4317dc",
+    "PhysicsCAS/PolynomialProbe": "99feb744f7d78438c187ad2321c3723541f300f22e9110ca51046413071647e4",
+    "PhysicsCAS/ProbeAlias": "93d27bc0c215ff4dfd56fa0063513e67a4362e1194b5e77e306ab0caeddd6851",
+    "PhysicsCAS/ProbeAngles": "8f627db763d5b843f5d945e85f63a7ab20fcfd480bcf763f2cca4c8447fbc88d",
+    "PhysicsCAS/ProbeArcs": "93413eec228bdcbbe44cbfaf10a9c83ef36c35de07cbcbd66caf182fbb602684",
+    "PhysicsCAS/ProbeBasis": "8b6ee4897c74fa25b33fcfb50825251cf60cd326e175db7273292e57265f40bc",
+    "PhysicsCAS/ProbeBudget": "47b9c1436fac3f3480c4b9c7fc27b11cf5575b300501e6fe7d7996c60da4efdf",
+    "PhysicsCAS/ProbeCounts": "7f475cf59e2514e78d5d47ec12e843a66838f9f07ea5abaa8b86fb85cafa5bee",
+    "PhysicsCAS/ProbeCover": "afd9ce54396ddb3e5dc785ec8b8406003b1fdc959826ee6b0f172a67a69f5fd3",
+    "PhysicsCAS/ProbeCycle": "58ae4faa86ec65595a842013de13142149a5a3ac9d2ab304fc6b67bd32d62e58",
+    "PhysicsCAS/ProbeDesign": "ec3ce830740ad091f1f33f3bffefbc2aeb327332679373582fbda8e00c3e334a",
+    "PhysicsCAS/ProbeFinite": "9dd65448a37688b02aafa139fc9c17142eeb15848ba7b64541e8912ec9987c17",
+    "PhysicsCAS/ProbeGreedy": "6ca22d357a01bfdaa23f53a89ce9c24dacc81a5f7c6bbf11386a0359850b2ee9",
+    "PhysicsCAS/ProbeLines": "e3928c023af7bebf1c7c1c93b2bf2952976c9be6aacd0f0f4b72dfd4dc29a889",
+    "PhysicsCAS/ProbeMesh": "0ee46180d1a9c150b088a07258fde6258936b5cd2304c6bbf42ef781e6e50fbc",
+    "PhysicsCAS/ProbeMinimal": "aa0913868ce9cc1d5a0aa12fa9a57082b94758393f8c17c3a756905020a1fa73",
+    "PhysicsCAS/ProbeRank": "83dfc11ba0654dfdfb323147f32a89975716df7d89affd42caaa95635e732008",
+    "PhysicsCAS/ProbeRays": "1be0efa60dd3700f6f8af1c28e6c739bf292b4b197df4a9df1a3094f34659372",
+    "PhysicsCAS/ProbeSchedule": "c77efaf04f7897b8180e5294c85d95554ca05e9dcbd8827e2f23bf6b070a84f9",
+    "PhysicsCAS/ProbeSpacing": "9d291ebd21e03eaa17d418155d32290fa1c6d4788db39e90d56c8d01e265e01e",
+    "PhysicsCAS/ProbeTube": "fc530cb3dd6880364d418f7e19ce5ddd2e93740c9c97e1d9d7c9db883b325fa8",
+    "PhysicsCAS/ProbeUniform": "e97c9292f28fb915756a48850639d7ef397038800a8d9dc352f1af8d0c734a39"
+  },
+  "scope": "Single-target solution. No challenge comparison or Landrun. No retained raw export.",
+  "solution_module": "CurvatureFields",
+  "source_revision": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "source_tree": "b42b827b9b7008b61c830dbe03985abe654c5ffb21c4d1cb19f81e357b676015",
+  "stream": {
+    "bytes": 5999718071,
+    "lines": 106026645,
+    "sha256": "6500370a7a82148219b2fb0ebb7fab28c4facf2f950fca0c33803d831f656b4e"
+  },
+  "theorem": "PhysicsCAS.December.collapseTests",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "format": "physics-cas/copies/1",
+  "input": {
+    "error": "0.30",
+    "mode": "field"
+  },
+  "intensity": [
+    "68045590750235304936767773556827387332261/174224571863520493293247799005065324265472",
+    "34839342464120739516602786445298206645466745/89202980794122492566142873090593446023921664"
+  ],
+  "parameter": [
+    "30970484535357/35184372088832",
+    "247763876282857/281474976710656"
+  ],
+  "scale": "1",
+  "scope": "Algebra at a point in the supplied frame. No Maxwell or Einstein evolution is inferred.",
+  "status": "positive_floor",
+  "target_magnitude": "1"
+}

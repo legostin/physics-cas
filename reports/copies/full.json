@@ -1,0 +1,19 @@
+{
+  "format": "physics-cas/copies/1",
+  "input": {
+    "error": 1,
+    "mode": "field"
+  },
+  "intensity": [
+    "0",
+    "0"
+  ],
+  "parameter": [
+    "0",
+    "0"
+  ],
+  "scale": "1",
+  "scope": "Algebra at a point in the supplied frame. No Maxwell or Einstein evolution is inferred.",
+  "status": "zero_floor",
+  "target_magnitude": "1"
+}
