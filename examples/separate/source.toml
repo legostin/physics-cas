@@ -1,0 +1,6 @@
+latent = ["p", "q"]
+parameters = ["m"]
+profiles = ["p", "q"]
+
+[additive]
+second = "(p+q-2*m)/(p*q-m^2)"

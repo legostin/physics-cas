@@ -1,0 +1,3 @@
+latent = ["s", "t"]
+profiles = ["s+t", "s-t"]
+degree = 2

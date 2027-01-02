@@ -1,0 +1,6 @@
+latent = ["s", "t"]
+profiles = ["s+t", "s-t"]
+
+[logarithmic]
+raw = "s"
+mixed = "s*(s+t)*(s-t)"

@@ -1,0 +1,5 @@
+latent = ["z", "t"]
+profiles = ["z+t", "(z+t)^2"]
+
+[additive]
+first = "z"

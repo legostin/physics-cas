@@ -1,0 +1,30 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "module": "PhysicsCAS.Separate",
+  "scope": "Local single-target Lean export. No independent statement comparison or Landrun.",
+  "sources": {
+    "PhysicsCAS.CrossBase": "ca480866eb020e389446b4a43db3e7f4ca9442d622840bccbc670894c8cb3810",
+    "PhysicsCAS.Separate": "99056d492451e934a895e5b355b80986bbe616604ac596750dff90024fbc7872",
+    "PhysicsCAS.SeparateBasis": "55cee1d2af36404f42137d54a64838c3ef624716e99a9107ef39eb9a94b79271",
+    "PhysicsCAS.SeparateChart": "a56fc5e50fd00dfca21d699c55622793c1854b10d3bec3e9d7ef790204d10942",
+    "PhysicsCAS.SeparateHorner": "65920d4b4272e3af6c1814fe62b704f0d131999cedd128cbd59f51ff44f5dc3e",
+    "PhysicsCAS.SeparateTest": "2052233da7ef3b70870bf2cb4f2ba2bf8246d902c24a38409412966a32ae4432"
+  },
+  "stream": {
+    "bytes": 13866551,
+    "lines": 267169,
+    "sha256": "3bb7ce92ae769d339c57ec2bcdf5e81296079bbc371fc12c067bab2c52dc444c"
+  },
+  "theorem": "Cross.Separate.criterion",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

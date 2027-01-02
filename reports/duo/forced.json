@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "column": "-108*(3*p - 2)*(3*q - 2)",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "-108*(3*p - 2)*(3*q - 2)/(9*p*q - 4)**3",
+      "mode": "additive",
+      "name": "second",
+      "observation": "3*(3*p + 3*q - 4)/(9*p*q - 4)",
+      "response": "-108*(3*p - 2)*(3*q - 2)/(9*p*q - 4)**3",
+      "slope": "-9*(3*q - 2)**2/(9*p*q - 4)**2"
+    }
+  ],
+  "denominator": "(9*p*q - 4)**3",
+  "dependence": [],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "additive": {
+      "second": "(p+q-2*m)/(p*q-m^2)"
+    },
+    "fix": {
+      "m": "2/3"
+    },
+    "latent": [
+      "p",
+      "q"
+    ],
+    "parameters": [
+      "m"
+    ],
+    "profiles": [
+      "p",
+      "q"
+    ]
+  },
+  "jacobian_numerator": "1",
+  "laws": [],
+  "matrix": [
+    {
+      "powers": [
+        0,
+        0
+      ],
+      "row": [
+        "-432"
+      ]
+    },
+    {
+      "powers": [
+        0,
+        1
+      ],
+      "row": [
+        "648"
+      ]
+    },
+    {
+      "powers": [
+        1,
+        0
+      ],
+      "row": [
+        "648"
+      ]
+    },
+    {
+      "powers": [
+        1,
+        1
+      ],
+      "row": [
+        "-972"
+      ]
+    }
+  ],
+  "nonzero": [
+    "9*p*q - 4"
+  ],
+  "profiles": [
+    "p",
+    "q"
+  ],
+  "response_factor": "1",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "excluded",
+  "weights": [
+    "second"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker": "nanoda_bin 0.4.31",
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "module": "PhysicsCAS.DuoClassification",
+  "scope": "Local single-target Lean export. No independent statement comparison or Landrun.",
+  "sources": {
+    "PhysicsCAS.CrossBase": "ca480866eb020e389446b4a43db3e7f4ca9442d622840bccbc670894c8cb3810",
+    "PhysicsCAS.CrossOdd": "414ac7858c5132a84ebeaaf9a841939421c3489b8f6600365b6504ec1e824c88",
+    "PhysicsCAS.CrossPairs": "31faf473c72dd31c980b835a82b29ef8e854971b2ff088ebd616a77da7a867af",
+    "PhysicsCAS.CrossRatios": "00848b7a458c578b3c8177a779dcc9c2c3aa6c66311a46e9e654f009b3c11997",
+    "PhysicsCAS.CrossRigid": "a3c4614f9bdc79f37680a07e4443439e5159b98a3e66e4ece23bd63b5168c2cf",
+    "PhysicsCAS.CrossRoots": "f80b12b3ab0a4863d92346a147e69fedeab21eaeb63b19a5b7a08fc32bc9306f",
+    "PhysicsCAS.CrossSlope": "5520b0885e91eb3da53cbcd77b258dec068721fdf282f9469f0e2e6387d3dcd4",
+    "PhysicsCAS.CrossTilt": "86566e3901181dabaa2af1891fb8d6433066d91d440cd64465f943444dea17e1",
+    "PhysicsCAS.DuoAlignment": "a89a8fa8d3bcb2ae43f03af0b299c77a392c773c0f74bb10b30103b639d80bc8",
+    "PhysicsCAS.DuoBackground": "6f92406cb315a66dddf9e8c64c2834976b368fd132775262ca2c529a203657e3",
+    "PhysicsCAS.DuoBase": "d7640d052253f458e0c8fffe4fa7faa5efae26304622ba5386f0b3a4d2865287",
+    "PhysicsCAS.DuoClassification": "a70a7e89c549c6b848b970bbe10bbf3f75957bafb0eb3f7781a4ba4fb6fd7fc8",
+    "PhysicsCAS.DuoFit": "6a0988bc24104971e334863f6b587a0199575af077f3e5885114b2ced3b16c8f",
+    "PhysicsCAS.DuoNoMiddle": "5e515652cca4f46f66c02d08eaf10ff640ffcd59c3da009103883dcd9ddd3789",
+    "PhysicsCAS.DuoPlane": "380d06005ec1d370ad8d9a7278c67bdbdf2a7a1e458fae5dc7db82f58b73159d",
+    "PhysicsCAS.DuoTransport": "cd0fffaf55a9dd684b33ad97e0e7b43bf4666ca859c2a8ddde8f0a6606d0a4a3",
+    "PhysicsCAS.DuoWaves": "c8768b928ebe40889ba16509375c71dec1c60d55d324184b1437e73e942a78de"
+  },
+  "stream": {
+    "bytes": 21092651,
+    "lines": 417456,
+    "sha256": "4d0bf9951fbd945d8399d9b218b97150a960308c544415355f8ac469cc3ecae6"
+  },
+  "theorem": "Cross.Duo.classification",
+  "verified": [
+    "LEAN_AXIOMS_ALLOWED",
+    "TARGET_THEOREM_LAST",
+    "NANODA_STDIN_ACCEPTED"
+  ]
+}

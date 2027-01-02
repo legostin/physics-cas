@@ -1,0 +1,75 @@
+{
+  "candidates": [
+    {
+      "column": "0",
+      "individual": {
+        "kind": "iff",
+        "necessary_zero": []
+      },
+      "mixed": "0",
+      "mode": "logarithmic",
+      "name": "ratio",
+      "observation": "z",
+      "response": "0",
+      "slope": "-1/(2*z*(-m + 2*t))"
+    }
+  ],
+  "denominator": "1",
+  "dependence": [
+    {
+      "kind": "both",
+      "slopes": [
+        "-1/(2*z*(-m + 2*t))",
+        "z/(2*(-m + 2*t))"
+      ]
+    }
+  ],
+  "format": "physics-cas/separate/1",
+  "free": [
+    "m"
+  ],
+  "input": {
+    "fix": {
+      "k": 0,
+      "l": 0
+    },
+    "latent": [
+      "z",
+      "t"
+    ],
+    "logarithmic": {
+      "ratio": "z"
+    },
+    "parameters": [
+      "k",
+      "l",
+      "m"
+    ],
+    "profiles": [
+      "(k^2-z*(k*l+2*t^2-m*t))/t",
+      "(l^2*z-(k*l+2*t^2-m*t))/(z*t)"
+    ]
+  },
+  "jacobian_numerator": "4*z*(-m + 2*t)",
+  "laws": [
+    [
+      "1"
+    ]
+  ],
+  "matrix": [],
+  "nonzero": [
+    "t",
+    "z",
+    "t*z"
+  ],
+  "profiles": [
+    "-z*(-m + 2*t)",
+    "-(-m + 2*t)/z"
+  ],
+  "response_factor": "z/(4*(-m + 2*t))",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "found",
+  "weights": [
+    "ratio"
+  ]
+}

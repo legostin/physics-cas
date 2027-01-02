@@ -1,0 +1,6 @@
+latent = ["g", "b"]
+profiles = ["g*b", "g/b"]
+
+[logarithmic]
+shift = "g"
+boost = "b"

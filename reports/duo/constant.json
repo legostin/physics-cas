@@ -1,0 +1,87 @@
+{
+  "candidates": [
+    {
+      "column": "-1",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "1/2",
+      "mode": "additive",
+      "name": "a",
+      "observation": "s**2",
+      "response": "-1",
+      "slope": "s"
+    },
+    {
+      "column": "-1",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "1/2",
+      "mode": "additive",
+      "name": "b",
+      "observation": "s**2 + 1",
+      "response": "-1",
+      "slope": "s"
+    }
+  ],
+  "denominator": "1",
+  "dependence": [
+    {
+      "kind": "constant",
+      "slopes": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "additive": {
+      "a": "s^2",
+      "b": "s^2+1"
+    },
+    "latent": [
+      "s",
+      "t"
+    ],
+    "profiles": [
+      "s+t",
+      "s-t"
+    ]
+  },
+  "jacobian_numerator": "-2",
+  "laws": [
+    [
+      "-1",
+      "1"
+    ]
+  ],
+  "matrix": [
+    {
+      "powers": [
+        0,
+        0
+      ],
+      "row": [
+        "-1",
+        "-1"
+      ]
+    }
+  ],
+  "nonzero": [],
+  "profiles": [
+    "s + t",
+    "s - t"
+  ],
+  "response_factor": "-1/2",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "found",
+  "weights": [
+    "a",
+    "b"
+  ]
+}

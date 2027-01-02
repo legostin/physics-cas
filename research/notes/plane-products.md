@@ -1,6 +1,6 @@
 # First derivatives, mixed derivatives and the degree gap for planar products
 
-[Interactive diagram](../../examples/prolong/modes.html) · [General search](../../docs/prolong.md) · [Finite survey](../../reports/prolong/grid.json) · [Point theorem](../../PhysicsCAS/CrossJets.lean) · [Field theorem](../../PhysicsCAS/CrossSpin.lean)
+[Interactive diagram](../../examples/prolong/modes.html) · [General search](../../docs/prolong.md) · [Finite survey](../../reports/prolong/grid.json) · [Point theorem](../../PhysicsCAS/CrossJets.lean) · [Field theorem](../../PhysicsCAS/CrossSpin.lean) · [Independent scalar study](independent-scalars.md)
 
 ## Model and results
 

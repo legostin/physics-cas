@@ -1,0 +1,90 @@
+{
+  "candidates": [
+    {
+      "column": "1",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "-1/(4*s**2)",
+      "mode": "logarithmic",
+      "name": "mixed",
+      "observation": "s*(s - t)*(s + t)",
+      "response": "1/(2*s**2)",
+      "slope": "(3*s + t)/(2*s*(s + t))"
+    },
+    {
+      "column": "1",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "-1/(4*s**2)",
+      "mode": "logarithmic",
+      "name": "raw",
+      "observation": "s",
+      "response": "1/(2*s**2)",
+      "slope": "1/(2*s)"
+    }
+  ],
+  "denominator": "2*s**2",
+  "dependence": [
+    {
+      "kind": "both",
+      "slopes": [
+        "-1/(s + t)",
+        "-1/(s - t)"
+      ]
+    }
+  ],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "latent": [
+      "s",
+      "t"
+    ],
+    "logarithmic": {
+      "mixed": "s*(s+t)*(s-t)",
+      "raw": "s"
+    },
+    "profiles": [
+      "s+t",
+      "s-t"
+    ]
+  },
+  "jacobian_numerator": "-2",
+  "laws": [
+    [
+      "-1",
+      "1"
+    ]
+  ],
+  "matrix": [
+    {
+      "powers": [
+        0,
+        0
+      ],
+      "row": [
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "nonzero": [
+    "s",
+    "s*(s - t)*(s + t)"
+  ],
+  "profiles": [
+    "s + t",
+    "s - t"
+  ],
+  "response_factor": "-1/2",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "found",
+  "weights": [
+    "mixed",
+    "raw"
+  ]
+}

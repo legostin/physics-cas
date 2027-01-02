@@ -1,0 +1,90 @@
+{
+  "candidates": [
+    {
+      "column": "0",
+      "individual": {
+        "kind": "iff",
+        "necessary_zero": []
+      },
+      "mixed": "0",
+      "mode": "logarithmic",
+      "name": "boost",
+      "observation": "b",
+      "response": "0",
+      "slope": "1/(2*b*g)"
+    },
+    {
+      "column": "0",
+      "individual": {
+        "kind": "iff",
+        "necessary_zero": []
+      },
+      "mixed": "0",
+      "mode": "logarithmic",
+      "name": "shift",
+      "observation": "g",
+      "response": "0",
+      "slope": "1/(2*b*g)"
+    }
+  ],
+  "denominator": "1",
+  "dependence": [
+    {
+      "kind": "both",
+      "slopes": [
+        "1/(2*b*g)",
+        "-b/(2*g)"
+      ]
+    },
+    {
+      "kind": "both",
+      "slopes": [
+        "1/(2*b*g)",
+        "b/(2*g)"
+      ]
+    }
+  ],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "latent": [
+      "g",
+      "b"
+    ],
+    "logarithmic": {
+      "boost": "b",
+      "shift": "g"
+    },
+    "profiles": [
+      "g*b",
+      "g/b"
+    ]
+  },
+  "jacobian_numerator": "-2*b*g",
+  "laws": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "matrix": [],
+  "nonzero": [
+    "b",
+    "g"
+  ],
+  "profiles": [
+    "b*g",
+    "g/b"
+  ],
+  "response_factor": "-b/(2*g)",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "found",
+  "weights": [
+    "boost",
+    "shift"
+  ]
+}

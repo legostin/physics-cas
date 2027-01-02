@@ -1,0 +1,7 @@
+latent = ["s", "t"]
+profiles = ["s+t", "s-t"]
+
+[additive]
+left = "s^2"
+right = "t^2"
+cross = "s*t"

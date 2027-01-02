@@ -1,0 +1,8 @@
+latent = ["s", "t"]
+profiles = ["s+t", "s-t"]
+
+[additive]
+raw = "s^2"
+
+[logarithmic]
+ratio = "(s+t)/(s-t)"

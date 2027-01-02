@@ -17,6 +17,14 @@ scripts/prolong --replay
 scripts/crossing --replay
 ```
 
+[Independent scalars](../research/notes/independent-scalars.md) treats two Maxwell squares with separately chosen denominators. In the plane model, allowing an arbitrary finite sum of separated products in each denominator still forces a vanishing longitudinal column. Exempting one denominator permits a nonzero longitudinal diagonal. The `separate` command infers constant weights and parameter constraints from rational maps of two varying profiles.
+
+~~~sh
+uv run --locked python -m physics_cas separate examples/separate/ratio.toml --verify
+uv run --locked python -m physics_cas separate examples/separate/discover.toml --verify
+scripts/separate --replay
+~~~
+
 ## Generating geometric hypotheses
 
 ~~~sh

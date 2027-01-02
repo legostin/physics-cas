@@ -1,0 +1,6 @@
+latent = ["s", "t"]
+profiles = ["s+t", "s-t"]
+
+[additive]
+a = "s^2"
+b = "s^2+1"

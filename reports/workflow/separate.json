@@ -1,0 +1,1713 @@
+{
+  "format": "physics-cas/workflow/1",
+  "results": {
+    "asymmetric": {
+      "candidates": [
+        {
+          "column": "-1536*t**5*(2*z - 3)*(2*z + 3)",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-768*t**6*z**2*(2*z - 3)*(2*z + 3)/((4*t**2 + 3)**2*(16*t**2*z + 4*z**2 - 12*z + 9)**3)",
+          "mode": "logarithmic",
+          "name": "ratio",
+          "observation": "z",
+          "response": "-1536*t**5*(2*z - 3)*(2*z + 3)/((4*t**2 + 3)*(16*t**2*z + 4*z**2 - 12*z + 9)**2)",
+          "slope": "-4*t*(4*t**2 + 2*z - 3)/((4*t**2 + 3)*(16*t**2*z + 4*z**2 - 12*z + 9))"
+        }
+      ],
+      "denominator": "(4*t**2 + 3)*(16*t**2*z + 4*z**2 - 12*z + 9)**2",
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "fix": {
+          "k": "3/2",
+          "l": 1,
+          "m": "0"
+        },
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "z"
+        },
+        "parameters": [
+          "k",
+          "l",
+          "m"
+        ],
+        "profiles": [
+          "(k^2-z*(k*l+2*t^2-m*t))/t",
+          "(l^2*z-(k*l+2*t^2-m*t))/(z*t)"
+        ]
+      },
+      "jacobian_numerator": "8*t*(4*t**2 + 3)*(16*t**2*z + 4*z**2 - 12*z + 9)",
+      "laws": [],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            5
+          ],
+          "row": [
+            "13824"
+          ]
+        },
+        {
+          "powers": [
+            2,
+            5
+          ],
+          "row": [
+            "-6144"
+          ]
+        }
+      ],
+      "nonzero": [
+        "t",
+        "z",
+        "t*z"
+      ],
+      "profiles": [
+        "-(8*t**2*z + 6*z - 9)/(4*t)",
+        "(-4*t**2 + 2*z - 3)/(2*t*z)"
+      ],
+      "response_factor": "t*z**2/(2*(4*t**2 + 3)*(16*t**2*z + 4*z**2 - 12*z + 9))",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "excluded",
+      "weights": [
+        "ratio"
+      ]
+    },
+    "cancel": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "logarithmic",
+          "name": "expr",
+          "observation": "z/t",
+          "response": "0",
+          "slope": "t/z"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "first",
+          "slopes": [
+            "t/z",
+            "0"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "expr": "z*(z-t)/(t*(z-t))"
+        },
+        "profiles": [
+          "z/t",
+          "t"
+        ]
+      },
+      "jacobian_numerator": "t",
+      "laws": [
+        [
+          "1"
+        ]
+      ],
+      "matrix": [],
+      "nonzero": [
+        "t",
+        "z",
+        "t*(-t + z)"
+      ],
+      "profiles": [
+        "z/t",
+        "t"
+      ],
+      "response_factor": "1/t",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "expr"
+      ]
+    },
+    "constant": {
+      "candidates": [
+        {
+          "column": "-1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/2",
+          "mode": "additive",
+          "name": "a",
+          "observation": "s**2",
+          "response": "-1",
+          "slope": "s"
+        },
+        {
+          "column": "-1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/2",
+          "mode": "additive",
+          "name": "b",
+          "observation": "s**2 + 1",
+          "response": "-1",
+          "slope": "s"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "constant",
+          "slopes": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "a": "s^2",
+          "b": "s^2+1"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "jacobian_numerator": "-2",
+      "laws": [
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "-1",
+            "-1"
+          ]
+        }
+      ],
+      "nonzero": [],
+      "profiles": [
+        "s + t",
+        "s - t"
+      ],
+      "response_factor": "-1/2",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "a",
+        "b"
+      ]
+    },
+    "discover": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "basis_1_0",
+          "observation": "s",
+          "response": "0",
+          "slope": "1/2"
+        },
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "basis_0_1",
+          "observation": "t",
+          "response": "0",
+          "slope": "1/2"
+        },
+        {
+          "column": "-1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/2",
+          "mode": "additive",
+          "name": "basis_2_0",
+          "observation": "s**2",
+          "response": "-1",
+          "slope": "s"
+        },
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "basis_1_1",
+          "observation": "s*t",
+          "response": "0",
+          "slope": "(s + t)/2"
+        },
+        {
+          "column": "1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-1/2",
+          "mode": "additive",
+          "name": "basis_0_2",
+          "observation": "t**2",
+          "response": "1",
+          "slope": "t"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "1/2",
+            "1/2"
+          ]
+        },
+        {
+          "kind": "both",
+          "slopes": [
+            "1/2",
+            "-1/2"
+          ]
+        },
+        {
+          "kind": "both",
+          "slopes": [
+            "(s + t)/2",
+            "-(s - t)/2"
+          ]
+        },
+        {
+          "kind": "both",
+          "slopes": [
+            "s + t",
+            "s - t"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "degree": 2,
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "jacobian_numerator": "-2",
+      "laws": [
+        [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "0",
+          "1"
+        ]
+      ],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "0",
+            "0",
+            "-1",
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "nonzero": [],
+      "profiles": [
+        "s + t",
+        "s - t"
+      ],
+      "response_factor": "-1/2",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "basis_1_0",
+        "basis_0_1",
+        "basis_2_0",
+        "basis_1_1",
+        "basis_0_2"
+      ]
+    },
+    "doppler": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "logarithmic",
+          "name": "boost",
+          "observation": "b",
+          "response": "0",
+          "slope": "1/(2*b*g)"
+        },
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "logarithmic",
+          "name": "shift",
+          "observation": "g",
+          "response": "0",
+          "slope": "1/(2*b*g)"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "1/(2*b*g)",
+            "-b/(2*g)"
+          ]
+        },
+        {
+          "kind": "both",
+          "slopes": [
+            "1/(2*b*g)",
+            "b/(2*g)"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "latent": [
+          "g",
+          "b"
+        ],
+        "logarithmic": {
+          "boost": "b",
+          "shift": "g"
+        },
+        "profiles": [
+          "g*b",
+          "g/b"
+        ]
+      },
+      "jacobian_numerator": "-2*b*g",
+      "laws": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "matrix": [],
+      "nonzero": [
+        "b",
+        "g"
+      ],
+      "profiles": [
+        "b*g",
+        "g/b"
+      ],
+      "response_factor": "-b/(2*g)",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "boost",
+        "shift"
+      ]
+    },
+    "first": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "first",
+          "observation": "-2*m + p + q",
+          "response": "0",
+          "slope": "1"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [
+        "m"
+      ],
+      "input": {
+        "additive": {
+          "first": "p+q-2*m"
+        },
+        "latent": [
+          "p",
+          "q"
+        ],
+        "parameters": [
+          "m"
+        ],
+        "profiles": [
+          "p",
+          "q"
+        ]
+      },
+      "jacobian_numerator": "1",
+      "laws": [
+        [
+          "1"
+        ]
+      ],
+      "matrix": [],
+      "nonzero": [],
+      "profiles": [
+        "p",
+        "q"
+      ],
+      "response_factor": "1",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "first"
+      ]
+    },
+    "forced": {
+      "candidates": [
+        {
+          "column": "-108*(3*p - 2)*(3*q - 2)",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-108*(3*p - 2)*(3*q - 2)/(9*p*q - 4)**3",
+          "mode": "additive",
+          "name": "second",
+          "observation": "3*(3*p + 3*q - 4)/(9*p*q - 4)",
+          "response": "-108*(3*p - 2)*(3*q - 2)/(9*p*q - 4)**3",
+          "slope": "-9*(3*q - 2)**2/(9*p*q - 4)**2"
+        }
+      ],
+      "denominator": "(9*p*q - 4)**3",
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "second": "(p+q-2*m)/(p*q-m^2)"
+        },
+        "fix": {
+          "m": "2/3"
+        },
+        "latent": [
+          "p",
+          "q"
+        ],
+        "parameters": [
+          "m"
+        ],
+        "profiles": [
+          "p",
+          "q"
+        ]
+      },
+      "jacobian_numerator": "1",
+      "laws": [],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "-432"
+          ]
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "row": [
+            "648"
+          ]
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "row": [
+            "648"
+          ]
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "row": [
+            "-972"
+          ]
+        }
+      ],
+      "nonzero": [
+        "9*p*q - 4"
+      ],
+      "profiles": [
+        "p",
+        "q"
+      ],
+      "response_factor": "1",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "excluded",
+      "weights": [
+        "second"
+      ]
+    },
+    "free": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "second",
+          "observation": "(p + q)/(p*q)",
+          "response": "0",
+          "slope": "-1/p**2"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "-1/p**2",
+            "-1/q**2"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "second": "(p+q-2*m)/(p*q-m^2)"
+        },
+        "fix": {
+          "m": 0
+        },
+        "latent": [
+          "p",
+          "q"
+        ],
+        "parameters": [
+          "m"
+        ],
+        "profiles": [
+          "p",
+          "q"
+        ]
+      },
+      "jacobian_numerator": "1",
+      "laws": [
+        [
+          "1"
+        ]
+      ],
+      "matrix": [],
+      "nonzero": [
+        "p*q"
+      ],
+      "profiles": [
+        "p",
+        "q"
+      ],
+      "response_factor": "1",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "second"
+      ]
+    },
+    "masked": {
+      "candidates": [
+        {
+          "column": "1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-1/(4*s**2)",
+          "mode": "logarithmic",
+          "name": "mixed",
+          "observation": "s*(s - t)*(s + t)",
+          "response": "1/(2*s**2)",
+          "slope": "(3*s + t)/(2*s*(s + t))"
+        },
+        {
+          "column": "1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-1/(4*s**2)",
+          "mode": "logarithmic",
+          "name": "raw",
+          "observation": "s",
+          "response": "1/(2*s**2)",
+          "slope": "1/(2*s)"
+        }
+      ],
+      "denominator": "2*s**2",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "-1/(s + t)",
+            "-1/(s - t)"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "latent": [
+          "s",
+          "t"
+        ],
+        "logarithmic": {
+          "mixed": "s*(s+t)*(s-t)",
+          "raw": "s"
+        },
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "jacobian_numerator": "-2",
+      "laws": [
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "nonzero": [
+        "s",
+        "s*(s - t)*(s + t)"
+      ],
+      "profiles": [
+        "s + t",
+        "s - t"
+      ],
+      "response_factor": "-1/2",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "mixed",
+        "raw"
+      ]
+    },
+    "mixed": {
+      "candidates": [
+        {
+          "column": "-1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/2",
+          "mode": "additive",
+          "name": "raw",
+          "observation": "s**2",
+          "response": "-1",
+          "slope": "s"
+        },
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "logarithmic",
+          "name": "ratio",
+          "observation": "(s + t)/(s - t)",
+          "response": "0",
+          "slope": "1/(s + t)"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "1/(s + t)",
+            "-1/(s - t)"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "raw": "s^2"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "(s+t)/(s-t)"
+        },
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "jacobian_numerator": "-2",
+      "laws": [
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "-1",
+            "0"
+          ]
+        }
+      ],
+      "nonzero": [
+        "s - t",
+        "s + t"
+      ],
+      "profiles": [
+        "s + t",
+        "s - t"
+      ],
+      "response_factor": "-1/2",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "raw",
+        "ratio"
+      ]
+    },
+    "ordinary": {
+      "candidates": [
+        {
+          "column": "b",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-b/(4*g**2)",
+          "mode": "additive",
+          "name": "boost",
+          "observation": "b",
+          "response": "1/(2*g)",
+          "slope": "1/(2*g)"
+        },
+        {
+          "column": "-g",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/(4*g)",
+          "mode": "additive",
+          "name": "shift",
+          "observation": "g",
+          "response": "-1/(2*b)",
+          "slope": "1/(2*b)"
+        }
+      ],
+      "denominator": "2*b*g",
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "boost": "b",
+          "shift": "g"
+        },
+        "latent": [
+          "g",
+          "b"
+        ],
+        "profiles": [
+          "g*b",
+          "g/b"
+        ]
+      },
+      "jacobian_numerator": "-2*b*g",
+      "laws": [],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "row": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "row": [
+            "0",
+            "-1"
+          ]
+        }
+      ],
+      "nonzero": [
+        "b"
+      ],
+      "profiles": [
+        "b*g",
+        "g/b"
+      ],
+      "response_factor": "-b/(2*g)",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "excluded",
+      "weights": [
+        "boost",
+        "shift"
+      ]
+    },
+    "quadratic": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "additive",
+          "name": "cross",
+          "observation": "s*t",
+          "response": "0",
+          "slope": "(s + t)/2"
+        },
+        {
+          "column": "-1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "1/2",
+          "mode": "additive",
+          "name": "left",
+          "observation": "s**2",
+          "response": "-1",
+          "slope": "s"
+        },
+        {
+          "column": "1",
+          "individual": {
+            "kind": "never",
+            "necessary_zero": []
+          },
+          "mixed": "-1/2",
+          "mode": "additive",
+          "name": "right",
+          "observation": "t**2",
+          "response": "1",
+          "slope": "t"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "(s + t)/2",
+            "-(s - t)/2"
+          ]
+        },
+        {
+          "kind": "both",
+          "slopes": [
+            "s + t",
+            "s - t"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "cross": "s*t",
+          "left": "s^2",
+          "right": "t^2"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "jacobian_numerator": "-2",
+      "laws": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "1"
+        ]
+      ],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "0",
+            "-1",
+            "1"
+          ]
+        }
+      ],
+      "nonzero": [],
+      "profiles": [
+        "s + t",
+        "s - t"
+      ],
+      "response_factor": "-1/2",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "cross",
+        "left",
+        "right"
+      ]
+    },
+    "quiet": {
+      "candidates": [
+        {
+          "column": "0",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": []
+          },
+          "mixed": "0",
+          "mode": "logarithmic",
+          "name": "ratio",
+          "observation": "z",
+          "response": "0",
+          "slope": "-1/(2*z*(-m + 2*t))"
+        }
+      ],
+      "denominator": "1",
+      "dependence": [
+        {
+          "kind": "both",
+          "slopes": [
+            "-1/(2*z*(-m + 2*t))",
+            "z/(2*(-m + 2*t))"
+          ]
+        }
+      ],
+      "format": "physics-cas/separate/1",
+      "free": [
+        "m"
+      ],
+      "input": {
+        "fix": {
+          "k": 0,
+          "l": 0
+        },
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "z"
+        },
+        "parameters": [
+          "k",
+          "l",
+          "m"
+        ],
+        "profiles": [
+          "(k^2-z*(k*l+2*t^2-m*t))/t",
+          "(l^2*z-(k*l+2*t^2-m*t))/(z*t)"
+        ]
+      },
+      "jacobian_numerator": "4*z*(-m + 2*t)",
+      "laws": [
+        [
+          "1"
+        ]
+      ],
+      "matrix": [],
+      "nonzero": [
+        "t",
+        "z",
+        "t*z"
+      ],
+      "profiles": [
+        "-z*(-m + 2*t)",
+        "-(-m + 2*t)/z"
+      ],
+      "response_factor": "z/(4*(-m + 2*t))",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "found",
+      "weights": [
+        "ratio"
+      ]
+    },
+    "ratio": {
+      "candidates": [
+        {
+          "column": "-4*t**4*(-k + l*z)*(k + l*z)*(-m + 3*t)",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": [
+              "k",
+              "l"
+            ]
+          },
+          "mixed": "-4*t**5*z**2*(-k + l*z)*(k + l*z)*(-m + 3*t)/((k*l - m*t + 2*t**2)**2*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z)**3)",
+          "mode": "logarithmic",
+          "name": "ratio",
+          "observation": "z",
+          "response": "-4*t**4*(-k + l*z)*(k + l*z)*(-m + 3*t)/((k*l - m*t + 2*t**2)*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z)**2)",
+          "slope": "-t*(-k*l + l**2*z + 2*t**2)/((k*l - m*t + 2*t**2)*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z))"
+        }
+      ],
+      "denominator": "(k*l - m*t + 2*t**2)*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z)**2",
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [
+        "k",
+        "l",
+        "m"
+      ],
+      "input": {
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "z"
+        },
+        "parameters": [
+          "k",
+          "l",
+          "m"
+        ],
+        "profiles": [
+          "(k^2-z*(k*l+2*t^2-m*t))/t",
+          "(l^2*z-(k*l+2*t^2-m*t))/(z*t)"
+        ]
+      },
+      "jacobian_numerator": "t*(k*l - m*t + 2*t**2)*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z)",
+      "laws": [],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            4
+          ],
+          "row": [
+            "-4*k**2*m"
+          ]
+        },
+        {
+          "powers": [
+            0,
+            5
+          ],
+          "row": [
+            "12*k**2"
+          ]
+        },
+        {
+          "powers": [
+            2,
+            4
+          ],
+          "row": [
+            "4*l**2*m"
+          ]
+        },
+        {
+          "powers": [
+            2,
+            5
+          ],
+          "row": [
+            "-12*l**2"
+          ]
+        }
+      ],
+      "nonzero": [
+        "t",
+        "z",
+        "t*z"
+      ],
+      "profiles": [
+        "-(-k**2 + k*l*z - m*t*z + 2*t**2*z)/t",
+        "(-k*l + l**2*z + m*t - 2*t**2)/(t*z)"
+      ],
+      "response_factor": "t*z**2/((k*l - m*t + 2*t**2)*(k**2 - 2*k*l*z + l**2*z**2 + 4*t**2*z))",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "conditional",
+      "weights": [
+        "ratio"
+      ]
+    },
+    "singular": {
+      "candidates": [],
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [],
+      "input": {
+        "additive": {
+          "first": "z"
+        },
+        "latent": [
+          "z",
+          "t"
+        ],
+        "profiles": [
+          "z+t",
+          "(z+t)^2"
+        ]
+      },
+      "jacobian_numerator": "0",
+      "laws": [],
+      "matrix": [],
+      "nonzero": [],
+      "profiles": [
+        "t + z",
+        "(t + z)**2"
+      ],
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "singular",
+      "weights": [
+        "first"
+      ]
+    },
+    "source": {
+      "candidates": [
+        {
+          "column": "-2*m*(-m + p)*(-m + q)",
+          "individual": {
+            "kind": "iff",
+            "necessary_zero": [
+              "m"
+            ]
+          },
+          "mixed": "-2*m*(-m + p)*(-m + q)/(-m**2 + p*q)**3",
+          "mode": "additive",
+          "name": "second",
+          "observation": "(-2*m + p + q)/(-m**2 + p*q)",
+          "response": "-2*m*(-m + p)*(-m + q)/(-m**2 + p*q)**3",
+          "slope": "-(-m + q)**2/(-m**2 + p*q)**2"
+        }
+      ],
+      "denominator": "(-m**2 + p*q)**3",
+      "dependence": [],
+      "format": "physics-cas/separate/1",
+      "free": [
+        "m"
+      ],
+      "input": {
+        "additive": {
+          "second": "(p+q-2*m)/(p*q-m^2)"
+        },
+        "latent": [
+          "p",
+          "q"
+        ],
+        "parameters": [
+          "m"
+        ],
+        "profiles": [
+          "p",
+          "q"
+        ]
+      },
+      "jacobian_numerator": "1",
+      "laws": [],
+      "matrix": [
+        {
+          "powers": [
+            0,
+            0
+          ],
+          "row": [
+            "-2*m**3"
+          ]
+        },
+        {
+          "powers": [
+            0,
+            1
+          ],
+          "row": [
+            "2*m**2"
+          ]
+        },
+        {
+          "powers": [
+            1,
+            0
+          ],
+          "row": [
+            "2*m**2"
+          ]
+        },
+        {
+          "powers": [
+            1,
+            1
+          ],
+          "row": [
+            "-2*m"
+          ]
+        }
+      ],
+      "nonzero": [
+        "-m**2 + p*q"
+      ],
+      "profiles": [
+        "p",
+        "q"
+      ],
+      "response_factor": "1",
+      "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+      "status": "conditional",
+      "weights": [
+        "second"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "data": {
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "z"
+        },
+        "parameters": [
+          "k",
+          "l",
+          "m"
+        ],
+        "profiles": [
+          "(k^2-z*(k*l+2*t^2-m*t))/t",
+          "(l^2*z-(k*l+2*t^2-m*t))/(z*t)"
+        ]
+      },
+      "expect": {
+        "status": "conditional"
+      },
+      "name": "ratio",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "fix": {
+          "k": 0,
+          "l": 0
+        }
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "quiet",
+      "observe": "ratio"
+    },
+    {
+      "data": {
+        "fix": {
+          "k": "3/2",
+          "l": 1,
+          "m": "0"
+        }
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "asymmetric",
+      "observe": "ratio"
+    },
+    {
+      "data": {
+        "additive": {
+          "second": "(p+q-2*m)/(p*q-m^2)"
+        },
+        "latent": [
+          "p",
+          "q"
+        ],
+        "parameters": [
+          "m"
+        ],
+        "profiles": [
+          "p",
+          "q"
+        ]
+      },
+      "expect": {
+        "status": "conditional"
+      },
+      "name": "source",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "fix": {
+          "m": 0
+        }
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "free",
+      "observe": "source"
+    },
+    {
+      "data": {
+        "fix": {
+          "m": "2/3"
+        }
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "forced",
+      "observe": "source"
+    },
+    {
+      "data": {
+        "additive": {
+          "first": "p+q-2*m"
+        }
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "first",
+      "observe": "source"
+    },
+    {
+      "data": {
+        "degree": 2,
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "discover",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "additive": {
+          "cross": "s*t",
+          "left": "s^2",
+          "right": "t^2"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "quadratic",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "latent": [
+          "s",
+          "t"
+        ],
+        "logarithmic": {
+          "mixed": "s*(s+t)*(s-t)",
+          "raw": "s"
+        },
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "masked",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "additive": {
+          "raw": "s^2"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "logarithmic": {
+          "ratio": "(s+t)/(s-t)"
+        },
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "mixed",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "latent": [
+          "g",
+          "b"
+        ],
+        "logarithmic": {
+          "boost": "b",
+          "shift": "g"
+        },
+        "profiles": [
+          "g*b",
+          "g/b"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "doppler",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "additive": {
+          "a": "s^2",
+          "b": "s^2+1"
+        },
+        "latent": [
+          "s",
+          "t"
+        ],
+        "profiles": [
+          "s+t",
+          "s-t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "constant",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "additive": {
+          "boost": "b",
+          "shift": "g"
+        },
+        "latent": [
+          "g",
+          "b"
+        ],
+        "profiles": [
+          "g*b",
+          "g/b"
+        ]
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "ordinary",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "additive": {
+          "first": "z"
+        },
+        "latent": [
+          "z",
+          "t"
+        ],
+        "profiles": [
+          "z+t",
+          "(z+t)^2"
+        ]
+      },
+      "expect": {
+        "status": "singular"
+      },
+      "name": "singular",
+      "run": "separate"
+    },
+    {
+      "data": {
+        "latent": [
+          "z",
+          "t"
+        ],
+        "logarithmic": {
+          "expr": "z*(z-t)/(t*(z-t))"
+        },
+        "profiles": [
+          "z/t",
+          "t"
+        ]
+      },
+      "expect": {
+        "status": "found"
+      },
+      "name": "cancel",
+      "run": "separate"
+    }
+  ]
+}

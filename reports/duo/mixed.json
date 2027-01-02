@@ -1,0 +1,92 @@
+{
+  "candidates": [
+    {
+      "column": "-1",
+      "individual": {
+        "kind": "never",
+        "necessary_zero": []
+      },
+      "mixed": "1/2",
+      "mode": "additive",
+      "name": "raw",
+      "observation": "s**2",
+      "response": "-1",
+      "slope": "s"
+    },
+    {
+      "column": "0",
+      "individual": {
+        "kind": "iff",
+        "necessary_zero": []
+      },
+      "mixed": "0",
+      "mode": "logarithmic",
+      "name": "ratio",
+      "observation": "(s + t)/(s - t)",
+      "response": "0",
+      "slope": "1/(s + t)"
+    }
+  ],
+  "denominator": "1",
+  "dependence": [
+    {
+      "kind": "both",
+      "slopes": [
+        "1/(s + t)",
+        "-1/(s - t)"
+      ]
+    }
+  ],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "additive": {
+      "raw": "s^2"
+    },
+    "latent": [
+      "s",
+      "t"
+    ],
+    "logarithmic": {
+      "ratio": "(s+t)/(s-t)"
+    },
+    "profiles": [
+      "s+t",
+      "s-t"
+    ]
+  },
+  "jacobian_numerator": "-2",
+  "laws": [
+    [
+      "0",
+      "1"
+    ]
+  ],
+  "matrix": [
+    {
+      "powers": [
+        0,
+        0
+      ],
+      "row": [
+        "-1",
+        "0"
+      ]
+    }
+  ],
+  "nonzero": [
+    "s - t",
+    "s + t"
+  ],
+  "profiles": [
+    "s + t",
+    "s - t"
+  ],
+  "response_factor": "-1/2",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "found",
+  "weights": [
+    "raw",
+    "ratio"
+  ]
+}

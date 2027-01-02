@@ -1,0 +1,32 @@
+{
+  "candidates": [],
+  "dependence": [],
+  "format": "physics-cas/separate/1",
+  "free": [],
+  "input": {
+    "additive": {
+      "first": "z"
+    },
+    "latent": [
+      "z",
+      "t"
+    ],
+    "profiles": [
+      "z+t",
+      "(z+t)^2"
+    ]
+  },
+  "jacobian_numerator": "0",
+  "laws": [],
+  "matrix": [],
+  "nonzero": [],
+  "profiles": [
+    "t + z",
+    "(t + z)**2"
+  ],
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "singular",
+  "weights": [
+    "first"
+  ]
+}

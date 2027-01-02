@@ -1,0 +1,94 @@
+{
+  "candidates": [
+    {
+      "column": "-2*m*(-m + p)*(-m + q)",
+      "individual": {
+        "kind": "iff",
+        "necessary_zero": [
+          "m"
+        ]
+      },
+      "mixed": "-2*m*(-m + p)*(-m + q)/(-m**2 + p*q)**3",
+      "mode": "additive",
+      "name": "second",
+      "observation": "(-2*m + p + q)/(-m**2 + p*q)",
+      "response": "-2*m*(-m + p)*(-m + q)/(-m**2 + p*q)**3",
+      "slope": "-(-m + q)**2/(-m**2 + p*q)**2"
+    }
+  ],
+  "denominator": "(-m**2 + p*q)**3",
+  "dependence": [],
+  "format": "physics-cas/separate/1",
+  "free": [
+    "m"
+  ],
+  "input": {
+    "additive": {
+      "second": "(p+q-2*m)/(p*q-m^2)"
+    },
+    "latent": [
+      "p",
+      "q"
+    ],
+    "parameters": [
+      "m"
+    ],
+    "profiles": [
+      "p",
+      "q"
+    ]
+  },
+  "jacobian_numerator": "1",
+  "laws": [],
+  "matrix": [
+    {
+      "powers": [
+        0,
+        0
+      ],
+      "row": [
+        "-2*m**3"
+      ]
+    },
+    {
+      "powers": [
+        0,
+        1
+      ],
+      "row": [
+        "2*m**2"
+      ]
+    },
+    {
+      "powers": [
+        1,
+        0
+      ],
+      "row": [
+        "2*m**2"
+      ]
+    },
+    {
+      "powers": [
+        1,
+        1
+      ],
+      "row": [
+        "-2*m"
+      ]
+    }
+  ],
+  "nonzero": [
+    "-m**2 + p*q"
+  ],
+  "profiles": [
+    "p",
+    "q"
+  ],
+  "response_factor": "1",
+  "scope": "Two independently varying profiles, commuting coordinates, characteristic zero. All nonzero conditions apply in the field of the model. The matrix is exact for constant weights in that chart. Its universal kernel uses rational weights valid identically in the unbound parameters. Local differential tests do not imply existence of a global branch or an underlying physical field.",
+  "status": "conditional",
+  "weights": [
+    "second"
+  ]
+}

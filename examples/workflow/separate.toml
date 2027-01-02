@@ -1,0 +1,111 @@
+[[steps]]
+name = "ratio"
+run = "separate"
+file = "../separate/ratio.toml"
+[steps.expect]
+status = "conditional"
+
+[[steps]]
+name = "quiet"
+observe = "ratio"
+file = "../separate/quiet.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "asymmetric"
+observe = "ratio"
+file = "../separate/asymmetric.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "source"
+run = "separate"
+file = "../separate/source.toml"
+[steps.expect]
+status = "conditional"
+
+[[steps]]
+name = "free"
+observe = "source"
+file = "../separate/free.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "forced"
+observe = "source"
+file = "../separate/forced.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "first"
+observe = "source"
+file = "../separate/first.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "discover"
+run = "separate"
+file = "../separate/discover.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "quadratic"
+run = "separate"
+file = "../separate/quadratic.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "masked"
+run = "separate"
+file = "../separate/masked.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "mixed"
+run = "separate"
+file = "../separate/mixed.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "doppler"
+run = "separate"
+file = "../separate/doppler.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "constant"
+run = "separate"
+file = "../separate/constant.toml"
+[steps.expect]
+status = "found"
+
+[[steps]]
+name = "ordinary"
+run = "separate"
+file = "../separate/ordinary.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "singular"
+run = "separate"
+file = "../separate/singular.toml"
+[steps.expect]
+status = "singular"
+
+[[steps]]
+name = "cancel"
+run = "separate"
+file = "../separate/cancel.toml"
+[steps.expect]
+status = "found"
