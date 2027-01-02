@@ -1,0 +1,54 @@
+{
+  "allowance": {
+    "absolute_sq": "0",
+    "relative_sq": "1/2"
+  },
+  "compatible_exists": true,
+  "corner_abs_sq": "0",
+  "corner_trace": [
+    "0",
+    "0"
+  ],
+  "excluded_exists": false,
+  "format": "physics-cas/copies/1",
+  "input": {
+    "error_sq": "1/2",
+    "imag": [
+      -3,
+      4
+    ],
+    "mode": "summary",
+    "power": [
+      0,
+      10
+    ],
+    "real": [
+      -2,
+      3
+    ]
+  },
+  "intervals": [
+    [
+      "0",
+      "10"
+    ],
+    [
+      "-2",
+      "3"
+    ],
+    [
+      "-3",
+      "4"
+    ]
+  ],
+  "maximum_sq": {
+    "bounds": [
+      "5",
+      "5"
+    ],
+    "constant": "5",
+    "subtract_sqrt": "0"
+  },
+  "scope": "Algebra at a point in the supplied frame. No Maxwell or Einstein evolution is inferred.",
+  "status": "always_compatible"
+}

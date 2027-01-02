@@ -1,0 +1,151 @@
+{
+  "cubic": [
+    "6",
+    "0"
+  ],
+  "cubic_values": [
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0"
+    ]
+  ],
+  "format": "physics-cas/copies/1",
+  "input": {
+    "electric": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        -2,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "magnetic": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "mode": "tensor"
+  },
+  "matrix": [
+    [
+      [
+        "3",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "2"
+      ],
+      [
+        "-2",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "-1",
+        "0"
+      ]
+    ]
+  ],
+  "passes_scalar_test": true,
+  "quadratic": [
+    "6",
+    "0"
+  ],
+  "scope": "Algebra at a point in the supplied frame. No Maxwell or Einstein evolution is inferred.",
+  "shift": [
+    "1",
+    "0"
+  ],
+  "single": true,
+  "status": "single",
+  "witness": {
+    "coefficient": [
+      "1/4",
+      "0"
+    ],
+    "pivot": 0,
+    "vector": [
+      [
+        "4",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  }
+}

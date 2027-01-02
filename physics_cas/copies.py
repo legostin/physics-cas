@@ -8,7 +8,7 @@ from math import sqrt
 from sympy import QQ_I
 
 from . import copy_algebra as alg
-from . import copy_bounds, lab
+from . import copy_bounds, copy_summary, lab
 from .copy_algebra import check
 from .rescale import rat
 
@@ -40,8 +40,8 @@ def classify(q):
 def study(data):
     check(
         type(data) is dict
-        and data.get("mode") in ("tensor", "wave", "field", "discover", "uniform"),
-        "Выберите discover, tensor, wave, uniform или field",
+        and data.get("mode") in ("tensor", "wave", "field", "discover", "uniform", "summary"),
+        "Выберите discover, tensor, wave, summary, uniform или field",
     )
     mode = data["mode"]
     base = {"format": FORMAT, "input": deepcopy(data), "scope": SCOPE}
@@ -49,6 +49,8 @@ def study(data):
         from .copy_discover import discover
 
         return base | discover(data)
+    if mode == "summary":
+        return base | copy_summary.summarize(data)
     if mode == "uniform":
         check(
             set(data) in ({"mode", "error"}, {"mode", "error_sq"}), "Используйте error или error_sq"
@@ -100,6 +102,19 @@ def observe(r, extra):
     if data["mode"] == "discover":
         check(type(extra) is dict and extra.get("mode") in ("wave", "tensor"))
         return study(extra)
+    if data["mode"] == "tensor" and type(extra) is dict and extra.get("mode") == "summary":
+        return study(copy_summary.forget(r, extra))
+    if data["mode"] == "summary":
+        check(
+            type(extra) is dict
+            and extra
+            and extra.keys() <= copy_summary.OPTIONS | copy_summary.READINGS
+        )
+        if "error" in extra:
+            data.pop("error_sq", None)
+        if "error_sq" in extra:
+            data.pop("error", None)
+        return study(data | extra)
     fields = {
         "field": {"bits", "scale", "error"},
         "uniform": {"error", "error_sq"},
@@ -131,6 +146,8 @@ def summary(r):
                 len(row["new"]),
             )
         return
+    if mode == "summary":
+        return copy_summary.summary(r)
     if mode == "uniform":
         print("Квадрат относительного допуска", r["relative_budget_sq"], "· точная граница 1/2")
         if r["status"] == "can_reject":

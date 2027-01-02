@@ -1,0 +1,73 @@
+{
+  "coordinates": [
+    "abs(tr Q^2)/P",
+    "d^2/P"
+  ],
+  "input": "diag(a+ib, c+id, -a-c-i(b+d)), independent integers in [-radius,radius] except zero",
+  "reconstructions": [
+    {
+      "radius": 1,
+      "rational_readings": 64,
+      "stress": {
+        "hits": 3648,
+        "irrational": 44672,
+        "radius": 7,
+        "tested": 50624,
+        "violations": 10704
+      },
+      "unique_points": 3,
+      "upper": [
+        {
+          "intercept": "1/4",
+          "readings": 56,
+          "slope": "0",
+          "support": [
+            [
+              "1/2",
+              "1/4"
+            ],
+            [
+              "1",
+              "1/4"
+            ]
+          ],
+          "touches": 2
+        }
+      ]
+    },
+    {
+      "radius": 2,
+      "rational_readings": 288,
+      "stress": {
+        "hits": 1648,
+        "irrational": 44672,
+        "radius": 7,
+        "tested": 50624,
+        "violations": 0
+      },
+      "unique_points": 8,
+      "upper": [
+        {
+          "intercept": "1/2",
+          "readings": 120,
+          "slope": "-1/4",
+          "support": [
+            [
+              "1/7",
+              "13/28"
+            ],
+            [
+              "1/2",
+              "3/8"
+            ],
+            [
+              "1",
+              "1/4"
+            ]
+          ],
+          "touches": 3
+        }
+      ]
+    }
+  ]
+}

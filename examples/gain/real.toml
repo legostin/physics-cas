@@ -1,0 +1,5 @@
+mode = "summary"
+power = 7
+real = 7
+imag = 0
+error = "1/2"

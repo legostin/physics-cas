@@ -1,0 +1,5 @@
+mode = "summary"
+power = [0, 10]
+real = [-2, 3]
+imag = [-3, 4]
+error_sq = "1/2"

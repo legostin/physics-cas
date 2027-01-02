@@ -2,7 +2,7 @@
 
 from fractions import Fraction as Q
 
-from sympy import I, Matrix, Rational, eye, simplify, trace
+from sympy import I, Matrix, Rational, eye, simplify, sqrt, trace
 
 from .copy_algebra import check
 
@@ -16,6 +16,8 @@ def verify(r):
         from .copy_discover import verify as verify_discovery
 
         return verify_discovery(r)
+    if r["input"]["mode"] == "summary":
+        return verify_summary(r)
     if r["input"]["mode"] == "uniform":
         data = r["input"]
         v = Rational(data["error"]) ** 2 if "error" in data else Rational(data["error_sq"])
@@ -111,3 +113,37 @@ def verify(r):
             )
         else:
             check("budget_sq" not in r and r["status"] == "bounded")
+
+
+def verify_summary(r):
+    """Rebuild the intervals and compare the algebraic endpoints directly."""
+    d = r["input"]
+    P, X, Y = (
+        [Rational(i) for i in d[n]] if isinstance(d[n], list) else [Rational(d[n])] * 2
+        for n in ("power", "real", "imag")
+    )
+    check(r["intervals"] == [list(map(str, row)) for row in (P, X, Y)])
+
+    def closest(v):
+        return 0 if v[0] <= 0 <= v[1] else min(v, key=abs)
+
+    x, y = closest(X), closest(Y)
+    check(r["corner_trace"] == [str(x), str(y)])
+    length = sqrt(x * x + y * y)
+    check(length**2 == Rational(r["corner_abs_sq"]))
+    u = Rational(d.get("absolute_sq", 0))
+    k = Rational(d["error"]) ** 2 if "error" in d else Rational(d.get("error_sq", 0))
+    check(r["allowance"] == {"relative_sq": str(k), "absolute_sq": str(u)})
+    p = P[1]
+    if p < length:
+        check(r["status"] == "inconsistent" and r["maximum_sq"] is None)
+        check(r["compatible_exists"] is False and r["excluded_exists"] is False)
+        return
+    extreme = p / 2 - length / 4
+    info = r["maximum_sq"]
+    check(extreme == Rational(info["constant"]) - sqrt(Rational(info["subtract_sqrt"])))
+    l, h = map(Rational, info["bounds"])
+    check(p / 4 <= l <= extreme <= h <= p / 2 and h - l <= Q(1, 2 ** (2 + d.get("bits", 48))))
+    miss = bool(u + k * p < extreme)
+    check(r["compatible_exists"] is True and r["excluded_exists"] is miss)
+    check(r["status"] == ("ambiguous" if miss else "always_compatible"))

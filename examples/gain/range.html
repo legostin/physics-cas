@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Что скрывают два числа · Physics CAS</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173244;--sea:#00695f;--seaLight:#d1eae1;--muted:#47626e;--rule:#cddcd8;--warm:#a43a16;--pale:#fae1ce;--paper:#fafbf7}
+body{background:var(--paper);color:var(--ink);margin:0 auto;max-width:1290px;padding:26px 5vw 24px;font:17px/1.45 system-ui,sans-serif}
+header,nav,.row,footer,.legend{display:flex;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}
+header,footer{font-size:14px;color:var(--muted)}
+header{padding-block-end:16px;border-bottom:1px solid var(--rule)}
+header b{letter-spacing:.17em;color:var(--ink)}
+h1{font:500 clamp(34px,4.2vw,56px)/1.1 Georgia,serif;letter-spacing:-.025em;text-wrap:balance;margin:30px 0 14px}
+h2{font-size:18px;line-height:1.33;margin:0 0 10px}
+p{margin:8px 0;color:var(--muted)}
+.intro{max-width:890px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,31%);gap:4%;margin:34px 0 21px}
+figure{margin:0}
+figcaption,.legend{font-size:15px;color:var(--muted)}
+figcaption{margin-top:14px;max-width:700px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:13px;height:13px;border:1px solid var(--sea);background:var(--seaLight);border-radius:2px}
+.legend .miss{border-color:var(--warm);background:var(--pale)}
+.legend .border{height:3px;background:var(--ink);border:0;width:17px}
+svg{display:block;width:100%;margin:7px 0 10px;touch-action:pan-y;cursor:crosshair}
+svg text{font:16px system-ui,sans-serif;fill:var(--muted)}
+svg .note{font-weight:600;fill:var(--ink)}
+svg .label{fill:#fff;font-weight:650}
+svg .axis{stroke:#718b94;stroke-width:1.4}
+svg .gridline{stroke:#668994;stroke-opacity:.2;fill:none}
+aside{padding-left:24px;border-left:1px solid var(--rule)}
+output,strong,svg text{font-variant-numeric:tabular-nums}
+output{font-size:19px;font-weight:650}
+input{width:100%;height:23px;margin:11px 0 18px;accent-color:var(--sea);cursor:ew-resize}
+#budget{accent-color:var(--ink)}
+#caps{border-block-end:1px solid var(--rule);padding-bottom:17px;margin-bottom:18px}
+#caps strong{font:500 45px/1.18 Georgia,serif;letter-spacing:-.02em}
+#verdict{font-size:18px;line-height:1.32;margin:5px 0}
+#caps p,aside label,details,section p{font-size:15px}
+nav{gap:7px}
+button{border:1px solid #a2bfb6;color:var(--sea);background:transparent;line-height:1.4;font-size:14px;padding:7px 9px;border-radius:5px;cursor:pointer}
+button:hover{background:#e3f2ee}
+button[aria-pressed=true]{background:var(--sea);color:white}
+section{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:22px 0;border-top:1px solid var(--rule)}
+section h2{margin-bottom:6px}
+a{color:var(--sea);text-underline-offset:.2em}
+footer{border-top:1px solid var(--rule);padding:15px 0}
+@media(max-width:850px){.grid{display:block}aside{padding:18px 0 0;border:none;display:grid;grid-template-columns:1fr 1fr;gap:6%}#caps{border:none}section{display:block}section p{margin-bottom:15px}}
+@media(max-width:570px){body{padding:18px 4vw}header{font-size:12px}.intro{font-size:16px}.legend{font-size:13px;gap:7px 12px}svg text{font-size:20px}.grid{margin-top:24px}aside{display:block}#caps{border-block:1px solid var(--rule);padding:12px 0}#caps strong{font-size:38px}section{padding:16px 0 5px}figcaption{font-size:14px}button{padding:8px 10px}}
+</style>
+</head>
+<body>
+<header><b>PHYSICS CAS</b><span>Кривизна · одна точка</span></header>
+<main>
+<h1>Одинаковые показания, разная физика?</h1>
+<p class="intro">Пусть сумма квадратов модулей компонент тензора равна 12. Кроме этого, известен модуль следа квадрата тензора. Насколько точно одно поле может воспроизвести измеренный тензор?</p>
+<div class="grid">
+<figure>
+<h2>Какие значения ошибки возможны</h2>
+<div class="legend"><span><i></i>В допуске</span><span><i class="miss"></i>Сверх допуска</span><span><i class="border"></i>Точная граница</span></div>
+<svg id="chart" viewBox="0 0 642 350" role="img" aria-labelledby="plotTitle desc">
+<title id="plotTitle">Диапазон наилучшей ошибки при фиксированной норме</title>
+<desc id="desc"></desc>
+<defs><clipPath id="region"><path d="M50 56L610 187V318H50Z"/></clipPath></defs>
+<text x="49" y="20" class="note">Квадрат ошибки</text>
+<g clip-path="url(#region)">
+<rect x="50" y="56" width="560" height="262" fill="var(--pale)"/>
+<rect id="ok" x="50" y="318" width="560" height="0" fill="var(--seaLight)"/>
+</g>
+<g id="ticks"></g>
+<path class="axis" d="M50 33V318H610" fill="none"/>
+<path id="limit" stroke="var(--ink)" stroke-width="3.2" d="M50 56L610 187" fill="none"/>
+<line id="allowed" x1="50" x2="610" y1="187" y2="187" stroke="var(--ink)" stroke-dasharray="6 5" stroke-width="1.7"/>
+<line id="badBar" stroke="var(--warm)" stroke-width="6"/>
+<line id="okBar" stroke="var(--sea)" stroke-width="6"/>
+<circle id="top" r="6" fill="var(--ink)" stroke="white" stroke-width="2"/>
+<circle id="bot" r="5" fill="var(--sea)" stroke="white" stroke-width="2"/>
+<g id="call"><rect width="86" height="28" rx="5" fill="var(--ink)"/><text x="43" y="20" class="label" text-anchor="middle" id="num"/></g>
+<text x="610" y="19" text-anchor="end">|tr(Q²)| →</text>
+</svg>
+<figcaption>Вся закрашенная область достижима. Вертикальный отрезок показывает все возможные ошибки при выбранном |tr(Q²)|. Пунктир обозначает допуск. Нажмите на график, чтобы изменить |tr(Q²)|.</figcaption>
+</figure>
+<aside>
+<div id="caps" aria-live="polite"><div>Квадрат ошибки</div><strong id="range"></strong><h2 id="verdict"></h2><p id="explain"></p></div>
+<div>
+<div class="row"><label for="trace">|tr(Q²)|</label><output for="trace" id="tv"></output></div>
+<input id="trace" type="range" min="0" max="1200" value="800" step="1">
+<div class="row"><label for="budget">Допуск по квадрату ошибки</label><output for="budget" id="bv"></output></div>
+<input id="budget" type="range" min="0" max="2400" value="1200" step="1">
+<nav aria-label="Готовые случаи">
+<button data-x="800" data-y="1200">Два исхода</button>
+<button data-x="800" data-y="1600">Ровно на границе</button>
+<button data-x="0" data-y="0">Точное совпадение</button>
+<button data-x="1200" data-y="1200">Вещественный случай</button>
+</nav>
+</div>
+</aside>
+</div>
+<section>
+<div><h2>Что можно узнать по двум числам</h2><p>Для каждого значения |tr(Q²)| есть тензор, который удаётся воспроизвести точно. Есть и другой тензор с теми же показаниями, для которого минимальный квадрат ошибки равен 6 − |tr(Q²)| / 4. Между ними возможны все промежуточные значения.</p></div>
+<div><h2>Что проверяет модель</h2><p>Один комплексный вектор подбирается в фиксированной системе отсчёта. Из его симметричного квадрата удаляется след. Это локальная проверка. Поведение поля со временем и происхождение гравитации из неё не следуют.</p></div>
+</section>
+</main>
+<footer><a href="https://github.com/legostin/physics-cas/blob/main/research/notes/scalar-envelope.md">Вывод и проверка</a><a href="https://github.com/legostin/physics-cas/blob/main/PhysicsCAS/Gain.lean">Теорема в Lean</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+const chart=el("chart"), trace=el("trace"), budget=el("budget");
+const fmt=n=>n.toLocaleString("ru-RU",{maximumFractionDigits:4});
+const y=n=>318-262*n/6, x=n=>50+560*n/12;
+function attrs(o,a){for(const [key,value] of Object.entries(a))o.setAttribute(key,value)}
+function mark(type,a,s=""){
+ const tag=document.createElementNS("http://www.w3.org/2000/svg",type);
+ attrs(tag,a);tag.textContent=s;el("ticks").appendChild(tag);
+}
+for(let i=0;i<=6;i++){
+ mark("path",{class:"gridline",d:"M50 "+y(i)+"H610 M"+x(2*i)+" 33V318"});
+ mark("text",{x:34,y:y(i)+6,"text-anchor":"end"},i);
+ mark("text",{x:x(i*2),y:343,"text-anchor":"middle"},2*i);
+}
+const btns=document.querySelectorAll("button");
+function update(){
+ const t=+trace.value,b=+budget.value,cap=2400-t,miss=b<cap;
+ const px=x(t/100),py=y(cap/400),by=y(b/400),mid=Math.max(py,by);
+ el("tv").textContent=fmt(t/100);
+ el("bv").textContent=fmt(b/400);
+ trace.setAttribute("aria-valuetext",fmt(t/100));budget.setAttribute("aria-valuetext",fmt(b/400));
+ el("range").textContent="от 0 до "+fmt(cap/400);
+ el("verdict").textContent=miss?"Возможны оба исхода":"Модель всегда проходит";
+ el("verdict").style.color=miss?"var(--warm)":"var(--sea)";
+ el("explain").textContent="Максимальная относительная ошибка по норме ≈ "+fmt(100*Math.sqrt(cap/4800))+"%. "+(miss?"Для решения нужны дополнительные измерения.":"Допуск покрывает все входы с такими показаниями.");
+ el("desc").textContent="При |tr(Q²)| = "+fmt(t/100)+" возможен квадрат ошибки "+el("range").textContent+". "+el("verdict").textContent+".";
+ attrs(el("ok"),{y:by,height:318-by});
+ attrs(el("allowed"),{y1:by,y2:by});
+ attrs(el("badBar"),{x1:px,x2:px,y1:py,y2:mid});
+ attrs(el("okBar"),{x1:px,x2:px,y1:mid,y2:318});
+ attrs(el("top"),{cx:px,cy:py});attrs(el("bot"),{cx:px,cy:318});
+ attrs(el("call"),{transform:"translate("+Math.min(525,Math.max(70,px-43))+" "+(Math.max(30,py-40))+")"});
+ el("num").textContent=fmt(cap/400);
+ btns.forEach(k=>k.setAttribute("aria-pressed",k.dataset.x===trace.value&&k.dataset.y===budget.value?"true":"false"));
+}
+for(const bar of [trace,budget])bar.addEventListener("input",update);
+btns.forEach(k=>k.addEventListener("click",()=>{trace.value=k.dataset.x;budget.value=k.dataset.y;update()}));
+chart.addEventListener("click",ev=>{
+ const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(chart.getScreenCTM().inverse());
+ trace.value=Math.round((p.x-50)*1200/560);update();
+});
+update();
+</script>
+</body></html>

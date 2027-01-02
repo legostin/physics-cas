@@ -33,6 +33,8 @@ i&-1&-1-i\\
 $$
 Here $P=12$. The real part is $C(-1,(1,1,1))$ and its squared error is 6. [Lean checks this witness](../../PhysicsCAS/HalfTrace.lean) including optimality against all complex competitors.
 
+[A follow-up](scalar-envelope.md) determines all possible best squared errors for fixed $P$ and $m=\operatorname{tr}(Q^2)$. The upper endpoint is $P/2-|m|/4$ and the lower endpoint is always zero for consistent readings.
+
 ## Interpretation and prior work
 
 A motivation is the [Weyl double copy of Luna et al., equation (3.11)](https://arxiv.org/pdf/1810.08183#page=7). Use the pointwise representation $Q=E+iH$ with real symmetric electric and magnetic parts of the Weyl tensor measured in one frame. A change of orientation can conjugate this convention. The test concerns one repeated factor at a time. The metric depends on the observer. Allowing an arbitrary sum, distinct factors or a varying observer changes the question. In particular, compatibility supplies no evolution equations for the vector, scalar coefficient or geometry.

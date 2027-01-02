@@ -1,0 +1,111 @@
+[[steps]]
+name = "complete"
+run = "copies"
+file = "../gain/complete.toml"
+[steps.expect]
+status = "single"
+
+[[steps]]
+name = "wave"
+run = "copies"
+file = "../gain/wave.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "forget_one"
+observe = "complete"
+file = "../gain/forget_one.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "forget_two"
+observe = "wave"
+file = "../gain/forget_two.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "levels"
+run = "copies"
+file = "../gain/levels.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "exact"
+observe = "levels"
+file = "../gain/exact.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "close"
+observe = "exact"
+file = "../gain/close.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "intervals"
+run = "copies"
+file = "../gain/intervals.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "touch"
+observe = "intervals"
+file = "../gain/touch.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "mixed"
+observe = "intervals"
+file = "../gain/mixed.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "near"
+run = "copies"
+file = "../gain/near.toml"
+[steps.expect]
+status = "ambiguous"
+
+[[steps]]
+name = "far"
+observe = "near"
+file = "../gain/far.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "conflict"
+observe = "near"
+file = "../gain/conflict.toml"
+[steps.expect]
+status = "inconsistent"
+
+[[steps]]
+name = "zero"
+run = "copies"
+file = "../gain/zero.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "circular"
+run = "copies"
+file = "../gain/circular.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "real"
+run = "copies"
+file = "../gain/real.toml"
+[steps.expect]
+status = "always_compatible"

@@ -202,17 +202,58 @@ def uniform(r):
     ]
 
 
+def summaries(row):
+    coords = ", ".join(R(x) for pair in row["intervals"] for x in pair)
+    h = R(row["intervals"][0][1])
+    q = R(row["corner_abs_sq"])
+    a = R(row["allowance"]["absolute_sq"])
+    k = R(row["allowance"]["relative_sq"])
+    yes = "" if row["compatible_exists"] else "¬ "
+    no = "" if row["excluded_exists"] else "¬ "
+    full = (
+        f"∀ l : ℝ, l ∈ window.readings ↔ 0 ≤ l ∧ l ≤ {h}/2-Real.sqrt {q}/4"
+        if row["compatible_exists"]
+        else "∀ l : ℝ, l ∉ window.readings"
+    )
+    return [
+        f"""def window : Gain.Box := ⟨{coords}⟩
+
+theorem constraints :
+    ({full}) ∧
+    ({yes}window.MayFit {a} {k}) ∧ ({no}window.MayMiss {a} {k}) := by
+  have v : window.Valid := by norm_num [window,Gain.Box.Valid]
+  have d : ‖window.nearest‖^2 = {q} := by
+    norm_num [window,Gain.Box.nearest,Complex.sq_norm,Complex.normSq_apply,max_def,min_def]
+  obtain ⟨e,f,g⟩ := Gain.readout window v {a} {k} {q} (by norm_num) (by norm_num) d
+  refine ⟨fun l => ?_,?_,?_⟩
+  · simp only [e]
+    norm_num [window]
+  · simp only [f]
+    norm_num [window]
+  · simp only [g]
+    norm_num [window]"""
+    ]
+
+
 def certificate(r):
     from .copy_laws_lean import discover
 
     copies.audit(r)
     parts = [
-        HEADER.replace("PhysicsCAS.Copies", "PhysicsCAS.Half")
-        if r["input"]["mode"] == "uniform"
-        else HEADER,
-        *{"uniform": uniform, "tensor": tensor, "wave": wave, "field": field, "discover": discover}[
-            r["input"]["mode"]
-        ](r),
+        HEADER.replace(
+            "PhysicsCAS.Copies",
+            {"uniform": "PhysicsCAS.Half", "summary": "PhysicsCAS.GainBox"}.get(
+                r["input"]["mode"], "PhysicsCAS.Copies"
+            ),
+        ),
+        *{
+            "summary": summaries,
+            "uniform": uniform,
+            "tensor": tensor,
+            "wave": wave,
+            "field": field,
+            "discover": discover,
+        }[r["input"]["mode"]](r),
     ]
     parts.append(
         "end Generated\n\n#print axioms Generated.constraints\n"
