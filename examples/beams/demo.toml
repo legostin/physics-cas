@@ -1,0 +1,3 @@
+mode = "schedule"
+windows = [[0, "1/4"], [1, "3/2"], [3, "13/4"]]
+extra = 5

@@ -1,0 +1,193 @@
+{
+  "geometry": {
+    "W_uxux": "(p-q)/2",
+    "W_uyuy": "(q-p)/2",
+    "connection_nonzero": 7,
+    "coordinates": [
+      "u",
+      "v",
+      "x",
+      "y"
+    ],
+    "determinant": -1,
+    "einstein_residual_uu": "p+q-2*E^2",
+    "maxwell_closure": 64,
+    "maxwell_divergence": 4,
+    "ricci_uu": "p+q",
+    "riemann_components_checked": 256,
+    "weyl_components_checked": 256
+  },
+  "integration": {
+    "method": "RK4 on two end regions, exact middle drift, Simpson quadrature and bisection",
+    "refinement_n37_epsilon1": [
+      {
+        "residual": "0.00017",
+        "steps_per_edge": 512
+      },
+      {
+        "residual": "1e-05",
+        "steps_per_edge": 1024
+      },
+      {
+        "residual": "6.6e-07",
+        "steps_per_edge": 2048
+      },
+      {
+        "residual": "4.1e-08",
+        "steps_per_edge": 4096
+      },
+      {
+        "residual": "2.6e-09",
+        "steps_per_edge": 8192
+      }
+    ],
+    "residual": "Maximum absolute discrepancy across 3 physical transfer matrices against the optical formula, determinants against 1 and 9 twice-clock integrals against endpoint products.",
+    "rows": [
+      {
+        "epsilon": "1",
+        "moment_minus_one": "0.0032770174",
+        "mu": "0.002239724065",
+        "n": 37,
+        "residual_below": "1e-08",
+        "sampled_min_parallel": "0.00475978",
+        "sampled_peak_E_squared": "2.58947e+08",
+        "sampled_peak_abs_K": "2.7766e+09",
+        "steps_per_edge": 8192,
+        "vacuum_x_matrix": [
+          "0.00517496",
+          "0.959316",
+          "-48.3082",
+          "-8761.97"
+        ],
+        "within_budget": true
+      },
+      {
+        "epsilon": "0.0625",
+        "moment_minus_one": "1.2557479e-05",
+        "mu": "0.002202653607",
+        "n": 37,
+        "residual_below": "2e-09",
+        "sampled_min_parallel": "0.774888",
+        "sampled_peak_E_squared": "4.10961",
+        "sampled_peak_abs_K": "563.522",
+        "steps_per_edge": 1024,
+        "vacuum_x_matrix": [
+          "0.787435",
+          "3.97172",
+          "-0.120628",
+          "0.661515"
+        ],
+        "within_budget": true
+      },
+      {
+        "epsilon": "0.000244140625",
+        "moment_minus_one": "1.9159749e-10",
+        "mu": "0.00220250896",
+        "n": 37,
+        "residual_below": "2e-11",
+        "sampled_min_parallel": "0.999924",
+        "sampled_peak_E_squared": "3.8527e-05",
+        "sampled_peak_abs_K": "1.34925",
+        "steps_per_edge": 1024,
+        "vacuum_x_matrix": [
+          "0.999996",
+          "4",
+          "-2.04954e-06",
+          "0.999996"
+        ],
+        "within_budget": true
+      },
+      {
+        "epsilon": "1.52587890625e-05",
+        "moment_minus_one": "7.4842771e-13",
+        "mu": "0.002202508958",
+        "n": 37,
+        "residual_below": "2e-11",
+        "sampled_min_parallel": "0.999996",
+        "sampled_peak_E_squared": "1.50495e-07",
+        "sampled_peak_abs_K": "0.0843275",
+        "steps_per_edge": 1024,
+        "vacuum_x_matrix": [
+          "1",
+          "4",
+          "-8.00602e-09",
+          "1"
+        ],
+        "within_budget": true
+      },
+      {
+        "epsilon": "1",
+        "moment_minus_one": "0.0050520686",
+        "mu": "0.003500709808",
+        "n": 24,
+        "residual_below": "6e-07",
+        "sampled_min_parallel": "0.00740759",
+        "sampled_peak_E_squared": "4.39628e+07",
+        "sampled_peak_abs_K": "4.71721e+08",
+        "steps_per_edge": 2048,
+        "vacuum_x_matrix": [
+          "0.00804726",
+          "0.972155",
+          "-31.0645",
+          "-3628.5"
+        ],
+        "within_budget": false
+      },
+      {
+        "epsilon": "1",
+        "moment_minus_one": "0.015156206",
+        "mu": "0.0114018552",
+        "n": 8,
+        "residual_below": "5e-08",
+        "sampled_min_parallel": "0.0234906",
+        "sampled_peak_E_squared": "424049",
+        "sampled_peak_abs_K": "4.56995e+06",
+        "steps_per_edge": 2048,
+        "vacuum_x_matrix": [
+          "0.0253956",
+          "1.05131",
+          "-9.83789",
+          "-367.886"
+        ],
+        "within_budget": false
+      },
+      {
+        "epsilon": "0.1",
+        "moment_minus_one": "0.00014869803",
+        "mu": "0.01132795099",
+        "n": 8,
+        "residual_below": "2e-09",
+        "sampled_min_parallel": "0.849327",
+        "sampled_peak_E_squared": "0.408047",
+        "sampled_peak_abs_K": "35.1085",
+        "steps_per_edge": 1024,
+        "vacuum_x_matrix": [
+          "0.869296",
+          "3.93377",
+          "-0.0702648",
+          "0.832391"
+        ],
+        "within_budget": false
+      },
+      {
+        "epsilon": "0.01",
+        "moment_minus_one": "1.4866964e-06",
+        "mu": "0.01132719655",
+        "n": 8,
+        "residual_below": "3e-11",
+        "sampled_min_parallel": "0.995653",
+        "sampled_peak_E_squared": "0.00303132",
+        "sampled_peak_abs_K": "2.59197",
+        "steps_per_edge": 1024,
+        "vacuum_x_matrix": [
+          "0.998515",
+          "3.99933",
+          "-0.000743003",
+          "0.998511"
+        ],
+        "within_budget": false
+      }
+    ],
+    "scope": "Floating point diagnostics, including four examples outside the sufficient budget. Sampled extrema do not bound the continuum."
+  }
+}

@@ -1,0 +1,83 @@
+[[steps]]
+name = "demo"
+run = "beams"
+file = "../beams/demo.toml"
+[steps.expect]
+status = "blind"
+
+[[steps]]
+name = "empty"
+run = "beams"
+file = "../beams/empty.toml"
+[steps.expect]
+status = "blind"
+
+[[steps]]
+name = "contact"
+run = "beams"
+file = "../beams/contact.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "nested"
+run = "beams"
+file = "../beams/nested.toml"
+[steps.expect]
+status = "blind"
+
+[[steps]]
+name = "design"
+run = "beams"
+file = "../beams/design.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "edge"
+run = "beams"
+file = "../beams/edge.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "weak"
+run = "beams"
+file = "../beams/weak.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "covered"
+observe = "contact"
+file = "../beams/covered.toml"
+[steps.expect]
+status = "covered"
+
+[[steps]]
+name = "thirds"
+observe = "empty"
+file = "../beams/thirds.toml"
+[steps.expect]
+status = "blind"
+
+[[steps]]
+name = "single"
+observe = "demo"
+file = "../beams/single.toml"
+[steps.expect]
+status = "blind"
+
+[[steps]]
+name = "smaller"
+observe = "design"
+file = "../beams/smaller.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "fractional"
+observe = "edge"
+file = "../beams/fractional.toml"
+[steps.expect]
+status = "certified"

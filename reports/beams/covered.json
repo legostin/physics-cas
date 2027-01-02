@@ -1,0 +1,51 @@
+{
+  "chain": [
+    [
+      "0",
+      "1"
+    ],
+    [
+      "1/2",
+      "3"
+    ],
+    [
+      "3",
+      "4"
+    ]
+  ],
+  "format": "physics-cas/beams/1",
+  "input": {
+    "extra": 10,
+    "mode": "schedule",
+    "windows": [
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        "1/2",
+        3
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "max_gap": "0",
+  "missed": [],
+  "packing": [],
+  "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+  "selected": [],
+  "slab": [
+    "0",
+    "4"
+  ],
+  "status": "covered",
+  "subdivisions": [],
+  "witness": null
+}

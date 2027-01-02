@@ -1,0 +1,794 @@
+{
+  "format": "physics-cas/workflow/1",
+  "results": {
+    "contact": {
+      "chain": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1/2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "mode": "schedule",
+        "windows": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            "1/2",
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "max_gap": "0",
+      "missed": [],
+      "packing": [],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "covered",
+      "subdivisions": [],
+      "witness": null
+    },
+    "covered": {
+      "chain": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "1/2",
+          "3"
+        ],
+        [
+          "3",
+          "4"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "extra": 10,
+        "mode": "schedule",
+        "windows": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            "1/2",
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "max_gap": "0",
+      "missed": [],
+      "packing": [],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "covered",
+      "subdivisions": [],
+      "witness": null
+    },
+    "demo": {
+      "chain": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "5/8",
+          "5/8"
+        ],
+        [
+          "1",
+          "3/2"
+        ],
+        [
+          "15/8",
+          "15/8"
+        ],
+        [
+          "9/4",
+          "9/4"
+        ],
+        [
+          "21/8",
+          "21/8"
+        ],
+        [
+          "3",
+          "13/4"
+        ],
+        [
+          "29/8",
+          "29/8"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "extra": 5,
+        "mode": "schedule",
+        "windows": [
+          [
+            0,
+            "1/4"
+          ],
+          [
+            1,
+            "3/2"
+          ],
+          [
+            3,
+            "13/4"
+          ]
+        ]
+      },
+      "max_gap": "3/8",
+      "missed": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/2",
+          "3"
+        ],
+        [
+          "13/4",
+          "4"
+        ]
+      ],
+      "packing": [
+        [
+          "1/4",
+          "5/8"
+        ],
+        [
+          "5/8",
+          "1"
+        ],
+        [
+          "3/2",
+          "15/8"
+        ],
+        [
+          "15/8",
+          "9/4"
+        ],
+        [
+          "9/4",
+          "21/8"
+        ],
+        [
+          "21/8",
+          "3"
+        ]
+      ],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [
+        "5/8",
+        "15/8",
+        "9/4",
+        "21/8",
+        "29/8"
+      ],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "blind",
+      "subdivisions": [
+        2,
+        4,
+        2
+      ],
+      "witness": [
+        "1/4",
+        "5/8"
+      ]
+    },
+    "design": {
+      "budget_lower_closed": "2/35",
+      "budget_upper_open": "1/17",
+      "edge": "36",
+      "epsilon": "1",
+      "first_integer": 37,
+      "format": "physics-cas/beams/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "design"
+      },
+      "rate": "37",
+      "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+      "status": "certified",
+      "tuning": [
+        "0",
+        "2/35"
+      ]
+    },
+    "edge": {
+      "budget_lower_closed": "4/65",
+      "budget_upper_open": "4/65",
+      "edge": "69/2",
+      "epsilon": "1/2",
+      "first_integer": 35,
+      "format": "physics-cas/beams/1",
+      "input": {
+        "epsilon": "1/2",
+        "mode": "design",
+        "rate": "69/2"
+      },
+      "rate": "69/2",
+      "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+      "status": "unresolved",
+      "tuning": null
+    },
+    "empty": {
+      "chain": [],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "mode": "schedule"
+      },
+      "max_gap": "4",
+      "missed": [
+        [
+          "0",
+          "4"
+        ]
+      ],
+      "packing": [
+        [
+          "0",
+          "4"
+        ]
+      ],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "blind",
+      "subdivisions": [
+        1
+      ],
+      "witness": [
+        "0",
+        "4"
+      ]
+    },
+    "fractional": {
+      "budget_lower_closed": "10/163",
+      "budget_upper_open": "4/65",
+      "edge": "69/2",
+      "epsilon": "1/2",
+      "first_integer": 35,
+      "format": "physics-cas/beams/1",
+      "input": {
+        "epsilon": "1/2",
+        "mode": "design",
+        "rate": "173/5"
+      },
+      "rate": "173/5",
+      "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+      "status": "certified",
+      "tuning": [
+        "0",
+        "10/163"
+      ]
+    },
+    "nested": {
+      "chain": [
+        [
+          "1/3",
+          "1"
+        ],
+        [
+          "3/2",
+          "3/2"
+        ],
+        [
+          "2",
+          "2"
+        ],
+        [
+          "5/2",
+          "5/2"
+        ],
+        [
+          "3",
+          "3"
+        ],
+        [
+          "7/2",
+          "7/2"
+        ],
+        [
+          "4",
+          "4"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "extra": 4,
+        "mode": "schedule",
+        "windows": [
+          [
+            0,
+            0
+          ],
+          [
+            "1/3",
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "max_gap": "1/2",
+      "missed": [
+        [
+          "0",
+          "1/3"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "2",
+          "4"
+        ]
+      ],
+      "packing": [
+        [
+          "1",
+          "3/2"
+        ],
+        [
+          "3/2",
+          "2"
+        ],
+        [
+          "2",
+          "5/2"
+        ],
+        [
+          "5/2",
+          "3"
+        ],
+        [
+          "3",
+          "7/2"
+        ]
+      ],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [
+        "3/2",
+        "5/2",
+        "3",
+        "7/2"
+      ],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "blind",
+      "subdivisions": [
+        1,
+        2,
+        4
+      ],
+      "witness": [
+        "1",
+        "3/2"
+      ]
+    },
+    "single": {
+      "chain": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1",
+          "3/2"
+        ],
+        [
+          "9/4",
+          "9/4"
+        ],
+        [
+          "3",
+          "13/4"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "extra": 1,
+        "mode": "schedule",
+        "windows": [
+          [
+            0,
+            "1/4"
+          ],
+          [
+            1,
+            "3/2"
+          ],
+          [
+            3,
+            "13/4"
+          ]
+        ]
+      },
+      "max_gap": "3/4",
+      "missed": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/2",
+          "3"
+        ],
+        [
+          "13/4",
+          "4"
+        ]
+      ],
+      "packing": [
+        [
+          "1/4",
+          "1"
+        ],
+        [
+          "3/2",
+          "9/4"
+        ]
+      ],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [
+        "9/4"
+      ],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "blind",
+      "subdivisions": [
+        1,
+        2,
+        1
+      ],
+      "witness": [
+        "1/4",
+        "1"
+      ]
+    },
+    "smaller": {
+      "budget_lower_closed": "1/3",
+      "budget_upper_open": "1/17",
+      "edge": "36",
+      "epsilon": "1",
+      "first_integer": 37,
+      "format": "physics-cas/beams/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "design",
+        "rate": 8
+      },
+      "rate": "8",
+      "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+      "status": "unresolved",
+      "tuning": null
+    },
+    "thirds": {
+      "chain": [
+        [
+          "4/3",
+          "4/3"
+        ],
+        [
+          "8/3",
+          "8/3"
+        ]
+      ],
+      "format": "physics-cas/beams/1",
+      "input": {
+        "extra": 2,
+        "mode": "schedule"
+      },
+      "max_gap": "4/3",
+      "missed": [
+        [
+          "0",
+          "4"
+        ]
+      ],
+      "packing": [
+        [
+          "0",
+          "4/3"
+        ],
+        [
+          "4/3",
+          "8/3"
+        ],
+        [
+          "8/3",
+          "4"
+        ]
+      ],
+      "scope": "Fixed closed windows plus extra point readings. Exact diagonal test. No adaptive or noisy sampling.",
+      "selected": [
+        "4/3",
+        "8/3"
+      ],
+      "slab": [
+        "0",
+        "4"
+      ],
+      "status": "blind",
+      "subdivisions": [
+        3
+      ],
+      "witness": [
+        "0",
+        "4/3"
+      ]
+    },
+    "weak": {
+      "budget_lower_closed": "2/33",
+      "budget_upper_open": "4294967296/68719476737",
+      "edge": "73014444033/2147483648",
+      "epsilon": "1/65536",
+      "first_integer": 35,
+      "format": "physics-cas/beams/1",
+      "input": {
+        "epsilon": "1/65536",
+        "mode": "design"
+      },
+      "rate": "35",
+      "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+      "status": "certified",
+      "tuning": [
+        "0",
+        "2/33"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "data": {
+        "extra": 5,
+        "mode": "schedule",
+        "windows": [
+          [
+            0,
+            "1/4"
+          ],
+          [
+            1,
+            "3/2"
+          ],
+          [
+            3,
+            "13/4"
+          ]
+        ]
+      },
+      "expect": {
+        "status": "blind"
+      },
+      "name": "demo",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "mode": "schedule"
+      },
+      "expect": {
+        "status": "blind"
+      },
+      "name": "empty",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "mode": "schedule",
+        "windows": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            "1/2",
+            3
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expect": {
+        "status": "covered"
+      },
+      "name": "contact",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "extra": 4,
+        "mode": "schedule",
+        "windows": [
+          [
+            0,
+            0
+          ],
+          [
+            "1/3",
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            "1/2",
+            "3/4"
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expect": {
+        "status": "blind"
+      },
+      "name": "nested",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "epsilon": 1,
+        "mode": "design"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "design",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "epsilon": "1/2",
+        "mode": "design",
+        "rate": "69/2"
+      },
+      "expect": {
+        "status": "unresolved"
+      },
+      "name": "edge",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "epsilon": "1/65536",
+        "mode": "design"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "weak",
+      "run": "beams"
+    },
+    {
+      "data": {
+        "extra": 10
+      },
+      "expect": {
+        "status": "covered"
+      },
+      "name": "covered",
+      "observe": "contact"
+    },
+    {
+      "data": {
+        "extra": 2
+      },
+      "expect": {
+        "status": "blind"
+      },
+      "name": "thirds",
+      "observe": "empty"
+    },
+    {
+      "data": {
+        "extra": 1
+      },
+      "expect": {
+        "status": "blind"
+      },
+      "name": "single",
+      "observe": "demo"
+    },
+    {
+      "data": {
+        "rate": 8
+      },
+      "expect": {
+        "status": "unresolved"
+      },
+      "name": "smaller",
+      "observe": "design"
+    },
+    {
+      "data": {
+        "rate": "173/5"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "fractional",
+      "observe": "edge"
+    }
+  ]
+}

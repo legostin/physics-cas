@@ -110,6 +110,8 @@ scripts/origin --replay
 
 [Rosen](rosen.md) selects a single internal measurement to separate competing polynomial responses. [Study 116 in English](../research/notes/rosen-en.md) constructs three Einstein–Maxwell waves with identical neutral endpoint data and a [unique optimal phase up to reflection](../examples/rosen/demo.lean).
 
+[Beams](beams.md) minimizes the longest gap left by a fixed set of observing windows and additional point measurements. [Study 118](../research/notes/beams-en.md) constructs arbitrarily weak vacuum and electromagnetic waves with identical neutral scattering and no conjugate cuts on the slab. [One diagonal light ray](../PhysicsCAS/BeamDiagonal.lean) distinguishes the pure alternatives exactly when the prescribed sampling set is dense, assuming fixed axes and exact data.
+
 [Pulses](pulses.md) finds all strict elliptic traces that satisfy simultaneous matrix power constraints. [Study 117](../research/notes/pulses-en.md) constructs smooth vacuum and electromagnetic waves with identical neutral scattering between flat regions. A [single internal Ricci measurement](../PhysicsCAS/PulseStrength.lean) separates the two.
 
 ## Discovering laws from measurement tables

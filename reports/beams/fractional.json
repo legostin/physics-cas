@@ -1,0 +1,20 @@
+{
+  "budget_lower_closed": "10/163",
+  "budget_upper_open": "4/65",
+  "edge": "69/2",
+  "epsilon": "1/2",
+  "first_integer": 35,
+  "format": "physics-cas/beams/1",
+  "input": {
+    "epsilon": "1/2",
+    "mode": "design",
+    "rate": "173/5"
+  },
+  "rate": "173/5",
+  "scope": "Sufficient inequalities for the smooth gate. Failure does not exclude the physical model.",
+  "status": "certified",
+  "tuning": [
+    "0",
+    "10/163"
+  ]
+}
