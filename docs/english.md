@@ -110,6 +110,8 @@ scripts/origin --replay
 
 [Rosen](rosen.md) selects a single internal measurement to separate competing polynomial responses. [Study 116 in English](../research/notes/rosen-en.md) constructs three Einstein–Maxwell waves with identical neutral endpoint data and a [unique optimal phase up to reflection](../examples/rosen/demo.lean).
 
+[Pulses](pulses.md) finds all strict elliptic traces that satisfy simultaneous matrix power constraints. [Study 117](../research/notes/pulses-en.md) constructs smooth vacuum and electromagnetic waves with identical neutral scattering between flat regions. A [single internal Ricci measurement](../PhysicsCAS/PulseStrength.lean) separates the two.
+
 ## Discovering laws from measurement tables
 
 ~~~sh

@@ -1,0 +1,4 @@
+mode = "plan"
+conditions = [[3, -1]]
+target = 1
+last = 6

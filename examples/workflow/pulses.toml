@@ -1,0 +1,69 @@
+[[steps]]
+name = "demo"
+run = "pulses"
+file = "../pulses/demo.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "returns"
+run = "pulses"
+file = "../pulses/returns.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "irrational"
+run = "pulses"
+file = "../pulses/irrational.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "quartet"
+run = "pulses"
+file = "../pulses/quartet.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "repeat"
+run = "pulses"
+file = "../pulses/repeat.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "mixed"
+run = "pulses"
+file = "../pulses/mixed.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "short"
+observe = "returns"
+file = "../pulses/short.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "conflict"
+observe = "irrational"
+file = "../pulses/conflict.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "refined"
+observe = "irrational"
+file = "../pulses/refined.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "single"
+observe = "mixed"
+file = "../pulses/single.toml"
+[steps.expect]
+status = "possible"

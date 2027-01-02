@@ -50,6 +50,8 @@
 
 ## 4. Как гравитационные волны имитируют вещество
 
+Связанные эксперименты Physics CAS — [три неразличимых профиля при наблюдении на границах](../116-rosen.md) и [точное совпадение вакуумной и электромагнитной волны на выходе](../117-pulses.md). Ниже разобрано, в чём состоит собственная постановка авторов серии 390.
+
 [В работе III](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/build/main.tex#L257-L301) поперечные масштабы плоской волны равны $R_\pm=a_N e^{\pm w_N}$, где
 
 $$

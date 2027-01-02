@@ -1,0 +1,65 @@
+{
+  "geometry": {
+    "W_uxux": "(p-q)/2",
+    "W_uyuy": "(q-p)/2",
+    "connection_nonzero": 7,
+    "coordinates": [
+      "u",
+      "v",
+      "x",
+      "y"
+    ],
+    "determinant": -1,
+    "einstein_residual_uu": "p+q-2*E^2",
+    "maxwell_closure": 64,
+    "maxwell_divergence": 4,
+    "ricci_uu": "p+q",
+    "riemann_components_checked": 256,
+    "weyl_components_checked": 256
+  },
+  "shooting": {
+    "check_mesh": 2048,
+    "rows": [
+      {
+        "r": "-1",
+        "residual_below": "1e-8",
+        "ricci_at_center": "0.000000000",
+        "scale": "2.789550543",
+        "scale_change_below": "1e-8"
+      },
+      {
+        "r": "-0.5",
+        "residual_below": "1e-8",
+        "ricci_at_center": "1.095713277",
+        "scale": "2.191426554",
+        "scale_change_below": "1e-8"
+      },
+      {
+        "r": "0",
+        "residual_below": "1e-8",
+        "ricci_at_center": "1.589674831",
+        "scale": "1.589674831",
+        "scale_change_below": "1e-8"
+      },
+      {
+        "r": "0.5",
+        "residual_below": "1e-8",
+        "ricci_at_center": "1.726523409",
+        "scale": "1.151015606",
+        "scale_change_below": "1e-8"
+      },
+      {
+        "r": "1",
+        "residual_below": "1e-8",
+        "ricci_at_center": "1.747397175",
+        "scale": "0.873698587",
+        "scale_change_below": "1e-8"
+      }
+    ],
+    "scope": "Numerical roots on a sampled branch. Existence in (0,48] is exact. Uniqueness is not asserted.",
+    "tuning_meshes": [
+      512,
+      1024
+    ]
+  }
+}

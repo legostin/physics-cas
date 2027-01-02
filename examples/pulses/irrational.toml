@@ -1,0 +1,2 @@
+mode = "spectrum"
+conditions = [[5, -1], [10, 1]]

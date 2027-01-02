@@ -1,0 +1,105 @@
+{
+  "count": 1,
+  "first": 2,
+  "format": "physics-cas/pulses/1",
+  "input": {
+    "mode": "waves"
+  },
+  "search": [
+    {
+      "combination": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "common": [
+        "1"
+      ],
+      "conditions": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "equations": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "factors": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "traces": []
+    },
+    {
+      "combination": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "common": [
+        "0",
+        "1"
+      ],
+      "conditions": [
+        [
+          2,
+          -1
+        ]
+      ],
+      "equations": [
+        [
+          "0",
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "factors": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "traces": [
+        [
+          "0",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "status": "possible",
+  "trace_domain": [
+    "-2",
+    "2"
+  ],
+  "wave": {
+    "cells": 4,
+    "closed_error_Ruu_for_extremes": "pi^2/16 for plateau",
+    "delta_v": "2*m",
+    "internal": "R^Y_uYu / R^X_uXu = r at u=1/2",
+    "mixing_range": "[-1,1]",
+    "normalization": "du/dlambda=1, norm=-m",
+    "scale_range": "(pi^2/16,48] for plateau",
+    "scope": "Smooth plane waves, crossing neutral geodesics, flat exterior.",
+    "transverse": "-I"
+  }
+}
