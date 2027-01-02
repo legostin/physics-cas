@@ -1,0 +1,758 @@
+{
+  "format": "physics-cas/workflow/1",
+  "results": {
+    "cap": {
+      "epsilon": "1/2",
+      "first_integer_bounds": [
+        33,
+        60
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": "1/2",
+        "max_mu": "1/500",
+        "mode": "wave"
+      },
+      "max_mu": "1/500",
+      "mu_if_matched": [
+        "1454911/1359360000",
+        "3211/1631232"
+      ],
+      "necessary_rate": "1500991/46080",
+      "rate": "60",
+      "reason": "smooth",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "certified",
+      "sufficient_above": "139/48",
+      "sufficient_cap_rate": "408287/6912"
+    },
+    "coarse": {
+      "bits": 12,
+      "cells": 4096,
+      "critical_interval": [
+        "13929046475533579/6143196133006336",
+        "13965001833614385/6143145782412544"
+      ],
+      "epsilon": "1",
+      "format": "physics-cas/edges/1",
+      "input": {
+        "bits": 12,
+        "epsilon": 1,
+        "mode": "enclose",
+        "rate": "2.270"
+      },
+      "normalized_box": [
+        [
+          "123902034196379113/2048000000000000000",
+          "15552200908911569/256000000000000000"
+        ],
+        [
+          "487791214853319/10240000000000000",
+          "97619566844044601/2048000000000000000"
+        ],
+        [
+          "23996663212549/250000000000000",
+          "5999214973639/62500000000000"
+        ]
+      ],
+      "peak": [
+        "4185863346505523/250000000000000",
+        "1046473846001741/62500000000000"
+      ],
+      "rate": "227/100",
+      "scope": "Integer Darboux enclosures for P/ε², Q/ε² and R/ε² at the obstacle. Lean implications assume the reported intervals. No decision at a boundary touch.",
+      "status": "unresolved"
+    },
+    "demo": {
+      "box": [
+        [
+          "5",
+          "11"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "3"
+        ]
+      ],
+      "first_guaranteed": 22,
+      "first_possible": 4,
+      "format": "physics-cas/edges/1",
+      "guaranteed_cut": "22",
+      "halvings": [
+        {
+          "axis": "p",
+          "midpoint": "8",
+          "outcomes": [
+            {
+              "first_guaranteed": 16,
+              "first_possible": 4,
+              "guaranteed_cut": "16",
+              "possible_cut": "4"
+            },
+            {
+              "first_guaranteed": 22,
+              "first_possible": 6,
+              "guaranteed_cut": "22",
+              "possible_cut": "6"
+            }
+          ],
+          "sum": 28,
+          "worst": 16
+        },
+        {
+          "axis": "q",
+          "midpoint": "3/2",
+          "outcomes": [
+            {
+              "first_guaranteed": 22,
+              "first_possible": 5,
+              "guaranteed_cut": "22",
+              "possible_cut": "13/3"
+            },
+            {
+              "first_guaranteed": 21,
+              "first_possible": 4,
+              "guaranteed_cut": "21",
+              "possible_cut": "4"
+            }
+          ],
+          "sum": 34,
+          "worst": 17
+        },
+        {
+          "axis": "r",
+          "midpoint": "2",
+          "outcomes": [
+            {
+              "first_guaranteed": 22,
+              "first_possible": 5,
+              "guaranteed_cut": "22",
+              "possible_cut": "5"
+            },
+            {
+              "first_guaranteed": 12,
+              "first_possible": 4,
+              "guaranteed_cut": "12",
+              "possible_cut": "4"
+            }
+          ],
+          "sum": 25,
+          "worst": 17
+        }
+      ],
+      "input": {
+        "mode": "moments",
+        "p": [
+          5,
+          11
+        ],
+        "q": [
+          1,
+          2
+        ],
+        "r": [
+          1,
+          3
+        ],
+        "rate": 6
+      },
+      "possible_cut": "4",
+      "rate": "6",
+      "recommended": "p",
+      "scope": "Independent closed intervals. At n≥2 compare 2(p-q) with (n-2)r. A strict test excludes equality. Proposed bisections minimize the worst integer spread.",
+      "status": "possible",
+      "strict": false
+    },
+    "exact": {
+      "box": [
+        [
+          "5",
+          "5"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "2",
+          "2"
+        ]
+      ],
+      "first_guaranteed": 6,
+      "first_possible": 6,
+      "format": "physics-cas/edges/1",
+      "guaranteed_cut": "6",
+      "halvings": [],
+      "input": {
+        "mode": "moments",
+        "p": [
+          5,
+          5
+        ],
+        "q": [
+          1,
+          1
+        ],
+        "r": [
+          2,
+          2
+        ],
+        "rate": 6,
+        "strict": false
+      },
+      "possible_cut": "6",
+      "rate": "6",
+      "recommended": null,
+      "scope": "Independent closed intervals. At n≥2 compare 2(p-q) with (n-2)r. A strict test excludes equality. Proposed bisections minimize the worst integer spread.",
+      "status": "guaranteed",
+      "strict": false
+    },
+    "fit": {
+      "epsilon": "1",
+      "first_integer_bounds": [
+        3,
+        3
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "wave"
+      },
+      "max_mu": "1/16",
+      "mu_if_matched": [
+        "1454911/46080000",
+        "3211/55296"
+      ],
+      "necessary_rate": "2894911/1440000",
+      "rate": "3",
+      "reason": "smooth",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "certified",
+      "sufficient_above": "179/60",
+      "sufficient_cap_rate": "4939/1728"
+    },
+    "impossible": {
+      "epsilon": "1",
+      "first_integer_bounds": [
+        3,
+        3
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "wave",
+        "rate": 2
+      },
+      "max_mu": "1/16",
+      "mu_if_matched": null,
+      "necessary_rate": "2894911/1440000",
+      "rate": "2",
+      "reason": "reality",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "excluded",
+      "sufficient_above": "179/60",
+      "sufficient_cap_rate": "4939/1728"
+    },
+    "large": {
+      "epsilon": "1/65536",
+      "first_integer_bounds": [
+        63147180,
+        116138601
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": "1/65536",
+        "max_mu": "1/1000000000",
+        "mode": "wave"
+      },
+      "max_mu": "1/1000000000",
+      "mu_if_matched": [
+        "1454911/2675833344000000",
+        "3211/3211000012800"
+      ],
+      "necessary_rate": "4546596947/72",
+      "rate": "116138601",
+      "reason": "smooth",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "certified",
+      "sufficient_above": "738734374919/257698037760",
+      "sufficient_cap_rate": "6271484429/54"
+    },
+    "narrow": {
+      "epsilon": "1/2",
+      "first_integer_bounds": [
+        33,
+        60
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": "1/2",
+        "max_mu": "1/500",
+        "mode": "wave",
+        "rate": 32
+      },
+      "max_mu": "1/500",
+      "mu_if_matched": null,
+      "necessary_rate": "1500991/46080",
+      "rate": "32",
+      "reason": "cap",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "excluded",
+      "sufficient_above": "139/48",
+      "sufficient_cap_rate": "408287/6912"
+    },
+    "open": {
+      "epsilon": "1",
+      "first_integer_bounds": [
+        3,
+        3
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "wave",
+        "rate": "227/100"
+      },
+      "max_mu": "1/16",
+      "mu_if_matched": [
+        "1454911/29260800",
+        "1/16"
+      ],
+      "necessary_rate": "2894911/1440000",
+      "rate": "227/100",
+      "reason": "gap",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "unresolved",
+      "sufficient_above": "179/60",
+      "sufficient_cap_rate": "4939/1728"
+    },
+    "over": {
+      "bits": 18,
+      "cells": 262144,
+      "critical_interval": [
+        "9520981616717508439/4193750871435771904",
+        "3570511931337879975/1572656375165272064"
+      ],
+      "epsilon": "1",
+      "format": "physics-cas/edges/1",
+      "input": {
+        "bits": 18,
+        "epsilon": 1,
+        "mode": "enclose",
+        "rate": "2.271"
+      },
+      "normalized_box": [
+        [
+          "794595896765526379/13107200000000000000",
+          "7946474540632902681/131072000000000000000"
+        ],
+        [
+          "6245677816603559293/131072000000000000000",
+          "12491478313772633687/262144000000000000000"
+        ],
+        [
+          "95987327585771/1000000000000000",
+          "95987339891871/1000000000000000"
+        ]
+      ],
+      "peak": [
+        "8371734811900213/500000000000000",
+        "8371735814163519/500000000000000"
+      ],
+      "rate": "2271/1000",
+      "scope": "Integer Darboux enclosures for P/ε², Q/ε² and R/ε² at the obstacle. Lean implications assume the reported intervals. No decision at a boundary touch.",
+      "status": "above"
+    },
+    "refined": {
+      "box": [
+        [
+          "5",
+          "8"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "1",
+          "3"
+        ]
+      ],
+      "first_guaranteed": 16,
+      "first_possible": 4,
+      "format": "physics-cas/edges/1",
+      "guaranteed_cut": "16",
+      "halvings": [
+        {
+          "axis": "p",
+          "midpoint": "13/2",
+          "outcomes": [
+            {
+              "first_guaranteed": 13,
+              "first_possible": 4,
+              "guaranteed_cut": "13",
+              "possible_cut": "4"
+            },
+            {
+              "first_guaranteed": 16,
+              "first_possible": 5,
+              "guaranteed_cut": "16",
+              "possible_cut": "5"
+            }
+          ],
+          "sum": 20,
+          "worst": 11
+        },
+        {
+          "axis": "q",
+          "midpoint": "3/2",
+          "outcomes": [
+            {
+              "first_guaranteed": 16,
+              "first_possible": 5,
+              "guaranteed_cut": "16",
+              "possible_cut": "13/3"
+            },
+            {
+              "first_guaranteed": 15,
+              "first_possible": 4,
+              "guaranteed_cut": "15",
+              "possible_cut": "4"
+            }
+          ],
+          "sum": 22,
+          "worst": 11
+        },
+        {
+          "axis": "r",
+          "midpoint": "2",
+          "outcomes": [
+            {
+              "first_guaranteed": 16,
+              "first_possible": 5,
+              "guaranteed_cut": "16",
+              "possible_cut": "5"
+            },
+            {
+              "first_guaranteed": 9,
+              "first_possible": 4,
+              "guaranteed_cut": "9",
+              "possible_cut": "4"
+            }
+          ],
+          "sum": 16,
+          "worst": 11
+        }
+      ],
+      "input": {
+        "mode": "moments",
+        "p": [
+          5,
+          8
+        ],
+        "q": [
+          1,
+          2
+        ],
+        "r": [
+          1,
+          3
+        ],
+        "rate": 6
+      },
+      "possible_cut": "4",
+      "rate": "6",
+      "recommended": "r",
+      "scope": "Independent closed intervals. At n≥2 compare 2(p-q) with (n-2)r. A strict test excludes equality. Proposed bisections minimize the worst integer spread.",
+      "status": "possible",
+      "strict": false
+    },
+    "strict": {
+      "box": [
+        [
+          "5",
+          "5"
+        ],
+        [
+          "1",
+          "1"
+        ],
+        [
+          "2",
+          "2"
+        ]
+      ],
+      "first_guaranteed": 7,
+      "first_possible": 7,
+      "format": "physics-cas/edges/1",
+      "guaranteed_cut": "6",
+      "halvings": [],
+      "input": {
+        "mode": "moments",
+        "p": [
+          5,
+          5
+        ],
+        "q": [
+          1,
+          1
+        ],
+        "r": [
+          2,
+          2
+        ],
+        "rate": 6,
+        "strict": true
+      },
+      "possible_cut": "6",
+      "rate": "6",
+      "recommended": null,
+      "scope": "Independent closed intervals. At n≥2 compare 2(p-q) with (n-2)r. A strict test excludes equality. Proposed bisections minimize the worst integer spread.",
+      "status": "excluded",
+      "strict": true
+    },
+    "under": {
+      "bits": 18,
+      "cells": 262144,
+      "critical_interval": [
+        "9520981616717508439/4193750871435771904",
+        "3570511931337879975/1572656375165272064"
+      ],
+      "epsilon": "1",
+      "format": "physics-cas/edges/1",
+      "input": {
+        "bits": 18,
+        "epsilon": 1,
+        "mode": "enclose",
+        "rate": "2.270"
+      },
+      "normalized_box": [
+        [
+          "794595896765526379/13107200000000000000",
+          "7946474540632902681/131072000000000000000"
+        ],
+        [
+          "6245677816603559293/131072000000000000000",
+          "12491478313772633687/262144000000000000000"
+        ],
+        [
+          "95987327585771/1000000000000000",
+          "95987339891871/1000000000000000"
+        ]
+      ],
+      "peak": [
+        "8371734811900213/500000000000000",
+        "8371735814163519/500000000000000"
+      ],
+      "rate": "227/100",
+      "scope": "Integer Darboux enclosures for P/ε², Q/ε² and R/ε² at the obstacle. Lean implications assume the reported intervals. No decision at a boundary touch.",
+      "status": "below"
+    },
+    "unit": {
+      "epsilon": "1",
+      "first_integer_bounds": [
+        3,
+        3
+      ],
+      "format": "physics-cas/edges/1",
+      "input": {
+        "epsilon": 1,
+        "mode": "wave",
+        "rate": 1
+      },
+      "max_mu": "1/16",
+      "mu_if_matched": null,
+      "necessary_rate": "2894911/1440000",
+      "rate": "1",
+      "reason": "unit",
+      "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+      "status": "excluded",
+      "sufficient_above": "179/60",
+      "sufficient_cap_rate": "4939/1728"
+    }
+  },
+  "steps": [
+    {
+      "data": {
+        "mode": "moments",
+        "p": [
+          5,
+          11
+        ],
+        "q": [
+          1,
+          2
+        ],
+        "r": [
+          1,
+          3
+        ],
+        "rate": 6
+      },
+      "expect": {
+        "status": "possible"
+      },
+      "name": "demo",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "mode": "moments",
+        "p": [
+          5,
+          5
+        ],
+        "q": [
+          1,
+          1
+        ],
+        "r": [
+          2,
+          2
+        ],
+        "rate": 6,
+        "strict": true
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "strict",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "epsilon": 1,
+        "mode": "wave"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "fit",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "epsilon": "1/2",
+        "max_mu": "1/500",
+        "mode": "wave"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "cap",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "bits": 12,
+        "epsilon": 1,
+        "mode": "enclose",
+        "rate": "2.270"
+      },
+      "expect": {
+        "status": "unresolved"
+      },
+      "name": "coarse",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "epsilon": "1/65536",
+        "max_mu": "1/1000000000",
+        "mode": "wave"
+      },
+      "expect": {
+        "status": "certified"
+      },
+      "name": "large",
+      "run": "edges"
+    },
+    {
+      "data": {
+        "strict": false
+      },
+      "expect": {
+        "status": "guaranteed"
+      },
+      "name": "exact",
+      "observe": "strict"
+    },
+    {
+      "data": {
+        "rate": 2
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "impossible",
+      "observe": "fit"
+    },
+    {
+      "data": {
+        "rate": 1
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "unit",
+      "observe": "fit"
+    },
+    {
+      "data": {
+        "rate": "227/100"
+      },
+      "expect": {
+        "status": "unresolved"
+      },
+      "name": "open",
+      "observe": "fit"
+    },
+    {
+      "data": {
+        "rate": 32
+      },
+      "expect": {
+        "status": "excluded"
+      },
+      "name": "narrow",
+      "observe": "cap"
+    },
+    {
+      "data": {
+        "p": [
+          5,
+          8
+        ]
+      },
+      "expect": {
+        "status": "possible"
+      },
+      "name": "refined",
+      "observe": "demo"
+    },
+    {
+      "data": {
+        "bits": 18
+      },
+      "expect": {
+        "status": "below"
+      },
+      "name": "under",
+      "observe": "coarse"
+    },
+    {
+      "data": {
+        "rate": "2.271"
+      },
+      "expect": {
+        "status": "above"
+      },
+      "name": "over",
+      "observe": "under"
+    }
+  ]
+}

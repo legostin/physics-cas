@@ -1,0 +1,4 @@
+mode = "enclose"
+epsilon = 1
+bits = 12
+rate = "2.270"

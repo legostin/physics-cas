@@ -87,7 +87,7 @@ theorem accelBound (t : ℝ) : |accel t|≤16 := by
   constructor <;> linarith
 
 structure Gate (n : ℝ) (f g : ℝ → ℝ) : Prop where
-  wide : 4≤n
+  wide : 2≤n
   fs : ContDiff ℝ ∞ f
   gs : ContDiff ℝ ∞ g
   localized : Within f ∧ Within g
@@ -99,7 +99,7 @@ structure Gate (n : ℝ) (f g : ℝ → ℝ) : Prop where
   active : ∀ s, deriv (deriv g) s≠0 → deriv f s=n
   peak : deriv f (1/2/n)=n
 
-variable {n : ℝ} (hn : 4≤n)
+variable {n : ℝ} (hn : 2≤n)
 include hn
 
 theorem support (t : ℝ) (h : t≤0 ∨ 1≤t) : shape n t=0 ∧ shade n t=0 := by
@@ -133,7 +133,7 @@ theorem activeJet {t : ℝ} (h : n*t ∈ Ioo (1/4:ℝ) (3/4) ∨ n*(1-t) ∈ Ioo
   · rfl
   ring
 
-theorem makeGate : Gate n (shape n) (shade n) := by
+theorem separatedGate : Gate n (shape n) (shade n) := by
   have h : 0<n := by linarith
   have side (s : ℝ) : 1≤n*s ∨ 1≤n*(1-s) := by by_contra! k; linarith
   have off (t : ℝ) (a : 1≤t) := accelOff (t:=t) (by intro u; linarith [u.2])
@@ -175,5 +175,9 @@ theorem makeGate : Gate n (shape n) (shade n) := by
     left
     rw [mul_div_cancel₀ _ h.ne']
     constructor <;> norm_num
+
+omit hn in
+theorem makeGate (hp : 4≤n) : Gate n (shape n) (shade n) :=
+  separatedGate (by linarith)
 
 end Beam

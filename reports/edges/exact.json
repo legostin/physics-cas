@@ -1,0 +1,44 @@
+{
+  "box": [
+    [
+      "5",
+      "5"
+    ],
+    [
+      "1",
+      "1"
+    ],
+    [
+      "2",
+      "2"
+    ]
+  ],
+  "first_guaranteed": 6,
+  "first_possible": 6,
+  "format": "physics-cas/edges/1",
+  "guaranteed_cut": "6",
+  "halvings": [],
+  "input": {
+    "mode": "moments",
+    "p": [
+      5,
+      5
+    ],
+    "q": [
+      1,
+      1
+    ],
+    "r": [
+      2,
+      2
+    ],
+    "rate": 6,
+    "strict": false
+  },
+  "possible_cut": "6",
+  "rate": "6",
+  "recommended": null,
+  "scope": "Independent closed intervals. At n≥2 compare 2(p-q) with (n-2)r. A strict test excludes equality. Proposed bisections minimize the worst integer spread.",
+  "status": "guaranteed",
+  "strict": false
+}

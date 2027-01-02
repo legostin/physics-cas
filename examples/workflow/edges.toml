@@ -1,0 +1,97 @@
+[[steps]]
+name = "demo"
+run = "edges"
+file = "../edges/demo.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "strict"
+run = "edges"
+file = "../edges/strict.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "fit"
+run = "edges"
+file = "../edges/fit.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "cap"
+run = "edges"
+file = "../edges/cap.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "coarse"
+run = "edges"
+file = "../edges/coarse.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "large"
+run = "edges"
+file = "../edges/large.toml"
+[steps.expect]
+status = "certified"
+
+[[steps]]
+name = "exact"
+observe = "strict"
+file = "../edges/exact.toml"
+[steps.expect]
+status = "guaranteed"
+
+[[steps]]
+name = "impossible"
+observe = "fit"
+file = "../edges/impossible.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "unit"
+observe = "fit"
+file = "../edges/unit.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "open"
+observe = "fit"
+file = "../edges/open.toml"
+[steps.expect]
+status = "unresolved"
+
+[[steps]]
+name = "narrow"
+observe = "cap"
+file = "../edges/narrow.toml"
+[steps.expect]
+status = "excluded"
+
+[[steps]]
+name = "refined"
+observe = "demo"
+file = "../edges/refined.toml"
+[steps.expect]
+status = "possible"
+
+[[steps]]
+name = "under"
+observe = "coarse"
+file = "../edges/under.toml"
+[steps.expect]
+status = "below"
+
+[[steps]]
+name = "over"
+observe = "under"
+file = "../edges/over.toml"
+[steps.expect]
+status = "above"

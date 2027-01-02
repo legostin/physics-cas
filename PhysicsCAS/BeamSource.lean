@@ -79,37 +79,75 @@ theorem factorBound (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d)
   unfold factor
   constructor <;> linarith
 
-theorem sourceSmooth (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) :
+/-- Pointwise conditions needed to realize the signed Maxwell field. -/
+structure Regular (n e a : ℝ) (g : ℝ → ℝ) : Prop where
+  size : 0<e
+  positive : ∀ s, 0<cover g e a s
+  valid : ∀ s, 0<factor g n e a s
+
+theorem Budget.regular (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) :
+    Regular n e a g :=
+  ⟨b.size,b.positive h k,fun s => (factorBound b h k s).1⟩
+
+namespace Regular
+variable (b : Regular n e a g)
+include b
+
+theorem sourceSmooth (h : Gate n f g) :
     ContDiff ℝ ∞ (source f g n e a) := by
-  have hn : 0<n := by linarith [b.side]
+  have hn : 0<n := by linarith [h.wide]
   have c : ContDiff ℝ ∞ (factor g n e a) := by
     exact contDiff_const.add ((contDiff_const.mul (next (next h.gs))).div
       (contDiff_const.mul (coverSmooth h.gs e a)) (fun t =>
-        mul_ne_zero (pow_ne_zero 2 hn.ne') (b.positive h k t).ne'))
+        mul_ne_zero (pow_ne_zero 2 hn.ne') (b.positive t).ne'))
   exact (contDiff_const.mul (next h.fs)).mul
-    (c.sqrt fun t => (factorBound b h k t).1.ne')
+    (c.sqrt fun t => (b.valid _).ne')
 
-theorem sourceLive (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) :
+theorem sourceLive (h : Gate n f g) :
     source f g n e a (1/2/n) ≠ 0 := by
   rw [source,h.peak]
   exact mul_ne_zero (mul_ne_zero b.size.ne' (by linarith [h.wide]))
-    (sqrt_ne_zero'.mpr (factorBound b h k _).1)
+    (sqrt_ne_zero'.mpr (b.valid _))
 
-theorem sourceSquare (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) (s : ℝ) :
+end Regular
+
+theorem squared (f : ℝ → ℝ) {s : ℝ} (k : 0≤factor g n e a s) :
     source f g n e a s ^ 2 = weight f e s * factor g n e a s := by
-  rw [source,mul_pow,sq_sqrt (factorBound b h k _).1.le]
+  rw [source,mul_pow,sq_sqrt k]
   rfl
 
-theorem balance (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) (s : ℝ) :
+theorem nonnegativeBalance (h : Gate n f g) {s : ℝ} (p : 0<cover g e a s)
+    (k : 0≤factor g n e a s) :
     (weight f e s-source f g n e a s ^ 2)*cover g e a s=
       -(a*e^2*deriv (deriv g) s) := by
-  rw [sourceSquare b h k,factor,weight]
+  rw [squared f k,factor,weight]
   by_cases z : deriv (deriv g) s=0
   · rw [z]; ring
   rw [h.active s z]
-  have hn : 0<n := by linarith [b.side]
-  have := b.positive h k s
+  have hn : 0<n := by linarith [h.wide]
   field_simp
   ring
+
+theorem Regular.balance (b : Regular n e a g) (h : Gate n f g) (s : ℝ) :
+    (weight f e s-source f g n e a s ^ 2)*cover g e a s=
+      -(a*e^2*deriv (deriv g) s) :=
+  nonnegativeBalance h (b.positive s) (b.valid s).le
+
+theorem sourceSmooth (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) :
+    ContDiff ℝ ∞ (source f g n e a) :=
+  (b.regular h k).sourceSmooth h
+
+theorem sourceLive (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) :
+    source f g n e a (1/2/n) ≠ 0 :=
+  (b.regular h k).sourceLive h
+
+theorem sourceSquare (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) (s : ℝ) :
+    source f g n e a s ^ 2 = weight f e s * factor g n e a s :=
+  squared f (factorBound b h k s).1.le
+
+theorem balance (b : Budget n e d) (h : Gate n f g) (k : a ∈ Icc 0 d) (s : ℝ) :
+    (weight f e s-source f g n e a s ^ 2)*cover g e a s=
+      -(a*e^2*deriv (deriv g) s) :=
+  (b.regular h k).balance h s
 
 end Beam

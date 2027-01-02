@@ -23,16 +23,20 @@ structure Realized (n e a : ℝ) (f g k E : ℝ → ℝ) (M : Mat) : Prop where
     k=tide b c u (strain f e) ∧ E=wave b c u (source f g n e a) ∧
     M=matrix (b 1) (v 1) c (prim (mean f e) 1)
 
+theorem Regular.realize (b : Regular n e a g) (h : Gate n f g)
+    (v : output g e a=prim (mean f e) 1) : ∃ k E M, Realized n e a f g k E M := by
+  have r := weightSmooth h.fs e
+  have p : ∀ s, 0≤weight f e s := fun s => sq_nonneg _
+  obtain ⟨w,y,c,u,st⟩ := gauge r (weightOff h _) p
+  have x := pairs st (b.triple h v)
+  exact ⟨_,_,_,x,st.kick r.continuous p (h.hit b.size) _,⟨w,y,c,u,st,rfl,rfl,rfl⟩⟩
+
 theorem realize (b : Budget n e d) (h : Gate n f g) :
     ∃! a, a ∈ Ioc (0:ℝ) d ∧ output g e a=prim (mean f e) 1 ∧
       ∃ k E M, Realized n e a f g k E M := by
   obtain ⟨a,⟨ha,v⟩,l⟩ := tune b h
-  have r := weightSmooth h.fs e
-  have p : ∀ s, 0≤weight f e s := fun s => sq_nonneg _
-  obtain ⟨w,y,c,u,st⟩ := gauge r (weightOff h _) p
-  have x := pairs st (triple b h (Ioc_subset_Icc_self ha) v)
-  exact ⟨a,⟨ha,v,_,_,_,x,st.kick r.continuous p (h.hit b.size) _,
-    ⟨w,y,c,u,st,rfl,rfl,rfl⟩⟩,fun z m => l z ⟨m.1,m.2.1⟩⟩
+  exact ⟨a,⟨ha,v,(b.regular h (Ioc_subset_Icc_self ha)).realize h v⟩,
+    fun z m => l z ⟨m.1,m.2.1⟩⟩
 
 def Gentle (f : ℝ → ℝ) (e D : ℝ) : Prop :=
   ∀ s ∈ Icc (0:ℝ) 1, |e*deriv f s|<D/2 ∧ |e*deriv f s|<1/2 ∧

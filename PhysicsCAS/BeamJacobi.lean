@@ -58,17 +58,16 @@ theorem coverJet (h : ContDiff ℝ ∞ g) (e a t : ℝ) :
     HasDerivAt (cover g e a) (-(a*e^2*deriv g t)) t :=
   (((diff h) t).hasDerivAt.const_mul (a*e^2)).const_sub 1
 
-theorem matter (b : Budget n e d) (h : Gate n f g)
-    (k : a ∈ Icc 0 d) (v : output g e a=prim (mean f e) 1) :
+theorem Regular.matter (b : Regular n e a g) (h : Gate n f g) (v : output g e a=prim (mean f e) 1) :
     Channel (weight f e) (fun t => source f g n e a t ^ 2)
       (cover g e a) (prim (mean f e) 1) := by
-  refine ⟨coverSmooth h.gs _ _,b.positive h k,?_,?_,v⟩
+  refine ⟨coverSmooth h.gs _ _,b.positive,?_,?_,v⟩
   · intro t ht
     rw [(coverJet h.gs e a t).deriv]
     simp [cover,h.localized.2 t ht,outside h.localized.2 h.gs t ht]
   · intro t
     rw [show deriv (cover g e a)=(fun t => -(a*e^2*deriv g t)) from
-      funext fun t => (coverJet h.gs e a t).deriv,balance b h k]
+      funext fun t => (coverJet h.gs e a t).deriv,b.balance h]
     exact (((diff (next h.gs)) t).hasDerivAt.const_mul (a*e^2)).neg
 
 theorem strainLive (h : Gate n f g) (he : 0<e) : ∃ s, strain f e s≠0 := by
@@ -89,11 +88,21 @@ structure Triple (w k E : ℝ → ℝ) (m : ℝ) : Prop where
   second : ∃ r, Channel w k r m
   isotropic : ∃ r, Channel w (fun t => E t^2) r m
 
+theorem matter (b : Budget n e d) (h : Gate n f g)
+    (k : a ∈ Icc 0 d) (v : output g e a=prim (mean f e) 1) :
+    Channel (weight f e) (fun t => source f g n e a t ^ 2)
+      (cover g e a) (prim (mean f e) 1) :=
+  (b.regular h k).matter h v
+
+theorem Regular.triple (b : Regular n e a g) (h : Gate n f g) (v : output g e a=prim (mean f e) 1) :
+    Triple (weight f e) (strain f e) (source f g n e a) (prim (mean f e) 1) :=
+  ⟨strainSmooth h.fs e,b.sourceSmooth h,⟨strainOff h _,sourceOff h _ _⟩,
+    strainLive h b.size,⟨_,b.sourceLive h⟩,⟨_,vacuum h e⟩,⟨_,reverseVacuum h e⟩,
+    ⟨_,b.matter h v⟩⟩
+
 theorem triple (b : Budget n e d) (h : Gate n f g)
     (k : a ∈ Icc 0 d) (v : output g e a=prim (mean f e) 1) :
     Triple (weight f e) (strain f e) (source f g n e a) (prim (mean f e) 1) :=
-  ⟨strainSmooth h.fs e,sourceSmooth b h k,⟨strainOff h _,sourceOff h _ _⟩,
-    strainLive h b.size,⟨_,sourceLive b h k⟩,⟨_,vacuum h e⟩,⟨_,reverseVacuum h e⟩,
-    ⟨_,matter b h k v⟩⟩
+  (b.regular h k).triple h v
 
 end Beam

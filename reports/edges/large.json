@@ -1,0 +1,25 @@
+{
+  "epsilon": "1/65536",
+  "first_integer_bounds": [
+    63147180,
+    116138601
+  ],
+  "format": "physics-cas/edges/1",
+  "input": {
+    "epsilon": "1/65536",
+    "max_mu": "1/1000000000",
+    "mode": "wave"
+  },
+  "max_mu": "1/1000000000",
+  "mu_if_matched": [
+    "1454911/2675833344000000",
+    "3211/3211000012800"
+  ],
+  "necessary_rate": "4546596947/72",
+  "rate": "116138601",
+  "reason": "smooth",
+  "scope": "Signed optical profile, positive radius and a tuning cap. Exclusion rules out real matches. Certification gives a smooth pair. Integer bounds are inclusive.",
+  "status": "certified",
+  "sufficient_above": "738734374919/257698037760",
+  "sufficient_cap_rate": "6271484429/54"
+}

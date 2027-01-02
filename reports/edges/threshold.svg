@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="792" viewBox="0 0 1100 792" role="img" aria-labelledby="title desc">
+<title id="title">Первый целый масштаб и оценка вещественного порога</title>
+<desc id="desc">В данном семействе профилей масштабы один и два невозможны. Все целые масштабы от трёх допускают решение. Зелёный отрезок показывает, где может лежать граница для единичной амплитуды по данным интервального интегрирования.</desc>
+<rect width="1100" height="792" fill="white"/>
+<g fill="#122f47" font-family="Arial,Helvetica,sans-serif">
+<text x="40" y="46" font-weight="700" font-size="34" text-anchor="start" fill="#122f47">Порог согласования двух волн</text>
+<text x="41" y="81" font-weight="400" font-size="19" text-anchor="start" fill="#506575">При любом 0 &lt; ε ≤ 1 первый подходящий целый масштаб n равен 3. Это доказано в Lean.</text>
+<path d="M103 143 L1015 143" stroke="#506575" stroke-width="2"/>
+<circle cx="103" cy="143" r="23" fill="#ae4222"/>
+<text x="103" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">1</text>
+<circle cx="214" cy="143" r="23" fill="#ae4222"/>
+<text x="214" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">2</text>
+<circle cx="325" cy="143" r="23" fill="#037364"/>
+<text x="325" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">3</text>
+<circle cx="436" cy="143" r="23" fill="#037364"/>
+<text x="436" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">4</text>
+<circle cx="547" cy="143" r="23" fill="#037364"/>
+<text x="547" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">5</text>
+<circle cx="658" cy="143" r="23" fill="#037364"/>
+<text x="658" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">6</text>
+<circle cx="769" cy="143" r="23" fill="#037364"/>
+<text x="769" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">7</text>
+<circle cx="880" cy="143" r="23" fill="#037364"/>
+<text x="880" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">8</text>
+<circle cx="991" cy="143" r="23" fill="#037364"/>
+<text x="991" y="150" font-weight="700" font-size="21" text-anchor="middle" fill="white">9</text>
+<text x="158" y="201" font-weight="700" font-size="19" text-anchor="middle" fill="#ae4222">Исключены</text>
+<text x="663" y="201" font-weight="700" font-size="19" text-anchor="middle" fill="#037364">Есть гладкие решения при всех целых n от 3</text>
+<path d="M40 229 L1060 229" stroke="#e4ecf1" stroke-width="1"/>
+<text x="40" y="269" font-weight="700" font-size="25" text-anchor="start" fill="#122f47">Уточнение порога между 2 и 3</text>
+<text x="41" y="302" font-weight="400" font-size="17" text-anchor="start" fill="#506575">При ε = 1 считаем интегралы с округлением наружу. Каждая полоса показывает весь допустимый интервал.</text>
+<text x="41" y="346" font-weight="600" font-size="16" text-anchor="start" fill="#506575">Ячеек</text>
+<text x="196.0" y="346" font-weight="600" font-size="16" text-anchor="middle" fill="#506575">2,268</text>
+<path d="M196.0 362 L196.0 544" stroke="#e4ecf1" stroke-width="1.5"/>
+<text x="382.66666666672904" y="346" font-weight="600" font-size="16" text-anchor="middle" fill="#506575">2,269</text>
+<path d="M382.66666666672904 362 L382.66666666672904 544" stroke="#e4ecf1" stroke-width="1.5"/>
+<text x="569.3333333333751" y="346" font-weight="600" font-size="16" text-anchor="middle" fill="#ae4222">2,270</text>
+<path d="M569.3333333333751 362 L569.3333333333751 544" stroke="#ae4222" stroke-width="1.5"/>
+<text x="756.0000000000213" y="346" font-weight="600" font-size="16" text-anchor="middle" fill="#037364">2,271</text>
+<path d="M756.0000000000213 362 L756.0000000000213 544" stroke="#037364" stroke-width="1.5"/>
+<text x="942.6666666666674" y="346" font-weight="600" font-size="16" text-anchor="middle" fill="#506575">2,272</text>
+<path d="M942.6666666666674 362 L942.6666666666674 544" stroke="#e4ecf1" stroke-width="1.5"/>
+<text x="42" y="388" font-weight="600" font-size="18" text-anchor="start" fill="#1756a2">8 192</text>
+<path d="M356.29236242234884 382 L904.3040648697885 382" stroke="#1756a2" stroke-width="15"/>
+<path d="M356.29236242234884 370.5 L356.29236242234884 393.5" stroke="#1756a2" stroke-width="2"/>
+<path d="M904.3040648697885 370.5 L904.3040648697885 393.5" stroke="#1756a2" stroke-width="2"/>
+<text x="42" y="434" font-weight="600" font-size="18" text-anchor="start" fill="#1756a2">16 384</text>
+<path d="M493.03817298956403 428 L767.0473457729748 428" stroke="#1756a2" stroke-width="15"/>
+<path d="M493.03817298956403 416.5 L493.03817298956403 439.5" stroke="#1756a2" stroke-width="2"/>
+<path d="M767.0473457729748 416.5 L767.0473457729748 439.5" stroke="#1756a2" stroke-width="2"/>
+<text x="42" y="480" font-weight="600" font-size="18" text-anchor="start" fill="#1756a2">65 536</text>
+<path d="M595.6323567716923 474 L664.134925510609 474" stroke="#1756a2" stroke-width="15"/>
+<path d="M595.6323567716923 462.5 L595.6323567716923 485.5" stroke="#1756a2" stroke-width="2"/>
+<path d="M664.134925510609 462.5 L664.134925510609 485.5" stroke="#1756a2" stroke-width="2"/>
+<text x="42" y="526" font-weight="600" font-size="18" text-anchor="start" fill="#037364">262 144</text>
+<path d="M621.2834540954117 520 L638.4091221844743 520" stroke="#037364" stroke-width="15"/>
+<path d="M621.2834540954117 508.5 L621.2834540954117 531.5" stroke="#037364" stroke-width="2"/>
+<path d="M638.4091221844743 508.5 L638.4091221844743 531.5" stroke="#037364" stroke-width="2"/>
+<text x="42" y="582" font-weight="700" font-size="18" text-anchor="start" fill="#ae4222">2,270 ниже порога</text>
+<text x="1045" y="582" font-weight="700" font-size="18" text-anchor="end" fill="#037364">2,271 выше порога</text>
+<text x="642" y="582" font-weight="700" font-size="18" text-anchor="middle" fill="#122f47">2,27027 &lt; n* &lt; 2,27038</text>
+<path d="M40 610 L1060 610" stroke="#e4ecf1" stroke-width="1"/>
+<text x="40" y="651" font-weight="700" font-size="23" text-anchor="start" fill="#122f47">Что изменилось в оценке</text>
+<text x="41" y="688" font-weight="400" font-size="18" text-anchor="start" fill="#122f47">При ε = 1 прежнее достаточное условие начиналось с n = 37. Интегральные оценки дали n = 3.</text>
+<text x="41" y="718" font-weight="400" font-size="18" text-anchor="start" fill="#122f47">Интервалы вычислены на Python. Lean проверяет выводы о вещественном пороге при условии,</text>
+<text x="41" y="748" font-weight="400" font-size="18" text-anchor="start" fill="#122f47">что три входных величины лежат в указанных интервалах. Целочисленный результат от них не зависит.</text>
+</g></svg>

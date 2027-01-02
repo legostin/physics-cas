@@ -1,0 +1,3 @@
+mode = "wave"
+epsilon = "1/2"
+max_mu = "1/500"

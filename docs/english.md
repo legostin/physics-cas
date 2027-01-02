@@ -112,6 +112,8 @@ scripts/origin --replay
 
 [Beams](beams.md) minimizes the longest gap left by a fixed set of observing windows and additional point measurements. [Study 118](../research/notes/beams-en.md) constructs arbitrarily weak vacuum and electromagnetic waves with identical neutral scattering and no conjugate cuts on the slab. [One diagonal light ray](../PhysicsCAS/BeamDiagonal.lean) distinguishes the pure alternatives exactly when the prescribed sampling set is dense, assuming fixed axes and exact data.
 
+[Edges](edges.md) finds the first possible and the first guaranteed scale from independent interval data. [Study 119](../research/notes/edges-en.md) proves that the plane-wave construction works for precisely the positive integers $n\ge3$ when $0<\varepsilon\le1$. The [symbolic real threshold](../PhysicsCAS/EdgeThreshold.lean) is unconditional. Its [numerical enclosure](../examples/edges/under.lean) assumes specific integral bounds.
+
 [Pulses](pulses.md) finds all strict elliptic traces that satisfy simultaneous matrix power constraints. [Study 117](../research/notes/pulses-en.md) constructs smooth vacuum and electromagnetic waves with identical neutral scattering between flat regions. A [single internal Ricci measurement](../PhysicsCAS/PulseStrength.lean) separates the two.
 
 ## Discovering laws from measurement tables
