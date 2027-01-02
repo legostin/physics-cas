@@ -19,7 +19,7 @@ from .audit import OUT, digest, records
 from .audit import verify as audit_suite
 from .derive import LEMMA, material
 from .extend import PROJECTS
-from .source import AXIOMS, CASES, EXPORTER, HERE, REVISION, prepare, require
+from .source import AXIOMS, CASES, EXPORTER, HERE, LEAN, REVISION, prepare, require
 from .verify import attest, checked, describe_stream, environment, kernel_version
 
 FIELDS = "PhysicsCAS.December.collapseTests"
@@ -127,7 +127,7 @@ class Forward:
         return self.send(self.source.read(n))
 
 
-def stream(base, env, exporter, module, name, checker, threads):
+def stream(base, env, exporter, module, name, checker, threads, *, lean=LEAN, limit=None):
     config = base / "stdin.json"
     config.write_text(
         json.dumps(
@@ -158,7 +158,7 @@ def stream(base, env, exporter, module, name, checker, threads):
         ):
             try:
                 forward = Forward(export.stdout, check.stdin, name)
-                stats = describe_stream(forward)
+                stats = describe_stream(forward, limit, lean=lean)
                 forward.target.finish()
                 require(export.wait() == 0, "lean4export failed")
                 check.stdin.close()

@@ -1,0 +1,130 @@
+[[steps]]
+name = "branches"
+run = "paramfit"
+file = "../half/branches.toml"
+[steps.expect]
+status = "multiple"
+
+[[steps]]
+name = "choose"
+observe = "branches"
+file = "../half/choose.toml"
+[steps.expect]
+status = "unique"
+
+[[steps]]
+name = "clash"
+observe = "choose"
+file = "../half/clash.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "below"
+run = "copies"
+file = "../half/below.toml"
+[steps.expect]
+status = "can_reject"
+
+[[steps]]
+name = "exact"
+observe = "below"
+file = "../half/exact.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "above"
+observe = "exact"
+file = "../half/above.toml"
+[steps.expect]
+status = "always_compatible"
+
+[[steps]]
+name = "wide1"
+run = "paramfit"
+file = "../half/wide1.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "wide2"
+run = "paramfit"
+file = "../half/wide2.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "wide3"
+run = "paramfit"
+file = "../half/wide3.toml"
+[steps.expect]
+status = "free"
+"sparse.condition" = ["-1/2", "1"]
+
+[[steps]]
+name = "wide4"
+run = "paramfit"
+file = "../half/wide4.toml"
+[steps.expect]
+status = "free"
+"sparse.condition" = ["-1/2", "1"]
+
+[[steps]]
+name = "plain1"
+run = "paramfit"
+file = "../half/plain1.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "plain2"
+run = "paramfit"
+file = "../half/plain2.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "plain3"
+run = "paramfit"
+file = "../half/plain3.toml"
+[steps.expect]
+status = "unique"
+condition = ["-1/2", "1"]
+
+[[steps]]
+name = "plain4"
+run = "paramfit"
+file = "../half/plain4.toml"
+[steps.expect]
+status = "unique"
+condition = ["-1/2", "1"]
+
+[[steps]]
+name = "square1"
+run = "paramfit"
+file = "../half/square1.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "square2"
+run = "paramfit"
+file = "../half/square2.toml"
+[steps.expect]
+status = "impossible"
+
+[[steps]]
+name = "square3"
+run = "paramfit"
+file = "../half/square3.toml"
+[steps.expect]
+status = "unique"
+condition = ["-1/2", "1"]
+
+[[steps]]
+name = "square4"
+run = "paramfit"
+file = "../half/square4.toml"
+[steps.expect]
+status = "impossible"

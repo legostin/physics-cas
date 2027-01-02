@@ -16,6 +16,15 @@ def verify(r):
         from .copy_discover import verify as verify_discovery
 
         return verify_discovery(r)
+    if r["input"]["mode"] == "uniform":
+        data = r["input"]
+        v = Rational(data["error"]) ** 2 if "error" in data else Rational(data["error_sq"])
+        check(
+            v == Rational(r["relative_budget_sq"])
+            and Rational(r["sharp_limit_sq"]) == Rational(1, 2)
+        )
+        check(r["status"] == ("always_compatible" if v >= Rational(1, 2) else "can_reject"))
+        return
     if r["input"]["mode"] == "field":
         eps, scale = Q(r["input"]["error"]), Q(r["scale"])
         lo, hi = map(Q, r["parameter"])

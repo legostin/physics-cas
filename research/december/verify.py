@@ -143,14 +143,14 @@ def export(base, case, env):
         tmp.replace(dest)
 
 
-def describe_stream(f, limit=None):
+def describe_stream(f, limit=None, *, lean=LEAN):
     """Single pass over an export, including non-seekable decompression streams."""
     first = f.readline(2**20)
     require(first.endswith(b"\n"), "Incomplete or oversized export header")
     require(limit is None or len(first) <= limit, "Export header is larger than recorded")
     header = json.loads(first)["meta"]
     require(
-        header["lean"]["githash"] == LEAN and header["format"]["version"] == "3.1.0",
+        header["lean"]["githash"] == lean and header["format"]["version"] == "3.1.0",
         "Unexpected metadata",
     )
     h = hashlib.sha256(first)

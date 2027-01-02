@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+if [ "$#" -lt 2 ]; then
+    echo "Usage: scripts/kernel PhysicsCAS.Module Namespace.theorem [--threads 2] [--json output]" >&2
+    exit 1
+fi
+uv run --locked python -c 'import sys; from research.kernel import targets; targets(*sys.argv[1:])' "$1" "$2"
+scripts/lake build "$1"
+exec scripts/lake env .venv/bin/python -m research.kernel "$@"

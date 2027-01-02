@@ -8,6 +8,8 @@
 
 This is a mathematical result for a specified algebraic model. Material below distinguishes recovery of known structure, the distance calculation and a conditional consequence of an external collapse theorem. No observational data enter these calculations.
 
+[The follow-up](half-power.md) proves the sharp uniform relative error $1/\sqrt2$ over **all** complex symmetric trace-free inputs, with a complete equality criterion. The smaller number above applies to the aligned-wave family.
+
 ## 1. Physical motivation and established results
 
 Use a complex symmetric trace-free $3\times3$ matrix $Q=E+iH$. In the pointwise interpretation, $E,H$ are electric and magnetic parts of the Weyl tensor in an observer's spatial frame. Complex conjugation accommodates the opposite orientation convention. Compare [Wylleman, Costa and Natário, equations (64)–(68)](https://arxiv.org/pdf/2007.15384#page=15) for the standard invariants and minimal polynomials. The repeated-root scalar test cannot separate Petrov D from II, or N and O from III. This ambiguity is classical.

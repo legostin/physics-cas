@@ -1,0 +1,12 @@
+{
+  "extreme": "diag(1, omega, conjugate(omega)), omega=(-1+i*sqrt(3))/2",
+  "format": "physics-cas/copies/1",
+  "input": {
+    "error": "0.70711",
+    "mode": "uniform"
+  },
+  "relative_budget_sq": "5000045521/10000000000",
+  "scope": "Algebra at a point in the supplied frame. No Maxwell or Einstein evolution is inferred.",
+  "sharp_limit_sq": "1/2",
+  "status": "always_compatible"
+}

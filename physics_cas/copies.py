@@ -39,8 +39,9 @@ def classify(q):
 
 def study(data):
     check(
-        type(data) is dict and data.get("mode") in ("tensor", "wave", "field", "discover"),
-        "Выберите discover, tensor, wave или field",
+        type(data) is dict
+        and data.get("mode") in ("tensor", "wave", "field", "discover", "uniform"),
+        "Выберите discover, tensor, wave, uniform или field",
     )
     mode = data["mode"]
     base = {"format": FORMAT, "input": deepcopy(data), "scope": SCOPE}
@@ -48,6 +49,19 @@ def study(data):
         from .copy_discover import discover
 
         return base | discover(data)
+    if mode == "uniform":
+        check(
+            set(data) in ({"mode", "error"}, {"mode", "error_sq"}), "Используйте error или error_sq"
+        )
+        value = rat(data.get("error", data.get("error_sq")))
+        check(value >= 0, "Допуск должен быть неотрицательным")
+        q = value**2 if "error" in data else value
+        return base | {
+            "relative_budget_sq": str(q),
+            "sharp_limit_sq": "1/2",
+            "extreme": "diag(1, omega, conjugate(omega)), omega=(-1+i*sqrt(3))/2",
+            "status": "always_compatible" if 2 * q >= 1 else "can_reject",
+        }
     if mode == "field":
         return base | copy_bounds.field(data)
     if mode == "tensor":
@@ -88,13 +102,15 @@ def observe(r, extra):
         return study(extra)
     fields = {
         "field": {"bits", "scale", "error"},
+        "uniform": {"error", "error_sq"},
         "tensor": {"electric", "magnetic"},
         "wave": {"boost", "bits", "error", "absolute_sq", "n", "d"},
     }
     check(type(extra) is dict and extra and extra.keys() <= fields[data["mode"]])
     if "error" in extra:
         data.pop("absolute_sq", None)
-    if "absolute_sq" in extra:
+        data.pop("error_sq", None)
+    if "absolute_sq" in extra or "error_sq" in extra:
         data.pop("error", None)
     return study(data | extra)
 
@@ -113,6 +129,15 @@ def summary(r):
                 row["monomials"],
                 "· новых уравнений",
                 len(row["new"]),
+            )
+        return
+    if mode == "uniform":
+        print("Квадрат относительного допуска", r["relative_budget_sq"], "· точная граница 1/2")
+        if r["status"] == "can_reject":
+            print("При таком допуске существуют тензоры, исключающие одно поле.")
+        else:
+            print(
+                "При таком допуске все симметричные тензоры 3 × 3 с нулевым следом допускают одно поле."
             )
         return
     if mode == "field":

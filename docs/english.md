@@ -120,6 +120,8 @@ scripts/origin --replay
 
 [Sampling](../research/notes/robust-sampling.md) computes the sharp relative noise cutoff for rejecting exact polynomial laws on a pair of readings. It gives a lower bound for all datasets and a sufficient budget on a path reaching arbitrarily large radii along each ray. [A quartic input](../examples/sampling/quartic.toml) and [an exact endpoint](../examples/sampling/edge.toml) are part of the [replay](../scripts/sampling).
 
+[The half-power bound](../research/notes/half-power.md) extends the estimate to all complex trace-free symmetric matrices of size three. The largest relative error for one square is $1/\sqrt2$. [Equality](../PhysicsCAS/HalfTrace.lean) requires both normality and a vanishing trace of the square. The [parameter solver](../physics_cas/paramfit.py) reconstructs determinant identities from [rational tables](../examples/half/). [Lean](../PhysicsCAS/HalfFit.lean) checks their general form.
+
 [Nearest single copy](../research/notes/nearest-copy.md) recovers seven cubic constraints from a trace-free symmetric square, certifies both implications in Lean and computes the sharp Frobenius error for a background plus an aligned null wave. [Sixteen examples](../examples/workflow/copies.toml) include false positives for scalar tests and a second experiment on the size of the two field components. The latter has a [conditional application](../research/december/CurvatureFields.lean) to the collapse theorem.
 
 ## Discovering laws from measurement tables

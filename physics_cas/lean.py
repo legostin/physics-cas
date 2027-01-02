@@ -349,6 +349,7 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
                 "PhysicsCAS.Edges",
                 "PhysicsCAS.Sampling",
                 "PhysicsCAS.Copies",
+                "PhysicsCAS.Half",
                 "PhysicsCAS.Sweep",
                 "PhysicsCAS.Intensity",
                 "PhysicsCAS.Amplitude",
@@ -389,7 +390,12 @@ def verify(source: str, *, theorem: str = THEOREM, also: tuple[str, ...] = ()) -
         axioms = set(audit(log, theorem))
         for name in also:
             axioms.update(audit(log, name))
-        for extra in (POISSON_THEOREM, "Generated.variation", "Generated.currentConstraints"):
+        for extra in (
+            POISSON_THEOREM,
+            "Generated.variation",
+            "Generated.currentConstraints",
+            "Generated.sparsest",
+        ):
             if f"#print axioms {extra}" in source:
                 axioms.update(audit(log, extra))
         return sorted(axioms)

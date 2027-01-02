@@ -181,15 +181,38 @@ private theorem shifted : frame := by
     return defs
 
 
+def uniform(r):
+    data = r["input"]
+    v = R(Q(data["error"])) + "^2" if "error" in data else R(Q(data["error_sq"]))
+    if r["status"] == "always_compatible":
+        return [
+            f"""theorem constraints : Half.Covers ({v}) := by
+  norm_num [Half.optimal]"""
+        ]
+    return [
+        f"""theorem constraints : ¬ Half.Covers ({v}) ∧
+    ∀ Q : Tensor, Fits Q → ({v})*power Half.extreme < power (Half.extreme-Q) := by
+  constructor
+  · rw [Half.optimal]
+    norm_num
+  intro Q h
+  apply lt_of_lt_of_le _ (show 3/2 ≤ power (Half.extreme-Q) from Half.sharp.2.2.2.2 ⟨Q,h,rfl⟩)
+  rw [Half.sharp.2.2.1]
+  norm_num"""
+    ]
+
+
 def certificate(r):
     from .copy_laws_lean import discover
 
     copies.audit(r)
     parts = [
-        HEADER,
-        *{"tensor": tensor, "wave": wave, "field": field, "discover": discover}[r["input"]["mode"]](
-            r
-        ),
+        HEADER.replace("PhysicsCAS.Copies", "PhysicsCAS.Half")
+        if r["input"]["mode"] == "uniform"
+        else HEADER,
+        *{"uniform": uniform, "tensor": tensor, "wave": wave, "field": field, "discover": discover}[
+            r["input"]["mode"]
+        ](r),
     ]
     parts.append(
         "end Generated\n\n#print axioms Generated.constraints\n"
